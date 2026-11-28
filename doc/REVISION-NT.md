@@ -117,13 +117,22 @@ fidelidad respecto al Textus Receptus.
 - `Makefile` - Build system (obsoleto pero funcional)
 - `gbfxml2html.xsl`, `gbfxml2db.xsl` - Conversiones XSLT
 - `herram/parse-revision.mjs <libro> <capítulo>` - Extrae a JSON el texto de
-  las 4 fuentes (WEB, SpaTDP, KJV, RVG2012), los Strong+posición, la
-  morfología Robinson de cada verbo y preposición, el interlinear completo
+  las 4 fuentes (WEB, SpaTDP, KJV, RVG2012) **más tres ediciones griegas de
+  contraste** de `ref/www.byztxt.com/`: `STV` (bizantino Robinson-Pierpont),
+  `SCR` (Scrivener 1894, el TR que refleja el KJV) y `W27` (Westcott-Hort /
+  NA27), con sus variantes separadas. Lector:
+  `herram/lib/parsers/byztxt-parser.js`. Las ediciones están en
+  transliteración ASCII (h=η, w=ω, y=θ, c=χ, f=φ, x=ξ, q=ψ). Además extrae
+  los Strong+posición, la morfología Robinson de cada verbo y preposición, el
+  interlinear completo
   (griego `lemma.TR` + inglés + Strong por palabra) y advertencias
   estructurales/tipográficas. Paso 1 del flujo de revisión.
 - `herram/make-report.mjs <json> [findings.json] [glosario.json]` - Genera el
   reporte Markdown verso a verso (4 traducciones + Strong + morfología +
-  interlinear + hallazgos). Incluye detección automática (marca `⚙️`):
+  interlinear + hallazgos). Añade por versículo un bloque **Ediciones
+  griegas** con STV, SCR y W27 tal como las entrega `parse-revision.mjs`,
+  mostrando las variantes entre `[ ]` para que no se confundan con la
+  lectura corriente. Incluye detección automática (marca `⚙️`):
   - Morfología: imperfecto indicativo en pretérito, participio activo con
     apariencia pasiva (excepto φημί/ἔφη).
   - Preposiciones: mapa griego→español.

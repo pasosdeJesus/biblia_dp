@@ -1,0 +1,12 @@
+{
+  "_comment": "Artículos G3588 que no tienen fila en Robinson de KJV2003 (variante textual del TR, o palabra que la base KJV no marca). El texto español puede traducirlos con artículo determinado o dejar el <wi/> vacío; lo que no debe es asignarles «un/una», porque el artículo griego es determinado. Las claves son el nombre del fichero en libros/*.gbfxml.",
+  "_como_se_usa": "Lo consume herram/articulos-indefinidos.mjs. La estructura es libro -> capítulo -> versículo -> { articulo, razon }. Añade entradas solo tras verificar el TR.",
+  "corintios1": {
+    "11": {
+      "23": {
+        "articulo": "3588,1,",
+        "razon": "KJV2003 no marca el artículo de ἐν ᾧ (dativo relativo), así que Robinson no tiene fila para 3588,1. El artículo es determinado en el TR: 「el [cual]」."
+      }
+    }
+  }
+}

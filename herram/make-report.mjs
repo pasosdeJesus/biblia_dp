@@ -31,6 +31,7 @@ const cap = d.cap || ''
 const gbf = d.gbf
 const kjv = d.kjv
 const rvg = d.rvg
+const griego = d.griego || {}
 
 const findings = findingsPath ? JSON.parse(fs.readFileSync(findingsPath, 'utf-8')) : {}
 const glosario = glosarioPath ? JSON.parse(fs.readFileSync(glosarioPath, 'utf-8')) : null
@@ -241,6 +242,7 @@ out.push('Archivos leídos completos:')
 out.push('- `libros/*.gbfxml` (fuente canónica: WEB + SpaTDP + Strong)')
 out.push('- `ref/sword_kjv/capitulos2003/*.osis.xml` (KJV + Strong + morfología Robinson)')
 out.push('- `ref/reina_valera_geiger_nt/capitulos/*.usfm` (RVG2012)')
+out.push('- `ref/www.byztxt.com/*.STV` (bizantino), `ST-SCR/*.SS2` (Scrivener 1894) y `*.W27` (Westcott-Hort/NA27)')
 out.push('')
 out.push('## Nota de morfología')
 out.push('')
@@ -259,6 +261,21 @@ for (const v of Object.keys(gbf).sort((a, b) => a - b)) {
   out.push('')
   out.push(`**RVG2012:** ${rvg[v] || ''}`)
   out.push('')
+  // Ediciones griegas de contraste. La transliteración ASCII de byztxt usa
+  // h=η, w=ω, y=θ, c=χ, f=φ, x=ξ, q=ψ; se muestra tal cual para no inventar
+  // acentos. Las variantes van aparte, entre «[ ]».
+  const EDICIONES = [['STV', 'Bizantino (Robinson-Pierpont)'], ['SCR', 'Scrivener 1894'], ['W27', 'Westcott-Hort/NA27']]
+  const filas = EDICIONES
+    .map(([k]) => [k, griego[k.toLowerCase()] && griego[k.toLowerCase()][v]])
+    .filter(([, x]) => x)
+  if (filas.length) {
+    out.push(`**Ediciones griegas:**`)
+    for (const [k, x] of filas) {
+      const varTxt = x.variantes && x.variantes.length ? ` *(variantes: ${x.variantes.map(t => `[${t}]`).join(' ')} )*` : ''
+      out.push(`- **${k}:** ${x.texto}${varTxt}`)
+    }
+    out.push('')
+  }
   out.push(`**Strong SpaTDP:** ${strongs(g.strongs)}`)
   out.push('')
   out.push(`**Strong KJV:** ${strongs(k.strongs)}`)

@@ -20,6 +20,7 @@ import { DOMParser } from '@xmldom/xmldom'
 import { BOOK_MAP } from './lib/config.js'
 import { normalize } from './lib/text.js'
 import { parseKjv2003Full } from './lib/parsers/kjv2003-parser.js'
+import { leerEdicionesGriegas } from './lib/parsers/byztxt-parser.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const BASE = path.join(__dirname, '..')
@@ -326,4 +327,11 @@ for (const v of Object.keys(gbf)) {
   gbf[v].extra = [...gs].filter(x => !ks.has(x)).map(x => x.split(',').map(Number))
 }
 
-console.log(JSON.stringify({ libro, cap: ch, gbf, kjv, rvg }, null, 2))
+// --- Ediciones griegas de contraste (ref/www.byztxt.com) ---
+// STV = bizantino (Robinson-Pierpont); SCR = Scrivener 1894 (TR del KJV);
+// W27 = Westcott-Hort/NA27. Sin acentos: transliteración ASCII.
+// Las variantes de cada edición se devuelven aparte para no confundirlas
+// con la lectura corriente.
+const griego = leerEdicionesGriegas(libro, ch)
+
+console.log(JSON.stringify({ libro, cap: ch, gbf, kjv, rvg, griego }, null, 2))
