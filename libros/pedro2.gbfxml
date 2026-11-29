@@ -1009,9 +1009,9 @@ first.
 <wi type="G" value="1161,17,">y</wi>
 <wi type="G" value="2274,20,">resultan vencidos</wi>,
 <wi type="G" value="846,22,">su</wi>
-<wi type="G" value="3588,23,"/><wi type="G" value="2078,24,">estado final</wi> 
-<wi type="G" value="1096,21,">viene a ser</wi> 
-<wi type="G" value="5501,25,">peor</wi> que 
+<wi type="G" value="3588,23,"/><wi type="G" value="2078,24,">estado final</wi>
+<wi type="G" value="1096,21,">viene a ser</wi>
+<wi type="G" value="5501,25,">peor</wi> que
 <wi type="G" value="3588,26,">el</wi>
 <wi type="G" value="4413,27,">primero</wi>.
 </t>
@@ -1038,13 +1038,32 @@ delivered to them.
 <wi type="G" value="1785,19,">los mandamientos</wi>
 <wi type="G" value="40,18,">santos</wi> que
 <wi type="G" value="846,17,">les</wi>
-<wi type="G" value="3860,16,">habían sido entregados</wi>.</t>
+<wi type="G" value="3588,15,"/><wi type="G" value="3860,16,">habían sido entregados</wi>.</t>
 </sv>
 
 <sv id="2_Pedro-2-22">
 But it has happened to them according to the true
 proverb, «The dog turns to his own vomit again,» and «the sow that had washed
 to wallowing in the mire.»
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="846,3,">les</wi>
+<wi type="G" value="4819,1,">ha ocurrido</wi>
+<wi type="G" value="3942,7,">de acuerdo al dicho</wi>
+<wi type="G" value="3588,4,"/><wi type="G" value="3588,5,"/><wi type="G" value="227,6,">cierto</wi>,
+«<wi type="G" value="2965,8,">El perro</wi>
+<wi type="G" value="1994,9,">regresa</wi>
+<wi type="G" value="1909,10,">a</wi>
+su <wi type="G" value="3588,11,"/><wi type="G" value="2398,12,">propio</wi>
+<wi type="G" value="1829,13,">vómito</wi>,»
+<wi type="G" value="2532,14,">y</wi>
+«<wi type="G" value="5300,15,">el cerdo</wi>
+que
+<wi type="G" value="3068,16,">fue lavado</wi>
+<wi type="G" value="1519,17,">a</wi>
+su
+<wi type="G" value="2946,18,">vestido</wi> en
+<wi type="G" value="1004,19,">el estiércol</wi>.
+</t>
 <cl/>
 </sv>
 </cm>
