@@ -321,7 +321,7 @@ you;
 <wi type="G" value="1722,7,">en</wi>
 <wi type="G" value="5129,8,">este</wi>
 <wi type="G" value="3588,9,"/><wi type="G" value="4638,10,">tabernáculo</wi>,
-<wi type="G" value="1326,11,"><wi type="G" value="5209,12,">agitarlos</wi></wi>
+<wi type="G" value="1326,11,"><wi type="G" value="5209,12,">despertarlos</wi></wi>
 <wi type="G" value="1722,13,"/><wi type="G" value="5280,14,">al recordarles</wi>;
 </t>
 </sv>
@@ -1048,7 +1048,7 @@ to wallowing in the mire.»
 <t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="846,3,">les</wi>
 <wi type="G" value="4819,1,">ha ocurrido</wi>
-<wi type="G" value="3942,7,">de acuerdo al dicho</wi>
+<wi type="G" value="3942,7,">de acuerdo al refrán</wi>
 <wi type="G" value="3588,4,"/><wi type="G" value="3588,5,"/><wi type="G" value="227,6,">cierto</wi>,
 «<wi type="G" value="2965,8,">El perro</wi>
 <wi type="G" value="1994,9,">regresa</wi>
@@ -1056,13 +1056,12 @@ to wallowing in the mire.»
 su <wi type="G" value="3588,11,"/><wi type="G" value="2398,12,">propio</wi>
 <wi type="G" value="1829,13,">vómito</wi>,»
 <wi type="G" value="2532,14,">y</wi>
-«<wi type="G" value="5300,15,">el cerdo</wi>
+«<wi type="G" value="5300,15,">la cerda</wi>
 que
-<wi type="G" value="3068,16,">fue lavado</wi>
+<wi type="G" value="3068,16,">fue lavada</wi>
 <wi type="G" value="1519,17,">a</wi>
-su
-<wi type="G" value="2946,18,">vestido</wi> en
-<wi type="G" value="1004,19,">el estiércol</wi>.
+<wi type="G" value="2946,18,">revolcarse</wi> en
+<wi type="G" value="1004,19,">el estiércol</wi>.»
 </t>
 <cl/>
 </sv>
@@ -1075,15 +1074,15 @@ su
 <sv id="2_Pedro-3-1">
 This is now, beloved, the second letter that I have written to you;
 and in both of them I stir up your sincere mind by reminding you;
-<t xml:lang="es"><wi type="G" value="3778,1,">Esta</wi> es
-<wi type="G" value="2235,2,">ahora</wi>,
-<wi type="G" value="27,3,">amados</wi>,
+<t xml:lang="es"><wi type="G" value="27,3,">Amados</wi>,
+<wi type="G" value="3778,1,">esta</wi> es
+<wi type="G" value="2235,2,">ya</wi>
 <wi type="G" value="1208,4,">la segunda</wi>
 <wi type="G" value="1992,7,">carta</wi> que
 <wi type="G" value="5213,5,">les</wi>
-<wi type="G" value="1125,6,">he escrito</wi>;
+<wi type="G" value="1125,6,">escribo</wi>;
 y <wi type="G" value="1722,8,">en</wi> ambas
-<wi type="G" value="3739,9,"/><wi type="G" value="1326,10,">muevo</wi>
+<wi type="G" value="3739,9,"/><wi type="G" value="1326,10,">despierto</wi>
 <wi type="G" value="5216,11,">su</wi>
 <wi type="G" value="1271,16,">mente</wi>
 <wi type="G" value="3588,14,"/><wi type="G" value="1506,15,">sincera</wi>
@@ -1103,9 +1102,9 @@ prophets, and the commandments of us, the apostles of the Lord and Savior:
 <wi type="G" value="3588,6,">los</wi>
 <wi type="G" value="40,7,">santos</wi>
 <wi type="G" value="4396,8,">profetas</wi>,
-<wi type="G" value="2532,9,">y</wi> de los
-<wi type="G" value="1785,14,">mandamientos</wi>
-<wi type="G" value="2257,13,">para nosotros</wi>,
+<wi type="G" value="2532,9,">y</wi> del
+<wi type="G" value="1785,14,">mandamiento</wi>
+<wi type="G" value="2257,13,">de nosotros</wi>,
 <wi type="G" value="3588,10,"/><wi type="G" value="3588,11,">los</wi>
 <wi type="G" value="652,12,">apóstoles</wi>
 <wi type="G" value="3588,15,">del</wi>
