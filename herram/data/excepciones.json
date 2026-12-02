@@ -211,5 +211,14 @@
         "reason": "SpaTDP sigue el TR, que tiene ἐκλεκτός (G1588) como quinta palabra del v. 1. La base KJV2003 la ubica en el versículo siguiente."
       }
     }
+  },
+  "pedro2": {
+    "3": {
+      "3": {
+        "missingInSpatdp": ["G2388-12"],
+        "missingKjv2003": ["G3588-12"],
+        "reason": "KJV2003 es incorrecto. La posición 12 es el artículo τὰς (morph robinson:T-APF, lemma.TR:τας) y la base le asigna G2388 (Ἰαννά, nombre propio de Lucas 3:24) en lugar de G3588. SpaTDP sigue el TR (κατα τας ιδιας αυτων επιθυμιας) con G3588."
+      }
+    }
   }
 }
