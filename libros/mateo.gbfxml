@@ -5409,7 +5409,7 @@ you, who, if his son asks him for bread, will give him a stone?
 <wi type="G" value="846,12,">su</wi>
 <wi type="G" value="5207,11,">hijo</wi> le
 <wi type="G" value="154,9,">pide</wi>
-<wi type="G" value="740,13,"><wi type="G" value="3588,10,"/>un pan</wi>,
+<wi type="G" value="3588,10,"/><wi type="G" value="740,13,">un pan</wi>,
 <wi type="G" value="846,17,">le</wi>
 <wi type="G" value="1929,16,">da</wi>
 <wi type="G" value="3361,14,"/><wi type="G" value="3037,15,">una piedra</wi>?
@@ -7214,7 +7214,7 @@ no need for a physician, but those who are sick do.
 <wi type="G" value="3756,7,">no</wi>
 <wi type="G" value="5532,8,">necesitan</wi>
 <wi type="G" value="2192,9,"/>
-<wi type="G" value="2395,12,"><wi type="G" value="3588,10,"/>un médico</wi>,
+<wi type="G" value="3588,10,"/><wi type="G" value="2395,12,">un médico</wi>,
 <wi type="G" value="235,13,">pero</wi> si
 <wi type="G" value="3588,14,"/><wi type="G" value="2560,15,">quienes están enfermos</wi>.
 <wi type="G" value="2192,16,"/>
@@ -8256,7 +8256,7 @@ As you enter into the household, greet it.
 <wi type="G" value="1161,2,"/><wi type="G" value="1525,1,">Cuando entren</wi>
 </t>
 <rb xml:lang="es"><wi type="G" value="1519,3,">a</wi>
-<wi type="G" value="3614,5,"><wi type="G" value="3588,4,"/>una casa</wi>,
+<wi type="G" value="3588,4,"/><wi type="G" value="3614,5,">una casa</wi>,
 <rf>
 <citebib id="WEB"/> y <citebib id="LAT"/> dicen `en la,´ <citebib id="Peshitta"/> y <citebib id="KJV2003"/> dicen `a una.´
 </rf>

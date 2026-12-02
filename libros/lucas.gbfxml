@@ -275,8 +275,7 @@ The whole multitude of the people were
 praying outside at the hour of incense.
 <t xml:lang="es">
 <wi type="G" value="2532,1,"/><wi type="G" value="3956,2,">Toda</wi>
-<wi type="G" value="3588,3,">una</wi>
-<wi type="G" value="4128,4,">multitud</wi>
+<wi type="G" value="3588,3,"/><wi type="G" value="4128,4,">la multitud</wi>
 <wi type="G" value="3588,5,">de</wi>
 <wi type="G" value="2992,6,">gente</wi>
 <wi type="G" value="2258,7,">estaba</wi>
@@ -1519,8 +1518,7 @@ by this name.»
 «<wi type="G" value="3754,5,"/><wi type="G" value="3762,6,">No</wi>
 <wi type="G" value="2076,7,">hay</wi> 
 </t>
-<rb xml:lang="es"><wi type="G" value="3588,9,">un</wi>
-<wi type="G" value="4772,10,">familiar</wi><rf>
+<rb xml:lang="es"><wi type="G" value="3588,9,"/><wi type="G" value="4772,10,">un familiar</wi><rf>
 <citebib id="Peshitta"/> dice `ninguno de su clan.´
 </rf>
 </rb>
@@ -2148,8 +2146,8 @@ Según <citebib id="Thayer-BLB"/> la palabra griega `σπαργανόω´ es en
 <wi type="G" value="846,13,">lo</wi>
 <wi type="G" value="347,12,">acostó</wi>
 <wi type="G" value="1722,14,">en</wi>
-<wi type="G" value="3588,15,">un</wi>
-<wi type="G" value="5336,16,">establo</wi>,
+<wi type="G" value="3588,15,">el</wi>
+<wi type="G" value="5336,16,">pesebre</wi>,
 <wi type="G" value="1360,17,">porque</wi>
 <wi type="G" value="3756,18,">no</wi>
 <wi type="G" value="2258,19,">había</wi>
@@ -2266,8 +2264,8 @@ lying in a feeding trough.»
 <wi type="G" value="4683,8,">envuelto en mantas de algodón</wi>,
 <wi type="G" value="2749,9,">acostado</wi>
 <wi type="G" value="1722,10,">en</wi>
-<wi type="G" value="3588,11,">un</wi>
-<wi type="G" value="5336,12,">establo</wi>.» 
+<wi type="G" value="3588,11,">el</wi>
+<wi type="G" value="5336,12,">pesebre</wi>.» 
 </t>
 </sv>
 
