@@ -35,6 +35,12 @@ Un agente anterior presumió capacidades sin intentar.
 Fue corregido: "Es mejor hablar después de examinar o intentar."
 No repetir ese error.
 
+Un agente posterior propuso «estaba … bautizando» para Marcos 1:4 porque
+«sonaba natural», sin comprobar que el TR dice ἐγένετο (G1096) y no ἦν
+(G2258); el traductor tuvo que deshacer el cambio. Antes de sugerir un tiempo
+verbal, citar la morfología griega y comprobar de qué verbo se trata
+(§2.2).
+
 * `type="GC"` para continuación de palabras divididas (como en KJV `type="x-split-XXXX"`)
 Palabras pueden estar divididas en ambas referencias (KJV y tu traducción)
 `<rb><rf>` contiene notas de decisiones de traducción
@@ -154,6 +160,12 @@ fidelidad respecto al Textus Receptus.
 - `herram/build-glosario.mjs [libro]` - Construye el glosario
   Strong → { traducción: frecuencia } desde los `<wi>` de `libros/*.gbfxml`
   (o de un solo libro). Paso 0, se ejecuta una vez.
+- `herram/analizar-anidacion.mjs [libro...] [--solo CATEGORÍA]` - Clasifica
+  los `<wi>` anidados (fusión / a separar / locución / especial) y los `<wi/>`
+  vacíos que deberían anidarse. Sin argumentos recorre todo el NT.
+- `herram/verifica-citas.mjs [libro...] [--resumen]` - Reporta cada
+  `<citebib id="X"/>` que no tiene su `<bib id="X">` en `libros/biblio.gbfxml`
+  (citas rotas que el XSLT deja como enlace sin destino).
 
 **Flujo de revisión sistemático:**
 
@@ -180,6 +192,18 @@ verificación morfológica de la sección 2.1 y la lista de chequeo 4.7.
 Nota: los marcadores de versículo del OSIS de KJV usan espacio, no guion
 bajo (ej. `$$$I Peter 5:3` aunque el archivo sea `I_Peter-05.osis.xml`); el
 parseador lo resuelve.
+
+**Verificaciones rápidas adicionales:**
+
+```sh
+# Anidación de <wi> (acepta uno o varios libros; sin libro = todo el NT)
+node herram/analizar-anidacion.mjs marcos
+node herram/analizar-anidacion.mjs marcos --solo separar
+
+# Citas <citebib id="X"/> sin <bib id="X"> en libros/biblio.gbfxml
+node herram/verifica-citas.mjs marcos
+node herram/verifica-citas.mjs --resumen
+```
 
 ## Protocolo de revisión obligatorio
 
@@ -310,6 +334,39 @@ Versículo 5: G1586 ἐξελέξατο (V-AMI-3S: aoristo indicativo medio)
 - Concordancia de número: ¿el verbo español concuerda en singular/plural
   con el sujeto? (Robinson: `3S` = 3ª singular, `3P` = 3ª plural)
 - Voz: si es pasivo (`P` en 4ª posición), ¿se refleja en la traducción?
+
+### 2.2 La morfología manda sobre la lectura «natural»
+
+Antes de proponer un tiempo verbal, **citar la palabra griega y su morfología**
+de `ref/sword_kjv/` o de `ref/www.byztxt.com/`. Una sugerencia que solo se
+apoya en que «suena mejor» en español puede ser correcta como estilo y errónea
+como exégesis, y obliga al traductor a deshacer el cambio.
+
+- **Tiempo/aspecto primero:** identifica la morfología (`V-2ADI-3S`,
+  `V-IAI-3P`, `V-RPI-3S`, …) y de ahí deduce el sentido; no al revés.
+- **Verbo copulativo ≠ verbo de estado del mismo Strong:** dos verbos griegos
+  distintos con traducciones parecidas no se intercambian. Ej.: en Marcos 1:4
+  el TR dice ἐγένετο (G1096, `V-2ADI-3S`, «llegó a ser / llegó»), no ἦν
+  (G2258, imperfecto, «estaba»). «Estaba» es de G2258 y no vale para ἐγένετο.
+- **Cuidado con la numeración del KJV2003:** el KJV traduce a veces con
+  perífrasis («John did baptize») y corre las posiciones; el Strong de una
+  palabra puede no coincidir con la palabra griega de esa posición. Verificar
+  siempre contra `MR.STV` / `MR.SCR` antes de fijar el Strong.
+- **Si la lectura se apoya en una variante y no en el TR impreso**, decirlo
+  en la misma sugerencia (qué edición trae qué) y anotarlo con `<rb><rf>` si el
+  traductor adopta la variante. No presentar la variante como si fuera el TR.
+- **Verificar el efecto en el glosario:** tras una propuesta, correr
+  `node herram/build-glosario.mjs` y comprobar que el Strong conserva su forma
+  dominante y que no se introduce una traducción que pertenece a otro Strong.
+
+**Ejemplo de sugerencia bien fundada (Marcos 1:13):**
+
+```
+G2258 ἦν (V-IXI-3S: imperfecto indicativo, verbo principal) → «estaba»
+G3985 πειραζόμενος (V-PPP-NSM: participio presente pasivo concertado)
+  → «siendo tentado» (participio, no segunda cópula «estaba tentado»)
+G1247 διηκόνουν (V-IAI-3P: imperfecto indicativo activo) → «servían»
+```
 
 ### 3. No omitir versículos
 

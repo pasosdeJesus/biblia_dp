@@ -36,6 +36,7 @@ const griego = d.griego || {}
 const findings = findingsPath ? JSON.parse(fs.readFileSync(findingsPath, 'utf-8')) : {}
 const glosario = glosarioPath ? JSON.parse(fs.readFileSync(glosarioPath, 'utf-8')) : null
 
+
 function strongs(lst) {
   return lst.map(([n, p]) => `G${n},${p}`).join(' ')
 }

@@ -410,8 +410,15 @@ Sin libro analiza todo el NT. Categorías para --solo:
       process.exit(1)
     }
   }
-  const books = args.filter((a, i) => !a.startsWith('-') && i !== soloIdx + 1)
+  const books = args.filter((a, i) => !a.startsWith('-') && i !== (soloIdx === -1 ? -1 : soloIdx + 1))
   const booksToScan = books.length > 0 ? books : NT_BOOKS
+
+  for (const book of booksToScan) {
+    if (!NT_BOOKS.includes(book)) {
+      console.error(`Libro desconocido: ${book}. Válidos: ${NT_BOOKS.join(', ')}`)
+      process.exit(1)
+    }
+  }
 
   console.log('='.repeat(70))
   console.log('  ANÁLISIS DE ANIDACIÓN DE <wi> POR VERSÍCULO')
