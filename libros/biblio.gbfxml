@@ -11,10 +11,10 @@
 </bib>
 
 <bib id="TL"> 
-	<author> </author>
-	<tt>Thayer's Lexicon</tt>
-	<editor><url>http://www.blueletterbible.org/</url></editor>
-       	<otherbib>2005</otherbib>
+	<author>Joseph Henry Thayer</author>
+	<tt>Thayer's Greek-English Lexicon of the New Testament (1896).</tt>
+	<editor>Blue Letter Bible. <url>https://www.blueletterbible.org/lang/lexicon/lexicon.cfm</url></editor>
+       	<otherbib>Dominio público. Consulta en línea, 2005.</otherbib>
 </bib>
 
 
@@ -48,38 +48,44 @@
 </bib>
 
 <bib id="WEB">
-	<author> Michael Johnson con base en American Standard Bible de 1911.</author>
-	<tt>World English Bible</tt>
-	<editor><url>http://www.ebible.org</url> </editor>
-       	<otherbib>2002. Dominio público.</otherbib>
+	<author> Michael Johnson con base en American Standard Version de 1901.</author>
+	<tt>World English Bible, edición Classic (el Tetragrámaton como «Yahweh»), formato USFX.</tt>
+	<editor><url>https://ebible.org/eng-web/</url></editor>
+       	<otherbib>Edición estable 2020. Dominio público; «World English Bible» es
+	marca registrada de eBible.org. Copia local en <tt>ref/web_usfx/</tt>.</otherbib>
 </bib>
 
 <bib id="SE">
-	<tt>Las Sagradas Escrituras Versión Antigua.</tt>
+	<tt>Biblia del Oso (Casiodoro de Reina, 1569), transcrita al español
+	actual por Russell Martin Stendal (Colombia Para Cristo, 1996).</tt>
 	<editor>Russell Martin Stendal.</editor>
-	<otherbib>Copyright (c) 1999. Puede ser usada libremente siempre y cuando su contenido no sea alterado. http://www.gutenberg.org/etext/6528</otherbib>
+	<otherbib>Transcripción de dominio público; puede usarse libremente siempre
+	que su contenido no se altere. Origen y nota en <tt>ref/biblia_del_oso/fuente.txt</tt>.</otherbib>
 </bib>
 
 <bib id="TR">
 	<tt>Textus Receptus.</tt>
-	<otherbib>Greek New Testament underlying the King James Version. </otherbib>
+	<otherbib>Griego del Nuevo Testamento que subyace a la King James Version.
+	Texto del dominio público.</otherbib>
 </bib>
 
 <bib id="NU">
 	<tt>Nestle-Aland ed. 27/UBS ed. 4.</tt>
-	<otherbib></otherbib>
-	<otherbib><url>http://nttranscripts.uni-muenster.de</url></otherbib>
+	<otherbib>Edición crítica; se cita para mostrar variantes. Texto con derechos
+	(Instituto para la Investigación Textual del Nuevo Testamento, Münster).
+	<url>http://nttranscripts.uni-muenster.de</url></otherbib>
 </bib>
 
 <bib id="NTG26">
-	<tt>Nuevo Testamento Girego. Nestle-Aland 26ª edición 1979. UBS 3ª 
+	<tt>Nuevo Testamento Griego. Nestle-Aland 26ª edición 1979. UBS 3ª
 edición 1975.</tt>
+	<otherbib>Edición crítica; se cita para mostrar variantes. Texto con derechos.</otherbib>
 </bib>
 
 
 <bib id="MT">
 	<tt>Majority Text Greek New Testament.</tt>
-	<otherbib></otherbib>
+	<otherbib>Texto bizantino mayoritario; dominio público.</otherbib>
 </bib>
 
 <bib id="Webster">
@@ -107,14 +113,14 @@ edición 1975.</tt>
 
 <bib id="RV1909">
 	<tt>Biblia Reina Valera 1909</tt>
-	<editor></editor>
-	<otherbib></otherbib>
+	<otherbib>Dominio público.</otherbib>
 </bib>
 
 <bib id="RVG2012">
-	<tt>Biblia Reina Valera 1909 con mejoras de Daniel Geiger</tt>
+	<tt>Biblia Reina-Valera Moderna (revisión de la Reina-Valera 1909), en
+	formato USFM.</tt>
 	<editor>Daniel Geiger</editor>
-	<otherbib>CC-BY o dominio público de acuerdo a legislación colombiana.
+	<otherbib>Dominio público, cedido por su autor.
 <url>https://gitlab.com/pasosdeJesus/biblia_dp/-/tree/main/ref/reina_valera_geiger_nt</url></otherbib>
 </bib>
 
@@ -131,20 +137,23 @@ edición 1975.</tt>
 </bib>
 
 <bib id="leo">
-	<tt>LEO Wörterbuch </tt>
+	<tt>LEO Wörterbuch</tt>
 	<editor>LEO Dictionary Team</editor>
-	<otherbib> <url>http://dict.leo.org/</url></otherbib>
+	<otherbib>Diccionario en línea; consulta, sin redistribución.
+	<url>http://dict.leo.org/</url></otherbib>
 </bib>
 
 <bib id="dictionary">
-	<tt>Dictonary.com</tt>
+	<tt>Dictionary.com</tt>
 	<editor>Lexico Publishing Group</editor>
-	<otherbib> <url>http://dictionary.reference.com/</url></otherbib>
+	<otherbib>Diccionario en línea; consulta, sin redistribución.
+	<url>http://dictionary.reference.com/</url></otherbib>
 </bib>
 
 <bib id="gcid">
 	<tt>The Collaborative International Dictionary of English v.0.48</tt>
-	<otherbib> <url>http://www.dict.org/</url></otherbib>
+	<otherbib>Dominio público.
+	<url>http://www.dict.org/</url></otherbib>
 </bib>
 
 
@@ -289,21 +298,16 @@ All rights reserved.
 
 -->
 
-<!-- <bib id="DieBibel">
-<tt></tt>
-<author></author>
-<editor></editor>
-<otherbib></otherbib>
-</bib> -->
-<bib id="BLB">
-<tt>Blue Letter Bible</tt>
-<otherbib><url>http://www.blueletterbible.org</url></otherbib>
+<bib id="BLB"><tt>Blue Letter Bible</tt>
+<otherbib>Sitio de consulta: concordancias, léxicos y varias versiones.
+	<url>https://www.blueletterbible.org</url></otherbib>
 </bib> 
 
 <bib id="TR-BLB">
 <tt>Stephanus Textus Receptus 1550, de Blue Letter Bible</tt>
 <editor>Blue Letter Bible</editor>
-<otherbib><url>http://www.blueletterbible.org/info_greek.html</url></otherbib>
+<otherbib>Texto griego de dominio público.
+	<url>https://www.blueletterbible.org</url></otherbib>
 </bib> 
 
 <bib id="TR-KJV2003">
@@ -318,16 +322,20 @@ Stephanus 1550, y se pueden emplear sin restricción.</otherbib>
 <bib id="Thayer-BLB">
 <tt>Lexicón de Thayer de Blue Letter Bible</tt>
 <editor>Blue Letter Bible</editor>
-<otherbib><url>http://www.blueletterbible.org/info_greek.html</url></otherbib>
+<otherbib>Léxico de Joseph Henry Thayer (1896), consultado en la edición de
+Blue Letter Bible.
+<url>https://www.blueletterbible.org/lang/lexicon/lexicon.cfm</url></otherbib>
 </bib> 
 
 
 <bib id="KJV2003">
-<tt>KJV module of the Sword Project</tt>
-<editor>CrossWire bible Society</editor>
-<otherbib><url>http://crosswire.org/sword/software/swordapi.jsp</url>.  
-Los números Strong se basan en numeración del Textus Receptus de 
-Stephanus 1550, y se pueden emplear sin restricción.</otherbib>
+<tt>King James Version 1769 con números Strong y morfología Robinson.</tt>
+<editor>CrossWire Bible Society. Módulo SWORD KJV 2.9.</editor>
+<otherbib>Módulo del 2016-01-21, usado por decisión editorial: la morfología es
+la de esa versión y no se actualiza. Los números Strong se basan en el Textus
+Receptus de Stephanus 1550 y se pueden emplear sin restricción. Copia local en
+<tt>ref/sword_kjv/capitulos2003/</tt>.
+<url>https://www.crosswire.org/~dmsmith/kjv2011/</url></otherbib>
 </bib> 
 
 <bib id="RAE">
@@ -340,6 +348,7 @@ Stephanus 1550, y se pueden emplear sin restricción.</otherbib>
 <author>Dir. Dr. Evaristo Martín Nieto</author>
 <tt>Los Santos Evangelios: Edición Popular Latinoamericana</tt>
 <editor>San Pablo 1998</editor>
+<otherbib>Obra con derechos de autor; se cita en notas como comparación breve.</otherbib>
 </bib> 
 
 <bib id="Barnes">
@@ -353,6 +362,8 @@ Stephanus 1550, y se pueden emplear sin restricción.</otherbib>
 <bib id="RV1960">
 <tt>Reina-Valera Revisión de 1960</tt>
 <editor>Sociedades Bíblicas Unidas</editor>
+<otherbib>1960. Obra protegida por derechos de autor: se cita en notas como
+comparación breve. Uso permitido: cita con atribución.</otherbib>
 </bib> 
 
 
@@ -360,18 +371,50 @@ Stephanus 1550, y se pueden emplear sin restricción.</otherbib>
 <author>Reina-Valera Revisión de 1995</author>
 <tt>El Nuevo Testamento.</tt>
 <editor>Sociedades Bíblicas Unidas</editor>
+<otherbib>Obra protegida por derechos de autor; se cita en notas como comparación
+breve.</otherbib>
 </bib> 
 
 <bib id="PAL2011">
 <tt>Biblia La Palabra 2011</tt>
 <editor>Sociedad Bíblica de España</editor>
+<otherbib>Obra protegida por derechos de autor; se cita en notas como comparación
+breve.</otherbib>
 </bib> 
 
 
 <bib id="BYZ">
 <author>Maurice A. Robinson. Robinson Pierpont</author>
-<tt>The New Testamente. In the Original Greek. Byzantine Textform</tt>
-<otherbib>2005. <url>http://rpbyztxt.com</url></otherbib>
+<tt>The New Testament in the Original Greek. Byzantine Textform</tt>
+<otherbib>2005. Texto griego de dominio público.
+<url>http://rpbyztxt.com</url>. Copia local de los archivos
+<tt>*.STV</tt> en <tt>ref/www.byztxt.com/</tt> (transliteración ASCII).</otherbib>
+</bib>
+
+<bib id="SCR1894">
+<author>Frederick Henry Ambrose Scrivener</author>
+<tt>The New Testament in the Original Greek according to the Text followed
+in the Authorized Version (1894).</tt>
+<otherbib>Dominio público. Copia local de los archivos <tt>*.SS2</tt> en
+<tt>ref/www.byztxt.com/ST-SCR/</tt> (transliteración ASCII).</otherbib>
+</bib>
+
+<bib id="WH27">
+<author>Brooke Foss Westcott y Fenton John Anthony Hort</author>
+<tt>The New Testament in the Original Greek (1881) con las variantes de
+Nestle-Aland 27.</tt>
+<otherbib>Dominio público. Copia local de los archivos <tt>*.W27</tt> en
+<tt>ref/www.byztxt.com/</tt> (transliteración ASCII, variantes entre barras).</otherbib>
+</bib>
+
+<bib id="MORPHHB">
+<author>Open Scriptures</author>
+<tt>Open Scriptures Hebrew Bible: Westminster Leningrad Codex con números
+Strong (tipo H) y morfología por palabra.</tt>
+<editor><url>https://github.com/openscriptures/morphhb</url></editor>
+<otherbib>Texto WLC en dominio público; el mapeo lemma+morph es CC BY 4.0
+(atribución a Open Scriptures Hebrew Bible). Copia local en
+<tt>ref/openscriptures_morphhb/wlc/</tt>.</otherbib>
 </bib> 
 
 <bib id="NTV">
@@ -383,20 +426,25 @@ Stephanus 1550, y se pueden emplear sin restricción.</otherbib>
 <bib id="NVI">
 <tt>Nueva Versión Internacional</tt>
 <editor>Biblica</editor>
-<otherbib>1999. <url>http://www.biblegateway.com/versions/Nueva-Version-Internacional-Biblia-NVI/</url></otherbib>
+<otherbib>1999. Obra protegida por derechos de autor; se cita en notas como
+comparación breve.
+<url>http://www.biblegateway.com/versions/Nueva-Version-Internacional-Biblia-NVI/</url></otherbib>
 </bib> 
 
 <bib id="ArqJerusalen">
 <author>W. Harold Mare,  Wipf and Stock</author>
 <tt>Archaeology of the Jerusalem Area</tt>
 <editor>Wipf and Stock Publishers</editor>
-<otherbib>2002. <url>https://books.google.com.co/books?id=QcxKAwAAQBAJ&amp;pg=PA166&amp;redir_esc=y#v=onepage&amp;q&amp;f=falsehttps://books.google.com.co/books?id=QcxKAwAAQBAJ&amp;pg=PA166&amp;redir_esc=y#v=onepage&amp;q&amp;f=false</url></otherbib>
+<otherbib>2002. Obra con derechos de autor; se cita como referencia de consulta.
+<url>https://books.google.com.co/books?id=QcxKAwAAQBAJ&amp;pg=PA166</url></otherbib>
 </bib> 
 
 <bib id="GTranslator">
 <author>Google</author>
-<editor>Wipf and Stock Publishers</editor>
-<otherbib><url>https://translate.google.com</url></otherbib>
+<tt>Google Translate</tt>
+<otherbib>Servicio de traducción automática, usado para consultar el sentido de
+expresiones en otros idiomas. No aporta texto bíblico de referencia.
+<url>https://translate.google.com</url></otherbib>
 </bib> 
 
 

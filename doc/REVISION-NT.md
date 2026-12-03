@@ -338,7 +338,10 @@ Versículo 5: G1586 ἐξελέξατο (V-AMI-3S: aoristo indicativo medio)
 ### 2.2 La morfología manda sobre la lectura «natural»
 
 Antes de proponer un tiempo verbal, **citar la palabra griega y su morfología**
-de `ref/sword_kjv/` o de `ref/www.byztxt.com/`. Una sugerencia que solo se
+de `ref/sword_kjv/` o de `ref/www.byztxt.com/`. La copia del KJV con morfología
+es **KJV 2.9 (2016-01-21)**, congelada por decisión editorial; el origen y las
+diferencias con las ediciones posteriores están en
+[`doc/fuentes.md`](fuentes.md). Una sugerencia que solo se
 apoya en que «suena mejor» en español puede ser correcta como estilo y errónea
 como exégesis, y obliga al traductor a deshacer el cambio.
 

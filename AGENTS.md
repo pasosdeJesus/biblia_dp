@@ -41,6 +41,8 @@ Jesus is God incarnated, the Truth and the Logos.
 | **[CONTRIBUTING.md](CONTRIBUTING.md)** | How to collaborate: translation workflow, editing tools (vim mode), dictionaries, comparison with other versions |
 | **[doc/gbfxml.md](doc/gbfxml.md)** | Technical format spec: GBFXML elements (`<sb>`, `<sc>`, `<sv>`, `<t>`, `<wi>`), Strong's numbers, sacred invocation (`sacred="yes"`), textual variants (`<rb><rf>`) |
 | **[doc/REVISION-NT.md](doc/REVISION-NT.md)** | Translation review handoff: progress per book, detailed verification protocol (4-source comparison), Strong position validation, reporting format |
+| **[doc/fuentes.md](doc/fuentes.md)** | Origen y versión de cada fuente de `ref/` (KJV 2.9, ediciones griegas, RVG, WEB, MorphHB, Biblia del Oso), por qué no se actualizan y cómo registrar diferencias |
+| **[REQ/11.md](REQ/11.md)** | Bibliografía (`libros/biblio.gbfxml`): 108 citas sin destino, plan para corregirlas y para declarar la versión exacta de cada fuente |
 | **[SACRED.md](SACRED.md)** | Sacred invocation marking (`sacred="yes"`): completed books and pending, extraction commands from OSIS morphology |
 | **[doc/FORMATO.md](doc/FORMATO.md)** | Format conversion pipeline: GBF → GBFXML → DocBook → HTML/TeX/PS/PDF |
 | **[doc/NOMBRES.md](doc/NOMBRES.md)** | Name conventions: Yahvé for YHWH, RV1960 standard for other proper names |
