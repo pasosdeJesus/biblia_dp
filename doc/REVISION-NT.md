@@ -166,6 +166,11 @@ fidelidad respecto al Textus Receptus.
 - `herram/verifica-citas.mjs [libro...] [--resumen]` - Reporta cada
   `<citebib id="X"/>` que no tiene su `<bib id="X">` en `libros/biblio.gbfxml`
   (citas rotas que el XSLT deja como enlace sin destino).
+- `herram/compara-nombres.mjs [libro] [capítulo] [--strong G####]` - Compara
+  los nombres propios que SpaTDP asigna a un Strong con los que aparecen en
+  RVG2012 para el mismo versículo. Requiere `/tmp/glosario.json`
+  (o `GLOSARIO=ruta`). Los Strong con dos formas capitalizadas en el corpus se
+  omiten, porque no permiten decidir cuál es la del proyecto.
 
 **Flujo de revisión sistemático:**
 
@@ -203,6 +208,10 @@ node herram/analizar-anidacion.mjs marcos --solo separar
 # Citas <citebib id="X"/> sin <bib id="X"> en libros/biblio.gbfxml
 node herram/verifica-citas.mjs marcos
 node herram/verifica-citas.mjs --resumen
+
+# Nombres propios: SpaTDP frente a RVG2012 versículo por versículo
+node herram/compara-nombres.mjs mateo 1
+node herram/compara-nombres.mjs --strong G2385
 ```
 
 ## Protocolo de revisión obligatorio

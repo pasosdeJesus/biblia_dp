@@ -384,7 +384,7 @@ Alphaeus, Simon the Zealot, and Judas the son of James.
 <wi type="G" value="2455,33,">Judas</wi> </t>
 <rb xml:lang="es">el hermano<rf>
 <citebib id="WEB"/> dice `Judas el hijo de Santiago,´ <citebib id="KJV2003"/> dice `Judas el hermano de Santiago,´
-<citebib id="RV1960"/> dice `Judas hermano de Jacobo.´ En <citebib id="TR"/> no aparece `hermano´ ni `padre.´
+<citebib id="RV1909"/> dice `Judas hermano de Jacobo.´ En <citebib id="TR"/> no aparece `hermano´ ni `padre.´
 </rf></rb>
 <t xml:lang="es">
 <wi type="G" value="2385,34,">de Santiago</wi>. </t>
@@ -10230,7 +10230,7 @@ He killed James, the brother of John, with the sword.
 a </t>
 <rb xml:lang="es"><wi type="G" value="2385,3,">Jacobo</wi><rf>
 <citebib id="WEB"/> dice `James,´ en los evangelios <citebib id="DiosHablaHoy"/> lo traduce como `Santiago,´ <citebib id="SE"/> dice
-`Jacobo,´ <citebib id="RV1960"/> dice `Jacobo.´
+`Jacobo,´ <citebib id="RV1909"/> dice `Jacobo.´
 </rf></rb>
 <t xml:lang="es">,
 <wi type="G" value="3588,4,">el</wi>

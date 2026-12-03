@@ -331,10 +331,8 @@ Blue Letter Bible.
 <bib id="KJV2003">
 <tt>King James Version 1769 con números Strong y morfología Robinson.</tt>
 <editor>CrossWire Bible Society. Módulo SWORD KJV 2.9.</editor>
-<otherbib>Módulo del 2016-01-21, usado por decisión editorial: la morfología es
-la de esa versión y no se actualiza. Los números Strong se basan en el Textus
-Receptus de Stephanus 1550 y se pueden emplear sin restricción. Copia local en
-<tt>ref/sword_kjv/capitulos2003/</tt>.
+<otherbib>Módulo SWORD KJV 2.9 (2016). Dominio público. Los números Strong se basan
+en el Textus Receptus de Stephanus 1550 y se pueden emplear sin restricción.
 <url>https://www.crosswire.org/~dmsmith/kjv2011/</url></otherbib>
 </bib> 
 
@@ -361,9 +359,10 @@ Receptus de Stephanus 1550 y se pueden emplear sin restricción. Copia local en
 
 <bib id="RV1960">
 <tt>Reina-Valera Revisión de 1960</tt>
-<editor>Sociedades Bíblicas Unidas</editor>
-<otherbib>1960. Obra protegida por derechos de autor: se cita en notas como
-comparación breve. Uso permitido: cita con atribución.</otherbib>
+<editor>Sociedades Bíblicas Unidas.</editor>
+<otherbib>© Sociedades Bíblicas en América Latina, 1960; renovado © SBU, 1988.
+Obra protegida y marca registrada. Cita permitida: hasta 500 versículos, sin
+pasar del 50 % de un libro ni del 25 % de la obra, con atribución.</otherbib>
 </bib> 
 
 
