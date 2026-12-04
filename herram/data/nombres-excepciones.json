@@ -1,0 +1,59 @@
+{
+  "_comentario": "Excepciones de herram/compara-nombres.mjs. Clave: Strong. Cada entrada puede indicar 'formas' (grafías aceptadas como equivalentes en RVG2012/RV1909) y 'razon'. Si el Strong está aquí, sus hallazgos no se reportan como divergencia.",
+  "2216": {
+    "razon": "SpaTDP y todas las versiones en español dicen Zorobabel; la forma Zerobabel era transcripción del inglés Zerubbabel y se corrigió el 2026-12-03."
+  },
+  "2385": {
+    "formas": [
+      "Santiago",
+      "Jacobo"
+    ],
+    "razon": "SpaTDP usa Santiago donde RVG2012 y RV1909 dicen Jacobo. Decisión de estilo, documentada con nota en Mateo 10:2."
+  },
+  "2424": {
+    "formas": [
+      "Jesús",
+      "Josúe"
+    ],
+    "razon": "RVG2012 reparte el versículo de otra forma (Lucas 9:43-44): el nombre cae en el versículo siguiente."
+  },
+  "2984": {
+    "formas": [
+      "Lamec",
+      "Lamech"
+    ],
+    "razon": "SpaTDP Lamec; RV1909 y RVG2012 Lamech. Nota en Lucas 3:36."
+  },
+  "3092": {
+    "razon": "SpaTDP usa Maat desde 2026-12-03 (antes Mat, grafía incompleta). RV1960, RV1909 y RVG2012 dicen Maat."
+  },
+  "3103": {
+    "formas": [
+      "Matusalén",
+      "Mathusala"
+    ],
+    "razon": "SpaTDP Matusalén; RV1909 y RVG2012 Mathusala. Nota en Lucas 3:37."
+  },
+  "4074": {
+    "formas": [
+      "Pedro",
+      "Simón"
+    ],
+    "razon": "RVG2012 separa el versículo (Hechos 10:23/25, 10:46/47): el nombre cae en el versículo siguiente."
+  },
+  "4613": {
+    "formas": [
+      "Simón",
+      "Pedro"
+    ],
+    "razon": "RVG2012 omite el nombre en Juan 18:25 y dice solo Pedro."
+  },
+  "2491": {
+    "formas": [
+      "Juan",
+      "Jesús",
+      "Eres"
+    ],
+    "razon": "RVG2012 envía a los mensajeros a Jesús en Lucas 7:19 y omite el nombre de Juan (que cae en el versículo anterior)."
+  }
+}

@@ -4042,8 +4042,12 @@ the son of Maath, the son of
 Mattathias, the son of Semein, the son of Joseph, the son of Judah,
 <t xml:lang="es">
 hijo
-<wi type="G" value="3588,1,">de</wi>
-<wi type="G" value="3092,2,">Mat</wi>,
+</t>
+<rb xml:lang="es"><wi type="G" value="3588,1,">de</wi>
+<wi type="G" value="3092,2,">Maat</wi><rf>
+<citebib id="RV1960"/>, <citebib id="RVG2012"/> y <citebib id="RV1909"/>
+dicen Maat.</rf></rb>
+<t xml:lang="es">,
 hijo
 <wi type="G" value="3588,3,">de</wi>
 <wi type="G" value="3161,4,">Matatias</wi>,
@@ -4289,9 +4293,13 @@ hijo
 hijo
 <wi type="G" value="3588,7,">de</wi>
 <wi type="G" value="3575,8,">Noé</wi>,
-hijo 
-<wi type="G" value="3588,9,">de</wi>
-<wi type="G" value="2984,10,">Lamec</wi>, 
+hijo
+</t>
+<rb xml:lang="es"><wi type="G" value="3588,9,">de</wi>
+<wi type="G" value="2984,10,">Lamec</wi><rf>
+<citebib id="RV1909"/> y <citebib id="RVG2012"/> dicen `Lamech,´ y
+<citebib id="RV1960"/> `Lamec.´</rf></rb>
+<t xml:lang="es">, 
 </t>
 </sv>
 
@@ -4300,9 +4308,13 @@ the son of Methuselah,
 the son of Enoch, the son of Jared, the son of Mahalaleel, the son of Cainan,
 <t xml:lang="es">
 hijo
-<wi type="G" value="3588,1,">de</wi>
-<wi type="G" value="3103,2,">Matusalén</wi>,
-hijo 
+</t>
+<rb xml:lang="es"><wi type="G" value="3588,1,">de</wi>
+<wi type="G" value="3103,2,">Matusalén</wi><rf>
+<citebib id="RV1909"/> y <citebib id="RVG2012"/> dicen `Mathusala,´ y
+<citebib id="RV1960"/> `Matusalén.´</rf></rb>
+<t xml:lang="es">,
+hijo
 <wi type="G" value="3588,3,">de</wi>
 <wi type="G" value="1802,4,">Enoc</wi>,
 hijo
@@ -14106,12 +14118,14 @@ about many things,
 <t xml:lang="es">
 «<wi type="G" value="3136,7,">Marta</wi>,
 <wi type="G" value="3136,8,">Marta</wi>,
+</t>
 <rb xml:lang="es"><wi type="G" value="3309,9,">te esmeras</wi><rf>
 <citebib id="WEB"/> dice `estas ansiosa,´ <citebib id="KJV2003"/> dice `eres cuidadosa,´ <citebib id="RV1909"/> dice `cuidadosa
 estás,´ según <citebib id="Thayer-BLB"/> el verbo griego `μεριμνάω´ puede traducirse como estar
 ansioso, estar preocupado con cuidados
 </rf>
 </rb>
+<t xml:lang="es">
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="5182,11,">preocupas</wi>
 <wi type="G" value="4012,12,">por</wi>
@@ -24733,10 +24747,12 @@ farmers, and went into another country for a long time.
 <wi type="G" value="2532,14,">y</wi>
 <wi type="G" value="846,16,">la</wi>
 <wi type="G" value="1554,15,">rentó a</wi>
+</t>
 <rb xml:lang="es"><wi type="G" value="1092,17,">unos labradores</wi><rf>
 <citebib id="WEB"/> dice `granjeros,´ <citebib id="KJV2003"/> dice `labradores.´
 </rf>
-</rb>,
+</rb>
+<t xml:lang="es">,
 <wi type="G" value="2532,18,">y</wi>
 <wi type="G" value="589,19,">se fue</wi>
 <wi type="G" value="2425,21,">por un largo</wi>
@@ -28371,11 +28387,13 @@ They spoke many other things against him, insulting him.
 <wi type="G" value="3004,5,">decían</wi>
 <wi type="G" value="4183,3,">muchas</wi>
 <wi type="G" value="2087,2,">otras cosas</wi>
+</t>
 <rb xml:lang="es"><wi type="G" value="987,4,">blasfemas</wi><rf>
 <citebib id="Peshitta"/> dice `blasfemaban,´ <citebib id="WEB"/> dice `insultandolo.´ Según <citebib id="Thayer-BLB"/> la palabra griega
 `βλασφημέω´ se traduce como blasfemar o hablar mal o de forma vil o impia.
 </rf>
 </rb>
+<t xml:lang="es">
 <wi type="G" value="1519,6,">contra</wi>
 <wi type="G" value="846,7,">Él</wi>. 
 </t>

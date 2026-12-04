@@ -169,8 +169,8 @@ father of Obed by Ruth. Obed became the father of Jesse.
 <wi type="G" value="1080,19,">engendró</wi> a
 <wi type="G" value="3588,20,"/>
 </t>
-<rb xml:lang="es"><wi type="G" value="2421,21,">Jessé</wi><rf>
-<citebib id="RV1960"/> dice `Isaí,´ y <citebib id="RVG2012"/> también.
+<rb xml:lang="es"><wi type="G" value="2421,21,">Isaí</wi><rf>
+<citebib id="RV1909"/> dice `Jessé.´
 </rf>
 </rb>
 <t xml:lang="es">
@@ -184,7 +184,7 @@ the father of David the king. David became the father of Solomon by her who
 had been the wife of Uriah.
 <t xml:lang="es">
 <wi type="G" value="1161,2,">Y</wi>
-<wi type="G" value="2421,1,">Jessé</wi>
+<wi type="G" value="2421,1,">Isaí</wi>
 <wi type="G" value="1080,3,">engendró</wi>
 <wi type="G" value="3588,4,">al</wi>
 <wi type="G" value="3588,6,"/><wi type="G" value="935,7,">rey</wi>
@@ -303,14 +303,7 @@ became the father of Zerubbabel.
 <wi type="G" value="3588,8,"/><wi type="G" value="4528,9,">Salatiel</wi>.
 <wi type="G" value="1161,11,"/><wi type="G" value="4528,10,">Salatiel</wi>
 <wi type="G" value="1080,12,">engendró</wi> a
-<wi type="G" value="3588,13,"/>
-</t>
-<rb xml:lang="es"><wi type="G" value="2216,14,">Zerobabel</wi><rf>
-<citebib id="RV1909"/> dice `Zorobabel.´
-</rf>
-</rb>
-<t xml:lang="es">
-.
+<wi type="G" value="3588,13,"/><wi type="G" value="2216,14,">Zorobabel</wi>.
 </t>
 </sv>
 
@@ -318,7 +311,7 @@ became the father of Zerubbabel.
 Zerubbabel became the father of Abiud.
 Abiud became the father of Eliakim. Eliakim became the father of Azor.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"/><wi type="G" value="2216,1,">Zerobabel</wi>
+<wi type="G" value="1161,2,"/><wi type="G" value="2216,1,">Zorobabel</wi>
 <wi type="G" value="1080,3,">engendró</wi> a
 <wi type="G" value="3588,4,"/><wi type="G" value="10,5,">Abiud</wi>.
 <wi type="G" value="1161,7,"/><wi type="G" value="10,6,">Abiud</wi>

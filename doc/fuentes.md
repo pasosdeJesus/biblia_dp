@@ -27,6 +27,7 @@ decisiones ya tomadas.
 | `ref/sword_kjv/*.osis.xml` (sueltos) | Mismos módulos, por libro | Muestras de 1.8.1 (2023-01-06) y 1.9 (2023-08-27) | Solo referencia histórica |
 | `ref/www.byztxt.com/` | `*.STV` (Byzantino Robinson-Pierpont), `ST-SCR/*.SS2` (Scrivener 1894), `*.W27` (Westcott-Hort/NA27) | Contraste del texto griego por versículo | Congelada |
 | `ref/reina_valera_geiger_nt/` | Reina-Valera «Moderna» (USFM) | Comparación en español | Congelada |
+| `ref/reina_valera_1909/` | Reina-Valera 1909 (USFM con Strong), eBible.org | Contraste de nombres propios y vocabulario | Congelada |
 | `ref/web_usfx/` | World English Bible Classic, USFX | Base inglesa de la traducción del AT | Congelada |
 | `ref/openscriptures_morphhb/` | WLC con Strong H y morfología (MorphHB) | AT: texto hebreo, Strong y morfología | Congelada |
 | `ref/biblia_del_oso/` | Biblia del Oso 1569 (transcripción a español actual) | Consulta histórica de vocabulario | Solo consulta |
@@ -135,8 +136,23 @@ registrar las diferencias como excepciones.
 - **Uso:** cuarta columna de comparación en el reporte (`make-report.mjs`,
   `parse-revision.mjs`).
 - **Origen:** edición RVG (Reina-Valera Gómez) según la referencia del
-  proyecto. **Licencia pendiente de documentar** en este archivo; antes de
-  distribuir derivados hay que confirmar los términos de la edición.
+  proyecto. **Licencia:** dominio público, cedido por su autor
+  (`ref/reina_valera_geiger_nt/Licencia.txt`).
+
+---
+
+## 4 bis. Reina-Valera 1909 (contraste de nombres)
+
+- **Ruta:** `ref/reina_valera_1909/`, archivos `NN-{LIBRO}spaRV1909.usfm`
+  (66 libros + `copr.htm` y firma PGP).
+- **Contenido:** texto USFM con números Strong en línea
+  (`\w palabra|strong="G####"\w*`), sin morfología.
+- **Origen:** <https://ebible.org/Scriptures/spaRV1909_usfm.zip>
+  (ficha: <https://ebible.org/spaRV1909>).
+- **Licencia:** dominio público.
+- **Uso:** contrastar nombres propios y vocabulario antiguo; ver
+  `ref/reina_valera_1909/README.md` con la tabla de diferencias frente a
+  SpaTDP. **No** se copia su texto a la traducción.
 
 ---
 

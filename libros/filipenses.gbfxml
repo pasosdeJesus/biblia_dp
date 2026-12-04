@@ -1948,12 +1948,14 @@ Jesus Christ;
 <t xml:lang="es">
 <wi type="G" value="1063,2,">Pues</wi>
 <wi type="G" value="2257,1,">nuestra</wi>
+</t>
 <rb xml:lang="es"><wi type="G" value="3588,3,"/><wi type="G" value="4175,4,">ciudadanía</wi><rf>
 <citebib id="WEB"/> dice `ciudadania,´ <citebib id="KJV2003"/> dice `conversación,´ <citebib id="RVG2012"/> dice `vivienda.´ Según
 <citebib id="Thayer-BLB"/> la palabra griega `πολιτευμα´ se traduce como comunidad, ciudadanía y
 conversación.
 </rf>
 </rb>
+<t xml:lang="es">
 <wi type="G" value="5225,7,">está</wi>
 <wi type="G" value="1722,5,">en</wi>
 <wi type="G" value="3772,6,">los cielos</wi>,

@@ -2379,7 +2379,6 @@ in God´s forbearance;
 to demonstrate his righteousness at this present
 time; that he might himself be just, and the justifier of him who has faith
 in Jesus.
-<t xml:lang="es">
 <rb xml:lang="es"><wi type="G" value="1722,1,">según</wi>
 <wi type="G" value="3588,2,">la</wi>
 <wi type="G" value="463,3,">paciencia</wi>
@@ -2394,7 +2393,6 @@ los pecados, que se cometieron antes en el tiempo de su Paciencia.´
 </rb>
 <t xml:lang="es">
 ; 
-</t>
 <wi type="G" value="4314,6,">para</wi>
 <wi type="G" value="1732,7,">demostrar</wi>
 <wi type="G" value="846,10,">su</wi>
@@ -6814,12 +6812,14 @@ dishonor?
 <wi type="G" value="2192,3,">tiene</wi> acaso
 <wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="2763,6,">alfarero</wi>
+</t>
 <rb xml:lang="es"><wi type="G" value="1849,4,">autoridad</wi><rf>
 <citebib id="WEB"/> dice `derecho,´ <citebib id="KJV2003"/> dice `un poder.´ Según <citebib id="Thayer-BLB"/> la palabra griega
 `ἐξουσία´ puede traducirse como poder, autoridad, derecho, libertad,
 jurisdicción, fuerza
 </rf>
 </rb>
+<t xml:lang="es">
 <wi type="G" value="3588,7,"/><wi type="G" value="4081,8,">sobre la arcilla</wi>,
 <wi type="G" value="4160,13,">para hacer</wi>
 <wi type="G" value="1537,9,">de</wi>
@@ -10959,7 +10959,7 @@ Again, Isaiah says,
 <wi type="G" value="3588,6,">la</wi>
 <wi type="G" value="4491,7,">raíz</wi>
 <wi type="G" value="3588,8,">de</wi>
-<wi type="G" value="2421,9,">Jesé</wi>, 
+<wi type="G" value="2421,9,">Isaí</wi>, 
 </t>
 <cl/>
 He who arises to rule over the Gentiles;

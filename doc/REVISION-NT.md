@@ -171,6 +171,10 @@ fidelidad respecto al Textus Receptus.
   RVG2012 para el mismo versículo. Requiere `/tmp/glosario.json`
   (o `GLOSARIO=ruta`). Los Strong con dos formas capitalizadas en el corpus se
   omiten, porque no permiten decidir cuál es la del proyecto.
+  Las grafías ya revisadas y los desfases de versificación se registran en
+  `herram/data/nombres-excepciones.json` (clave = Strong, con `formas` y
+  `razon`); los casos así documentados no se reportan.
+  Con `VERBOSE=1` lista aparte los nombres que caen en otro versículo.
 
 **Flujo de revisión sistemático:**
 

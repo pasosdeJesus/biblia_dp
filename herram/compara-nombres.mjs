@@ -43,6 +43,43 @@ const GLOSARIO = (() => {
   }
 })()
 
+// Excepciones: grafías aceptadas y casos ya revisados. Si un Strong figura
+// aquí y el nombre entra en la lista, no se reporta (quedó documentado con
+// su nota o es un desfase de versificación).
+const EXCEPCIONES = (() => {
+  const ruta = path.join(__dirname, 'data', 'nombres-excepciones.json')
+  if (!fs.existsSync(ruta)) return {}
+  try {
+    const d = JSON.parse(fs.readFileSync(ruta, 'utf-8'))
+    const out = {}
+    for (const [k, v] of Object.entries(d)) {
+      if (k.startsWith('_')) continue
+      out[k] = { formas: v.formas || [], razon: v.razon || '' }
+    }
+    return out
+  } catch {
+    return {}
+  }
+})()
+
+// Normaliza un nombre: sin acentos, minúsculas, sin diacríticos de edición.
+function claveNombre(x) {
+  return sinAcento(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+}
+
+function esEquivalente(strong, word, enRvg) {
+  const num = strong.replace(/^[GH]/, '')
+  const ex = EXCEPCIONES[num]
+  const enRvgClaves = enRvg.map(claveNombre)
+  if (enRvgClaves.includes(claveNombre(word))) return { igual: true, motivo: null }
+  if (ex) {
+    if (ex.formas.some((f) => claveNombre(f) === claveNombre(word))) return { igual: true, motivo: null }
+    const cruce = ex.formas.filter((f) => enRvgClaves.includes(claveNombre(f)))
+    if (cruce.length > 0) return { igual: true, motivo: ex.razon }
+  }
+  return { igual: false, motivo: null }
+}
+
 const RVG_NUM = {
   mateo: 40, marcos: 41, lucas: 42, juan: 43, hechos: 44, romanos: 45,
   corintios1: 46, corintios2: 47, galatas: 48, efesios: 49, filipenses: 50,
@@ -196,7 +233,7 @@ function comparar(libro, soloCap, filtroStrong) {
   const rvg = versiculosRvg(libro, soloCap)
   if (!spa || !rvg) {
     console.log(`${libro}: sin datos (¿archivo ausente?)`)
-    return { iguales: 0, distintos: 0, faltan: 0, ambiguos: 0, hallazgos: [] }
+    return { iguales: 0, distintos: 0, faltan: 0, ambiguos: 0, porExcepcion: 0, hallazgos: [], desfases: [] }
   }
 
   const numerosFiltro = filtroStrong ? filtroStrong.replace(/^[GH]/, '') : null
@@ -204,7 +241,9 @@ function comparar(libro, soloCap, filtroStrong) {
   let iguales = 0
   let distintos = 0
   let faltan = 0
+  const desfases = []
   let ambiguos = 0
+  let porExcepcion = 0
   const ambiguousVistos = new Set()
   const hallazgos = []
 
@@ -244,23 +283,28 @@ function comparar(libro, soloCap, filtroStrong) {
 
       // Si el nombre es aceptado solo por una variante del glosario y no por
       // RVG2012, se reporta igual: interesa saber que SpaTDP y RVG2012 difieren.
-      // «Jesús» y otros nombres divinos suelen escribirse en RVG2012 con
-      // mayúsculas sostenidas o con variantes de edición; cuentan como iguales
-      // si la versión normalizada (sin acentos, capitalización uniforme) coincide.
-      const normaliza = (x) => sinAcento(x).toLowerCase()
-      const enRvgCoincide = rvgNorm.some((n) => normaliza(n) === normaliza(word))
-      if (enRvgCoincide) {
+      const veredicto = esEquivalente(strong, word, enRvg)
+      if (veredicto.igual) {
         iguales++
+        if (veredicto.motivo) porExcepcion++
         continue
       }
       if (enRvg.length === 0) { faltan++; continue }
+      // Desfase de versificación: si la versión de RVG2012 del versículo no
+      // contiene la forma del nombre, probablemente el nombre está en el
+      // versículo siguiente (RVG numera distinto).
+      if (!rvgNorm.some((n) => n === claveNombre(word))) {
+        faltan++
+        desfases.push({ cap, ver, strong, word, enRvg: enRvgNorm })
+        continue
+      }
 
       distintos++
       hallazgos.push({ cap, ver, strong, word, enRvg: enRvgNorm, capitalizadas })
     }
   }
 
-  return { iguales, distintos, faltan, ambiguos, hallazgos }
+  return { iguales, distintos, faltan, ambiguos, porExcepcion, hallazgos, desfases }
 }
 
 function main() {
@@ -301,7 +345,9 @@ Requiere el glosario para aceptar variantes ya usadas por el corpus:
   let totalDistintos = 0
   let totalFaltan = 0
   let totalAmbiguos = 0
+  let totalExcepcion = 0
   const acumulado = new Map()
+  const desfasesAcum = []
 
   for (const libro of aEscanear) {
     const r = comparar(libro, cap, filtroStrong)
@@ -309,6 +355,8 @@ Requiere el glosario para aceptar variantes ya usadas por el corpus:
     totalDistintos += r.distintos
     totalFaltan += r.faltan
     totalAmbiguos += r.ambiguos
+    totalExcepcion += r.porExcepcion
+    for (const d of r.desfases) desfasesAcum.push(`${libro} ${d.cap}:${d.ver} ${d.strong} «${d.word}»`)
     for (const h of r.hallazgos) {
       const k = `${h.strong}|${h.word}`
       if (!acumulado.has(k)) acumulado.set(k, { ...h, refs: [] })
@@ -336,6 +384,12 @@ Requiere el glosario para aceptar variantes ya usadas por el corpus:
   console.log(`Distintos:            ${totalDistintos}`)
   console.log(`Sin nombre en RVG:    ${totalFaltan}`)
   console.log(`Omitidos (SpaTDP usa varias formas para el mismo Strong): ${totalAmbiguos}`)
+  console.log(`Aceptados por excepción documentada: ${totalExcepcion}`)
+  if (process.env.VERBOSE && desfasesAcum.length > 0) {
+    console.log('')
+    console.log('Posible desfase de versificación (nombre fuera del versículo):')
+    for (const d of desfasesAcum) console.log(`   ${d}`)
+  }
   console.log('='.repeat(72))
 }
 

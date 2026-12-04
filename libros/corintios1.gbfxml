@@ -403,12 +403,14 @@ into my own name.
 <wi type="G" value="2036,4,">diga</wi>
 <wi type="G" value="3754,5,">que</wi>
 <wi type="G" value="907,10,">lo he bautizado</wi>
+</t>
 <rb xml:lang="es"><wi type="G" value="1519,6,">en</wi>
 <wi type="G" value="3588,7,"/><wi type="G" value="1699,8,">mi</wi>
 <wi type="G" value="3686,9,">nombre</wi><rf>
 <citebib id="WEB"/> no dice `en mi nombre,´ pero si aparce en <citebib id="KJV2003"/> y en <citebib id="RVG2012"/>
 </rf>
 </rb>
+<t xml:lang="es">
 </t>
 </sv>
 
@@ -4034,6 +4036,7 @@ usar en exceso o mal.
 <t xml:lang="es">
 .
 <wi type="G" value="1063,11,">Pues</wi>
+</t>
 <rb xml:lang="es"><wi type="G" value="3588,12,">el</wi>
 <wi type="G" value="4976,13,">esquema</wi><rf>
 <citebib id="WEB"/> dice `el modo,´ <citebib id="KJV2003"/> dice `la moda,´ <citebib id="RVG2012"/> dice `la apariencia.´ Según <citebib id="Thayer-BLB"/>
@@ -4042,6 +4045,7 @@ persona que impacta los sentidos, la figura, discurso, acciones, manera de
 vivir.
 </rf>
 </rb>
+<t xml:lang="es">
 <wi type="G" value="5127,16,">de este</wi>
 <wi type="G" value="3588,14,"/><wi type="G" value="2889,15,">mundo</wi>
 <wi type="G" value="3855,10,">pasa</wi>.
