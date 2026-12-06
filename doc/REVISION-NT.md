@@ -166,6 +166,10 @@ fidelidad respecto al Textus Receptus.
 - `herram/verifica-citas.mjs [libro...] [--resumen]` - Reporta cada
   `<citebib id="X"/>` que no tiene su `<bib id="X">` en `libros/biblio.gbfxml`
   (citas rotas que el XSLT deja como enlace sin destino).
+- `herram/diferencias-tr.mjs [libro] [capítulo]` - Señala los versículos
+  donde el `.UTR` de Robinson trae lecturas alternativas entre barras.
+  Recuerda la jerarquía: **texto del TR = `*.STV` (Stephanus)**;
+  Strong y morfología = `.UTR` (Robinson). Ver `doc/fuentes.md` §4 ter.
 - `herram/compara-nombres.mjs [libro] [capítulo] [--strong G####]` - Compara
   los nombres propios que SpaTDP asigna a un Strong con los que aparecen en
   RVG2012 para el mismo versículo. Requiere `/tmp/glosario.json`

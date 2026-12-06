@@ -266,11 +266,7 @@ mention of you always in my prayers,
 <wi type="G" value="89,20,">sin cesar</wi>
 <wi type="G" value="4160,23,">hago</wi>
 <wi type="G" value="3417,21,">mención</wi>
-<wi type="G" value="5216,22,">de ustedes</wi>
-<wi type="G" value="3842,1n,">siempre</wi>
-<wi type="G" value="1909,2n,">en</wi>
-<wi type="G" value="3450,5n,">mis</wi>
-<wi type="G" value="3588,3,"/><wi type="G" value="4335,4n,">oraciones</wi>, 
+<wi type="G" value="5216,22,">de ustedes</wi>, 
 </t>
 </sv>
 
@@ -278,6 +274,10 @@ mention of you always in my prayers,
 requesting, if by any means now at
 last I may be prospered by the will of God to come to you.
 <t xml:lang="es">
+<wi type="G" value="3842,1,">siempre</wi>
+<wi type="G" value="1909,2,">en</wi>
+<wi type="G" value="3450,5,">mis</wi>
+<wi type="G" value="3588,3,"/><wi type="G" value="4335,4,">oraciones</wi>
 <wi type="G" value="1189,6,">pidiendo</wi>,
 <wi type="G" value="1513,7,">que de alguna forma</wi>
 <wi type="G" value="2235,8,">dentro de</wi>

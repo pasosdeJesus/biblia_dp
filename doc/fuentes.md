@@ -28,6 +28,7 @@ decisiones ya tomadas.
 | `ref/www.byztxt.com/` | `*.STV` (Byzantino Robinson-Pierpont), `ST-SCR/*.SS2` (Scrivener 1894), `*.W27` (Westcott-Hort/NA27) | Contraste del texto griego por versículo | Congelada |
 | `ref/reina_valera_geiger_nt/` | Reina-Valera «Moderna» (USFM) | Comparación en español | Congelada |
 | `ref/reina_valera_1909/` | Reina-Valera 1909 (USFM con Strong), eBible.org | Contraste de nombres propios y vocabulario | Congelada |
+| `ref/tr_parsed/` | Textus Receptus de M. A. Robinson con Strong y morfología (lecturas A/B entre barras), byztxt | Strong y morfología de cada palabra del TR | Congelada |
 | `ref/web_usfx/` | World English Bible Classic, USFX | Base inglesa de la traducción del AT | Congelada |
 | `ref/openscriptures_morphhb/` | WLC con Strong H y morfología (MorphHB) | AT: texto hebreo, Strong y morfología | Congelada |
 | `ref/biblia_del_oso/` | Biblia del Oso 1569 (transcripción a español actual) | Consulta histórica de vocabulario | Solo consulta |
@@ -138,6 +139,23 @@ registrar las diferencias como excepciones.
 - **Origen:** edición RVG (Reina-Valera Gómez) según la referencia del
   proyecto. **Licencia:** dominio público, cedido por su autor
   (`ref/reina_valera_geiger_nt/Licencia.txt`).
+
+---
+
+## 4 ter. Textus Receptus con Strong (contraste del griego)
+
+- **Ruta:** `ref/tr_parsed/{libro}.UTR` (27 libros del NT).
+- **Contenido:** Textus Receptus de M. A. Robinson, con Strong y morfología
+  por palabra, en Beta-code sin acentos. Las lecturas entre barras `| A | B |`
+  corresponden por comparación a Stephanus 1550 (A) y Scrivener 1894 (B), pero
+  **el proyecto lo usa sobre todo para el Strong y la morfología**: para
+  decidir el texto se prefiere `ref/www.byztxt.com/*.STV` (Stephanus).
+- **Origen:** <https://github.com/byztxt/greektext-textus-receptus>
+  (`parsed/{CODIGO}.UTR`).
+- **Licencia:** dominio público (datos de M. A. Robinson).
+- **Uso:** decidir si una diferencia con el KJV2003 es fidelidad al TR o error
+  del corpus (Strong equivocado, ausente o desfase de versificación). Ficha y
+  formato en `ref/tr_parsed/README.md`.
 
 ---
 
