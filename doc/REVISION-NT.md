@@ -165,7 +165,8 @@ fidelidad respecto al Textus Receptus.
   vacíos que deberían anidarse. Sin argumentos recorre todo el NT.
 - `herram/verifica-citas.mjs [libro...] [--resumen]` - Reporta cada
   `<citebib id="X"/>` que no tiene su `<bib id="X">` en `libros/biblio.gbfxml`
-  (citas rotas que el XSLT deja como enlace sin destino).
+  (citas rotas que el XSLT deja como enlace sin destino), incluidos los
+  `<citebib id=""/>` vacíos.
 - `herram/diferencias-tr.mjs [libro] [capítulo]` - Señala los versículos
   donde el `.UTR` de Robinson trae lecturas alternativas entre barras.
   Recuerda la jerarquía: **texto del TR = `*.STV` (Stephanus)**;

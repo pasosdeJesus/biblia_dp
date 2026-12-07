@@ -6,6 +6,9 @@
 // Uso:
 //   node herram/verifica-citas.mjs            (todo el NT y bibliografía)
 //   node herram/verifica-citas.mjs marcos     (un libro)
+//
+// También reporta los <citebib id=""/> vacíos: el XSLT los convierte en
+// referencias.html#bib_ sin destino.
 
 import fs from 'fs'
 import path from 'path'
@@ -37,7 +40,7 @@ function citasDeLibro(libro) {
   const lineas = fs.readFileSync(archivo, 'utf-8').split('\n')
   const citas = []
   lineas.forEach((linea, i) => {
-    for (const m of linea.matchAll(/<citebib\s+id="([^"]+)"/g)) {
+    for (const m of linea.matchAll(/<citebib\s+id="([^"]*)"/g)) {
       citas.push({ id: m[1], linea: i + 1 })
     }
   })

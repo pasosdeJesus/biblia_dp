@@ -14,6 +14,28 @@ import { BOOK_MAP, KJV2003_PATH_TEMPLATE, WLC_PATH_TEMPLATE } from './lib/config
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
+// --- Líneas dentro de una nota al pie (<rf>…</rf>) ---
+// El texto de una nota no es texto bíblico: puede citar comillas de otra
+// versión (`…´) sin que eso sea un error de marcado. Los chequeos de
+// puntuación recorren líneas, así que hay que marcar cuáles caen dentro de un
+// <rf>. Una línea con <rf> sin cierre queda marcada (incluida la del inicio);
+// el cierre </rf> deja de estarlo desde la línea siguiente.
+function lineasEnNota(content) {
+  const marcas = new Array(content.split('\n').length).fill(false);
+  let dentro = false;
+  content.split('\n').forEach((linea, i) => {
+    if (dentro) marcas[i] = true;
+    const abre = linea.indexOf('<rf>');
+    const cierra = linea.indexOf('</rf>');
+    if (abre !== -1 && (cierra === -1 || cierra < abre)) {
+      marcas[i] = true;
+      dentro = true;
+    }
+    if (dentro && cierra !== -1) dentro = false;
+  });
+  return marcas;
+}
+
 // --- Format Validation ---
 function validateBookFormat(bookLower, bookInfo) {
   const bookFilepath = path.join(__dirname, '..', `libros/${bookLower}.gbfxml`);
@@ -34,8 +56,11 @@ function validateBookFormat(bookLower, bookInfo) {
     "Errores comunes (i<w)": /i<w/
   };
 
+  const enNota = lineasEnNota(content);
+
   for (const [description, regex] of Object.entries(issues)) {
     for (let i = 0; i < lines.length; i++) {
+      if (enNota[i]) continue;
       if (regex.test(lines[i])) {
         console.log(`  [L ${i + 1}] ${description}: ${lines[i].trim()}`);
         hasIssues = true;
@@ -54,6 +79,10 @@ function validateBookFormat(bookLower, bookInfo) {
 // <wi value="11,18,">de</wi> (Ἀβραάμ «Abraham»). El artículo o preposición
 // no debería ser el contenido de un <wi> cuyo Strong es un sustantivo.
 const FUNCION_ETIQUETA = new Set(['de', 'del', 'el', 'la', 'lo', 'los', 'las', 'a', 'al', 'un', 'una', 'unos', 'unas', 'por', 'para', 'en', 'con', 'sin', 'sobre', 'hacia', 'según', 'contra', 'desde', 'hasta', 'entre', 'ante', 'tras', 'mediante', 'durante']);
+// Palabras funcionales que pueden ser la traducción legítima de un sustantivo
+// griego: «por» traduce el dativo de causa/régimen (G3892 παρανομίας «por su
+// desobediencia», 2 Pedro 2:16). El resto de la lista se considera error.
+const FUNCION_REQUERIDA = new Set(['por']);
 
 function childNodesArr(el) {
   const a = [];
@@ -123,6 +152,10 @@ function validateArticleTagging(bookLower, bookInfo) {
     const txt = textOfWi(wi).replace(/\s+/g, ' ').trim().toLowerCase();
     if (!FUNCION_ETIQUETA.has(txt)) continue;
     if (!isNounStrong(strong)) continue;
+    // Un sustantivo cuyo <wi> sólo dice «por»/«de»/«para»… es sospechoso,
+    // salvo que lleve una palabra funcional requerida por el régimen del
+    // complemento (G3892 παρανομία, dativo: «por su desobediencia»).
+    if (FUNCION_REQUERIDA.has(txt)) continue;
     let sv = null, cur = wi;
     while (cur) {
       if (cur.tagName === 'sv') { sv = cur.getAttribute('id'); break; }
