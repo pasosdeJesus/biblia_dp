@@ -213,8 +213,13 @@ function classify(outerStrong, innerStrong, fullText) {
   }
 
   // 3. Especial: requiere revisión manual.
+  // Artículo dentro de un <wi> que no es artículo: lo fija REQ/10 §9 (anidar
+  // el artículo en la palabra que rige). Artículo dentro de artículo es otra
+  // cosa: el externo debería ser el sustantivo, no un segundo G3588, así que
+  // se revisa a mano.
+  if (outerStrong === 3588 && innerStrong === 3588) return 'especial'
   if (outerStrong === 3588) return 'especial' // artículo envuelve (convención antigua)
-  if (innerStrong === 3588) return 'especial' // artículo envuelto multi-palabra
+  if (innerStrong === 3588) return 'fusion'   // REQ/10 §9: artículo dentro del <wi> que rige
   if (outerStrong === 1438 || innerStrong === 1438) return 'especial' // reflexivo ἑαυτόν
   if (outerStrong === 3134 || innerStrong === 3134) return 'especial' // arameo μαραναθα
   if (outerStrong === 846 && innerStrong === 846) return 'especial'   // doble pronombre
