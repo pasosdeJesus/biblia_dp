@@ -22,7 +22,7 @@ Philemon, our beloved fellow worker,
 <wi type="G" value="5095,6,">Timoteo</wi>,
 <wi type="G" value="5371,9,">a Filemón</wi>,
 <wi type="G" value="2257,14,">nuestro</wi>
-<wi type="G" value="3588,10,"/><wi type="G" value="27,11,">amado</wi>
+<wi type="G" value="27,11,"><wi type="G" value="3588,10,"/>amado</wi>
 <wi type="G" value="2532,12,">y</wi>
 <wi type="G" value="4904,13,">compañero de trabajo</wi>,
 </t>
@@ -39,10 +39,10 @@ Archippus, our fellow soldier, and to the assembly in your house:
 <wi type="G" value="2532,5,">y</wi>
 <wi type="G" value="751,6,">a Arquipo</wi>,
 <wi type="G" value="2257,9,">nuestro</wi>
-<wi type="G" value="3588,7,"/><wi type="G" value="4961,8,">compañero de batalla</wi>,
+<wi type="G" value="4961,8,"><wi type="G" value="3588,7,"/>compañero de batalla</wi>,
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="1577,15,">a la iglesia</wi>
-<wi type="G" value="3588,11,"/><wi type="G" value="2596,12,">en</wi>
+<wi type="G" value="2596,12,"><wi type="G" value="3588,11,"/>en</wi>
 <wi type="G" value="4675,14,">tu</wi>
 <wi type="G" value="3624,13,">casa</wi>:
 </t>
@@ -73,14 +73,14 @@ I thank my God always, making mention of you in my prayers,
 <t xml:lang="es">
 <wi type="G" value="2168,1,">Le agradezco a</wi>
 <wi type="G" value="3450,4,">mi</wi>
-<wi type="G" value="3588,2,"/><wi type="G" value="2316,3,">Dios</wi>
+<wi type="G" value="2316,3,"><wi type="G" value="3588,2,"/>Dios</wi>
 <wi type="G" value="3842,5,">siempre</wi>
 <wi type="G" value="4160,8,">haciendo</wi>
 <wi type="G" value="3417,6,">mención</wi>
 <wi type="G" value="4675,7,">de ti</wi>
 <wi type="G" value="1909,9,">en</wi>
 <wi type="G" value="3450,12,">mis</wi>
-<wi type="G" value="3588,10,"/><wi type="G" value="4335,11,">oraciones</wi>,
+<wi type="G" value="4335,11,"><wi type="G" value="3588,10,"/>oraciones</wi>,
 </t>
 </sv>
 
@@ -91,7 +91,7 @@ toward all the saints;
 <t xml:lang="es">
 <wi type="G" value="191,1,">al escuchar</wi>
 <wi type="G" value="4675,2,">de tu</wi>
-<wi type="G" value="3588,3,"/><wi type="G" value="26,4,">amor</wi>,
+<wi type="G" value="26,4,"><wi type="G" value="3588,3,"/>amor</wi>,
 <wi type="G" value="2532,5,">y</wi>
 <wi type="G" value="3588,6,">de la</wi>
 <wi type="G" value="4102,7,">fe</wi>
@@ -118,7 +118,7 @@ Jesus.
 <wi type="G" value="3588,2,">el</wi>
 <wi type="G" value="2842,3,">compartir</wi>
 <wi type="G" value="4675,6,">de tu</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="4102,5,">fe</wi>
+<wi type="G" value="4102,5,"><wi type="G" value="3588,4,"/>fe</wi>
 <wi type="G" value="1096,8,">sea</wi>
 <wi type="G" value="1756,7,">efectivo</wi>,
 <wi type="G" value="1722,9,">por</wi>
@@ -147,7 +147,7 @@ of the saints have been refreshed through you, brother.
 <wi type="G" value="3874,6,">consuelo</wi>
 <wi type="G" value="1909,7,">en</wi>
 <wi type="G" value="4675,10,">tu</wi>
-<wi type="G" value="3588,8,"/><wi type="G" value="26,9,">amor</wi>,
+<wi type="G" value="26,9,"><wi type="G" value="3588,8,"/>amor</wi>,
 <wi type="G" value="3754,11,">porque</wi>
 <wi type="G" value="3588,12,">los</wi>
 <wi type="G" value="4698,13,">corazones</wi>
@@ -182,7 +182,7 @@ yet for love´s sake I rather beg, being such a one
 as Paul, the aged, but also a prisoner of Jesus Christ.
 <t xml:lang="es">
 <wi type="G" value="1223,1,">por</wi>
-<wi type="G" value="3588,2,"/><wi type="G" value="26,3,">amor</wi>
+<wi type="G" value="26,3,"><wi type="G" value="3588,2,"/>amor</wi>
 <wi type="G" value="3123,4,">más bien</wi>
 <wi type="G" value="3870,5,">ruego</wi>,
 <wi type="G" value="5607,7,">siendo</wi>
@@ -206,13 +206,13 @@ my child, whom I have become the father of in my chains,
 <wi type="G" value="4571,2,">Te</wi>
 <wi type="G" value="3870,1,">ruego</wi>
 <wi type="G" value="4012,3,">por</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="1700,5,">mi</wi>
+<wi type="G" value="1700,5,"><wi type="G" value="3588,4,"/>mi</wi>
 <wi type="G" value="5043,6,">hijo</wi>,
 <wi type="G" value="3739,7,">a quien</wi>
 <wi type="G" value="1080,8,">he concebido</wi>
 <wi type="G" value="1722,9,">en</wi>
 <wi type="G" value="3450,12,">mis</wi>
-<wi type="G" value="3588,10,"/><wi type="G" value="1199,11,">cadenas</wi>,
+<wi type="G" value="1199,11,"><wi type="G" value="3588,10,"/>cadenas</wi>,
 </t>
 <rb>Onesimus,
 <t xml:lang="es">
@@ -285,14 +285,14 @@ goodness would not be as of necessity, but of free will.
 <t xml:lang="es">
 <wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="5565,1,">sin</wi>
-<wi type="G" value="3588,3,"/><wi type="G" value="4674,4,">tu</wi>
+<wi type="G" value="4674,4,"><wi type="G" value="3588,3,"/>tu</wi>
 <wi type="G" value="1106,5,">consejo</wi>
 <wi type="G" value="3762,6,">nada</wi>
 <wi type="G" value="2309,7,">quise</wi>
 <wi type="G" value="4160,8,">hacer</wi>,
 <wi type="G" value="2443,9,">para que</wi>
 <wi type="G" value="4675,16,">tu</wi>
-<wi type="G" value="3588,14,"/><wi type="G" value="18,15,">bondad</wi>
+<wi type="G" value="18,15,"><wi type="G" value="3588,14,"/>bondad</wi>
 <wi type="G" value="3361,10,">no</wi>
 <wi type="G" value="5600,17,">fuera</wi>
 <wi type="G" value="5613,11,">como</wi>
@@ -399,7 +399,7 @@ mention to you that you owe to me even your own self besides).
 <wi type="G" value="1473,1,">Yo</wi>,
 <wi type="G" value="3972,2,">Pablo</wi>,
 <wi type="G" value="1125,3,">escribo</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="1699,5,">con mi propia</wi>
+<wi type="G" value="1699,5,"><wi type="G" value="3588,4,"/>con mi propia</wi>
 <wi type="G" value="5495,6,">mano</wi>:
 <wi type="G" value="1473,7,">Yo</wi> lo
 <wi type="G" value="661,8,">pagaré</wi> (
@@ -429,7 +429,7 @@ que
 <wi type="G" value="373,8,">Refresca</wi>
 <wi type="G" value="3450,9,">mis</wi>
 </t>
-<rb xml:lang="es"><wi type="G" value="3588,10,"/><wi type="G" value="4698,11,">entrañas</wi><rf>
+<rb xml:lang="es"><wi type="G" value="4698,11,"><wi type="G" value="3588,10,"/>entrañas</wi><rf>
 <citebib id="WEB"/> dice `corazón,´ <citebib id="KJV2003"/> y <citebib id="RVG2012"/> dicen `entrañas.´ Según <citebib id="Thayer-BLB"/> la palabra griega
 `σπλαγχνα´ se traduce como entrañas, intestinos (corazón, pulmones, higado).
 </rf>
@@ -446,7 +446,7 @@ will do even beyond what I say.
 <t xml:lang="es">
 <wi type="G" value="3982,1,">Confiando en</wi>
 <wi type="G" value="4675,4,">tu</wi>
-<wi type="G" value="3588,2,"/><wi type="G" value="5218,3,">obediencia</wi>,
+<wi type="G" value="5218,3,"><wi type="G" value="3588,2,"/>obediencia</wi>,
 <wi type="G" value="4671,6,">te</wi>
 <wi type="G" value="1125,5,">he escrito</wi>,
 <wi type="G" value="1492,7,">sabiendo</wi>
@@ -476,7 +476,7 @@ I will be restored to you.
 <wi type="G" value="3754,9,">que</wi>
 <wi type="G" value="1223,10,">por</wi>
 <wi type="G" value="5216,13,">sus</wi>
-<wi type="G" value="3588,11,"/><wi type="G" value="4335,12,">oraciones</wi>
+<wi type="G" value="4335,12,"><wi type="G" value="3588,11,"/>oraciones</wi>
 <wi type="G" value="5483,14,">seré concedido</wi>
 <wi type="G" value="5213,15,">a ustedes</wi>.
 </t>
@@ -492,7 +492,7 @@ Epaphras, my fellow prisoner in Christ Jesus, greets you,
 <wi type="G" value="782,1,">saludan</wi>
 <wi type="G" value="1889,3,">Epafras</wi>,
 <wi type="G" value="3450,6,">mi</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="4869,5,">compañero prisionero</wi>
+<wi type="G" value="4869,5,"><wi type="G" value="3588,4,"/>compañero prisionero</wi>
 <wi type="G" value="1722,7,">en</wi>
 <wi type="G" value="5547,8,">Cristo</wi>
 <wi type="G" value="2424,9,">Jesús</wi>,
@@ -507,7 +507,7 @@ as do Mark, Aristarchus, Demas, and Luke, my fellow workers.
 <wi type="G" value="1214,3,">Demas</wi> y
 <wi type="G" value="3065,4,">Lucas</wi>,
 <wi type="G" value="3450,7,">mis</wi>
-<wi type="G" value="3588,5,"/><wi type="G" value="4904,6,">compañeros de trabajo</wi>.
+<wi type="G" value="4904,6,"><wi type="G" value="3588,5,"/>compañeros de trabajo</wi>.
 </t>
 </sv>
 
@@ -518,12 +518,12 @@ Lord Jesus Christ be with your spirit. Amen.
 <wi type="G" value="3588,1,">La</wi>
 <wi type="G" value="5485,2,">gracia</wi>
 <wi type="G" value="2257,5,">de nuestro</wi>
-<wi type="G" value="3588,3,"/><wi type="G" value="2962,4,">Señor</wi>
+<wi type="G" value="2962,4,"><wi type="G" value="3588,3,"/>Señor</wi>
 <wi type="G" value="2424,6,">Jesús</wi>
 <wi type="G" value="5547,7,">Cristo</wi> sea
 <wi type="G" value="3326,8,">con</wi>
 <wi type="G" value="5216,11,">su</wi>
-<wi type="G" value="3588,9,"/><wi type="G" value="4151,10,">espíritu</wi>.
+<wi type="G" value="4151,10,"><wi type="G" value="3588,9,"/>espíritu</wi>.
 <wi type="G" value="281,12,">Amén</wi>.
 </t>
 <rb xml:lang="es"><rf>

@@ -81,7 +81,7 @@ from the dead,
 <wi type="G" value="3588,11,">quien</wi>
 <wi type="G" value="2596,12,">de acuerdo a</wi>
 <wi type="G" value="846,15,">Su</wi>
-<wi type="G" value="3588,13,"/><wi type="G" value="4183,14,">abundante</wi>
+<wi type="G" value="4183,14,"><wi type="G" value="3588,13,"/>abundante</wi>
 <wi type="G" value="1656,16,">misericordia</wi>
 <wi type="G" value="2248,18,">nos</wi>
 <wi type="G" value="313,17,">hizo nacer de nuevo</wi>
@@ -163,7 +163,7 @@ honor at the revelation of Jesus Christ
 <wi type="G" value="3588,2,">la</wi>
 <wi type="G" value="1383,3,">prueba</wi>
 <wi type="G" value="5216,4,">de su</wi>
-<wi type="G" value="3588,5,"/><wi type="G" value="4102,6,">fe</wi>, que es
+<wi type="G" value="4102,6,"><wi type="G" value="3588,5,"/>fe</wi>, que es
 <wi type="G" value="4183,7,">mucho más</wi>
 <wi type="G" value="5093,8,">preciosa</wi>
 que <wi type="G" value="5553,9,">el oro</wi>
@@ -218,7 +218,7 @@ result of your faith, the salvation of your souls.
 <wi type="G" value="3588,2,">el</wi>
 <wi type="G" value="5056,3,">resultado</wi>
 <wi type="G" value="5216,6,">de su</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="4102,5,">fe</wi>,
+<wi type="G" value="4102,5,"><wi type="G" value="3588,4,"/>fe</wi>,
 <wi type="G" value="4991,7,">la salvación</wi>
 <wi type="G" value="5590,8,">de las almas</wi>.
 </t>
@@ -236,9 +236,9 @@ grace that would come to you,
 <wi type="G" value="2532,5,">y</wi>
 <wi type="G" value="1830,6,">han buscado diligentemente</wi>,
 <wi type="G" value="4395,14,">para profetizar</wi>
-<wi type="G" value="3588,8,"/><wi type="G" value="4012,9,">de</wi>
+<wi type="G" value="4012,9,"><wi type="G" value="3588,8,"/>de</wi>
 <wi type="G" value="5485,13,">la gracia</wi>
-<wi type="G" value="3588,10,"/><wi type="G" value="1519,11,">para</wi>
+<wi type="G" value="1519,11,"><wi type="G" value="3588,10,"/>para</wi>
 <wi type="G" value="5209,12,">ustedes</wi>,</t>
 </sv>
 
@@ -260,12 +260,12 @@ sufferings of Christ, and the glories that would follow them.
 <wi type="G" value="846,10,">ellos</wi>,
 <wi type="G" value="4303,13,">que testificó</wi>
 <wi type="G" value="3804,17,">de los sufrimientos</wi>
-<wi type="G" value="3588,14,"/><wi type="G" value="1519,15,">de</wi>
+<wi type="G" value="1519,15,"><wi type="G" value="3588,14,"/>de</wi>
 <wi type="G" value="5547,16,">Cristo</wi>,
 <wi type="G" value="2532,18,">y</wi>
 <wi type="G" value="1391,22,">de las glorias</wi>
 <wi type="G" value="5023,21,">que</wi>
-<wi type="G" value="3588,19,"/><wi type="G" value="3326,20,">seguirían</wi>.</t>
+<wi type="G" value="3326,20,"><wi type="G" value="3588,19,"/>seguirían</wi>.</t>
 </sv>
 
 <sv id="1_Pedro-1-12">
@@ -312,7 +312,7 @@ Therefore,
 <wi type="G" value="3588,3,">los</wi>
 <wi type="G" value="3751,4,">lomos</wi>
 <wi type="G" value="5216,7,">de su</wi>
-<wi type="G" value="3588,5,"/><wi type="G" value="1271,6,">mente</wi>,
+<wi type="G" value="1271,6,"><wi type="G" value="3588,5,"/>mente</wi>,
 </t><rf>
 Literally, «gird up the waist of your mind» <t xml:lang="es">
 <citebib id="WEB"/> traduce `preparen su mente para la acción,´
@@ -329,7 +329,7 @@ y
 <wi type="G" value="1909,11,">en</wi>
 <wi type="G" value="5485,15,">la gracia</wi>
 que <wi type="G" value="5213,14,">les</wi>
-<wi type="G" value="3588,12,"/><wi type="G" value="5342,13,">será traída</wi>
+<wi type="G" value="5342,13,"><wi type="G" value="3588,12,"/>será traída</wi>
 <wi type="G" value="1722,16,">en</wi>
 <wi type="G" value="602,17,">la revelación</wi>
 <wi type="G" value="2424,18,">de Jesús</wi>
@@ -346,10 +346,10 @@ lusts as in your ignorance,
 <wi type="G" value="3361,4,">no</wi>
 <wi type="G" value="4964,5,">conforme a</wi>
 <wi type="G" value="1939,12,">los deseos</wi>
-<wi type="G" value="3588,6,"/><wi type="G" value="4386,7,">pasados</wi>
+<wi type="G" value="4386,7,"><wi type="G" value="3588,6,"/>pasados</wi>
 <wi type="G" value="1722,8,">en</wi>
 <wi type="G" value="5216,11,">su</wi>
-<wi type="G" value="3588,9,"/><wi type="G" value="52,10,">ignorancia</wi>,</t>
+<wi type="G" value="52,10,"><wi type="G" value="3588,9,"/>ignorancia</wi>,</t>
 </sv>
 
 <sv id="1_Pedro-1-15">
@@ -406,7 +406,7 @@ work, pass the time of your living as strangers here in reverent fear:
 <wi type="G" value="390,19,">pasen</wi>
 <wi type="G" value="5550,18,">el tiempo</wi>
 <wi type="G" value="5216,17,">de su</wi>
-<wi type="G" value="3588,14,"/> <wi type="G" value="3588,15,"/><wi type="G" value="3940,16,">peregrinar</wi>
+<wi type="G" value="3588,14,"/> <wi type="G" value="3940,16,"><wi type="G" value="3588,15,"/>peregrinar</wi>
 <wi type="G" value="1722,12,">en</wi>
 <wi type="G" value="5401,13,">temor reverente</wi>:</t>
 </sv>
@@ -425,7 +425,7 @@ silver or gold, from the useless way of life handed down from your fathers,
 <wi type="G" value="5553,7,">oro</wi>,
 <wi type="G" value="1537,9,">de</wi>
 <wi type="G" value="5216,12,">su</wi>
-<wi type="G" value="3588,10,"/><wi type="G" value="3152,11,">vano</wi>
+<wi type="G" value="3152,11,"><wi type="G" value="3588,10,"/>vano</wi>
 <wi type="G" value="391,13,">comportamiento</wi>
 que venía desde
 <wi type="G" value="3970,14,">sus padres</wi>,</t>
@@ -458,7 +458,7 @@ but was revealed at the end of times for your sake,
 <wi type="G" value="5319,6,">fue revelado</wi>
 <wi type="G" value="1909,8,">en</wi>
 <wi type="G" value="2078,9,">estos últimos</wi>
-<wi type="G" value="3588,10,"/><wi type="G" value="5550,11,">tiempos</wi>
+<wi type="G" value="5550,11,"><wi type="G" value="3588,10,"/>tiempos</wi>
 <wi type="G" value="1223,12,">por causa de</wi>
 <wi type="G" value="5209,13,">ustedes</wi>,</t>
 </sv>
@@ -484,7 +484,7 @@ your faith and hope might be in God.
 <wi type="G" value="1391,13,">gloria</wi>;
 <wi type="G" value="5620,16,">para que</wi>
 <wi type="G" value="5216,19,">su</wi>
-<wi type="G" value="3588,17,"/><wi type="G" value="4102,18,">fe</wi>
+<wi type="G" value="4102,18,"><wi type="G" value="3588,17,"/>fe</wi>
 <wi type="G" value="2532,20,">y</wi>
 <wi type="G" value="1680,21,">esperanza</wi>
 <wi type="G" value="1511,22,">puedan estar</wi>
@@ -501,7 +501,7 @@ through the Spirit in sincere brotherly affection, love one another from the
 heart fervently:
 <t xml:lang="es"><wi type="G" value="48,4,">Habiendo purificado</wi>
 <wi type="G" value="5216,3,">sus</wi>
-<wi type="G" value="3588,1,"/><wi type="G" value="5590,2,">almas</wi>
+<wi type="G" value="5590,2,"><wi type="G" value="3588,1,"/>almas</wi>
 <wi type="G" value="1722,5,">en</wi>
 <wi type="G" value="3588,6,">la</wi>
 <wi type="G" value="5218,7,">obediencia a</wi>
@@ -537,7 +537,7 @@ of incorruptible, through the word of God, which lives and remains forever.
 <wi type="G" value="2532,12,">y</wi>
 <wi type="G" value="3306,13,">permanece</wi>
 <wi type="G" value="1519,14,">por</wi>
-<wi type="G" value="3588,15,"/><wi type="G" value="165,16,">siempre</wi>.
+<wi type="G" value="165,16,"><wi type="G" value="3588,15,"/>siempre</wi>.
 </t>
 </sv>
 
@@ -566,19 +566,19 @@ The grass withers, and its flower falls;
 <wi type="G" value="3583,13,">se seca</wi>,
 <wi type="G" value="2532,16,">y</wi>
 <wi type="G" value="846,19,">su</wi>
-<wi type="G" value="3588,17,"/><wi type="G" value="438,18,">flor</wi>
+<wi type="G" value="438,18,"><wi type="G" value="3588,17,"/>flor</wi>
 <wi type="G" value="1601,20,">se cae</wi>;</t>
 <cl/>
 </sv>
 
 <sv id="1_Pedro-1-25">
 But the Lord´s word endures forever.»
-<t xml:lang="es"><wi type="G" value="3588,1,"/><wi type="G" value="1161,2,">Pero</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
 <wi type="G" value="4487,3,">la palabra</wi>
 <wi type="G" value="2962,4,">del Señor</wi>
 <wi type="G" value="3306,5,">permanece</wi>
 <wi type="G" value="1519,6,">para</wi>
-<wi type="G" value="3588,7,"/><wi type="G" value="165,8,">siempre</wi></t>
+<wi type="G" value="165,8,"><wi type="G" value="3588,7,"/>siempre</wi></t>
 <cl/>
 <cl/>
 This is the word of good news which was preached to you.
@@ -692,7 +692,7 @@ offer up spiritual sacrifices, acceptable to God through Jesus Christ.
 <wi type="G" value="2378,13,">sacrificios</wi>
 <wi type="G" value="4152,12,">espirituales</wi>,
 <wi type="G" value="2144,14,">aceptables a</wi>
-<wi type="G" value="3588,15,"/><wi type="G" value="2316,16,">Dios</wi>
+<wi type="G" value="2316,16,"><wi type="G" value="3588,15,"/>Dios</wi>
 <wi type="G" value="1223,17,">mediante</wi>
 <wi type="G" value="2424,18,">Jesús</wi>
 <wi type="G" value="5547,19,">Cristo</wi>.
@@ -740,7 +740,7 @@ disobedient,
 para <wi type="G" value="5213,1,">ustedes</wi>
 <wi type="G" value="3588,5,">que</wi>
 <wi type="G" value="4100,6,">creen</wi> es
-<wi type="G" value="3588,3,"/><wi type="G" value="5092,4,">precioso</wi>,
+<wi type="G" value="5092,4,"><wi type="G" value="3588,3,"/>precioso</wi>,
 <wi type="G" value="1161,8,">pero</wi> para
 <wi type="G" value="544,7,">los desobedientes</wi>,</t>
 <cl/><fp>
@@ -821,7 +821,7 @@ excellencies of him who called you out of darkness into his marvelous light:
 <wi type="G" value="1519,21,">a</wi>
 <wi type="G" value="846,24,">Su</wi>
 <wi type="G" value="5457,25,">luz</wi>
-<wi type="G" value="3588,22,"/><wi type="G" value="2298,23,">maravillosa</wi>:</t>
+<wi type="G" value="2298,23,"><wi type="G" value="3588,22,"/>maravillosa</wi>:</t>
 </sv>
 
 <sv id="1_Pedro-2-10">
@@ -871,7 +871,7 @@ speak against you as evil-doers, they may by your good works, which they see,
 glorify God in the day of visitation.
 <t xml:lang="es"><wi type="G" value="2192,7,">teniendo</wi>
 <wi type="G" value="5216,3,">su</wi>
-<wi type="G" value="3588,1,"/><wi type="G" value="391,2,">conducta</wi>
+<wi type="G" value="391,2,"><wi type="G" value="3588,1,"/>conducta</wi>
 <wi type="G" value="2570,8,">honorable</wi>
 <wi type="G" value="1722,4,">entre</wi>
 <wi type="G" value="3588,5,">los</wi>
@@ -889,7 +889,7 @@ glorify God in the day of visitation.
 <wi type="G" value="2041,19,">obras</wi> que
 <wi type="G" value="2029,20,">vean</wi>,
 <wi type="G" value="1392,21,">glorifiquen a</wi>
-<wi type="G" value="3588,22,"/><wi type="G" value="2316,23,">Dios</wi>
+<wi type="G" value="2316,23,"><wi type="G" value="3588,22,"/>Dios</wi>
 <wi type="G" value="1722,24,">en</wi>
 <wi type="G" value="2250,25,">el día</wi>
 <wi type="G" value="1984,26,">de la visitación</wi>.
@@ -905,7 +905,7 @@ every ordinance of man for the Lord´s sake: whether to the king, as supreme;
 <wi type="G" value="2937,5,">ordenanza</wi>
 <wi type="G" value="442,4,">de hombres</wi>
 <wi type="G" value="1223,6,">por</wi>
-<wi type="G" value="3588,7,"/><wi type="G" value="2962,8,">causa del Señor</wi>:
+<wi type="G" value="2962,8,"><wi type="G" value="3588,7,"/>causa del Señor</wi>:
 <wi type="G" value="1535,9,">bien sea</wi> al
 <wi type="G" value="935,10,">rey</wi>,
 <wi type="G" value="5613,11,">como</wi>
@@ -946,7 +946,7 @@ que <wi type="G" value="15,8,">con las buenas obras</wi>
 <wi type="G" value="56,14,">la ignorancia</wi>
 <wi type="G" value="3588,10,">de los</wi>
 <wi type="G" value="444,13,">hombres</wi>
-<wi type="G" value="3588,11,"/><wi type="G" value="878,12,">necios</wi>:
+<wi type="G" value="878,12,"><wi type="G" value="3588,11,"/>necios</wi>:
 </t>
 </sv>
 
@@ -980,7 +980,7 @@ Honor all men. Love the brotherhood. Fear God. Honor the king.
 <wi type="G" value="3588,3,">la</wi>
 <wi type="G" value="81,4,">hermandad</wi>.
 <wi type="G" value="5399,8,">Teman a</wi>
-<wi type="G" value="3588,6,"/><wi type="G" value="2316,7,">Dios</wi>.
+<wi type="G" value="2316,7,"><wi type="G" value="3588,6,"/>Dios</wi>.
 <wi type="G" value="5091,11,">Honren</wi>
 <wi type="G" value="3588,9,">al</wi>
 <wi type="G" value="935,10,">rey</wi>.</t>
@@ -989,9 +989,9 @@ Honor all men. Love the brotherhood. Fear God. Honor the king.
 <sv id="1_Pedro-2-18">
 Servants, be in subjection to your masters with all fear; not only to
 the good and gentle, but also to the wicked.
-<t xml:lang="es"><wi type="G" value="3588,1,"/><wi type="G" value="3610,2,">Siervos</wi>,
+<t xml:lang="es"><wi type="G" value="3610,2,"><wi type="G" value="3588,1,"/>Siervos</wi>,
 <wi type="G" value="5293,3,">sujetense a</wi> sus
-<wi type="G" value="3588,7,"/><wi type="G" value="1203,8,">amos</wi>
+<wi type="G" value="1203,8,"><wi type="G" value="3588,7,"/>amos</wi>
 <wi type="G" value="1722,4,">con</wi>
 <wi type="G" value="3956,5,">todo</wi>
 <wi type="G" value="5401,6,">temor</wi>;
@@ -1086,7 +1086,7 @@ should follow his steps,
 <wi type="G" value="2443,14,">para</wi>
 <wi type="G" value="1872,15,">seguir</wi>
 <wi type="G" value="846,18,">Sus</wi>
-<wi type="G" value="3588,16,"/><wi type="G" value="2487,17,">pasos</wi>,</t>
+<wi type="G" value="2487,17,"><wi type="G" value="3588,16,"/>pasos</wi>,</t>
 </sv>
 
 <sv id="1_Pedro-2-22">
@@ -1101,7 +1101,7 @@ not sin, «neither was deceit found in his mouth.»
 <wi type="G" value="1388,7,">engaño</wi>
 <wi type="G" value="1722,8,">en</wi>
 <wi type="G" value="846,11,">Su</wi>
-<wi type="G" value="3588,9,"/><wi type="G" value="4750,10,">boca</wi>.»
+<wi type="G" value="4750,10,"><wi type="G" value="3588,9,"/>boca</wi>.»
 </t>
 </sv>
 
@@ -1132,10 +1132,10 @@ were healed.
 <wi type="G" value="846,5,">sí mismo</wi>
 <wi type="G" value="399,6,">ha cargado</wi>
 <wi type="G" value="2257,4,">nuestros</wi>
-<wi type="G" value="3588,2,"/><wi type="G" value="266,3,">pecados</wi>
+<wi type="G" value="266,3,"><wi type="G" value="3588,2,"/>pecados</wi>
 <wi type="G" value="1722,7,">en</wi>
 <wi type="G" value="846,10,">Su</wi>
-<wi type="G" value="3588,8,"/><wi type="G" value="4983,9,">cuerpo</wi>
+<wi type="G" value="4983,9,"><wi type="G" value="3588,8,"/>cuerpo</wi>
 <wi type="G" value="1909,11,">sobre</wi>
 <wi type="G" value="3588,12,">el</wi>
 <wi type="G" value="3586,13,">madero</wi>,
@@ -1145,9 +1145,9 @@ were healed.
 <wi type="G" value="3588,15,">los</wi>
 <wi type="G" value="266,16,">pecados</wi>,
 <wi type="GC" value="20">podamos vivir</wi>
-<wi type="G" value="3588,18,"/><wi type="G" value="1343,19,">rectamente</wi>;
+<wi type="G" value="1343,19,"><wi type="G" value="3588,18,"/>rectamente</wi>;
 <wi type="G" value="3739,21,"><wi type="G" value="846,24,">por cuya</wi></wi>
-<wi type="G" value="3588,22,"/><wi type="G" value="3468,23,">llaga</wi>
+<wi type="G" value="3468,23,"><wi type="G" value="3588,22,"/>llaga</wi>
 <wi type="G" value="2390,25,">han sido sanados</wi>.
 </t>
 </sv>
@@ -1183,7 +1183,7 @@ superintendente, en la iglesia obispo.
 of your souls.
 <t xml:lang="es">
 <wi type="G" value="5216,16,">de sus</wi>
-<wi type="G" value="3588,14,"/><wi type="G" value="5590,15,">almas</wi>.</t>
+<wi type="G" value="5590,15,"><wi type="G" value="3588,14,"/>almas</wi>.</t>
 <cl/>
 </sv>
 </cm>
@@ -1200,7 +1200,7 @@ que
 <wi type="G" value="3588,2,">las</wi>
 <wi type="G" value="1135,3,">esposas</wi>,
 <wi type="G" value="5293,4,">se sujeten</wi>
-a <wi type="G" value="3588,5,"/><wi type="G" value="2398,6,">sus</wi>
+a <wi type="G" value="2398,6,"><wi type="G" value="3588,5,"/>sus</wi>
 <wi type="G" value="435,7,">maridos</wi>;
 <wi type="G" value="2443,8,">para que</wi>,
 <wi type="G" value="2532,9,"/><wi type="G" value="1487,10,">si incluso</wi>
@@ -1225,7 +1225,7 @@ seeing your pure behavior in fear.
 <wi type="G" value="5216,7,">su</wi>
 <wi type="G" value="391,6,">comportamiento</wi>
 <wi type="G" value="53,5,">puro</wi>
-<wi type="G" value="3588,2,"/><wi type="G" value="1722,3,">en</wi>
+<wi type="G" value="1722,3,"><wi type="G" value="3588,2,"/>en</wi>
 <wi type="G" value="5401,4,">temor</wi>.
 </t>
 </sv>
@@ -1238,7 +1238,7 @@ wearing jewels of gold, or of putting on fine clothing;
 <wi type="G" value="2889,14,">adorno</wi>
 <wi type="G" value="3756,3,">no</wi>
 <wi type="G" value="2077,2,">sea</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="1855,5,">exterior</wi>
+<wi type="G" value="1855,5,"><wi type="G" value="3588,4,"/>exterior</wi>
 <wi type="G" value="1708,6,">de trenzas</wi>
 en
 <wi type="G" value="2359,7,">el cabello</wi>,
@@ -1256,13 +1256,13 @@ hidden person of the heart, in the incorruptible adornment of a gentle and
 quiet spirit, which is in the sight of God very precious.
 <t xml:lang="es"><wi type="G" value="235,1,">sino</wi> en
 <wi type="G" value="444,6,">el carácter</wi>
-<wi type="G" value="3588,2,"/><wi type="G" value="2927,3,">escondido</wi>
+<wi type="G" value="2927,3,"><wi type="G" value="3588,2,"/>escondido</wi>
 <wi type="G" value="3588,4,">del</wi>
 <wi type="G" value="2588,5,">corazón</wi>,
 <wi type="G" value="1722,7,">en</wi> el adorno
-<wi type="G" value="3588,8,"/><wi type="G" value="862,9,">incorruptible</wi>
+<wi type="G" value="862,9,"><wi type="G" value="3588,8,"/>incorruptible</wi>
 <wi type="G" value="4151,14,">de un espíritu</wi>
-<wi type="G" value="3588,10,"/><wi type="G" value="4239,11,">amable</wi>
+<wi type="G" value="4239,11,"><wi type="G" value="3588,10,"/>amable</wi>
 <wi type="G" value="2532,12,">y</wi>
 <wi type="G" value="2272,13,">apacible</wi>,
 <wi type="G" value="3739,15,">que</wi>
@@ -1281,7 +1281,7 @@ in subjection to their own husbands:
 <t xml:lang="es"><wi type="G" value="1063,2,">Pues</wi>
 <wi type="G" value="3779,1,">así es como</wi>
 <wi type="G" value="1135,7,">las mujeres</wi>
-<wi type="G" value="3588,5,"/><wi type="G" value="40,6,">santas</wi>
+<wi type="G" value="40,6,"><wi type="G" value="3588,5,"/>santas</wi>
 <wi type="G" value="4218,3,">de antes</wi>,
 <wi type="G" value="3588,8,">que</wi>
 <wi type="G" value="1679,9,">esperaban</wi>
@@ -1292,7 +1292,7 @@ in subjection to their own husbands:
 <wi type="G" value="1438,14,">se</wi>
 <wi type="G" value="2885,13,">adornaban</wi>,
 <wi type="G" value="5293,15,">sujetándose</wi>
-<wi type="G" value="3588,16,"/><wi type="G" value="2398,17,">a sus</wi>
+<wi type="G" value="2398,17,"><wi type="G" value="3588,16,"/>a sus</wi>
 <wi type="G" value="435,18,">esposos</wi>;
 </t>
 </sv>
@@ -1306,7 +1306,7 @@ put in fear by any terror.
 <t xml:lang="es"><wi type="G" value="5613,1,">como</wi>
 <wi type="G" value="4564,2,">Sara</wi>
 <wi type="G" value="5219,3,">ha obedecido a</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="11,5,">Abraham</wi>,
+<wi type="G" value="11,5,"><wi type="G" value="3588,4,"/>Abraham</wi>,
 <wi type="G" value="2564,8,"><wi type="G" value="846,7,">llamándolo</wi></wi>
 <wi type="G" value="2962,6,">señor</wi>,
 <wi type="G" value="3739,9,">de la cual</wi>
@@ -1327,7 +1327,7 @@ You
 husbands, in like manner, live with your wives according to
 knowledge, giving honor to the woman, as to the weaker vessel, as being also
 joint heirs of the grace of life; that your prayers may not be hindered.
-<t xml:lang="es"><wi type="G" value="3588,1,"/><wi type="G" value="435,2,">Esposos</wi>,
+<t xml:lang="es"><wi type="G" value="435,2,"><wi type="G" value="3588,1,"/>Esposos</wi>,
 <wi type="G" value="3668,3,">de la misma forma</wi>,
 <wi type="G" value="4924,4,">convivan</wi>
 <wi type="G" value="2596,5,">con</wi>
@@ -1346,8 +1346,8 @@ joint heirs of the grace of life; that your prayers may not be hindered.
 <wi type="G" value="2222,18,">de la vida</wi>;
 <wi type="G" value="1519,19,">para que</wi>
 <wi type="G" value="5216,25,">sus</wi>
-<wi type="G" value="3588,23,"/><wi type="G" value="4335,24,">oraciones</wi>
-<wi type="G" value="3588,20,"/><wi type="G" value="3361,21,">no</wi>
+<wi type="G" value="4335,24,"><wi type="G" value="3588,23,"/>oraciones</wi>
+<wi type="G" value="3361,21,"><wi type="G" value="3588,20,"/>no</wi>
 <wi type="G" value="1581,22,">sean impedidas</wi>.
 </t>
 </sv>
@@ -1359,7 +1359,7 @@ joint heirs of the grace of life; that your prayers may not be hindered.
 Finally, be
 all like-minded, compassionate, loving as brothers,
 tenderhearted, courteous,
-<t xml:lang="es"><wi type="G" value="3588,1,"/><wi type="G" value="1161,2,">Y</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
 <wi type="G" value="5056,3,">Finalmente</wi>, sean
 <wi type="G" value="3956,4,">todos</wi>
 <wi type="G" value="3675,5,">de una misma mente</wi>,
@@ -1400,7 +1400,7 @@ may inherit a blessing.
 
 <sv id="1_Pedro-3-10">
 For,
-<t xml:lang="es"><wi type="G" value="3588,1,"/><wi type="G" value="1063,2,">Pues</wi></t>
+<t xml:lang="es"><wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Pues</wi></t>
 <cl/>
 «He who would love life,
 <t xml:lang="es">«<wi type="G" value="2309,3,">Aquel que</wi>
@@ -1416,7 +1416,7 @@ And see good days,
 Let him keep his tongue from evil,
 <t xml:lang="es"><wi type="G" value="3973,10,">Que detenga</wi>
 <wi type="G" value="846,13,">su</wi>
-<wi type="G" value="3588,11,"/><wi type="G" value="1100,12,">lengua</wi>
+<wi type="G" value="1100,12,"><wi type="G" value="3588,11,"/>lengua</wi>
 <wi type="G" value="575,14,">del</wi>
 <wi type="G" value="2556,15,">mal</wi>,</t>
 <cl/>
@@ -1424,7 +1424,7 @@ And his lips from speaking deceit.
 <t xml:lang="es"><wi type="G" value="2532,16,">Y</wi>
 que <wi type="G" value="846,18,">sus</wi>
 <wi type="G" value="5491,17,">labios</wi>
-<wi type="G" value="3588,19,"/><wi type="G" value="3361,20,">no</wi>
+<wi type="G" value="3361,20,"><wi type="G" value="3588,19,"/>no</wi>
 <wi type="G" value="2980,21,">hablen</wi>
 <wi type="G" value="1388,22,">engaño</wi>.</t>
 <cl/>
@@ -1506,7 +1506,7 @@ are blessed. «Don´t fear what they fear, neither be troubled.»
 <wi type="G" value="1223,5,">por causa</wi>
 <wi type="G" value="1343,6,">de la justicia</wi>,
 son <wi type="G" value="3107,7,">bendecidos</wi>:
-«<wi type="G" value="3588,8,"/><wi type="G" value="1161,9,">Y</wi>
+«<wi type="G" value="1161,9,"><wi type="G" value="3588,8,"/>Y</wi>
 <wi type="G" value="3361,12,">no</wi>
 <wi type="G" value="5399,13,">teman</wi>
 <wi type="G" value="846,11,">a lo que ellos</wi>
@@ -1522,10 +1522,10 @@ you, with humility and fear:
 <t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="37,5,">santifiquen</wi>
 <wi type="G" value="2962,1,">al Señor</wi>
-<wi type="G" value="3588,3,"/><wi type="G" value="2316,4,">Dios</wi>
+<wi type="G" value="2316,4,"><wi type="G" value="3588,3,"/>Dios</wi>
 <wi type="G" value="1722,6,">en</wi>
 <wi type="G" value="5216,9,">sus</wi>
-<wi type="G" value="3588,7,"/><wi type="G" value="2588,8,">corazones</wi>;
+<wi type="G" value="2588,8,"><wi type="G" value="3588,7,"/>corazones</wi>;
 <wi type="G" value="1161,11,">y</wi>
 <wi type="G" value="104,12,">siempre</wi> estén
 <wi type="G" value="2092,10,">listos</wi>
@@ -1533,7 +1533,7 @@ you, with humility and fear:
 <wi type="G" value="627,14,">respuesta a</wi>
 <wi type="G" value="3956,15,">todo</wi> el que
 <wi type="G" value="5209,18,">les</wi>
-<wi type="G" value="3588,16,"/><wi type="G" value="154,17,">pida</wi>
+<wi type="G" value="154,17,"><wi type="G" value="3588,16,"/>pida</wi>
 <wi type="G" value="3056,19,">la razón</wi>
 <wi type="G" value="4012,20,">de</wi>
 <wi type="G" value="1680,24,">la esperanza</wi>
@@ -1564,7 +1564,7 @@ your good manner of life in Christ.
 <wi type="G" value="3588,12,">los que</wi>
 <wi type="G" value="1908,13,">acusen falsamente</wi>
 <wi type="G" value="5216,14,">su</wi>
-<wi type="G" value="3588,15,"/><wi type="G" value="18,16,">buena</wi>
+<wi type="G" value="18,16,"><wi type="G" value="3588,15,"/>buena</wi>
 <wi type="G" value="391,19,">forma de vivir</wi>
 <wi type="G" value="1722,17,">en</wi>
 <wi type="G" value="5547,18,">Cristo</wi>.
@@ -1607,7 +1607,7 @@ but made alive in the spirit;
 <wi type="G" value="94,10,">los injustos</wi>,
 <wi type="G" value="2443,11,">para</wi>
 <wi type="G" value="4317,13,"><wi type="G" value="2248,12,">poder llevarnos a</wi></wi>
-<wi type="G" value="3588,14,"/><wi type="G" value="2316,15,">Dios</wi>;
+<wi type="G" value="2316,15,"><wi type="G" value="3588,14,"/>Dios</wi>;
 <wi type="G" value="3303,17,">en verdad</wi>
 <wi type="G" value="2289,16,">entregado a la muerte</wi>
 <wi type="G" value="4561,18,">en la carne</wi>,
@@ -1627,7 +1627,7 @@ spirits in prison,
 <wi type="G" value="4198,8,">fue</wi> y
 <wi type="G" value="2784,9,">ha predicado</wi>
 <wi type="G" value="4151,7,">a los espíritus</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="1722,5,"><wi type="G" value="5438,6,">encarcelados</wi></wi>,
+<wi type="G" value="1722,5,"><wi type="G" value="3588,4,"/><wi type="G" value="5438,6,">encarcelados</wi></wi>,
 </t>
 </sv>
 
@@ -1638,7 +1638,7 @@ that is, eight souls, were saved through water.
 <t xml:lang="es"><wi type="G" value="4218,2,">que antes</wi>
 <wi type="G" value="544,1,">habían desobedecido</wi>,
 <wi type="G" value="3753,3,">cuando</wi>
-<wi type="G" value="3588,6,"/><wi type="G" value="3588,7,"/><wi type="G" value="2316,8,">Dios</wi>
+<wi type="G" value="3588,6,"/><wi type="G" value="2316,8,"><wi type="G" value="3588,7,"/>Dios</wi>
 <wi type="G" value="530,4,"/><wi type="G" value="1551,5,">esperaba</wi>
 <wi type="G" value="3115,9,">pacientemente</wi>
 <wi type="G" value="1722,10,">en</wi>
@@ -1746,7 +1746,7 @@ that you
 no longer should live the rest of your
 time in the flesh for the lusts of men, but for the will of God.
 <t xml:lang="es"><wi type="G" value="1519,1,">para que</wi>
-<wi type="G" value="3588,2,"/><wi type="G" value="3371,3,">ya no</wi>
+<wi type="G" value="3371,3,"><wi type="G" value="3588,2,"/>ya no</wi>
 <wi type="G" value="980,13,">viva</wi>
 <wi type="G" value="3588,9,">el</wi>
 <wi type="G" value="1954,10,">resto</wi> de su
@@ -1803,8 +1803,8 @@ que <wi type="G" value="5216,6,">ustedes</wi>
 <wi type="G" value="3361,4,">no</wi>
 <wi type="G" value="4936,5,">corran</wi>
 <wi type="G" value="1519,7,">en</wi>
-<wi type="G" value="3588,8,"/><wi type="G" value="846,9,">sus</wi>
-<wi type="G" value="3588,10,"/><wi type="G" value="810,11,">desenfrenados</wi>,
+<wi type="G" value="846,9,"><wi type="G" value="3588,8,"/>sus</wi>
+<wi type="G" value="810,11,"><wi type="G" value="3588,10,"/>desenfrenados</wi>,
 <wi type="G" value="401,12,">excesos</wi>
 <wi type="G" value="987,13,">blasfemando</wi>;</t>
 </sv>
@@ -1816,7 +1816,7 @@ account to him who is ready to judge the living and the dead.
 <wi type="G" value="591,2,">darán</wi>
 <wi type="G" value="3056,3,">cuenta</wi>
 <wi type="G" value="2192,6,">al que está</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="2093,5,">listo</wi>
+<wi type="G" value="2093,5,"><wi type="G" value="3588,4,"/>listo</wi>
 <wi type="G" value="2919,7,">para juzgar</wi>
 a <wi type="G" value="2198,8,">los vivos</wi>
 <wi type="G" value="2532,9,">y</wi> a
@@ -1862,7 +1862,7 @@ and sober in prayer.
 <wi type="G" value="2532,8,">y</wi>
 <wi type="G" value="3525,9,">velen</wi>
 <wi type="G" value="1519,10,">en</wi>
-<wi type="G" value="3588,11,"/><wi type="G" value="4335,12,">oración</wi>.
+<wi type="G" value="4335,12,"><wi type="G" value="3588,11,"/>oración</wi>.
 </t>
 </sv>
 
@@ -1934,12 +1934,12 @@ glory and the dominion forever and ever. Amen.
 <wi type="G" value="1537,11,">de</wi>
 <wi type="G" value="2479,12,">la fuerza</wi>
 <wi type="G" value="3739,13,">con la que</wi>
-<wi type="G" value="3588,15,"/><wi type="G" value="2316,16,">Dios</wi>
+<wi type="G" value="2316,16,"><wi type="G" value="3588,15,"/>Dios</wi>
 <wi type="G" value="5524,14,">suple</wi>,
 <wi type="G" value="2443,17,">para que</wi>
 <wi type="G" value="1722,18,">en</wi>
 <wi type="G" value="3956,19,">todas las cosas</wi>
-<wi type="G" value="3588,21,"/><wi type="G" value="2316,22,">Dios</wi>
+<wi type="G" value="2316,22,"><wi type="G" value="3588,21,"/>Dios</wi>
 <wi type="G" value="1392,20,">sea glorificado</wi>
 <wi type="G" value="1223,23,">mediante</wi>
 <wi type="G" value="2424,24,">Jesús</wi>
@@ -1952,8 +1952,8 @@ glory and the dominion forever and ever. Amen.
 <wi type="G" value="3588,31,">el</wi>
 <wi type="G" value="2904,32,">dominio</wi>
 <wi type="G" value="1519,33,">por</wi>
-<wi type="G" value="3588,34,"/><wi type="G" value="165,35,">siempre</wi> y
-<wi type="G" value="3588,36,"/><wi type="G" value="165,37,">siempre</wi>.
+<wi type="G" value="165,35,"><wi type="G" value="3588,34,"/>siempre</wi> y
+<wi type="G" value="165,37,"><wi type="G" value="3588,36,"/>siempre</wi>.
 <wi type="G" value="281,38,">Amén</wi>.
 </t>
 </sv>
@@ -2022,7 +2022,7 @@ he is blasphemed, but on your part he is glorified.
 <wi type="G" value="3754,7,">porque</wi>
 <wi type="G" value="3588,12,">el</wi>
 <wi type="G" value="4151,15,">Espíritu</wi>
-<wi type="G" value="3588,8,"/><wi type="G" value="3588,9,">de</wi>
+<wi type="G" value="3588,9,"><wi type="G" value="3588,8,"/>de</wi>
 <wi type="G" value="1391,10,">gloria</wi>
 <wi type="G" value="2532,11,">y</wi>
 <wi type="G" value="3588,13,">de</wi>
@@ -2071,10 +2071,10 @@ que <wi type="G" value="3361,5,">no</wi>
 <wi type="G" value="153,6,">se avergüence</wi>;
 <wi type="G" value="1161,8,">sino</wi>
 <wi type="G" value="1392,7,">que glorifique a</wi>
-<wi type="G" value="3588,9,"/><wi type="G" value="2316,10,">Dios</wi>
+<wi type="G" value="2316,10,"><wi type="G" value="3588,9,"/>Dios</wi>
 <wi type="G" value="1722,11,">en</wi>
 <wi type="G" value="5129,14,">este</wi>
-<wi type="G" value="3588,12,"/><wi type="G" value="3313,13,">trance</wi>.
+<wi type="G" value="3313,13,"><wi type="G" value="3588,12,"/>trance</wi>.
 </t>
 </sv>
 
@@ -2085,7 +2085,7 @@ us, what will happen to those who don´t obey the Good News of God?
 <t xml:lang="es"><wi type="G" value="3754,1,">Pues</wi> es
 <wi type="G" value="3588,2,">el</wi>
 <wi type="G" value="2540,3,">tiempo</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="756,5,">de comenzar</wi>
+<wi type="G" value="756,5,"><wi type="G" value="3588,4,"/>de comenzar</wi>
 <wi type="G" value="3588,6,">el</wi>
 <wi type="G" value="2917,7,">juicio</wi>
 <wi type="G" value="575,8,">por</wi>
@@ -2104,7 +2104,7 @@ us, what will happen to those who don´t obey the Good News of God?
 <wi type="G" value="3588,21,">de los que</wi>
 <wi type="G" value="544,22,">desobedecen</wi>
 <wi type="G" value="2098,26,">la Buena Nueva</wi>
-<wi type="G" value="3588,23,"/><wi type="G" value="3588,24,">de</wi>
+<wi type="G" value="3588,24,"><wi type="G" value="3588,23,"/>de</wi>
 <wi type="G" value="2316,25,">Dios</wi>?</t>
 </sv>
 
@@ -2142,7 +2142,7 @@ of God in doing good entrust their souls to him, as to a faithful Creator.
 <wi type="G" value="2316,9,">Dios</wi>
 <wi type="G" value="3908,13,">confíen</wi>
 <wi type="G" value="1438,16,">sus</wi>
-<wi type="G" value="3588,14,"/><wi type="G" value="5590,15,">almas</wi> a Él
+<wi type="G" value="5590,15,"><wi type="G" value="3588,14,"/>almas</wi> a Él
 <wi type="G" value="1722,17,"/><wi type="G" value="16,18,">haciendo el bien</wi>,
 <wi type="G" value="5613,10,">como</wi> a
 <wi type="G" value="2939,12,">un Creador</wi>
@@ -2165,16 +2165,16 @@ revealed.
 <wi type="G" value="3588,2,">que</wi> hay
 <wi type="G" value="1722,3,">entre</wi>
 <wi type="G" value="5213,4,">ustedes</wi>,
-<wi type="G" value="3588,6,"/><wi type="G" value="4850,7,">como anciano con ustedes</wi>,
+<wi type="G" value="4850,7,"><wi type="G" value="3588,6,"/>como anciano con ustedes</wi>,
 <wi type="G" value="2532,8,">y</wi>
 <wi type="G" value="3144,9,">testigo</wi>
 <wi type="G" value="3804,13,">de los sufrimientos</wi>
-<wi type="G" value="3588,10,"/><wi type="G" value="3588,11,">de</wi>
+<wi type="G" value="3588,11,"><wi type="G" value="3588,10,"/>de</wi>
 <wi type="G" value="5547,12,">Cristo</wi>,
-<wi type="G" value="3588,14,"/><wi type="G" value="2532,15,">y también</wi>
+<wi type="G" value="2532,15,"><wi type="G" value="3588,14,"/>y también</wi>
 <wi type="G" value="2844,20,">participe</wi>
 <wi type="G" value="1391,19,">de la gloria</wi>
-<wi type="G" value="3588,16,"/><wi type="G" value="3195,17,">que será</wi>
+<wi type="G" value="3195,17,"><wi type="G" value="3588,16,"/>que será</wi>
 <wi type="G" value="601,18,">revelada</wi>.
 </t>
 </sv>
@@ -2229,7 +2229,7 @@ will receive the crown of glory that doesn´t fade away.
 <wi type="G" value="4735,10,">una corona</wi>
 <wi type="G" value="3588,8,">de</wi>
 <wi type="G" value="1391,9,">gloria</wi> que
-<wi type="G" value="3588,6,"/><wi type="G" value="262,7,">no se desvanece</wi>.</t>
+<wi type="G" value="262,7,"><wi type="G" value="3588,6,"/>no se desvanece</wi>.</t>
 </sv>
 </cm>
 
@@ -2251,7 +2251,7 @@ y <wi type="G" value="1463,11,">vístanse</wi>
 <wi type="G" value="3588,9,">de</wi>
 <wi type="G" value="5012,10,">humildad</wi>,
 <wi type="G" value="3754,12,">porque</wi>
-«<wi type="G" value="3588,13,"/><wi type="G" value="2316,14,">Dios</wi>
+«<wi type="G" value="2316,14,"><wi type="G" value="3588,13,"/>Dios</wi>
 <wi type="G" value="498,16,">resiste</wi>
 <wi type="G" value="5244,15,">al orgulloso</wi>,
 <wi type="G" value="1161,18,">pero</wi>
@@ -2285,7 +2285,7 @@ casting all your worries on him, because he cares for you.
 <t xml:lang="es"><wi type="G" value="1977,5,">echando</wi>
 <wi type="G" value="3956,1,">todas</wi>
 <wi type="G" value="5216,4,">sus</wi>
-<wi type="G" value="3588,2,"/><wi type="G" value="3308,3,">preocupaciones</wi>
+<wi type="G" value="3308,3,"><wi type="G" value="3588,2,"/>preocupaciones</wi>
 <wi type="G" value="1909,6,">en</wi>
 <wi type="G" value="846,7,">Él</wi>,
 <wi type="G" value="3754,8,">porque</wi>
@@ -2304,7 +2304,7 @@ walks around like a roaring lion, seeking whom he may devour.
 <wi type="G" value="1127,2,">velen</wi>;
 <wi type="G" value="3754,3,">porque</wi>
 <wi type="G" value="5216,6,">su</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="476,5,">adversario</wi>
+<wi type="G" value="476,5,"><wi type="G" value="3588,4,"/>adversario</wi>
 el <wi type="G" value="1228,7,">diablo</wi>,
 <wi type="G" value="4043,11,">anda</wi>
 <wi type="G" value="5613,8,">como</wi>
@@ -2333,7 +2333,7 @@ are undergoing the same sufferings.
 <wi type="G" value="2005,16,">están bajo</wi>
 <wi type="G" value="3588,7,">los</wi>
 <wi type="G" value="846,8,">mismos</wi>
-<wi type="G" value="3588,9,"/><wi type="G" value="3804,10,">sufrimientos</wi>.
+<wi type="G" value="3804,10,"><wi type="G" value="3588,9,"/>sufrimientos</wi>.
 </t>
 </sv>
 
@@ -2352,7 +2352,7 @@ que <wi type="G" value="3588,1,">el</wi>
 <wi type="G" value="1519,9,">a</wi>
 <wi type="G" value="846,12,">su</wi>
 <wi type="G" value="1391,13,">gloria</wi>
-<wi type="G" value="3588,10,"/><wi type="G" value="166,11,">eterna</wi>
+<wi type="G" value="166,11,"><wi type="G" value="3588,10,"/>eterna</wi>
 <wi type="G" value="1722,14,">por</wi>
 <wi type="G" value="5547,15,">Cristo</wi>
 <wi type="G" value="2424,16,">Jesús</wi>,
@@ -2377,8 +2377,8 @@ sea
 <wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="2904,6,">poder</wi>
 <wi type="G" value="1519,7,">por</wi>
-<wi type="G" value="3588,8,"/><wi type="G" value="165,9,">siempre</wi> y
-<wi type="G" value="3588,10,"/><wi type="G" value="165,11,">siempre</wi>.
+<wi type="G" value="165,9,"><wi type="G" value="3588,8,"/>siempre</wi> y
+<wi type="G" value="165,11,"><wi type="G" value="3588,10,"/>siempre</wi>.
 <wi type="G" value="281,12,">Amén</wi>.
 </t>
 </sv>
@@ -2391,7 +2391,7 @@ of God in which you stand.
 <t xml:lang="es"><wi type="G" value="1223,1,">Mediante</wi>
 <wi type="G" value="4610,2,">Silvano</wi>,
 <wi type="G" value="5213,3,">su</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="4103,5,">fiel</wi>
+<wi type="G" value="4103,5,"><wi type="G" value="3588,4,"/>fiel</wi>
 <wi type="G" value="80,6,">hermano</wi>,
 <wi type="G" value="5613,7,">como</wi>
 lo <wi type="G" value="3049,8,">considero</wi>, les
@@ -2424,7 +2424,7 @@ with you, greets you; and so does Mark, my son.
 <wi type="G" value="2532,7,">y</wi> también
 <wi type="G" value="3138,8,">Marcos</wi>, 
 <wi type="G" value="3450,11,">mi</wi> 
-<wi type="G" value="3588,9,"/><wi type="G" value="5207,10,">hijo</wi>. </t>
+<wi type="G" value="5207,10,"><wi type="G" value="3588,9,"/>hijo</wi>. </t>
 </sv>
 
 <sv id="1_Pedro-5-14">
