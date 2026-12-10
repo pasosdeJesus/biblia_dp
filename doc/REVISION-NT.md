@@ -167,6 +167,20 @@ fidelidad respecto al Textus Receptus.
   `<citebib id="X"/>` que no tiene su `<bib id="X">` en `libros/biblio.gbfxml`
   (citas rotas que el XSLT deja como enlace sin destino), incluidos los
   `<citebib id=""/>` vacíos.
+- `herram/anida-3588.mjs [libro...] [--todos] [--apply]` - Anida los `<wi/>`
+  vacíos de G3588 dentro del `<wi>` de la palabra que rigen (REQ/10 §9):
+  `<wi 3588,6/><wi 5258,7>sueño</wi>` → `<wi 5258,7><wi 3588,6/>sueño</wi>`.
+  Verifica que la firma `Strong,posición` no cambie. Ya aplicado a los 22
+  libros traducidos (7.990 anidaciones).
+- `herram/ajusta-particulas.mjs [libro...] [--todos] [--apply] [--verbose]` -
+  Mueve al `<wi>` el relativo español suelto («que», «quien», «cual») cuando
+  el Strong del `<wi>` es relativo (`R-*`). Es la única regla que no depende de
+  interpretación; el resto de palabras sueltas va a revisión manual
+  (REQ/10 §9.8).
+- `herram/verifica-concordancia.mjs [libro] [capítulo] [--verbose]` - Comprueba
+  concordancia de caso, género y número con la morfología Robinson del
+  KJV2003: detecta dos artículos en un `<wi>` con morfología distinta y el
+  único artículo del versículo sin concordante (REQ/10 §9.9).
 - `herram/diferencias-tr.mjs [libro] [capítulo]` - Señala los versículos
   donde el `.UTR` de Robinson trae lecturas alternativas entre barras.
   Recuerda la jerarquía: **texto del TR = `*.STV` (Stephanus)**;
@@ -221,6 +235,18 @@ node herram/verifica-citas.mjs --resumen
 # Nombres propios: SpaTDP frente a RVG2012 versículo por versículo
 node herram/compara-nombres.mjs mateo 1
 node herram/compara-nombres.mjs --strong G2385
+
+# Concordancia de artículo con caso/género/número (morfología del KJV2003)
+node herram/verifica-concordancia.mjs pedro2 3
+node herram/verifica-concordancia.mjs pedro2 --verbose
+
+# Anidar G3588 en la palabra que rige (simulación; --apply escribe)
+node herram/anida-3588.mjs pedro2
+node herram/anida-3588.mjs --todos
+
+# Mover al <wi> el relativo español suelto (simulación; --apply escribe)
+node herram/ajusta-particulas.mjs pedro2
+node herram/ajusta-particulas.mjs --todos
 ```
 
 ## Protocolo de revisión obligatorio
