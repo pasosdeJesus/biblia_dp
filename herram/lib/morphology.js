@@ -313,14 +313,6 @@ export function extractMorphFromOsis(osisPath, versesMap) {
 
           if (strongNum && pos) {
             const strongPos = `G${strongNum}-${pos}`
-            if (strongNum === '3588' && pos === 7) {
-              console.log(`  [DEBUG] strongPos=${strongPos}`)
-              console.log(`  [DEBUG] strongPositions.has() = ${strongPositions.has(strongPos)}`)
-              console.log(`  [DEBUG] strongPositions (primeros 5): ${Array.from(strongPositions).slice(0,5).join(', ')}`)
-              console.log(`  [DEBUG] morphCodes[${i}] = ${morphCodes[i]}`)
-              console.log(`  [DEBUG] lemmas[${i}] = ${lemmas[i]}`)
-              console.log(`  [DEBUG] strongs[${i}] = ${strongs[i]}`)
-            }
             if (strongPositions.has(strongPos)) {
               result.set(strongPos, { morph, lemma, greek: '' })
             }

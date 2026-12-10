@@ -910,8 +910,9 @@ stopped the madness of the prophet.
 <wi type="G" value="5456,10,">voz</wi>
 <wi type="G" value="444,9,">de hombre</wi> y
 <wi type="G" value="2967,12,">detuvo</wi>
-<wi type="G" value="3913,16,">la locura</wi>
-<wi type="G" value="3588,14,"><wi type="G" value="3588,13,"/>del</wi>
+<wi type="G" value="3588,14,">la</wi>
+<wi type="G" value="3913,16,">locura</wi>
+<wi type="G" value="3588,13,">del</wi>
 <wi type="G" value="4396,15,">profeta</wi>.</t>
 </sv>
 
@@ -1102,10 +1103,11 @@ prophets, and the commandments of us, the apostles of the Lord and Savior:
 <wi type="G" value="3588,6,">los</wi>
 <wi type="G" value="40,7,">santos</wi>
 <wi type="G" value="4396,8,">profetas</wi>,
-<wi type="G" value="2532,9,">y</wi> del
+<wi type="G" value="2532,9,">y</wi>
+<wi type="G" value="3588,10,">del</wi>
 <wi type="G" value="1785,14,">mandamiento</wi>
 <wi type="G" value="2257,13,">de nosotros</wi>,
-<wi type="G" value="3588,11,"><wi type="G" value="3588,10,"/>los</wi>
+<wi type="G" value="3588,11,">los</wi>
 <wi type="G" value="652,12,">apóstoles</wi>
 <wi type="G" value="3588,15,">del</wi>
 <wi type="G" value="2962,16,">Señor</wi>
@@ -1183,8 +1185,9 @@ and amid water, by the word of God;
 <wi type="G" value="2532,14,">y</wi>
 <wi type="G" value="1223,15,">por medio de</wi>
 <wi type="G" value="5204,16,">agua</wi>, por
-<wi type="G" value="3056,21,">la palabra</wi>
-<wi type="G" value="3588,19,"><wi type="G" value="3588,18,"/>de</wi>
+<wi type="G" value="3588,18,">la</wi>
+<wi type="G" value="3056,21,">palabra</wi>
+<wi type="G" value="3588,19,">de</wi>
 <wi type="G" value="2316,20,">Dios</wi>;</t>
 </sv>
 
@@ -1344,12 +1347,12 @@ reason of which the heavens being on fire will be dissolved, and the elements
 will melt with fervent heat?
 <t xml:lang="es"><wi type="G" value="4328,1,">esperando</wi>
 <wi type="G" value="2532,2,">y</wi>
-<wi type="G" value="4692,3,">deseando</wi>
+<wi type="G" value="4692,3,">anhelando</wi>
 <wi type="G" value="3588,4,">la</wi>
 <wi type="G" value="3952,5,">llegada</wi>
 <wi type="G" value="2250,9,">del día</wi>
-<wi type="G" value="3588,6,"/><wi type="G" value="3588,7,">de</wi>
-<wi type="G" value="2316,8,">Dios</wi>,
+<wi type="G" value="3588,7,">de</wi> 
+<wi type="G" value="2316,8,"><wi type="G" value="3588,6,"/>Dios</wi>, 
 <wi type="G" value="3739,11,">por</wi>
 <wi type="G" value="1223,10,">lo cual</wi>
 <wi type="G" value="3772,12,">los cielos</wi>
