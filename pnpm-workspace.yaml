@@ -1,2 +1,2 @@
-onlyBuiltDependencies:
-  - '@pasosdejesus/m'
+allowBuilds:
+  '@pasosdejesus/m': true
