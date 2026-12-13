@@ -1449,11 +1449,11 @@ destruction.
 <wi type="G" value="1722,8,">en</wi>
 <wi type="G" value="846,9,">ellas</wi>
 <wi type="G" value="4012,10,">de</wi>
-<wi type="G" value="5130,11,">estas cosas</wi>.
-<wi type="G" value="1722,12,">Entre</wi>
+<wi type="G" value="5130,11,">estas cosas</wi>,
+<wi type="G" value="1722,12,">entre</wi>
 <wi type="G" value="3739,13,">las cuales</wi>
 <wi type="G" value="2076,14,">hay</wi>
-<wi type="G" value="5100,16,">algunas cosas</wi>
+<wi type="G" value="5100,16,">algunas</wi>
 <wi type="G" value="1425,15,">difíciles de entender</wi>,
 <wi type="G" value="3739,17,">que</wi>
 <wi type="G" value="3588,18,">los</wi>
@@ -1499,8 +1499,11 @@ fall from your own steadfastness.
 But grow in the grace and
 knowledge of our Lord and Savior Jesus Christ. To him be the glory both now
 and forever. Amen.
-<t xml:lang="es"><wi type="G" value="1161,2,">Mas</wi>
+<t xml:lang="es">
+<wi type="G" value="1161,2,">Mas</wi>
 <wi type="G" value="837,1,">crezcan</wi>
+<wi type="G" value="1722,3,">en</wi>
+<wi type="G" value="5485,4,">la gracia</wi>
 <wi type="G" value="2532,5,">y</wi>
 <wi type="GC" value="3">en</wi>
 <wi type="G" value="1108,6,">el conocimiento</wi>
