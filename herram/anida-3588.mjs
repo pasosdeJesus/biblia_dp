@@ -32,9 +32,11 @@ const NT_BOOKS = [
   'pedro2', 'juan1', 'juan2', 'juan3', 'judas', 'apocalipsis'
 ]
 
-// Un <wi/> vacío de G3588 seguido del <wi> con texto, en la misma línea.
-// El <wi> externo conserva su atributo y su texto; el interno se le antepone.
-const PATRON = /<wi type="G" value="(3588,\d+,)"\/>(<wi type="G" value="\d+,\d+,">)/g
+// Un <wi/> vacío de G3588 seguido del <wi> con texto, aunque haya salto de
+// línea entre ambos: el <wi> que sigue conserva su atributo y su texto, y el
+// artículo se le antepone. No se anida cuando el siguiente <wi> es otro 3588
+// (crearía un `3588 ⊃ 3588`) ni cuando es `type="GC"` (continuación).
+const PATRON = /<wi type="G" value="(3588,\d+[a-z]*,)"\/>\s*(<wi type="G" value="(\d+),(\d+[a-z]*),"[^>]*?(?<!\/)>)/g
 
 function firmas(texto) {
   const doc = new DOMParser().parseFromString(texto, 'application/xml')
@@ -63,9 +65,10 @@ function procesar(libro, aplicar) {
   }
   const original = fs.readFileSync(archivo, 'utf-8')
   let cambios = 0
-  const salida = original.replace(PATRON, (m, strong, apertura) => {
+  const salida = original.replace(PATRON, (m, articulo, apertura, siguiente) => {
+    if (siguiente === '3588') return m
     cambios++
-    return `${apertura}<wi type="G" value="${strong}"/>`
+    return `${apertura}<wi type="G" value="${articulo}"/>`
   })
 
   const fa = firmas(original)

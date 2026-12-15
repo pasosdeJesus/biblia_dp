@@ -11326,7 +11326,7 @@ and sister, and mother.»
 <wi type="G" value="4160,4,">que haga</wi>
 <wi type="G" value="3588,5,">la</wi>
 <wi type="G" value="2307,6,">voluntad</wi>
-<wi type="G" value="3588,7,"/><wi type="G" value="3962,">de</wi>
+<wi type="G" value="3588,7,">de</wi>
 <wi type="G" value="3450,9,">mi</wi>
 <wi type="G" value="3962,8,">Padre</wi>
 <wi type="G" value="3588,10,">que está</wi>
@@ -12196,9 +12196,10 @@ my barn.»´»
 <wi type="G" value="1197,24,">montones</wi>
 <wi type="G" value="4314,25,">para</wi>
 <wi type="G" value="2618,27,"><wi type="G" value="3588,26,"/><wi type="G" value="846,28,">quemarla</wi></wi>;
-<wi type="G" value="1161,30,"><wi type="G" value="3588,29,"/>pero</wi>
+<wi type="G" value="1161,30,">pero</wi>
 <wi type="G" value="4863,32,">recojan</wi>
-<wi type="G" value="3588,"/><wi type="G" value="4621,31,">el trigo</wi>
+<wi type="G" value="3588,29,">el</wi>
+<wi type="G" value="4621,31,">trigo</wi>
 <wi type="G" value="1519,33,">en</wi>
 <wi type="G" value="3450,36,">mi</wi>
 <wi type="G" value="596,35,"><wi type="G" value="3588,34,"/>granero</wi>.»´»
@@ -26907,13 +26908,13 @@ intermedio de
 cuando <wi type="G" value="3004,9,">dijo</wi>
 «<wi type="G" value="2532,10,">Y</wi>
 </t>
-<rb xml:lang="es"><wi type="G" value=",">tomaron</wi><rf>
+<rb xml:lang="es"><wi type="G" value="2983,11,">tomaron</wi><rf>
 <citebib id="Peshitta"/> dice `tomé.´
 </rf>
 </rb>
 <t xml:lang="es">
-<wi type="G" value="2983,11,"/>las
-<wi type="G" value="5144,13,"><wi type="G" value="3588,12,"/>treinta</wi>
+<wi type="G" value="3588,12,">las</wi>
+<wi type="G" value="5144,13,">treinta</wi>
 <wi type="G" value="694,14,">monedas de plata</wi>,
 </t>
 <cl/>
