@@ -339,3 +339,49 @@ export function extractMorphFromOsisVerse(osisPath, verseNum, strongPositions) {
   versesMap.set(verseNum, strongPositions)
   return extractMorphFromOsis(osisPath, versesMap)
 }
+
+/**
+ * Extrae la morfología de todos los versículos de un capítulo OSIS de una sola
+ * lectura del archivo. Devuelve Map(verseNum -> Map("G3588-13p" -> { morph, lemma })).
+ * Acepta tokens de `src` con sufijo de letra (`13p`, `4n`), que se conservan
+ * tal cual en la clave.
+ * @param {string} osisPath
+ * @returns {Map<number, Map<string, { morph: string, lemma: string }>>}
+ */
+export function extractMorphFromOsisChapter(osisPath) {
+  const result = new Map()
+  try {
+    const content = fs.readFileSync(osisPath, 'utf-8')
+    const re = /\$\$\$[^:\n]+:(\d+)\s+([\s\S]*?)(?=\$\$\$|$)/gi
+    let m
+    while ((m = re.exec(content))) {
+      const verseNum = parseInt(m[1], 10)
+      const block = m[2]
+      const mapa = new Map()
+      result.set(verseNum, mapa)
+      const wTags = block.match(/<w [^>]+>/g) || []
+      for (const wTag of wTags) {
+        const srcMatch = wTag.match(/src="([\d\s pn]+)"/)
+        if (!srcMatch) continue
+        const tokens = srcMatch[1].trim().split(/\s+/).filter(Boolean)
+        const lemmaMatch = wTag.match(/lemma="([^"]*)"/)
+        if (!lemmaMatch) continue
+        const lemmaContent = lemmaMatch[1]
+        const lemmas = (lemmaContent.match(/lemma\.TR:[^\s"]+/g) || []).map(l => l.replace('lemma.TR:', ''))
+        const strongs = (lemmaContent.match(/strong:G\d+/g) || []).map(s => s.replace('strong:G', ''))
+        const morphCodes = (wTag.match(/robinson:"?[^"\s>]+"?/g) || []).map(c => c.replace('robinson:', '').replace(/^"|"$/g, ''))
+        for (let i = 0; i < tokens.length; i++) {
+          const pos = tokens[i]
+          const strongNum = strongs[i] || ''
+          const lemma = lemmas[i] || ''
+          let morph = morphCodes[i] || morphCodes[0] || ''
+          if (morph === 'T-PAP-NPM') morph = 'T-NPM'
+          if (strongNum && pos) mapa.set(`G${strongNum}-${pos}`, { morph, lemma })
+        }
+      }
+    }
+  } catch (e) {
+    console.error(`Error extracting morph from ${osisPath}:`, e)
+  }
+  return result
+}

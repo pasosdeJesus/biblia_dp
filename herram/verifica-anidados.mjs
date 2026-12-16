@@ -1,0 +1,244 @@
+#!/usr/bin/env node
+// -*- coding: utf-8 -*-
+// Revisa errores frecuentes en <wi> anidados y en el artículo G3588:
+//
+//   separar             <wi> dentro de <wi> cuyo texto español tiene varias
+//                       palabras no fusionables («su abundancia», «este tiempo»)
+//   articulo-absorbido  G3588 vacío y el artículo traducido va dentro de la
+//                       palabra («los nueve», «el trigo»)
+//   articulo-morfologia G3588 vacío anidado en una palabra con la que no
+//                       concuerda (morfología Robinson del KJV2003)
+//
+// Uso:
+//   node herram/verifica-anidados.mjs             (todo el NT)
+//   node herram/verifica-anidados.mjs mateo       (un libro)
+//   node herram/verifica-anidados.mjs --diff      (solo versículos que
+//                                                  cambiaron en git diff HEAD)
+// Sale con código 1 si encuentra hallazgos.
+
+import fs from 'fs'
+import path from 'path'
+import { fileURLToPath } from 'url'
+import { execFileSync } from 'child_process'
+import { DOMParser } from '@xmldom/xmldom'
+import { extractMorphFromOsisChapter } from './lib/morphology.js'
+import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from './lib/config.js'
+import { classify, findNestedWi } from './analizar-anidacion.mjs'
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const LIBROS = path.join(__dirname, '..', 'libros')
+
+const NT_BOOKS = [
+  'mateo', 'marcos', 'lucas', 'juan', 'hechos', 'romanos',
+  'corintios1', 'corintios2', 'galatas', 'efesios', 'filipenses',
+  'colosenses', 'tesalonicenses1', 'tesalonicenses2', 'timoteo1',
+  'timoteo2', 'tito', 'filemon', 'hebreos', 'santiago', 'pedro1',
+  'pedro2', 'juan1', 'juan2', 'juan3', 'judas', 'apocalipsis'
+]
+
+function hijos(el) {
+  const a = []
+  for (let i = 0; i < el.childNodes.length; i++) a.push(el.childNodes[i])
+  return a
+}
+function texto(n) {
+  let s = ''
+  for (const c of hijos(n)) {
+    if (c.nodeType === 3) s += c.nodeValue
+    else if (c.nodeType === 1 && c.tagName !== 'rf') s += texto(c)
+  }
+  return s.trim()
+}
+function esWi(n) { return n.nodeType === 1 && n.tagName === 'wi' }
+function es3588(n) { return /^3588,\d+[a-z]*,/.test(n.getAttribute('value') || '') }
+function vacio(n) { return hijos(n).every(c => (c.nodeType === 3 && !c.nodeValue.trim()) || (c.nodeType === 1 && c.tagName === 'rf')) }
+function analizaMorf(m) {
+  if (!m) return null
+  const p = m.split('-')
+  if (p[0] === 'V') {
+    if (p.length === 3) {
+      const f = p[2]
+      return { pos: 'V', mood: p[1].slice(-1), caso: f[0], num: f[1], gen: f[2] || '' }
+    }
+    return { pos: 'V', mood: p[1].slice(-1) }
+  }
+  if (p.length !== 2) return null
+  const r = p[1]
+  if (r === 'NUI') return { pos: 'A', numeral: true }
+  if (p[0] === 'P' && /^[123]/.test(r)) return { pos: 'P', caso: r[1], num: r[2], gen: r[3] || '' }
+  if (!/^[GDANV][SP][MFN]?$/.test(r)) return { pos: p[0], indecl: true }
+  return { pos: p[0], caso: r[0], num: r[1], gen: r[2] || '' }
+}
+function permiteArticulo(ca, co) {
+  if (!ca || ca.pos !== 'T') return false
+  if (!co) return false
+  if (co.pos === 'V') return co.mood === 'P' || co.mood === 'N'
+  if (co.pos === 'P') return !!(ca.caso && co.caso && ca.caso === co.caso && ca.num === co.num && (!co.gen || !ca.gen || co.gen === ca.gen))
+  if (['N', 'A', 'R'].includes(co.pos)) {
+    if (co.numeral || co.indecl) return true
+    if (co.caso && ca.caso && co.caso !== ca.caso) return false
+    if (co.num && ca.num && co.num !== ca.num) return false
+    if (co.gen && ca.gen && co.gen !== ca.gen) return false
+    return !!(co.caso && co.num)
+  }
+  return false
+}
+function valorPos(v) {
+  const m = (v || '').match(/^(\d+),(\d+[a-z]*),?/)
+  return m ? { strong: m[1], pos: m[2] } : null
+}
+
+function versiculosModificados() {
+  const out = new Map()
+  let diff = ''
+  try {
+    diff = execFileSync('git', ['diff', 'HEAD', '--unified=0', '--', 'libros/'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })
+  } catch (e) { return out }
+  const cacheLineas = new Map()
+  const svDeLinea = (libro, n) => {
+    if (!cacheLineas.has(libro)) {
+      const arch = path.join(LIBROS, `${libro}.gbfxml`)
+      if (!fs.existsSync(arch)) { cacheLineas.set(libro, []); return null }
+      const lineas = fs.readFileSync(arch, 'utf8').split('\n')
+      const arr = new Array(lineas.length + 2)
+      let sv = ''
+      for (let i = 0; i < lineas.length; i++) {
+        const m = lineas[i].match(/<sv id="([^"]+)"/)
+        if (m) sv = m[1]
+        arr[i + 1] = sv
+      }
+      cacheLineas.set(libro, arr)
+    }
+    return cacheLineas.get(libro)[n] || null
+  }
+  let actual = null
+  for (const linea of diff.split('\n')) {
+    let m = linea.match(/^\+\+\+ b\/libros\/([a-z0-9]+)\.gbfxml/)
+    if (m) { actual = m[1]; continue }
+    if (linea.startsWith('+++ /dev/null')) { actual = null; continue }
+    m = linea.match(/^@@ -\d+(?:,\d+)? \+(\d+)(?:,(\d+))? @@/)
+    if (m && actual) {
+      const ini = parseInt(m[1], 10)
+      const cant = m[2] === undefined ? 1 : parseInt(m[2], 10)
+      if (!out.has(actual)) out.set(actual, new Set())
+      const set = out.get(actual)
+      for (let k = 0; k < Math.max(cant, 1); k++) {
+        const sv = svDeLinea(actual, ini + k)
+        if (sv) set.add(sv)
+      }
+    }
+  }
+  return out
+}
+
+const ART = /^(el|la|los|las|lo)\b/i
+
+function revisarLibro(libro, filtroVers) {
+  const info = BOOK_MAP[libro]
+  const archivo = path.join(LIBROS, `${libro}.gbfxml`)
+  if (!info || !fs.existsSync(archivo)) { console.error(`Libro desconocido o sin archivo: ${libro}`); return null }
+  const doc = new DOMParser().parseFromString(fs.readFileSync(archivo, 'utf8'), 'application/xml')
+  const svs = doc.getElementsByTagName('sv')
+  const hallazgos = []
+  const pendientesMorf = [] // {ref, outerVal, innerVal, texto}
+
+  for (let i = 0; i < svs.length; i++) {
+    const sv = svs[i]
+    const id = sv.getAttribute('id') || ''
+    if (filtroVers && !filtroVers.has(id)) continue
+    const capver = id.replace(/^[^-]+-/, '').replace('-', ':')
+    const m = id.match(/^[^-]+-(\d+)-(\d+)$/)
+    const cap = m ? +m[1] : 0
+    const ver = m ? +m[2] : 0
+
+    // 1. Anidaciones palabra ⊃ palabra no fusionables (<wi 5216>su <wi 4051>...)
+    for (const n of findNestedWi(sv)) {
+      const o = parseInt((n.outer.match(/^[A-Za-z]*(\d+),/) || [])[1] || '0', 10)
+      const inn = parseInt((n.inner.match(/^[A-Za-z]*(\d+),/) || [])[1] || '0', 10)
+      if (classify(o, inn, n.text) === 'separar') {
+        hallazgos.push({ ref: capver, tipo: 'separar', detalle: `<wi value="${n.outer}"> contiene <wi value="${n.inner}">  «${n.text}»` })
+      }
+    }
+
+    // 2. Artículo vacío: absorbido como texto en la palabra siguiente, o morfología
+    const wis = sv.getElementsByTagName('wi')
+    for (let k = 0; k < wis.length; k++) {
+      const w = wis[k]
+      if (!esWi(w)) continue
+      if (es3588(w) && vacio(w)) {
+        const padre = w.parentNode
+        if (!(padre && padre.nodeType === 1 && es3588(padre))) {
+          const hermanos = hijos(padre)
+          const idx = hermanos.indexOf(w)
+          let j = idx + 1
+          while (j < hermanos.length && hermanos[j].nodeType === 3 && !hermanos[j].nodeValue.trim()) j++
+          const sig = hermanos[j]
+          const s = valorPos(w.getAttribute('value'))
+          if (sig && sig.nodeType === 3 && ART.test(sig.nodeValue.trim())) {
+            hallazgos.push({ ref: capver, tipo: 'articulo-absorbido', detalle: `G3588,${s ? s.pos : '?'} y «${sig.nodeValue.trim().slice(0, 30)}» (el artículo va en su propio <wi>)` })
+          } else if (sig && esWi(sig) && ART.test(texto(sig))) {
+            hallazgos.push({ ref: capver, tipo: 'articulo-absorbido', detalle: `G3588,${s ? s.pos : '?'} antes de «${texto(sig).slice(0, 30)}» (el artículo va en su propio <wi>)` })
+          }
+        }
+        // morfología: artículo anidado dentro de una palabra
+        if (padre && padre.nodeType === 1 && parenWi(padre) && !es3588(padre)) {
+          const s = valorPos(w.getAttribute('value'))
+          const o = valorPos(padre.getAttribute('value'))
+          if (s && o) pendientesMorf.push({ ref: capver, cap, ver, artPos: s.pos, outerStrong: o.strong, outerPos: o.pos, texto: texto(padre) })
+        }
+      }
+    }
+  }
+
+  // 3. Morfología de los artículos anidados (por capítulo, una lectura del OSIS)
+  const porCap = new Map()
+  for (const p of pendientesMorf) {
+    if (!porCap.has(p.cap)) porCap.set(p.cap, [])
+    porCap.get(p.cap).push(p)
+  }
+  for (const [cap, lista] of porCap) {
+    const osis = KJV2003_PATH_TEMPLATE
+      .replace('{book_kjv2003}', info.kjv2003)
+      .replace('{chapter_padded}', String(cap).padStart(2, '0'))
+    const ruta = path.join(__dirname, '..', osis)
+    const capMorph = extractMorphFromOsisChapter(ruta)
+    for (const p of lista) {
+      const mv = capMorph.get(p.ver)
+      if (!mv) continue
+      const ma = mv.get(`G3588-${p.artPos}`)
+      const mo = mv.get(`G${p.outerStrong}-${p.outerPos}`)
+      if (!ma || !mo) continue // sin morfología: no se afirma error
+      if (!permiteArticulo(analizaMorf(ma.morph), analizaMorf(mo.morph))) {
+        hallazgos.push({ ref: p.ref, tipo: 'articulo-morfologia', detalle: `G3588,${p.artPos} (${ma.morph}) anidado en G${p.outerStrong},${p.outerPos} (${mo.morph}) «${p.texto.replace(/\s+/g, ' ').slice(0, 30)}»` })
+      }
+    }
+  }
+
+  return { libro, hallazgos }
+}
+
+function parenWi(n) { return n && n.nodeType === 1 && n.tagName === 'wi' }
+
+function main() {
+  const args = process.argv.slice(2)
+  const diff = args.includes('--diff')
+  const libros = args.filter(a => !a.startsWith('-'))
+  const objetivo = libros.length ? libros : NT_BOOKS
+  const filtro = diff ? versiculosModificados() : null
+
+  let total = 0
+  for (const libro of objetivo) {
+    if (filtro && !filtro.has(libro)) continue
+    const r = revisarLibro(libro, filtro ? filtro.get(libro) : null)
+    if (!r) continue
+    if (r.hallazgos.length) {
+      console.log(`\n📖 ${r.libro} (${r.hallazgos.length}):`)
+      for (const h of r.hallazgos) console.log(`  ${h.ref} [${h.tipo}] ${h.detalle}`)
+      total += r.hallazgos.length
+    }
+  }
+  console.log(total ? `\nTotal: ${total} hallazgo(s).` : (diff ? '✅ Sin hallazgos en los versículos modificados.' : '✅ Sin hallazgos.'))
+  process.exitCode = total ? 1 : 0
+}
+
+main()

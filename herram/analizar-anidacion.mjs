@@ -22,7 +22,7 @@
 
 import fs from 'fs'
 import path from 'path'
-import { fileURLToPath } from 'url'
+import { fileURLToPath, pathToFileURL } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
@@ -134,7 +134,7 @@ function textOf(node) {
  * une las dos palabras griegas en una unidad indivisible; se separa solo
  * cuando cada Strong tiene su propia palabra española independiente.
  */
-function classify(outerStrong, innerStrong, fullText) {
+export function classify(outerStrong, innerStrong, fullText) {
   const singleWord = !/\s/.test(fullText)
 
   // 1. Fusión correcta: una sola palabra = dos Strong (y no es artículo externo).
@@ -235,7 +235,7 @@ function classify(outerStrong, innerStrong, fullText) {
 /**
  * Encuentra <wi> anidados en un <sv>: pares { outer, inner, text, category }.
  */
-function findNestedWi(sv) {
+export function findNestedWi(sv) {
   const nested = []
   function walk(n) {
     if (n.nodeType !== 1) return
@@ -488,4 +488,4 @@ Sin libro analiza todo el NT. Categorías para --solo:
   console.log('='.repeat(70))
 }
 
-main()
+if (import.meta.url === pathToFileURL(process.argv[1] || '').href) main()
