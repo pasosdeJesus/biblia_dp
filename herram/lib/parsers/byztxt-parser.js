@@ -1,7 +1,7 @@
 // -*- coding: utf-8 -*-
 // Lector de las ediciones griegas de ref/www.byztxt.com para la revisión:
 //
-//   *.STV          Byzantine Textform (Robinson-Pierpont)
+//   *.STV          Textus Receptus - Editio Regia (1550)
 //   ST-SCR/*.SS2   Scrivener 1894 (el TR que refleja el KJV)
 //   *.W27          Westcott-Hort / NA27, con variantes entre «| ... |»
 //

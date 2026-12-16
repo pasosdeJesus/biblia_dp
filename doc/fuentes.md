@@ -25,7 +25,7 @@ decisiones ya tomadas.
 |---|---|---|---|
 | `ref/sword_kjv/capitulos2003/` | KJV con Strong + morfología Robinson (módulo SWORD **KJV 2.9**) | Concordancia y morfología del NT (base principal) | Congelada: KJV 2.9 (2016-01-21) |
 | `ref/sword_kjv/*.osis.xml` (sueltos) | Mismos módulos, por libro | Muestras de 1.8.1 (2023-01-06) y 1.9 (2023-08-27) | Solo referencia histórica |
-| `ref/www.byztxt.com/` | `*.STV` (Byzantino Robinson-Pierpont), `ST-SCR/*.SS2` (Scrivener 1894), `*.W27` (Westcott-Hort/NA27) | Contraste del texto griego por versículo | Congelada |
+| `ref/www.byztxt.com/` | `*.STV` (Textus Receptus - Editio Regia, 1550), `ST-SCR/*.SS2` (Scrivener 1894), `*.W27` (Westcott-Hort/NA27) | Contraste del texto griego por versículo | Congelada |
 | `ref/reina_valera_geiger_nt/` | Reina-Valera «Moderna» (USFM) | Comparación en español | Congelada |
 | `ref/reina_valera_1909/` | Reina-Valera 1909 (USFM con Strong), eBible.org | Contraste de nombres propios y vocabulario | Congelada |
 | `ref/tr_parsed/` | Textus Receptus de M. A. Robinson con Strong y morfología (lecturas A/B entre barras), byztxt | Strong y morfología de cada palabra del TR | Congelada |
@@ -112,7 +112,7 @@ registrar las diferencias como excepciones.
 
 - **Ruta:** `ref/www.byztxt.com/`
 - **Contenido:**
-  - `*.STV` — Bizantino (Robinson-Pierpont), 27 libros del NT.
+  - `*.STV` — Textus Receptus - Editio Regia de Stephanus (1550), 27 libros del NT.
   - `ST-SCR/*.SS2` — Scrivener 1894 (el TR que refleja el KJV), 30 archivos.
   - `*.W27` — Westcott-Hort / NA27 con variantes, 27 libros.
   - Archivos comprimidos originales (`BYZTXT.ZIP`, `SCR-TR.ZIP`, etc.) tal
@@ -149,7 +149,7 @@ registrar las diferencias como excepciones.
   por palabra, en Beta-code sin acentos. Las lecturas entre barras `| A | B |`
   corresponden por comparación a Stephanus 1550 (A) y Scrivener 1894 (B), pero
   **el proyecto lo usa sobre todo para el Strong y la morfología**: para
-  decidir el texto se prefiere `ref/www.byztxt.com/*.STV` (Stephanus).
+  decidir el texto se prefiere `ref/www.byztxt.com/*.STV` (Editio Regia de Stephanus, 1550).
 - **Origen:** <https://github.com/byztxt/greektext-textus-receptus>
   (`parsed/{CODIGO}.UTR`).
 - **Licencia:** dominio público (datos de M. A. Robinson).

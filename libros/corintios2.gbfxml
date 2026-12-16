@@ -2252,7 +2252,8 @@ clothed, that what is mortal may be swallowed up by life.
 <wi type="G" value="235,15,">sino</wi>
 <wi type="G" value="1902,16,">vestidos</wi>,
 <wi type="G" value="2443,17,">para que</wi>
-<wi type="G" value="2349,20,"><wi type="G" value="3588,19,"/>lo mortal</wi>
+<wi type="G" value="3588,19,">lo</wi>
+<wi type="G" value="2349,20,">mortal</wi>
 <wi type="G" value="2666,18,">sea devorado</wi>
 <wi type="G" value="5259,21,">por</wi>
 <wi type="G" value="3588,22,">la</wi>
@@ -5749,8 +5750,8 @@ the deep.
 <wi type="G" value="3574,7,">noche y día</wi>
 <wi type="G" value="1722,8,">en</wi> 
 </t>
-<rb xml:lang="es"><wi type="G" value="1037,10,"><wi type="G" value="3588,9,"/>lo
-profundo</wi><rf>
+<rb xml:lang="es"><wi type="G" value="3588,9,">lo</wi>
+<wi type="G" value="1037,10,">profundo</wi><rf>
 <citebib id="WEB"/> y <citebib id="KJV2003"/> dicen `en lo profundo,´ <citebib id="RVG2012"/> dice `en lo profundo del mar.´ Según
 <citebib id="Thayer-BLB"/> la palabra griega `βυθῷ´ se traduce como el fondo del mar.
 </rf>
@@ -6336,7 +6337,8 @@ children.
 <wi type="G" value="1063,13,">pues</wi>
 <wi type="G" value="3756,12,">no</wi>
 <wi type="G" value="2212,14,">busco</wi>
-<wi type="G" value="5216,16,"><wi type="G" value="3588,15,"/>lo de ustedes</wi>
+<wi type="G" value="3588,15,">lo</wi>
+<wi type="G" value="5216,16,">de ustedes</wi>
 <wi type="G" value="235,17,">sino</wi>
 <wi type="G" value="5209,18,">a ustedes</wi>.
 <wi type="G" value="1063,20,">Pues</wi>
@@ -6888,15 +6890,23 @@ estén
 <wi type="G" value="3326,18,">con</wi>
 <wi type="G" value="3956,19,">todos</wi>
 <wi type="G" value="5216,20,">ustedes</wi>.
-<wi type="G" value="281,21,">Amén</wi>
+<wi type="G" value="281,21,">Amén</wi>.
 </t>
-<rb xml:lang="es">.<rf>
-<citebib id="KJV2003"/> tiene un colofón que traducido es "La segunda epístola a los Corintios fue
-escrita desde Filipo, una ciudad de Macedonia, por Tito y Lucas.
+<rb xml:lang="es"><wi type="G" value="1208,24,">La segunda</wi> epístola
+<wi type="G" value="4314,22,">a</wi>
+<wi type="G" value="2881,23,">los Corintios</wi>
+<wi type="G" value="1125,25,">fue escrita</wi>
+<wi type="G" value="575,26,">desde</wi>
+<wi type="G" value="5375,27,">Filipos</wi>,
+<wi type="G" value="3588,28,">de</wi>
+<wi type="G" value="3109,29,">Macedonia</wi>,
+<wi type="G" value="1223,30,">por</wi>
+<wi type="G" value="5103,31,">Tito</wi>
+<wi type="G" value="2532,32,">y</wi>
+<wi type="G" value="3065,33,">Lucas</wi>.<rf>
+El <citebib id="TR"/> incluye esta suscripción; <citebib id="KJV2003"/> la trae con marcado Strong; <citebib id="WEB"/> no trae este colofón.
 </rf>
 </rb>
-<t xml:lang="es">
-</t>
 <cl/>
 <cl/>
 </sv>

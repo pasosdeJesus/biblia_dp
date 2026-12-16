@@ -526,9 +526,15 @@ Lord Jesus Christ be with your spirit. Amen.
 <wi type="G" value="4151,10,"><wi type="G" value="3588,9,"/>espíritu</wi>.
 <wi type="G" value="281,12,">Amén</wi>.
 </t>
-<rb xml:lang="es"><rf>
-<citebib id="KJV2003"/> tiene el siguiente colofón con marcado Strong: Escrito desde Roma a
-Filemón, por Onésimo, un siervo.
+<rb xml:lang="es"><wi type="G" value="1125,15,">Escrito</wi>
+<wi type="G" value="575,16,">desde</wi>
+<wi type="G" value="4516,17,">Roma</wi>
+<wi type="G" value="4314,13,">a</wi>
+<wi type="G" value="5371,14,">Filemón</wi>,
+<wi type="G" value="1223,18,">por</wi>
+<wi type="G" value="3682,19,">Onésimo</wi>,
+<wi type="G" value="3610,20,">un siervo</wi>.<rf>
+El <citebib id="TR"/> incluye esta suscripción; <citebib id="KJV2003"/> la trae con marcado Strong; <citebib id="WEB"/> no trae este colofón.
 </rf>
 </rb>
 <cl/>

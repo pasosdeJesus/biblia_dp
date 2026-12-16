@@ -7858,11 +7858,16 @@ with you all. Amen.
 <wi type="G" value="3326,3,">con</wi>
 <wi type="G" value="3956,4,">todos</wi>
 <wi type="G" value="5216,5,">ustedes</wi>.
-<wi type="G" value="281,6,">Amén</wi>
+<wi type="G" value="281,6,">Amén</wi>.
 </t>
-<rb xml:lang="es">.<rf>
-<citebib id="KJV2003"/> agrega el siguiente colofón: `Escrito a los Hebreso desde Italia por
-Timoteo.´
+<rb xml:lang="es"><wi type="G" value="1125,9,">Escrito</wi>
+<wi type="G" value="4314,7,">a</wi>
+<wi type="G" value="1445,8,">los Hebreos</wi>
+<wi type="G" value="575,10,">desde</wi>
+<wi type="G" value="2482,12,"><wi type="G" value="3588,11,"/>Italia</wi>
+<wi type="G" value="1223,13,">por</wi>
+<wi type="G" value="5095,14,">Timoteo</wi>.<rf>
+El <citebib id="TR"/> incluye esta suscripción; <citebib id="KJV2003"/> la trae con marcado Strong; <citebib id="WEB"/> no trae este colofón.
 </rf>
 </rb>
 <cl/>

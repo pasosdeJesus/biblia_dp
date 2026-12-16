@@ -1257,11 +1257,15 @@ you all. Amen.
 <wi type="G" value="3326,8,">con</wi>
 <wi type="G" value="3956,9,">todos</wi>
 <wi type="G" value="5216,10,">ustedes</wi>.
-<wi type="G" value="281,11,">Amén</wi>
+<wi type="G" value="281,11,">Amén</wi>.
 </t>
-<rb xml:lang="es">.<rf>
-<citebib id="KJV2003"/> agrega con marcado Strong el siguiente colofón: `La segunda epístola a los
-Tesalonicenses fue escrita en Atenas.´
+<rb xml:lang="es"><wi type="G" value="1208,14,">La segunda</wi> epístola
+<wi type="G" value="4314,12,">a</wi>
+<wi type="G" value="2331,13,">los Tesalonicenses</wi>
+<wi type="G" value="1125,15,">fue escrita</wi>
+<wi type="G" value="575,16,">desde</wi>
+<wi type="G" value="116,17,">Atenas</wi>.<rf>
+El <citebib id="TR"/> incluye esta suscripción; <citebib id="KJV2003"/> la trae con marcado Strong; <citebib id="WEB"/> no trae este colofón.
 </rf>
 </rb>
 <cl/>

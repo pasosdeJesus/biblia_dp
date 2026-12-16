@@ -26,12 +26,6 @@ export function parseKjv2003(filepath) {
       if (!verseNumMatch || !verseContent) continue;
       const verseNum = parseInt(verseNumMatch[1], 10);
 
-      // Eliminar colofones
-      const colophonIndex = verseContent.indexOf('type="colophon"');
-      if (colophonIndex !== -1) {
-        verseContent = verseContent.substring(0, colophonIndex);
-      }
-
       const strongs = new Set();
       const wTags = verseContent.match(/<w [^>]+>/g) || [];
 

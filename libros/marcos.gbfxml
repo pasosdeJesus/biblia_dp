@@ -4415,7 +4415,8 @@ The people came to see what it was that had happened.
 <wi type="G" value="1492,18,">a ver</wi>
 <wi type="G" value="5101,19,">que</wi>
 <wi type="G" value="2076,20,">era</wi>
-<wi type="G" value="1096,22,"><wi type="G" value="3588,21,"/>lo que había ocurrido</wi>. 
+<wi type="G" value="3588,21,">lo que</wi>
+<wi type="G" value="1096,22,">había ocurrido</wi>. 
 </t>
 </sv>
 
@@ -7039,7 +7040,8 @@ man are those that defile the man.
 y 
 <wi type="G" value="1410,10,"><wi type="G" value="2840,12,"><wi type="G" value="846,11,">hacerlo impuro</wi></wi></wi>;
 <wi type="G" value="235,13,">pero</wi>
-<wi type="G" value="1607,15,"><wi type="G" value="3588,14,"/>lo que sale</wi>
+<wi type="G" value="3588,14,">lo que</wi>
+<wi type="G" value="1607,15,">sale</wi>
 <wi type="G" value="575,16,">de</wi>
 <wi type="G" value="846,17,">él</wi>
 <wi type="G" value="2076,19,">es</wi>
@@ -7114,7 +7116,8 @@ can´t defile him,
 <wi type="G" value="3539,10,">se dan cuenta</wi>
 <wi type="G" value="3754,11,">que</wi>
 <wi type="G" value="3956,12,">todo</wi>
-<wi type="G" value="1531,15,"><wi type="G" value="3588,13,"/>lo que entra</wi>
+<wi type="G" value="3588,13,">lo que</wi>
+<wi type="G" value="1531,15,">entra</wi>
 <wi type="G" value="1855,14,">de afuera</wi>
 <wi type="G" value="1519,16,">al</wi>
 <wi type="G" value="444,18,"><wi type="G" value="3588,17,"/>hombre</wi>
@@ -9478,7 +9481,8 @@ But they didn´t understand the saying, and were afraid to ask him.
 <t xml:lang="es">
 <wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="50,3,"><wi type="G" value="3588,1,"/>ellos no entendían</wi>
-<wi type="G" value="4487,5,"><wi type="G" value="3588,4,"/>lo que decía</wi>,
+<wi type="G" value="3588,4,">lo que</wi>
+<wi type="G" value="4487,5,">decía</wi>,
 <wi type="G" value="2532,6,">y</wi>
 <wi type="G" value="5399,7,">temían</wi>
 <wi type="G" value="1905,9,"><wi type="G" value="846,8,">preguntarle</wi></wi>. 
@@ -10266,7 +10270,8 @@ In the house, his disciples asked him again about the same matter.
 <wi type="G" value="1905,12,">preguntaron</wi>
 <wi type="G" value="3825,5,">nuevamente</wi>
 <wi type="G" value="4012,9,">sobre</wi>
-<wi type="G" value="846,11,"><wi type="G" value="3588,10,"/>lo mismo</wi>. 
+<wi type="G" value="3588,10,">lo</wi>
+<wi type="G" value="846,11,">mismo</wi>. 
 </t>
 </sv>
 

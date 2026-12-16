@@ -3106,11 +3106,15 @@ Amen.
 <wi type="G" value="3326,8,">con</wi>
 <wi type="G" value="5216,11,">su</wi>
 <wi type="G" value="4151,10,"><wi type="G" value="3588,9,"/>espíritu</wi>,
-<wi type="G" value="80,12,">hermanos</wi>.</t>
-<rb xml:lang="es"><wi type="G" value="281,13,">Amén</wi><rf>
-<citebib id="KJV2003"/> agrega como colofón: Para los Gálatas, escrito desde Roma.
+<wi type="G" value="80,12,">hermanos</wi>.
+<wi type="G" value="281,13,">Amén</wi>.</t>
+<rb xml:lang="es"><wi type="G" value="1125,16,">Escrito</wi>
+<wi type="G" value="4314,14,">a</wi>
+<wi type="G" value="1052,15,">los Gálatas</wi>
+<wi type="G" value="575,17,">desde</wi>
+<wi type="G" value="4516,18,">Roma</wi>.<rf>
+El <citebib id="TR"/> incluye esta suscripción; <citebib id="KJV2003"/> la trae con marcado Strong; <citebib id="WEB"/> no trae este colofón.
 </rf></rb>
-<t xml:lang="es">.</t>
 
 <cl/>
 
