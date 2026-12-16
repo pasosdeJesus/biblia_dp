@@ -2,7 +2,7 @@
 
 <sb id="2_Pedro" type="" xml:lang="">
 
-<tt>Peter´s Second Letter<t xml:lang="es"/></tt>
+<tt>Peter´s Second Letter<t xml:lang="es">Segunda carta de Pedro</t></tt>
 
 <sc id="2_Pedro-1">
 
@@ -691,7 +691,7 @@ live ungodly;
 <wi type="G" value="5087,12,">haciéndolas</wi>
 <wi type="G" value="5262,9,">un ejemplo</wi>
 <wi type="G" value="3195,10,">para los que fueran a</wi>
-<wi type="G" value="764,11,">vivir impíamente</wi>.
+<wi type="G" value="764,11,">vivir impíamente</wi>;
 </t>
 </sv>
 
@@ -890,7 +890,7 @@ Balaam the son of Beor, who loved the wages of wrong-doing;
 <wi type="G" value="3739,13,">quien</wi>
 <wi type="G" value="25,16,">amó</wi>
 <wi type="G" value="3408,14,">la recompensa</wi>
-<wi type="G" value="93,15,">de la maldad</wi>.</t>
+<wi type="G" value="93,15,">de la maldad</wi>;</t>
 </sv>
 
 <sv id="2_Pedro-2-16">
@@ -1060,6 +1060,7 @@ su <wi type="G" value="2398,12,"><wi type="G" value="3588,11,"/>propio</wi>
 «<wi type="G" value="5300,15,">la cerda</wi>
 que
 <wi type="G" value="3068,16,">fue lavada</wi>
+<wi type="GC" value="9">regresa</wi>
 <wi type="G" value="1519,17,">a</wi>
 <wi type="G" value="2946,18,">revolcarse</wi> en
 <wi type="G" value="1004,19,">el estiércol</wi>.»
