@@ -167,7 +167,7 @@ por una semana de sábado a sábado.
 </rf>
 </rb>
 <t xml:lang="es">
-<wi type="G" value="7,16,,">de Abias</wi>
+<wi type="G" value="7,16,">de Abias</wi>
 <wi type="G" value="2532,17,">y</wi>
 <wi type="G" value="846,20,">su</wi>
 <wi type="G" value="1135,19,"><wi type="G" value="3588,18,"/>esposa</wi>
@@ -717,7 +717,7 @@ one! The Lord is with you. Blessed are you among women!»
 <wi type="G" value="4314,5,">donde</wi>
 <wi type="G" value="846,6,">ella</wi>
 <wi type="G" value="2036,7,">diciendo</wi>, «¡</t>
-<rb xml:lang="es"><wi type="G" value="5,"><wi type="G" value="5463,8,">Alegrate</wi></wi>,
+<rb xml:lang="es"><wi type="G" value="5463,8,">Alegrate</wi>,
 <wi type="G" value="5487,9,">inmensamente favorecida</wi><rf>
 <citebib id="Peshitta"/> dice `Paz contigo, llena de gracia.´
 </rf>
@@ -8132,7 +8132,7 @@ broke, and immediately it fell, and the ruin of that house was great.»
 <wi type="G" value="2076,8,">es</wi>
 <wi type="G" value="3664,7,">como</wi>
 <wi type="G" value="444,9,">el hombre</wi>
-<wi type="G" value=",">que</wi>
+que
 <wi type="G" value="3618,10,">construyó</wi>
 <wi type="G" value="3614,11,">una casa</wi>
 <wi type="G" value="1909,12,">sobre</wi>
@@ -10263,7 +10263,7 @@ He said to them,
 <t xml:lang="es">
 «¿<wi type="G" value="4226,4,">Donde</wi>
 <wi type="G" value="2076,5,">está</wi>
-<wi type="G" value="5216,8,,">su</wi>
+<wi type="G" value="5216,8,">su</wi>
 <wi type="G" value="4102,7,"><wi type="G" value="3588,6,"/>fe</wi>?» 
 </t>
 </fr> Being afraid they marveled, saying one to
@@ -21646,7 +21646,7 @@ Jesus answered,
 «¿<wi type="G" value="3780,6,">No</wi>
 <wi type="G" value="2511,9,">fueron limpiados</wi>
 <wi type="G" value="1176,8,"><wi type="G" value="3588,7,"/>diez</wi>?
-¿<wi type="G" value="3588,10,,"/><wi type="G" value="1161,11,">Pero</wi>
+¿<wi type="G" value="3588,10,"/><wi type="G" value="1161,11,">Pero</wi>
 <wi type="G" value="4226,13,">donde</wi> están
 <wi type="G" value="1767,12,">los nueve</wi>? 
 </t>
@@ -23295,7 +23295,7 @@ named Zacchaeus. He was a chief tax collector, and he was rich.
 <wi type="G" value="2532,1,">Y</wi>
 <wi type="G" value="2400,2,">observe</wi> que
 <wi type="G" value="435,3,">un hombre</wi>
-<wi type="G" value="3686,4,,"/><wi type="G" value="2564,5,">llamado</wi>
+<wi type="G" value="3686,4,"/><wi type="G" value="2564,5,">llamado</wi>
 <wi type="G" value="2195,6,">Zaqueo</wi>
 <wi type="G" value="2532,7,"/><wi type="G" value="846,8,">que</wi>
 <wi type="G" value="2258,9,">era</wi>
@@ -23584,7 +23584,7 @@ eran mas de tres años de paga de un agricultor. </t>
 and told them, `Conduct business until I come.´
 <t xml:lang="es">
 <wi type="G" value="2532,10,">y</wi>
-<wi type="G" value="4314,12,,"/><wi type="G" value="846,13,">les</wi>
+<wi type="G" value="4314,12,"/><wi type="G" value="846,13,">les</wi>
 <wi type="G" value="2036,11,">dijo</wi>,
 `<wi type="G" value="4231,14,">Hagan negocios</wi>
 <wi type="G" value="2193,15,">hasta</wi>
@@ -26300,8 +26300,8 @@ all things which are written may be fulfilled.
 <wi type="G" value="2250,2,">días</wi>
 <wi type="G" value="1557,3,">de venganza</wi>, para que
 <wi type="G" value="3956,8,">todo</wi>
-<wi type="G" value=",">lo</wi>
-<wi type="G" value="1125,10,"><wi type="G" value="3588,9,"/>escrito</wi>
+<wi type="G" value="3588,9,">lo</wi>
+<wi type="G" value="1125,10,">escrito</wi>
 <wi type="G" value="4137,7,"><wi type="G" value="3588,6,"/>se cumpla</wi>. 
 </t>
 </fr>
@@ -28009,9 +28009,9 @@ But Jesus answered,
 </t>
 <fr>«Let  me at least do this»
 <t xml:lang="es">
-«¡<wi type="G" value=","><wi type="G" value="1439,6,">Dejen</wi>
+«¡<wi type="G" value="1439,6,">Dejen</wi>
 <wi type="G" value="2193,7,">hasta</wi>
-<wi type="G" value="5127,8,">aquí</wi></wi>
+<wi type="G" value="5127,8,">aquí</wi>
 </t>
 <rb xml:lang="es"><rf>
 <citebib id="WEB"/> dice `Al menos déjenme hacer esto´; <citebib id="RV1909"/> dice `Dejen hasta aquí,´ <citebib id="DieBibel"/> dice
@@ -29951,8 +29951,7 @@ others came to the tomb, bringing the spices which they had prepared.
 <wi type="G" value="5342,12,">llevando</wi>
 <wi type="G" value="759,15,">la especias</wi>
 <wi type="G" value="3739,13,">que</wi>
-<wi type="G" value=",">habían</wi>
-<wi type="G" value="2090,14,">preparado</wi>
+<wi type="G" value="2090,14,">habían preparado</wi>
 <wi type="G" value="2532,16,">y</wi>
 <wi type="G" value="5100,17,">algunos otros</wi>
 <wi type="G" value="4862,18,">con</wi>
