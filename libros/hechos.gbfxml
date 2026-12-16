@@ -2484,9 +2484,7 @@ traducirse niño, niña o siervo.
 <wi type="G" value="2424,9,">Jesús</wi>,
 <wi type="G" value="846,11,">lo</wi>
 <wi type="G" value="649,10,">ha enviado</wi>
-<wi type="G" value=",">primero</wi> a ustedes
-para
-<wi type="G" value="2127,12,"><wi type="G" value="5209,13,">bendecirlos</wi></wi>
+<wi type="G" value="2127,12,">para <wi type="G" value="5209,13,">bendecirlos</wi></wi>
 <wi type="G" value="1722,14,">al</wi>
 <wi type="G" value="654,16,"><wi type="G" value="3588,15,"/>alejar</wi> a
 <wi type="G" value="1538,17,">cada uno de ustedes</wi>
@@ -5115,8 +5113,8 @@ brothers, and Joseph´s race was revealed to Pharaoh.
 <wi type="G" value="2501,6,">José</wi>
 <wi type="G" value="319,5,">se hizo conocer</wi>
 <wi type="G" value="3588,7,">de</wi>
-<wi type="G" value="80,8,"/><wi type="G" value="846,9,">sus</wi>
-<wi type="G" value="80,8">hermanos</wi>,
+<wi type="G" value="846,9,">sus</wi>
+<wi type="G" value="80,8,">hermanos</wi>,
 <wi type="G" value="2532,10,">y</wi> </t>
 <rb xml:lang="es"><wi type="G" value="3588,15,">el</wi>
 <wi type="G" value="1085,16,">linaje</wi>
@@ -8645,9 +8643,9 @@ significa común y en particular para judios profano o leviticamente impuro.
 <sv id="Hechos-10-15">
 A voice came to him again the second time,
 <t xml:lang="es"><wi type="G" value="2532,1,"/><wi type="G" value="5456,2,">Una voz</wi> llego
-<wi type="G" value="1537,4,"/><wi type="G" value="4314,6,">a</wi>
+<wi type="G" value="4314,6,">a</wi>
 <wi type="G" value="846,7,">él</wi>
-<wi type="G" value="3825,3,"/><wi type="G" value="1537,">por</wi>
+<wi type="G" value="3825,3,"/><wi type="G" value="1537,4,">por</wi>
 <wi type="G" value="1208,5,">segunda vez</wi>, </t>
 <fr>«What God has cleansed, you must not call unclean.»
 <t xml:lang="es">«<wi type="G" value="3739,8,">Lo que</wi>
@@ -8723,7 +8721,7 @@ perplejo.
 <wi type="G" value="3614,26,">casa</wi>
 <wi type="G" value="4613,27,">de Simón</wi>
 <wi type="G" value="2532,15,">y</wi>
-<wi type="G" value="2186,28,,">estaban</wi>
+<wi type="G" value="2186,28,">estaban</wi>
 <wi type="G" value="1909,29,">frente</wi>
 <wi type="G" value="3588,30,">a la</wi>
 <wi type="G" value="4440,31,">puerta</wi>. </t>
@@ -18824,7 +18822,7 @@ men everywhere against the people, and the law, and this place. Moreover, he
 also brought Greeks into the temple, and has defiled this holy place!»
 <t xml:lang="es"><wi type="G" value="2896,1,">gritando</wi>,
 «¡<wi type="G" value="435,2,">Hombres</wi>
-<wi type="G" value=","><wi type="G" value="2475,3,">de Israel</wi></wi>,
+<wi type="G" value="2475,3,">de Israel</wi>,
 <wi type="G" value="997,4,">ayuda</wi>!
 <wi type="G" value="3778,5,">Este</wi>
 <wi type="G" value="2076,6,">es</wi>
@@ -19694,7 +19692,7 @@ what crime they shouted against him like that.
 `παρεμβολή´ se traduce como campamento, o barraca de los soldados romanos que en
 Jerusalen estaba en el castillo de Antonia.
 </rf></rb>
-<t xml:lang="es"> <wi type="G" value=",">y</wi>
+<t xml:lang="es"> y
 <wi type="G" value="2036,9,">propuso</wi>
 <wi type="G" value="426,11,"><wi type="G" value="846,12,">examinarlo</wi></wi>
 <wi type="G" value="3148,10,">con castigos</wi>,
@@ -21440,7 +21438,7 @@ plotting to kill him on the way.
 <t xml:lang="es"><wi type="G" value="154,1,">pidiendo</wi>
 <wi type="G" value="5485,2,">un favor</wi>
 <wi type="G" value="2596,3,">en contra</wi>
-<wi type="G" value="846,4,,">de él</wi>,
+<wi type="G" value="846,4,">de él</wi>,
 <wi type="G" value="3704,5,">que</wi>
 <wi type="G" value="846,7,">lo</wi>
 <wi type="G" value="3343,6,">llevara</wi>
