@@ -2263,13 +2263,15 @@ water and spirit, he can´t enter into the Kingdom of God!
 That which is
 born of the flesh is flesh. That which is born of the Spirit is spirit.
 <t xml:lang="es">
-<wi type="G" value="1080,2,"><wi type="G" value="3588,1,"/>Lo que nace</wi>
+<wi type="G" value="3588,1,">Lo que</wi>
+<wi type="G" value="1080,2,">nace</wi>
 <wi type="G" value="1537,3,">de</wi>
 <wi type="G" value="4561,5,"><wi type="G" value="3588,4,"/>carne</wi>
 <wi type="G" value="2076,7,">es</wi>
 <wi type="G" value="4561,6,">carne</wi>.
 <wi type="G" value="2532,8,">Más</wi>
-<wi type="G" value="1080,10,"><wi type="G" value="3588,9,"/>lo que nace</wi>
+<wi type="G" value="3588,9,">lo que</wi>
+<wi type="G" value="1080,10,">nace</wi>
 <wi type="G" value="1537,11,">del</wi>
 <wi type="G" value="4151,13,"><wi type="G" value="3588,12,"/>Espíritu</wi>
 <wi type="G" value="2076,15,">es</wi>

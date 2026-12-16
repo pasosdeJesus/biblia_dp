@@ -659,7 +659,8 @@ sake, which is the assembly;
 <wi type="G" value="5216,9,">de ustedes</wi>,
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="466,11,">cumplo</wi>
-<wi type="G" value="5303,13,"><wi type="G" value="3588,12,"/>lo que falta</wi>
+<wi type="G" value="3588,12,">lo que</wi>
+<wi type="G" value="5303,13,">falta</wi>
 <wi type="G" value="3588,14,">de las</wi>
 <wi type="G" value="2347,15,">aflicciones</wi>
 <wi type="G" value="3588,16,">de</wi>
@@ -2053,7 +2054,8 @@ also have a Master in heaven.
 <wi type="G" value="3930,10,">den a</wi>
 <wi type="G" value="3588,8,">los</wi>
 <wi type="G" value="1401,9,">siervos</wi>
-<wi type="G" value="1342,4,"><wi type="G" value="3588,3,"/>lo que es justo</wi>
+<wi type="G" value="3588,3,">lo que</wi> es
+<wi type="G" value="1342,4,">justo</wi>
 <wi type="G" value="2532,5,">y</wi>
 <wi type="G" value="2471,7,"><wi type="G" value="3588,6,"/>equitativo</wi>,
 <wi type="G" value="1492,11,">sabiendo</wi>

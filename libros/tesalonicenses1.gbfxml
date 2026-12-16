@@ -1123,7 +1123,8 @@ preparar, restaurar.
 </rf>
 </rb>
 <t xml:lang="es">
-<wi type="G" value="5303,16,"><wi type="G" value="3588,15,"/>lo que falta</wi>
+<wi type="G" value="3588,15,">lo que</wi>
+<wi type="G" value="5303,16,">falta</wi>
 <wi type="G" value="5216,19,">en su</wi>
 <wi type="G" value="4102,18,"><wi type="G" value="3588,17,"/>fe</wi>?
 </t>
@@ -1976,7 +1977,8 @@ after that which is good, for one another, and for all.
 <wi type="G" value="235,9,">pero</wi>
 <wi type="G" value="3842,10,">siempre</wi>
 <wi type="G" value="1377,13,">sigan</wi>
-<wi type="G" value="18,12,"><wi type="G" value="3588,11,"/>lo bueno</wi>,
+<wi type="G" value="3588,11,">lo</wi>
+<wi type="G" value="18,12,">bueno</wi>,
 <wi type="G" value="2532,14,">tanto</wi>
 <wi type="G" value="1519,15,">entre</wi>
 <wi type="G" value="240,16,">ustedes</wi>
