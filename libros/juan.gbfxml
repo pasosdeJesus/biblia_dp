@@ -311,8 +311,8 @@ traducirse como poder, autoridad, derecho, libertad, jurisdicción y fuerza.
 <wi type="G" value="1096,10,">de convertirse</wi> en
 <wi type="G" value="5043,8,">hijos</wi>
 <wi type="G" value="2316,9,">de Dios</wi>,
-<wi type="G" value=",">a los</wi>
-<wi type="G" value="4100,12,"><wi type="G" value="3588,11,"/>que creen</wi>
+<wi type="G" value="3588,11,">a los que</wi>
+<wi type="G" value="4100,12,">creen</wi>
 <wi type="G" value="1519,13,">en</wi>
 <wi type="G" value="846,16,">su</wi>
 <wi type="G" value="3686,15,"><wi type="G" value="3588,14,"/>nombre</wi>: 
@@ -1156,7 +1156,7 @@ traduce como Jonás (el profeta o el padre de Pedro).
 </t>
 </fr> (which is by interpretation, Peter).
 <t xml:lang="es">
-(<wi type="G" value=","><wi type="G" value="3739,22,">que</wi></wi>
+(<wi type="G" value="3739,22,">que</wi>
 <wi type="G" value="2059,23,">se interpreta</wi> como
 <wi type="G" value="4074,24,">Piedra</wi> 
 </t>
@@ -19270,7 +19270,7 @@ you.
 <wi type="G" value="5463,13,">se alegrarán</wi>,
 <wi type="G" value="2532,17,">y</wi>
 <wi type="G" value="3762,21,">nadie</wi>
-<wi type="G" value="575,23,,"/><wi type="G" value="5216,24,">les</wi>
+<wi type="G" value="575,23,"/><wi type="G" value="5216,24,">les</wi>
 <wi type="G" value="142,22,">quitará</wi>
 <wi type="G" value="5216,20,">su</wi>
 <wi type="G" value="5479,19,"><wi type="G" value="3588,18,"/>gozo</wi>. 
@@ -21853,7 +21853,7 @@ makes himself a king speaks against Caesar!»
 <wi type="G" value="3588,19,">del</wi>
 <wi type="G" value="2541,20,">Cesar</wi>!
 ¡<wi type="G" value="3956,21,">Cualquiera</wi> que
-<wi type="G" value="846,24,,">se</wi>
+<wi type="G" value="846,24,">se</wi>
 <wi type="G" value="4160,25,">haga</wi>
 <wi type="G" value="935,23,"><wi type="G" value="3588,22,"/>rey</wi>
 <wi type="G" value="483,26,">habla contra</wi>
@@ -23067,7 +23067,7 @@ They told her, «Woman, why are you weeping?»
 <wi type="G" value="1565,4,">ellos</wi>
 <wi type="G" value="846,3,">le</wi>
 <wi type="G" value="3004,2,">dijeron</wi>,
-«¿<wi type="G" value="1135,5,,">Mujer</wi>,
+«¿<wi type="G" value="1135,5,">Mujer</wi>,
 <wi type="G" value="5101,6,">por qué</wi>
 <wi type="G" value="2799,7,">lloras</wi>?» 
 </t>
