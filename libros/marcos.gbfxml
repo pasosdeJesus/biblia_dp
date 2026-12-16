@@ -4224,10 +4224,10 @@ con
 <wi type="G" value="5207,11," sacred="yes">Hijo</wi>
 <wi type="G" value="3588,14,">del</wi>
 <wi type="G" value="5310,15,">altísimo</wi>
-<wi type="G" value="3588,12,"/><wi type="G" value="2316,13," sacred="yes">Dios</wi>.
+<wi type="G" value="2316,13," sacred="yes"><wi type="G" value="3588,12,"/>Dios</wi>.
 <wi type="G" value="4571,17,">Te</wi>
 <wi type="G" value="3726,16,">pido</wi>
-<wi type="G" value="3588,18,"/><wi type="G" value="2316,19," sacred="yes">por Dios</wi>,
+<wi type="G" value="2316,19," sacred="yes"><wi type="G" value="3588,18,"/>por Dios</wi>,
 <wi type="G" value="3361,20,">no</wi>
 <wi type="G" value="3165,21,">me</wi>
 <wi type="G" value="928,22,">atormentes</wi>.» 
@@ -11349,7 +11349,7 @@ began to cry out, and say, «Jesus, you son of David, have mercy on me!»
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="3004,11,">decía</wi>,
 «¡<wi type="G" value="2424,15," sacred="yes">Jesús</wi>,
-<wi type="G" value="3588,12,"/><wi type="G" value="5207,13," sacred="yes">Hijo</wi>
+<wi type="G" value="5207,13," sacred="yes"><wi type="G" value="3588,12,"/>Hijo</wi>
 <wi type="G" value="1138,14,">de David</wi>
 <wi type="G" value="1653,16,">ten piedad</wi>
 <wi type="G" value="3165,17,">de mi</wi>!» 
@@ -15679,7 +15679,7 @@ He said,
 from me. However, not what I desire, but what you desire.»
 <t xml:lang="es">
 «<wi type="G" value="5,3," sacred="yes">Abba</wi>,
-<wi type="G" value="3588,4,"/><wi type="G" value="3962,5," sacred="yes">Padre</wi>,
+<wi type="G" value="3962,5," sacred="yes"><wi type="G" value="3588,4,"/>Padre</wi>,
 <wi type="G" value="3956,6,">todo</wi>
 <wi type="G" value="1415,7,">es posible</wi>
 <wi type="G" value="4671,8,">para Ti</wi>.
@@ -17331,9 +17331,9 @@ which is, being interpreted,
 <wi type="G" value="3739,16,">que</wi>
 <wi type="G" value="3177,18,">traducido</wi>
 <wi type="G" value="2076,17,">es</wi>
-«<wi type="G" value="3588,19,"/><wi type="G" value="2316,20," sacred="yes">Dios</wi>
+«<wi type="G" value="2316,20," sacred="yes"><wi type="G" value="3588,19,"/>Dios</wi>
 <wi type="G" value="3450,21,">mío</wi>,
-<wi type="G" value="3588,22,"/><wi type="G" value="2316,23," sacred="yes">Dios</wi>
+<wi type="G" value="2316,23," sacred="yes"><wi type="G" value="3588,22,"/>Dios</wi>
 <wi type="G" value="1519,25,"/><wi type="G" value="3450,24,">mío</wi>,
 ¿<wi type="G" value="5101,26,">Por qué</wi>
 <wi type="G" value="3165,27,">me</wi>

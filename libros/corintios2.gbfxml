@@ -3984,9 +3984,11 @@ also may become a supply for your lack; that there may be equality.
 <wi type="G" value="1537,10p,">por</wi>
 <wi type="G" value="2471,11p,">la igualdad</wi>.
 Para que
-<wi type="G" value="3588,16p,"/><wi type="G" value="5216,17p,">su <wi type="G" value="4051,18p,">abundancia</wi></wi>
+<wi type="G" value="5216,17p,">su</wi>
+<wi type="G" value="4051,18p,"><wi type="G" value="3588,16p,"/>abundancia</wi>
 <wi type="G" value="1722,12p,">en</wi>
-<wi type="G" value="3588,13p,"/><wi type="G" value="3568,14p,"><wi type="G" value="2540,15p,">este tiempo</wi></wi>
+<wi type="G" value="3568,14p,">este</wi>
+<wi type="G" value="2540,15p,"><wi type="G" value="3588,13p,"/>tiempo</wi>
 sea 
 <wi type="G" value="1519,19p,">para</wi>
 <wi type="G" value="5303,22p,">la necesidad</wi>
@@ -5444,7 +5446,7 @@ Because I don´t love you? God knows.
 <wi type="G" value="3756,4,">no</wi>
 <wi type="G" value="5209,6,">los</wi>
 <wi type="G" value="25,5,">amo</wi>?
-<wi type="G" value="3588,7,"/><wi type="G" value="2316,8,">Dios</wi>
+<wi type="G" value="2316,8,"><wi type="G" value="3588,7,"/>Dios</wi>
 <wi type="G" value="1492,9,">lo sabe</wi>.
 </t>
 </sv>

@@ -4569,7 +4569,7 @@ particular de este versículo se refiere a `fuera de mi vista.´
 `<wi type="G" value="4352,13,">Adorarás</wi>
 <wi type="G" value="2962,14," sacred="yes">al Señor</wi>
 <wi type="G" value="4675,17,">tu</wi>
-<wi type="G" value="3588,15,"/><wi type="G" value="2316,16," sacred="yes">Dios</wi>
+<wi type="G" value="2316,16," sacred="yes"><wi type="G" value="3588,15,"/>Dios</wi>
 <wi type="G" value="2532,18,">y</wi>
 <wi type="G" value="3441,20,">sólo</wi>
 <wi type="G" value="846,19,">a Él</wi>
@@ -21646,9 +21646,10 @@ Jesus answered,
 «¿<wi type="G" value="3780,6,">No</wi>
 <wi type="G" value="2511,9,">fueron limpiados</wi>
 <wi type="G" value="1176,8,"><wi type="G" value="3588,7,"/>diez</wi>?
-¿<wi type="G" value="3588,10,"/><wi type="G" value="1161,11,">Pero</wi>
+¿<wi type="G" value="1161,11,">Pero</wi>
 <wi type="G" value="4226,13,">donde</wi> están
-<wi type="G" value="1767,12,">los nueve</wi>? 
+<wi type="G" value="3588,10,">los</wi>
+<wi type="G" value="1767,12,">nueve</wi>? 
 </t>
 </fr>
 </sv>
@@ -22530,7 +22531,7 @@ away, wouldn´t even lift up his eyes to heaven, but beat his breast, saying,
 <wi type="G" value="1519,17,"/><wi type="G" value="3588,18,">el</wi>
 <wi type="G" value="4738,19,">pecho</wi>
 <wi type="G" value="3004,21,">diciendo</wi>,
-`¡<wi type="G" value="3588,22,"/><wi type="G" value="2316,23," sacred="yes">Dios</wi>,
+`¡<wi type="G" value="2316,23," sacred="yes"><wi type="G" value="3588,22,"/>Dios</wi>,
 <wi type="G" value="2433,24,">se piadoso</wi>
 <wi type="G" value="3427,25,">conmigo</wi>
 <wi type="G" value="3588,26,">un</wi>
@@ -23425,7 +23426,7 @@ four times as much.»
 <wi type="G" value="2476,1,">se levantó</wi>
 <wi type="G" value="2036,4,">diciendo</wi>
 <wi type="G" value="4314,5,">al</wi>
-<wi type="G" value="3588,6,"/><wi type="G" value="2962,7," sacred="yes">Señor</wi>,
+<wi type="G" value="2962,7," sacred="yes"><wi type="G" value="3588,6,"/>Señor</wi>,
 «<wi type="G" value="2400,8,">Mira</wi>
 <wi type="G" value="2962,14," sacred="yes">Señor</wi>,
 <wi type="G" value="3588,9,">la</wi>

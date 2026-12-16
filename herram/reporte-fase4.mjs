@@ -91,7 +91,7 @@ function analizaLibro(libro, resumen) {
   if (!fs.existsSync(archivo)) return null
   const doc = new DOMParser().parseFromString(fs.readFileSync(archivo, 'utf-8'), 'application/xml')
   const svs = doc.getElementsByTagName('sv')
-  const hallazgos = { A: [], B: [], D: [], E: [], F: [], G: [] }
+  const hallazgos = { A: [], B: [], D: [], E: [], F: [], G: [], H: [] }
 
   for (let i = 0; i < svs.length; i++) {
     const sv = svs[i]
@@ -185,6 +185,20 @@ function analizaLibro(libro, resumen) {
         const prox = siguientes.find(x => !(x.nodeType === 3 && !x.nodeValue.trim()))
 
         const dentroDeWi = padre.nodeType === 1 && padre.tagName === 'wi'
+        // H. el artículo se traduce dentro de la palabra («los nueve», «el trigo»):
+        //    el artículo debe llevar su propio <wi> con texto.
+        const ART = /^(el|la|los|las|lo)\b/i
+        const esArticulo3588 = dentroDeWi && padre.nodeType === 1 && es3588(padre)
+        if (!esArticulo3588) {
+          if (prox && prox.nodeType === 3 && tieneLetras(prox.nodeValue) && ART.test(prox.nodeValue.trim())) {
+            hallazgos.H.push({ ref, detalle: `G3588,${s.pos} con «${prox.nodeValue.trim().slice(0, 40)}» traducido en el texto${dentroDeWi ? ' dentro de un <wi>' : ''}` })
+            return
+          }
+          if (prox && esWi(prox) && tieneTexto(prox) && ART.test(textoPlano(prox))) {
+            hallazgos.H.push({ ref, detalle: `G3588,${s.pos} antes de «${textoPlano(prox).slice(0, 40)}» (el artículo traducido va en el <wi> de la palabra)` })
+            return
+          }
+        }
         // Anidación correcta (artículo dentro de su palabra): nada que hacer
         if (dentroDeWi && !(prox && esWi(prox) && tieneTexto(prox))) return
 
@@ -245,8 +259,9 @@ function analizaLibro(libro, resumen) {
     E: 'E. `<wi 3588/>` anidable automáticamente (sigue un `<wi>` type="G")',
     F: 'F. `<wi 3588/>` seguido de otro artículo, continuación o sin Strong (manual)',
     G: 'G. `value` con formato inválido (falta coma final o coma doble)',
+    H: 'H. artículo G3588 traducido dentro de la palabra (`los nueve`)',
   }
-  for (const cat of ['A', 'B', 'D', 'E', 'F', 'G']) {
+  for (const cat of ['A', 'B', 'D', 'E', 'F', 'G', 'H']) {
     const h = hallazgos[cat]
     lineas.push('')
     lineas.push(`**${titulos[cat]}** — ${h.length}`)
@@ -267,7 +282,7 @@ function main() {
     ? libros
     : Object.keys(BOOK_MAP).filter(l => BOOK_MAP[l].strongType === 'G' && fs.existsSync(path.join(LIBROS, `${l}.gbfxml`)))
 
-  const totales = { A: 0, B: 0, D: 0, E: 0, F: 0, G: 0 }
+  const totales = { A: 0, B: 0, D: 0, E: 0, F: 0, G: 0, H: 0 }
   const porLibro = []
   if (!resumen) {
     console.log('='.repeat(70))
@@ -286,15 +301,15 @@ function main() {
   }
 
   console.log('\n' + '='.repeat(70))
-  console.log('RESUMEN POR LIBRO (A / B / D / E / F / G)')
+  console.log('RESUMEN POR LIBRO (A / B / D / E / F / G / H)')
   for (const r of porLibro) {
-    const suma = r.A + r.B + r.D + r.E + r.F + r.G
+    const suma = r.A + r.B + r.D + r.E + r.F + r.G + r.H
     if (suma === 0) continue
-    console.log(`  ${r.libro.padEnd(16)} ${String(r.A).padStart(3)} ${String(r.B).padStart(3)} ${String(r.D).padStart(3)} ${String(r.E).padStart(3)} ${String(r.F).padStart(3)} ${String(r.G).padStart(3)}`)
+    console.log(`  ${r.libro.padEnd(16)} ${String(r.A).padStart(3)} ${String(r.B).padStart(3)} ${String(r.D).padStart(3)} ${String(r.E).padStart(3)} ${String(r.F).padStart(3)} ${String(r.G).padStart(3)} ${String(r.H).padStart(3)}`)
   }
   console.log('  ' + '-'.repeat(34))
-  console.log(`  ${'TOTAL'.padEnd(16)} ${String(totales.A).padStart(3)} ${String(totales.B).padStart(3)} ${String(totales.D).padStart(3)} ${String(totales.E).padStart(3)} ${String(totales.F).padStart(3)} ${String(totales.G).padStart(3)}`)
-  console.log(`\n  A: ${totales.A}  B: ${totales.B}  D: ${totales.D}  E: ${totales.E}  F: ${totales.F}  G: ${totales.G}`)
+  console.log(`  ${'TOTAL'.padEnd(16)} ${String(totales.A).padStart(3)} ${String(totales.B).padStart(3)} ${String(totales.D).padStart(3)} ${String(totales.E).padStart(3)} ${String(totales.F).padStart(3)} ${String(totales.G).padStart(3)} ${String(totales.H).padStart(3)}`)
+  console.log(`\n  A: ${totales.A}  B: ${totales.B}  D: ${totales.D}  E: ${totales.E}  F: ${totales.F}  G: ${totales.G}  H: ${totales.H}`)
 }
 
 main()

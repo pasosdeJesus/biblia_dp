@@ -1518,7 +1518,7 @@ dice `pues tienes en la Ley el criterio del conocimiento y la verdad.´
 You therefore who teach another, don´t you
 teach yourself? You who preach that a man shouldn´t steal, do you steal?
 <t xml:lang="es">
-<wi type="G" value="3588,1,"/><wi type="G" value="1321,3,">Tu</wi>
+<wi type="G" value="1321,3,"><wi type="G" value="3588,1,"/>Tu</wi>
 <wi type="G" value="3767,2,">entonces</wi>
 <wi type="GC" value="3">que enseñas</wi>
 <wi type="G" value="2087,4,">a otros</wi>,

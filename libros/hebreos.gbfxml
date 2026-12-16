@@ -267,7 +267,7 @@ fellows.»
 <t xml:lang="es">
 <wi type="G" value="1223,6,">Por</wi>
 <wi type="G" value="5124,7,">esto</wi>
-<wi type="G" value="3588,10,"/><wi type="G" value="2316,11," sacred="yes">Dios</wi>,
+<wi type="G" value="2316,11," sacred="yes"><wi type="G" value="3588,10,"/>Dios</wi>,
 <wi type="G" value="4675,14,">tu</wi>
 <wi type="G" value="2316,13,"><wi type="G" value="3588,12,"/>Dios</wi>,
 <wi type="G" value="4571,9,">te</wi>
