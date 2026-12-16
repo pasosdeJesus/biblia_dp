@@ -934,7 +934,7 @@ tempted.
 <wi type="G" value="3985,6,">el ser tentado</wi>,
 <wi type="G" value="1410,7,">puede</wi>
 <wi type="G" value="997,10,">ayudar a</wi>
-<wi type="G" value="3588,8,,">los que</wi>
+<wi type="G" value="3588,8,">los que</wi>
 <wi type="G" value="3985,9,">son tentados</wi>.
 </t>
 <cl/>
@@ -1736,9 +1736,9 @@ naked and laid open before the eyes of him with whom we have to do.
 <wi type="G" value="2076,3,">hay</wi>
 <wi type="G" value="2937,4,">criatura</wi>
 <wi type="G" value="852,5,">escondida</wi>
-<wi type="G" value="1799,">de</wi>
+<wi type="G" value="1799,6,">de</wi>
 <wi type="G" value="846,7,">Su</wi>
-<wi type="G" value="1799,6,">vista</wi>,
+<wi type="GC" value="6">vista</wi>,
 <wi type="G" value="1161,9,">más</wi>
 <wi type="G" value="3956,8,">todas las cosas</wi> están
 <wi type="G" value="1131,10,">desnudas</wi>
@@ -1873,7 +1873,7 @@ and going astray, because he himself is also surrounded with weakness.
 <wi type="G" value="4105,6,">los extraviados</wi>
 <wi type="G" value="1893,7,">pues</wi>
 <wi type="G" value="2532,8,">también</wi>
-<wi type="G" value="846,9,,">él mismo</wi>
+<wi type="G" value="846,9,">él mismo</wi>
 <wi type="G" value="4029,10,">está rodeado</wi>
 <wi type="G" value="769,11,">de debilidad</wi>.
 </t>
@@ -7039,8 +7039,7 @@ touches the mountain, it shall be stoned
 <t xml:lang="es">
 <wi type="G" value="1063,3,">pues</wi>
 <wi type="G" value="3756,1,">no</wi>
-<wi type="G" value="5342,,">podían</wi>
-<wi type="G" value="5342,2,">soportar</wi>
+<wi type="G" value="5342,2,">podían soportar</wi>
 <wi type="G" value="3588,4,">lo que</wi>
 <wi type="G" value="1291,5,">había sido ordenado</wi>,
 «<wi type="G" value="2579,6,">Si incluso</wi>

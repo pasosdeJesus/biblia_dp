@@ -557,7 +557,7 @@ was God´s good pleasure through the foolishness of the preaching to save
 those who believe.
 <t xml:lang="es">
 <wi type="G" value="1063,2,">Pues</wi>
-<wi type="G" value="1894,1,,"/><wi type="G" value="1722,3,">en</wi>
+<wi type="G" value="1894,1,"/><wi type="G" value="1722,3,">en</wi>
 <wi type="G" value="3588,4,">la</wi>
 <wi type="G" value="4678,5,">sabiduría</wi>
 <wi type="G" value="3588,6,">de</wi>
@@ -3123,7 +3123,6 @@ power.
 <wi type="G" value="2532,8,">también</wi>
 <wi type="G" value="2248,9,">nos</wi>
 <wi type="G" value="1825,10,">resucitará</wi>
-<wi type="G" value=",">también</wi>
 <wi type="G" value="1223,11,">con</wi>
 <wi type="G" value="846,14,">su</wi>
 <wi type="G" value="1411,13,"><wi type="G" value="3588,12,"/>poder</wi>.
@@ -4609,7 +4608,7 @@ things sacrificed to idols?
 <wi type="G" value="4571,5,">tu</wi>
 <wi type="G" value="2192,7,"><wi type="G" value="3588,6,"/>tienes</wi>
 <wi type="G" value="1108,8,">conocimiento</wi>
-<wi type="G" value=",">y</wi>
+y
 <wi type="G" value="2621,11,">te sientas a la mesa</wi>
 <wi type="G" value="1722,9,">en</wi>
 <wi type="G" value="1493,10,">el templo de un ídolo</wi>,
@@ -4676,7 +4675,7 @@ plural.
 </sv>
 
 <sv id="1_Corintios-8-13">
-<wi type="G" value=",">Therefore</wi>, if food causes my brother to stumble, I will
+Therefore, if food causes my brother to stumble, I will
 eat no meat forevermore, that I don´t cause my brother to stumble.
 <t xml:lang="es">
 <wi type="G" value="1355,1,">Entonces</wi>
@@ -9454,7 +9453,7 @@ resurrection of the dead also came by man.
 <wi type="G" value="444,4,">un hombre</wi>
 fue 
 <wi type="G" value="3588,5,">la</wi>
-<wi type="G" value="2288,6,,">muerte</wi>,
+<wi type="G" value="2288,6,">muerte</wi>,
 <wi type="G" value="1223,8,">por</wi>
 <wi type="G" value="444,9,">un hombre</wi>
 es 
@@ -10426,8 +10425,8 @@ made when I come.
 <wi type="G" value="3361,15,">no</wi>
 <wi type="G" value="1096,20,">se hagan</wi>
 <wi type="G" value="3048,19,">colectas</wi>
-<wi type="G" value="5119,18,"/><wi type="G" value="3752,">cuando</wi>
-<wi type="G" value="3752,16,"/><wi type="G" value="2064,17,">yo venga</wi>.
+<wi type="G" value="5119,18,"/><wi type="G" value="3752,16,">cuando</wi>
+<wi type="G" value="2064,17,">yo venga</wi>.
 </t>
 </sv>
 
