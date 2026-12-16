@@ -1518,7 +1518,7 @@ dice `pues tienes en la Ley el criterio del conocimiento y la verdad.´
 You therefore who teach another, don´t you
 teach yourself? You who preach that a man shouldn´t steal, do you steal?
 <t xml:lang="es">
-<wi type="G" value="3588,1,"/><wi type="G" value="1321,3">Tu</wi>
+<wi type="G" value="3588,1,"/><wi type="G" value="1321,3,">Tu</wi>
 <wi type="G" value="3767,2,">entonces</wi>
 <wi type="GC" value="3">que enseñas</wi>
 <wi type="G" value="2087,4,">a otros</wi>,
@@ -3916,7 +3916,7 @@ Or don´t you
  know that all we who were baptized into Christ
 Jesus were baptized into his death?
 <t xml:lang="es">
-¿<wi type="G" value="2228,1,,"/><wi type="G" value="50,2,">No saben</wi>
+¿<wi type="G" value="2228,1,"/><wi type="G" value="50,2,">No saben</wi>
 <wi type="G" value="3754,3,">que</wi>
 <wi type="G" value="3745,4,">todos los</wi>
 <wi type="G" value="907,5,">bautizados</wi>
@@ -6681,7 +6681,7 @@ has mercy.
 <wi type="G" value="3588,4,">del que</wi>
 <wi type="G" value="2309,5,">quiere</wi>,
 <wi type="G" value="3761,6,">ni</wi>
-<wi type="G" value="3588,7,,">del que</wi>
+<wi type="G" value="3588,7,">del que</wi>
 <wi type="G" value="5143,8,">corre</wi><rf>
 <citebib id="WEB"/> dice `no es de aquel que quier ni de quien corre,´ <citebib id="Gideons"/> dice `no depende.´
 </rf>
@@ -9216,11 +9216,11 @@ otros con reverencia.´
 <sv id="Romanos-12-11">
 not lagging in diligence; fervent in spirit; serving the Lord;
 <t xml:lang="es">
-<wi type="G" value="3361,3,"><wi type="G" value="3588,1,"/>sin</wi> 
+<wi type="G" value="3361,3,">sin</wi> 
 </t>
 <rb xml:lang="es"><wi type="G" value="3636,4,">rezagarse</wi>
 en
-<wi type="G" value="3588,,">los</wi>
+<wi type="G" value="3588,1,">los</wi>
 <wi type="G" value="4710,2,">quehaceres</wi><rf>
 <citebib id="SE"/> dice `en el cuidado no perezosos,´ <citebib id="Gideons"/> dice `No rezagarse en lo que debe
 hacer.´
