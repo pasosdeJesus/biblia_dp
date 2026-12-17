@@ -542,7 +542,8 @@ revealed it to them.
 <t xml:lang="es">
 <wi type="G" value="1360,1,">porque</wi> 
 </t>
-<rb xml:lang="es"><wi type="G" value="1110,3,"><wi type="G" value="3588,2,"/>lo que puede ser conocido</wi>
+<rb xml:lang="es"><wi type="G" value="3588,2,">lo que</wi>
+<wi type="G" value="1110,3,">puede ser conocido</wi>
 <wi type="G" value="3588,4,">de</wi>
 <wi type="G" value="2316,5,">Dios</wi><rf>
 <citebib id="Gideons"/> dice `lo que puede ser conocido de Dios,´ <citebib id="WEB"/> dice `lo que es conocido de
@@ -815,7 +816,8 @@ men, and receiving in themselves the due penalty of their error.
 <wi type="G" value="240,18,">y otros</wi>,
 <wi type="G" value="730,19,">hombres</wi>
 <wi type="G" value="2716,24,">haciendo</wi>
-<wi type="G" value="808,23,"><wi type="G" value="3588,22,"/>lo que es inapropiado</wi>
+<wi type="G" value="3588,22,">lo que</wi>
+<wi type="G" value="808,23,">es inapropiado</wi>
 <wi type="G" value="1722,20,">con</wi>
 <wi type="G" value="730,21,">hombres</wi>,
 <wi type="G" value="2532,25,">y</wi>
@@ -1034,7 +1036,8 @@ en eso
 <wi type="G" value="1063,18,">Pues</wi>
 <wi type="G" value="2919,22,"><wi type="G" value="3588,21,"/>tu que juzgas</wi>
 <wi type="G" value="4238,20,">practicas</wi>
-<wi type="G" value="846,19,"><wi type="G" value="3588,17,"/>lo mismo</wi>.  
+<wi type="G" value="3588,17,">lo</wi>
+<wi type="G" value="846,19,">mismo</wi>.  
 </t>
 </sv>
 
@@ -1708,7 +1711,8 @@ praise is not from men, but from God.
 <wi type="G" value="235,1,">sino</wi>
 <wi type="G" value="1722,3,">en</wi>
 <wi type="G" value="3588,2,">lo</wi>
-<wi type="G" value="2927,5,"><wi type="G" value="3588,4,"/>lo interno</wi>,
+<wi type="G" value="3588,4,">lo</wi>
+<wi type="G" value="2927,5,">interno</wi>,
 <wi type="G" value="2453,6,">se es judío</wi>
 <wi type="G" value="2532,7,">y</wi>
 <wi type="G" value="4061,8,">la circuncisión</wi>
@@ -2641,7 +2645,8 @@ justifies the ungodly, his faith is accounted for righteousness.
 <wi type="G" value="1909,7,">en</wi>
 <wi type="G" value="3588,8,">el que</wi>
 <wi type="G" value="1344,9,">justifica</wi>
-<wi type="G" value="765,11,"><wi type="G" value="3588,10,"/>lo impío</wi>,
+<wi type="G" value="3588,10,">lo</wi>
+<wi type="G" value="765,11,">impío</wi>,
 <wi type="G" value="846,15,">su</wi>
 <wi type="G" value="4102,14,"><wi type="G" value="3588,13,"/>fe</wi>
 <wi type="G" value="3049,12,">es contada</wi>
@@ -5041,7 +5046,8 @@ find it doing that which is good.
 <wi type="G" value="3756,25,">no</wi>
 <wi type="G" value="2147,26,">encuentro</wi>
 <wi type="G" value="2716,22,">hacer</wi>
-<wi type="G" value="2570,24,"><wi type="G" value="3588,23,"/>lo bueno</wi><rf>
+<wi type="G" value="3588,23,">lo</wi>
+<wi type="G" value="2570,24,">bueno</wi><rf>
 <citebib id="WEB"/> dice `pero no lo hayo haciendo aquello que es bueno,´ <citebib id="SE"/> dice `porque
 tengo el querer, más efecutar el bien no lo alcanzo,´ <citebib id="Gideons"/> dice `pero no puedo
 dar lo bueno.´
@@ -6787,7 +6793,8 @@ formed ask him who formed it, «Why did you make me like this?»
 <wi type="G" value="470,8,"><wi type="G" value="3588,7,"/>para replicar ante</wi>
 <wi type="G" value="2316,10,"><wi type="G" value="3588,9,"/>Dios</wi>?
 </t>
-<rb xml:lang="es"><wi type="G" value="4110,14,"><wi type="G" value="3588,13,"/>Lo formado</wi>
+<rb xml:lang="es"><wi type="G" value="3588,13,">Lo</wi>
+<wi type="G" value="4110,14,">formado</wi>
 <wi type="G" value="3361,11,"/><wi type="G" value="2046,12,">le dirá</wi>
 <wi type="G" value="3588,15,">a quien</wi>
 <wi type="G" value="4111,16,">lo formó</wi><rf>
@@ -9560,7 +9567,8 @@ para <wi type="G" value="5401,6,">terror</wi>
 <wi type="G" value="18,8,">buena</wi>
 <wi type="G" value="2041,9,">obra</wi>
 <wi type="G" value="235,10,">sino</wi> a
-<wi type="G" value="2556,12,"><wi type="G" value="3588,11,"/>lo malo</wi><rf>
+<wi type="G" value="3588,11,">lo</wi>
+<wi type="G" value="2556,12,">malo</wi><rf>
 <citebib id="WEB"/> dice `los que mandan no son un terror para la buena obra, sino para el
 mal,´ <citebib id="SE"/> dice `Porque los magistrados no son para temor al que bien hace, sino
 al malo,´ <citebib id="Gideons"/> dice `uno no debe temer a quienes mandan por lo bueno sino por
@@ -9576,7 +9584,8 @@ las malas obras.´
 <wi type="G" value="3588,17,">a la</wi>
 <wi type="G" value="1849,18,">autoridad</wi>?
 <wi type="G" value="4160,21,">Haz</wi>
-<wi type="G" value="18,20,"><wi type="G" value="3588,19,"/>lo que es bueno</wi>,
+<wi type="G" value="3588,19,">lo que</wi>
+<wi type="G" value="18,20,">es bueno</wi>,
 <wi type="G" value="2532,22,">y</wi>
 <wi type="G" value="2192,23,">serás</wi>
 <wi type="G" value="1868,24,">aplaudido</wi>
@@ -9601,7 +9610,8 @@ for he is a minister of God, an avenger for wrath to him who does evil.
 <wi type="G" value="1161,10,">Pero</wi>
 <wi type="G" value="1437,9,">si</wi>
 <wi type="G" value="4160,13,">haces</wi>
-<wi type="G" value="2556,12,"><wi type="G" value="3588,11,"/>lo que es malo</wi>,
+<wi type="G" value="3588,11,">lo que</wi>
+<wi type="G" value="2556,12,">es malo</wi>,
 <wi type="G" value="5399,14,">ten temor</wi>,
 <wi type="G" value="1063,16,">pues</wi>
 <wi type="G" value="3756,15,">no</wi>
@@ -9671,7 +9681,8 @@ honor.
 <wi type="G" value="3767,2,">Entonces</wi>
 <wi type="G" value="591,1,">da</wi>
 <wi type="G" value="3956,3,">a todos</wi>
-<wi type="G" value="3782,5,"><wi type="G" value="3588,4,"/>lo que se debe</wi>:
+<wi type="G" value="3588,4,">lo que</wi>
+<wi type="G" value="3782,5,">se debe</wi>:
 <wi type="G" value="5411,10,"><wi type="G" value="3588,9,"/>impuestos</wi>
 <wi type="G" value="3588,6,">a quien</wi>
 <wi type="G" value="5411,8,"><wi type="G" value="3588,7,"/>impuestos</wi>;
@@ -10645,7 +10656,8 @@ that which is good, to be building him up.
 <wi type="G" value="700,6,">complazca</wi> al
 <wi type="G" value="4139,5,"><wi type="G" value="3588,4,"/>prójimo</wi>
 <wi type="G" value="1519,7,">en</wi>
-<wi type="G" value="18,9,"><wi type="G" value="3588,8,"/>lo bueno</wi>,
+<wi type="G" value="3588,8,">lo</wi>
+<wi type="G" value="18,9,">bueno</wi>,
 <wi type="G" value="4314,10,">para</wi>
 <wi type="G" value="3619,11,">edificación</wi>. 
 </t>
@@ -12111,11 +12123,13 @@ La palabra `Más´ fue tomada de <citebib id="SE"/>.
 <wi type="G" value="1511,18,">sean</wi>
 <wi type="G" value="4680,16,">sabios</wi>
 <wi type="G" value="1519,19,">en</wi>
-<wi type="G" value="18,21,"><wi type="G" value="3588,20,"/>lo bueno</wi>,
+<wi type="G" value="3588,20,">lo</wi>
+<wi type="G" value="18,21,">bueno</wi>,
 <wi type="G" value="1161,23,">e</wi>
 <wi type="G" value="185,22,">inocentes</wi>
 <wi type="G" value="1519,24,">en</wi>
-<wi type="G" value="2556,26,"><wi type="G" value="3588,25,"/>lo malo</wi><rf>
+<wi type="G" value="3588,25,">lo</wi>
+<wi type="G" value="2556,26,">malo</wi><rf>
 <citebib id="Gideons"/> dice `que su sabiduría sea para lo bueno, pero separada de lo malo.´
 </rf>
 </rb>
