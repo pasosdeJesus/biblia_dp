@@ -8,12 +8,17 @@
 //                       palabra («los nueve», «el trigo»)
 //   articulo-morfologia G3588 vacío anidado en una palabra con la que no
 //                       concuerda (morfología Robinson del KJV2003)
+//   texto-difiere       texto español del versículo distinto a la versión
+//                       base de git (se comprueba con --diff o --texto)
 //
 // Uso:
 //   node herram/verifica-anidados.mjs             (todo el NT)
 //   node herram/verifica-anidados.mjs mateo       (un libro)
 //   node herram/verifica-anidados.mjs --diff      (solo versículos que
-//                                                  cambiaron en git diff HEAD)
+//                                                  cambiaron en git diff, más
+//                                                  comprobación de texto)
+//   node herram/verifica-anidados.mjs --texto mateo [--base=REF]
+//   node herram/verifica-anidados.mjs --diff --base=REF
 // Sale con código 1 si encuentra hallazgos.
 
 import fs from 'fs'
@@ -88,12 +93,12 @@ function valorPos(v) {
   return m ? { strong: m[1], pos: m[2] } : null
 }
 
-function versiculosModificados() {
+function versiculosModificados(base) {
   const out = new Map()
   let diff = ''
   try {
-    diff = execFileSync('git', ['diff', 'HEAD', '--unified=0', '--', 'libros/'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })
-  } catch (e) { return out }
+    diff = execFileSync('git', ['diff', base, '--unified=0', '--', 'libros/'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })
+  } catch (e) { return null }
   const cacheLineas = new Map()
   const svDeLinea = (libro, n) => {
     if (!cacheLineas.has(libro)) {
@@ -129,6 +134,88 @@ function versiculosModificados() {
     }
   }
   return out
+}
+
+function textoBloque(n) {
+  let s = ''
+  for (const c of hijos(n)) {
+    if (c.nodeType === 3) s += c.nodeValue
+    else if (c.nodeType === 1 && c.tagName !== 'rf' && c.tagName !== 'fr') s += textoBloque(c)
+  }
+  return s
+}
+
+function textoEspanol(sv) {
+  const bloques = []
+  const recorre = (n) => {
+    for (const c of hijos(n)) {
+      if (c.nodeType !== 1 || c.tagName === 'rf') continue
+      const lang = c.getAttribute('xml:lang')
+      if ((c.tagName === 't' || c.tagName === 'rb') && lang === 'es') {
+        bloques.push(textoBloque(c))
+        continue
+      }
+      recorre(c)
+    }
+  }
+  recorre(sv)
+  return bloques.join(' ').replace(/\s+/g, ' ').trim()
+}
+
+function textosEspanoles(doc) {
+  const map = new Map()
+  const svs = doc.getElementsByTagName('sv')
+  for (let i = 0; i < svs.length; i++) {
+    const sv = svs[i]
+    const id = sv.getAttribute('id') || ''
+    if (id) map.set(id, textoEspanol(sv))
+  }
+  return map
+}
+
+function contenidoEnGit(libro, base) {
+  try {
+    return execFileSync('git', ['show', `${base}:libros/${libro}.gbfxml`], {
+      encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'],
+    })
+  } catch (e) {
+    return null
+  }
+}
+
+function compararTexto(libro, base, filtroVers) {
+  const archivo = path.join(LIBROS, `${libro}.gbfxml`)
+  if (!fs.existsSync(archivo)) return []
+  const viejo = contenidoEnGit(libro, base)
+  if (viejo === null) {
+    return [{ ref: '-', tipo: 'texto-no-verificable', detalle: `no se pudo leer ${base}:libros/${libro}.gbfxml` }]
+  }
+  const docViejo = new DOMParser().parseFromString(viejo, 'application/xml')
+  const docNuevo = new DOMParser().parseFromString(fs.readFileSync(archivo, 'utf8'), 'application/xml')
+  const tViejo = textosEspanoles(docViejo)
+  const tNuevo = textosEspanoles(docNuevo)
+  const ids = new Set([...tViejo.keys(), ...tNuevo.keys()])
+  const hallazgos = []
+  const contexto = (s, pos) => {
+    const ini = Math.max(0, pos - 30)
+    const fin = Math.min(s.length, pos + 50)
+    return (ini > 0 ? '…' : '') + s.slice(ini, fin) + (fin < s.length ? '…' : '')
+  }
+  for (const id of ids) {
+    if (filtroVers && !filtroVers.has(id)) continue
+    const a = tViejo.get(id)
+    const b = tNuevo.get(id)
+    if (a === b) continue
+    const ref = id.replace(/^[^-]+-/, '').replace('-', ':')
+    if (a === undefined) hallazgos.push({ ref, tipo: 'texto-difiere', detalle: 'versículo nuevo en español' })
+    else if (b === undefined) hallazgos.push({ ref, tipo: 'texto-difiere', detalle: 'versículo eliminado en español' })
+    else {
+      let i = 0
+      while (i < a.length && i < b.length && a[i] === b[i]) i++
+      hallazgos.push({ ref, tipo: 'texto-difiere', detalle: `«${contexto(a, i)}» → «${contexto(b, i)}»` })
+    }
+  }
+  return hallazgos
 }
 
 const ART = /^(el|la|los|las|lo)\b/i
@@ -222,19 +309,30 @@ function parenWi(n) { return n && n.nodeType === 1 && n.tagName === 'wi' }
 function main() {
   const args = process.argv.slice(2)
   const diff = args.includes('--diff')
+  const texto = args.includes('--texto') || diff
+  const baseArg = args.find(a => a.startsWith('--base='))
+  const base = baseArg ? baseArg.slice('--base='.length) : 'HEAD'
   const libros = args.filter(a => !a.startsWith('-'))
   const objetivo = libros.length ? libros : NT_BOOKS
-  const filtro = diff ? versiculosModificados() : null
+  const filtro = diff ? versiculosModificados(base) : null
+  if (diff && filtro === null) {
+    console.error(`No se pudo ejecutar «git diff ${base} -- libros/».`)
+    process.exitCode = 1
+    return
+  }
 
   let total = 0
   for (const libro of objetivo) {
     if (filtro && !filtro.has(libro)) continue
-    const r = revisarLibro(libro, filtro ? filtro.get(libro) : null)
+    const filtroVers = filtro ? filtro.get(libro) : null
+    const r = revisarLibro(libro, filtroVers)
     if (!r) continue
-    if (r.hallazgos.length) {
-      console.log(`\n📖 ${r.libro} (${r.hallazgos.length}):`)
-      for (const h of r.hallazgos) console.log(`  ${h.ref} [${h.tipo}] ${h.detalle}`)
-      total += r.hallazgos.length
+    const hallazgos = [...r.hallazgos]
+    if (texto) hallazgos.push(...compararTexto(libro, base, filtroVers))
+    if (hallazgos.length) {
+      console.log(`\n📖 ${r.libro} (${hallazgos.length}):`)
+      for (const h of hallazgos) console.log(`  ${h.ref} [${h.tipo}] ${h.detalle}`)
+      total += hallazgos.length
     }
   }
   console.log(total ? `\nTotal: ${total} hallazgo(s).` : (diff ? '✅ Sin hallazgos en los versículos modificados.' : '✅ Sin hallazgos.'))
