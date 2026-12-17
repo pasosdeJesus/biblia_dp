@@ -3660,8 +3660,8 @@ Lord your vows,´
 <wi type="GC" value="2">han oído</wi>
 <wi type="G" value="3754,3,">que</wi>
 <wi type="G" value="4483,4,">les fue dicho</wi>
-<wi type="G" value="3588,5,">a los</wi>
-<wi type="G" value="744,6,">de los tiempos antiguos</wi>, `</t>
+<wi type="G" value="3588,5,">a los de</wi>
+<wi type="G" value="744,6,">antaño</wi>, `</t>
 <rb xml:lang="es"><wi type="G" value="3756,7,">No</wi>
 <wi type="G" value="1964,8,">harás promesas falsas</wi><rf>
 <citebib id="Peshitta"/> dice `no mentirás en tu juramento.´
@@ -5178,7 +5178,7 @@ for itself. Each day´s own evil is sufficient.
 <wi type="G" value="839,9,">el mañana</wi>
 <wi type="G" value="3309,10,">se afanará</wi>
 <wi type="G" value="3588,11,">por las cosas</wi>
-<wi type="G" value="1438,12,">de si mismo</wi>.
+<wi type="G" value="1438,12,">de sí mismo</wi>.
 <wi type="G" value="713,13,">Son suficientes</wi>
 <wi type="G" value="3588,14,">los</wi>
 <wi type="G" value="2549,17,">males</wi>
