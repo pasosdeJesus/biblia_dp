@@ -285,7 +285,8 @@ the same judgment.
 <wi type="G" value="2443,13,">que</wi>
 <wi type="G" value="3956,17,">todos</wi> ustedes
 <wi type="G" value="3004,16,">hablen</wi>
-<wi type="G" value="846,15,"><wi type="G" value="3588,14,"/>lo mismo</wi>
+<wi type="G" value="3588,14,">lo</wi>
+<wi type="G" value="846,15,">mismo</wi>
 <wi type="G" value="2532,18,">y</wi> que
 <wi type="G" value="3361,19,">no</wi>
 <wi type="G" value="5600,20,">haya</wi>
@@ -722,7 +723,8 @@ the things that are strong;
 <wi type="G" value="235,1,">pero</wi>
 <wi type="G" value="2316,8,"><wi type="G" value="3588,7,"/>Dios</wi>
 <wi type="G" value="1586,6,">eligió</wi>
-<wi type="G" value="3474,3,"><wi type="G" value="3588,2,"/>lo tonto</wi>
+<wi type="G" value="3588,2,">lo</wi>
+<wi type="G" value="3474,3,">tonto</wi>
 <wi type="G" value="3588,4,">del</wi>
 <wi type="G" value="2889,5,">mundo</wi>
 <wi type="G" value="2443,9,">para</wi>
@@ -732,7 +734,8 @@ the things that are strong;
 <wi type="G" value="2532,13,">Y</wi>
 <wi type="G" value="2316,20,"><wi type="G" value="3588,19,"/>Dios</wi>
 <wi type="G" value="1586,18,">eligió</wi>
-<wi type="G" value="772,15,"><wi type="G" value="3588,14,"/>lo débil</wi>
+<wi type="G" value="3588,14,">lo</wi>
+<wi type="G" value="772,15,">débil</wi>
 <wi type="G" value="3588,16,">del</wi>
 <wi type="G" value="2889,17,">mundo</wi>,
 <wi type="G" value="2443,21,">para</wi>
@@ -5910,7 +5913,8 @@ neighbor´s good.
 <t xml:lang="es">
 <wi type="G" value="3367,1,">Que nadie</wi>
 <wi type="G" value="2212,4,">busque</wi>
-<wi type="G" value="1438,3,"><wi type="G" value="3588,2,"/>lo propio</wi>,
+<wi type="G" value="3588,2,">lo</wi>
+<wi type="G" value="1438,3,">propio</wi>,
 <wi type="G" value="235,5,">sino</wi>
 <wi type="G" value="1538,9,">cada quien</wi>
 por 
@@ -6513,10 +6517,12 @@ together not for the better but for the worse.
 <wi type="G" value="3756,7,">no</wi>
 <wi type="G" value="4905,15,">se juntan</wi>
 <wi type="G" value="1519,8,">para</wi>
-<wi type="G" value="2909,10,"><wi type="G" value="3588,9,"/>lo mejor</wi>
+<wi type="G" value="3588,9,">lo</wi>
+<wi type="G" value="2909,10,">mejor</wi>
 <wi type="G" value="235,11,">sino</wi>
 <wi type="G" value="1519,12,">para</wi>
-<wi type="G" value="2276,14,"><wi type="G" value="3588,13,"/>lo peor</wi>.
+<wi type="G" value="3588,13,">lo</wi>
+<wi type="G" value="2276,14,">peor</wi>.
 </t>
 </sv>
 
