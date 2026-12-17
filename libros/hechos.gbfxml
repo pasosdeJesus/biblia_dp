@@ -4646,8 +4646,8 @@ de
 <wi type="G" value="221,14,">los alejandrinos</wi>,
 <wi type="G" value="2532,15,">y</wi>
 <wi type="G" value="575,17,">de</wi>
-<wi type="G" value="3588,16,">aquellos</wi>
-<wi type="G" value="2791,18,">de Cicilia</wi>
+<wi type="G" value="3588,16,">aquellos de</wi>
+<wi type="G" value="2791,18,">Cicilia</wi>
 <wi type="G" value="2532,19,">y</wi>
 de <wi type="G" value="773,20,">Asia</wi>
 se <wi type="G" value="450,1,">levantaron</wi>
@@ -10729,8 +10729,8 @@ el <wi type="G" value="2846,20,"><wi type="G" value="3588,19,"/>camarero</wi>
 <wi type="G" value="5561,30,"><wi type="G" value="3588,29,"/>país</wi>
 <wi type="G" value="5142,27,">era alimentado</wi>
 <wi type="G" value="575,31,">por</wi>
-<wi type="G" value="3588,32,">el</wi>
-<wi type="G" value="937,33,">del rey</wi>. </t>
+<wi type="G" value="3588,32,">el del</wi>
+<wi type="G" value="937,33,">rey</wi>. </t>
 </sv>
 
 <sv id="Hechos-12-21">
@@ -15578,8 +15578,8 @@ y <wi type="G" value="4100,6,">creyeron</wi>,
 <wi type="G" value="1722,7,">entre</wi>
 <wi type="G" value="3739,8,">estos</wi> estaba
 <wi type="G" value="2532,9,"/><wi type="G" value="1354,10,">Dionisio</wi>
-<wi type="G" value="3588,11,">el</wi>
-<wi type="G" value="698,12,">del Areópago</wi>,
+<wi type="G" value="3588,11,">el del</wi>
+<wi type="G" value="698,12,">Areópago</wi>,
 <wi type="G" value="2532,13,">y</wi>
 <wi type="G" value="1135,14,">una mujer</wi>
 <wi type="G" value="3686,15,">de nombre</wi>
@@ -18435,8 +18435,8 @@ not to go up to Jerusalem.
 <wi type="G" value="5037,7,">tanto</wi>
 <wi type="G" value="2249,6,">nosotros</wi>
 <wi type="G" value="2532,8,">como</wi>
-<wi type="G" value="3588,9,">los</wi>
-<wi type="G" value="1786,10,">de ese lugar</wi>
+<wi type="G" value="3588,9,">los de</wi>
+<wi type="G" value="1786,10,">ese lugar</wi>
 <wi type="G" value="3870,5,"><wi type="G" value="3588,11,"/>le</wi>
 <wi type="G" value="846,14,">pedimos</wi> que
 <wi type="G" value="3361,12,">no</wi>

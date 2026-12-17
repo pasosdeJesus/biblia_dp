@@ -8,6 +8,9 @@
 //                       palabra («los nueve», «el trigo»)
 //   articulo-morfologia G3588 vacío anidado en una palabra con la que no
 //                       concuerda (morfología Robinson del KJV2003)
+//   articulo-prep       G3588 con texto propio seguido de una palabra que
+//                       empieza por preposición española (revisar si la
+//                       preposición va en el artículo, p. ej. «lo de» + «Dios»)
 //   texto-difiere       texto español del versículo distinto a la versión
 //                       base de git (se comprueba con --diff o --texto)
 //
@@ -19,6 +22,8 @@
 //                                                  comprobación de texto)
 //   node herram/verifica-anidados.mjs --texto mateo [--base=REF]
 //   node herram/verifica-anidados.mjs --diff --base=REF
+//   node herram/verifica-anidados.mjs --apply [LIBRO...]  (corrige los
+//                                articulo-prep seguros)
 // Sale con código 1 si encuentra hallazgos.
 
 import fs from 'fs'
@@ -219,6 +224,135 @@ function compararTexto(libro, base, filtroVers) {
 }
 
 const ART = /^(el|la|los|las|lo)\b/i
+const PREP_TEXTO = /^(de|del|a|al|en|con|por|para|sin|hacia|desde|ante|entre)\s/i
+const RELATIVO_TEXTO = /\b(que|quien|quienes|cual|cuales)\b/i
+const ARTICULO_SIMPLE = /^(el|la|los|las|lo|aquel|aquella|aquellos|aquellas)$/i
+const POS_NO_PREP = new Set(['PREP', 'ADV', 'CONJ', 'PRT', 'INJ', 'COND', 'HEB', 'V'])
+
+function escaparRegex(s) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+}
+
+function aplicarPrepLibro(libro, filtroVers) {
+  const info = BOOK_MAP[libro]
+  const archivo = path.join(LIBROS, `${libro}.gbfxml`)
+  if (!info || !fs.existsSync(archivo)) return []
+  const original = fs.readFileSync(archivo, 'utf8')
+  const docViejo = new DOMParser().parseFromString(original, 'application/xml')
+  const svs = docViejo.getElementsByTagName('sv')
+  const candidatos = []
+  const capMorphCache = new Map()
+  const morphDeCap = (cap) => {
+    if (!capMorphCache.has(cap)) {
+      const osis = KJV2003_PATH_TEMPLATE
+        .replace('{book_kjv2003}', info.kjv2003)
+        .replace('{chapter_padded}', String(cap).padStart(2, '0'))
+      capMorphCache.set(cap, extractMorphFromOsisChapter(path.join(__dirname, '..', osis)))
+    }
+    return capMorphCache.get(cap)
+  }
+
+  for (let i = 0; i < svs.length; i++) {
+    const sv = svs[i]
+    const id = sv.getAttribute('id') || ''
+    if (filtroVers && !filtroVers.has(id)) continue
+    const m = id.match(/^[^-]+-(\d+)-(\d+)$/)
+    if (!m) continue
+    const cap = +m[1]
+    const ver = +m[2]
+    const wis = sv.getElementsByTagName('wi')
+    for (let k = 0; k < wis.length; k++) {
+      const w = wis[k]
+      if (!esWi(w) || !es3588(w) || vacio(w)) continue
+      const t = texto(w)
+      if (!ARTICULO_SIMPLE.test(t)) continue
+      if (w.getElementsByTagName('wi').length) continue
+      const padre = w.parentNode
+      if (!padre || padre.nodeType !== 1 || parenWi(padre)) continue
+      const hermanos = hijos(padre)
+      let j = hermanos.indexOf(w) + 1
+      while (j < hermanos.length && hermanos[j].nodeType === 3 && !hermanos[j].nodeValue.trim()) j++
+      const sig = hermanos[j]
+      if (!sig || !esWi(sig) || es3588(sig)) continue
+      if (sig.getElementsByTagName('wi').length) continue
+      const nt = texto(sig)
+      if (!PREP_TEXTO.test(nt)) continue
+      const pm = nt.match(/^(\S+)\s+/)
+      if (!pm) continue
+      const s = valorPos(w.getAttribute('value'))
+      const o = valorPos(sig.getAttribute('value'))
+      if (!s || !o) continue
+      const mv = morphDeCap(cap).get(ver)
+      const mo = mv && mv.get(`G${o.strong}-${o.pos}`)
+      if (!mo) continue
+      if (POS_NO_PREP.has(mo.morph.split('-')[0])) continue
+      candidatos.push({
+        svId: id,
+        ref: id.replace(/^[^-]+-/, '').replace('-', ':'),
+        artVal: w.getAttribute('value'),
+        sigVal: sig.getAttribute('value'),
+        artTexto: t,
+        sigTexto: nt,
+        prefijo: pm[1],
+      })
+    }
+  }
+
+  if (!candidatos.length) return []
+  let contenido = original
+  const aplicados = []
+  for (const c of candidatos) {
+    const ini = contenido.indexOf(`<sv id="${c.svId}">`)
+    if (ini < 0) continue
+    const fin = contenido.indexOf('</sv>', ini)
+    if (fin < 0) continue
+    const bloque = contenido.slice(ini, fin + 5)
+    const re = new RegExp(
+      `(<wi\\b[^>]*\\bvalue="${escaparRegex(c.artVal)}"[^>]*>)([\\s\\S]*?)(<\\/wi>)(\\s*)` +
+      `(<wi\\b[^>]*\\bvalue="${escaparRegex(c.sigVal)}"[^>]*>)([\\s\\S]*?)(<\\/wi>)`,
+      'g'
+    )
+    let hecho = false
+    const bloqueNuevo = bloque.replace(re, (todo, a1, a2, a3, a4, s1, s2, s3) => {
+      if (hecho) return todo
+      if (a2.trim() !== c.artTexto || s2.trim() !== c.sigTexto) return todo
+      if (/</.test(a2) || /</.test(s2)) return todo
+      const leadA = a2.match(/^\s*/)[0]
+      const trailA = a2.match(/\s*$/)[0]
+      const leadS = s2.match(/^\s*/)[0]
+      const trailS = s2.match(/\s*$/)[0]
+      const resto = c.sigTexto.slice(c.prefijo.length).replace(/^\s+/, '')
+      const nuevoA = leadA + c.artTexto + ' ' + c.prefijo + trailA
+      const nuevoS = leadS + resto + trailS
+      hecho = true
+      return a1 + nuevoA + a3 + a4 + s1 + nuevoS + s3
+    })
+    if (!hecho) continue
+    contenido = contenido.slice(0, ini) + bloqueNuevo + contenido.slice(fin + 5)
+    aplicados.push({
+      ...c,
+      artNuevo: `${c.artTexto} ${c.prefijo}`,
+      sigNuevo: c.sigTexto.slice(c.prefijo.length).replace(/^\s+/, ''),
+    })
+  }
+  if (!aplicados.length) return []
+
+  const docNuevo = new DOMParser().parseFromString(contenido, 'application/xml')
+  const tViejo = textosEspanoles(docViejo)
+  const tNuevo = textosEspanoles(docNuevo)
+  let textoIgual = tViejo.size === tNuevo.size
+  if (textoIgual) {
+    for (const [id, val] of tViejo) {
+      if (tNuevo.get(id) !== val) { textoIgual = false; break }
+    }
+  }
+  if (!textoIgual) {
+    console.error(`No se escribió ${archivo}: el texto español cambiaría en la verificación.`)
+    return []
+  }
+  fs.writeFileSync(archivo, contenido)
+  return aplicados
+}
 
 function revisarLibro(libro, filtroVers) {
   const info = BOOK_MAP[libro]
@@ -228,6 +362,7 @@ function revisarLibro(libro, filtroVers) {
   const svs = doc.getElementsByTagName('sv')
   const hallazgos = []
   const pendientesMorf = [] // {ref, outerVal, innerVal, texto}
+  const pendientesPrep = [] // {ref, cap, ver, artPos, sigStrong, sigPos, artTexto, sigTexto}
 
   for (let i = 0; i < svs.length; i++) {
     const sv = svs[i]
@@ -273,22 +408,46 @@ function revisarLibro(libro, filtroVers) {
           const o = valorPos(padre.getAttribute('value'))
           if (s && o) pendientesMorf.push({ ref: capver, cap, ver, artPos: s.pos, outerStrong: o.strong, outerPos: o.pos, texto: texto(padre) })
         }
+      } else if (es3588(w) && !vacio(w)) {
+        // 4. artículo con texto propio seguido de palabra con preposición inicial
+        const t = texto(w)
+        const padre = w.parentNode
+        if (t && !RELATIVO_TEXTO.test(t) && padre && padre.nodeType === 1 && !parenWi(padre)) {
+          const hermanos = hijos(padre)
+          let j = hermanos.indexOf(w) + 1
+          while (j < hermanos.length && hermanos[j].nodeType === 3 && !hermanos[j].nodeValue.trim()) j++
+          const sig = hermanos[j]
+          if (sig && esWi(sig) && !es3588(sig)) {
+            const nt = texto(sig)
+            if (PREP_TEXTO.test(nt)) {
+              const s = valorPos(w.getAttribute('value'))
+              const o = valorPos(sig.getAttribute('value'))
+              if (s && o) pendientesPrep.push({ ref: capver, cap, ver, artPos: s.pos, sigStrong: o.strong, sigPos: o.pos, artTexto: t, sigTexto: nt })
+            }
+          }
+        }
       }
     }
   }
 
-  // 3. Morfología de los artículos anidados (por capítulo, una lectura del OSIS)
+  // 3. Morfología de los artículos anidados y de la preposición separada
+  const capMorphCache = new Map()
+  const morphDeCap = (cap) => {
+    if (!capMorphCache.has(cap)) {
+      const osis = KJV2003_PATH_TEMPLATE
+        .replace('{book_kjv2003}', info.kjv2003)
+        .replace('{chapter_padded}', String(cap).padStart(2, '0'))
+      capMorphCache.set(cap, extractMorphFromOsisChapter(path.join(__dirname, '..', osis)))
+    }
+    return capMorphCache.get(cap)
+  }
   const porCap = new Map()
   for (const p of pendientesMorf) {
     if (!porCap.has(p.cap)) porCap.set(p.cap, [])
     porCap.get(p.cap).push(p)
   }
   for (const [cap, lista] of porCap) {
-    const osis = KJV2003_PATH_TEMPLATE
-      .replace('{book_kjv2003}', info.kjv2003)
-      .replace('{chapter_padded}', String(cap).padStart(2, '0'))
-    const ruta = path.join(__dirname, '..', osis)
-    const capMorph = extractMorphFromOsisChapter(ruta)
+    const capMorph = morphDeCap(cap)
     for (const p of lista) {
       const mv = capMorph.get(p.ver)
       if (!mv) continue
@@ -300,6 +459,24 @@ function revisarLibro(libro, filtroVers) {
       }
     }
   }
+  for (const p of pendientesPrep) {
+    const capMorph = morphDeCap(p.cap)
+    const mv = capMorph.get(p.ver)
+    if (!mv) continue
+    const mo = mv.get(`G${p.sigStrong}-${p.sigPos}`)
+    if (!mo) continue
+    const pos = mo.morph.split('-')[0]
+    if (['PREP', 'ADV', 'CONJ', 'PRT', 'INJ', 'COND', 'HEB', 'V'].includes(pos)) continue
+    const artMin = p.artTexto.toLowerCase()
+    const sigMin = p.sigTexto.toLowerCase()
+    const duplicada = ['de', 'del', 'a', 'al', 'en', 'con', 'por', 'para', 'sin', 'hacia', 'desde', 'ante', 'entre']
+      .some(x => artMin.split(/\s+/).includes(x) && sigMin.startsWith(x + ' '))
+    hallazgos.push({
+      ref: p.ref,
+      tipo: 'articulo-prep',
+      detalle: `G3588,${p.artPos} «${p.artTexto.slice(0, 20)}» + G${p.sigStrong},${p.sigPos} (${mo.morph}) «${p.sigTexto.slice(0, 30)}»: revisar si la preposición va en el artículo${duplicada ? ' (posible preposición duplicada)' : ''}`,
+    })
+  }
 
   return { libro, hallazgos }
 }
@@ -309,6 +486,7 @@ function parenWi(n) { return n && n.nodeType === 1 && n.tagName === 'wi' }
 function main() {
   const args = process.argv.slice(2)
   const diff = args.includes('--diff')
+  const aplicar = args.includes('--apply')
   const texto = args.includes('--texto') || diff
   const baseArg = args.find(a => a.startsWith('--base='))
   const base = baseArg ? baseArg.slice('--base='.length) : 'HEAD'
@@ -319,6 +497,21 @@ function main() {
     console.error(`No se pudo ejecutar «git diff ${base} -- libros/».`)
     process.exitCode = 1
     return
+  }
+
+  if (aplicar) {
+    for (const libro of objetivo) {
+      if (filtro && !filtro.has(libro)) continue
+      try {
+        const cambios = aplicarPrepLibro(libro, filtro ? filtro.get(libro) : null)
+        for (const c of cambios) {
+          console.log(`✏️ ${libro} ${c.ref}: «${c.artTexto}» + «${c.sigTexto}» → «${c.artNuevo}» + «${c.sigNuevo}»`)
+        }
+      } catch (e) {
+        console.error(`Error al aplicar en ${libro}: ${e.message}`)
+        process.exitCode = 1
+      }
+    }
   }
 
   let total = 0
