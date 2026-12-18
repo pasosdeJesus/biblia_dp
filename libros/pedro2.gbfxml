@@ -620,11 +620,10 @@ sinned, but cast them down to
 <wi type="G" value="5339,8,">perdonó</wi> a
 <wi type="G" value="32,5,">los ángeles</wi>
 <wi type="G" value="264,6,">que pecaron</wi>,
-<wi type="G" value="235,9,">sino que</wi>
-los
+<wi type="G" value="235,9,">sino que</wi>,
 </t>
 <rb>Tartarus
-<t xml:lang="es"><wi type="G" value="5020,12,">envió al Tártaro</wi></t><rf>
+<t xml:lang="es"><wi type="G" value="5020,12,">habiéndolos enviado al Tártaro</wi>,</t><rf>
 Tartarus is another name for Hell
 <t xml:lang="es">Concordamos con <citebib id="WEB"/> en
 mantener `enviar al Tártaro´ por similitud con el verbo
@@ -641,7 +640,7 @@ Lucas 16:23).</t>
 </rb>
 , and committed them to pits of darkness, to be reserved to judgment;
 <t xml:lang="es">
-<wi type="G" value="3860,13,">entregándolos</wi> a
+<wi type="G" value="3860,13,">los entregó</wi> a
 <wi type="G" value="4577,10,">cadenas</wi>
 <wi type="G" value="2217,11,">de oscuridad</wi>,
 <wi type="G" value="5083,16,">reservándolos</wi>
@@ -681,12 +680,12 @@ and turning the cities of Sodom and Gomorrah into ashes,
 condemned them to destruction, having made them an example to those who would
 live ungodly;
 <t xml:lang="es"><wi type="G" value="2532,1,">y</wi>
-<wi type="G" value="5077,6,">volviendo cenizas</wi>
+<wi type="G" value="5077,6,">convirtiendo en cenizas</wi>
 <wi type="G" value="4172,2,">las ciudades</wi>
 <wi type="G" value="4670,3,">de Sodoma</wi>
 <wi type="G" value="2532,4,">y</wi>
 <wi type="G" value="1116,5,">Gomorra</wi>,
-<wi type="G" value="2632,8,">condenadas</wi> a
+<wi type="G" value="2632,8,">las condenó</wi> a
 <wi type="G" value="2692,7,">destrucción</wi>,
 <wi type="G" value="5087,12,">haciéndolas</wi>
 <wi type="G" value="5262,9,">un ejemplo</wi>
@@ -699,7 +698,7 @@ live ungodly;
 and delivered righteous Lot, who was very distressed by
 the lustful life of the wicked
 <t xml:lang="es"><wi type="G" value="2532,1,">y</wi>
-<wi type="G" value="4506,12,">libro</wi> al
+<wi type="G" value="4506,12,">libró</wi> al
 <wi type="G" value="1342,2,">justo</wi>
 <wi type="G" value="3091,3,">Lot</wi>,
 <wi type="G" value="2669,4,">oprimido</wi>
@@ -821,10 +820,10 @@ in their destroying surely be destroyed,
 <wi type="G" value="1722,12,">de</wi>
 <wi type="G" value="3739,13,">lo que</wi>
 <wi type="G" value="50,14,">no conocen</wi>,
-<wi type="G" value="2704,20,">se corromperán</wi>
+<wi type="G" value="2704,20,">serán destruidos por completo</wi>
 <wi type="G" value="1722,16,">en</wi>
 <wi type="G" value="846,19,">su propia</wi>
-<wi type="G" value="5356,18,"><wi type="G" value="3588,17,"/>destrucción</wi>,</t>
+<wi type="G" value="5356,18,"><wi type="G" value="3588,17,"/>corrupción</wi>,</t>
 </sv>
 
 <sv id="2_Pedro-2-13">
@@ -842,7 +841,7 @@ de su <wi type="G" value="93,3,">injusticia</wi>;
 <wi type="G" value="4696,10,">suciedades</wi>
 <wi type="G" value="2532,11,">y</wi>
 <wi type="G" value="3470,12,">manchas</wi>,
-<wi type="G" value="1792,13,">se entrenan</wi>
+<wi type="G" value="1792,13,">se recrean</wi>
 <wi type="G" value="1722,14,">en</wi>
 <wi type="G" value="846,17,">sus</wi>
 <wi type="G" value="539,16,"><wi type="G" value="3588,15,"/>engaños</wi>
@@ -866,7 +865,7 @@ unsettled souls; having a heart trained in greed; children of cursing;
 <wi type="G" value="2192,14,">teniendo</wi>
 <wi type="G" value="2588,11,">un corazón</wi>
 <wi type="G" value="1128,12,">ejercitado</wi> en
-<wi type="G" value="4124,13,">practicas avaras</wi>;
+<wi type="G" value="4124,13,">prácticas avaras</wi>;
 <wi type="G" value="5043,16,">hijos</wi>
 <wi type="G" value="2671,15,">de maldición</wi>;
 </t>
@@ -879,7 +878,7 @@ Balaam the son of Beor, who loved the wages of wrong-doing;
 <wi type="G" value="3588,2,">el</wi>
 <wi type="G" value="3598,4,">camino</wi>
 <wi type="G" value="2117,3,">correcto</wi>,
-<wi type="G" value="4105,5,">se perdieron</wi>,
+<wi type="G" value="4105,5,">se extraviaron</wi>,
 <wi type="G" value="1811,6,">habiendo seguido</wi>
 <wi type="G" value="3588,7,">el</wi>
 <wi type="G" value="3598,8,">camino</wi>
@@ -902,7 +901,7 @@ stopped the madness of the prophet.
 <wi type="G" value="1649,1,">reprendido</wi>
 <wi type="G" value="3892,5,">por</wi>
 <wi type="G" value="2398,4,">su</wi>
-<wi type="GC" value="5">desobediencia</wi>.
+<wi type="GC" value="5">transgresión</wi>.
 <wi type="G" value="5268,6,">Un burro</wi>
 <wi type="G" value="880,7,">mudo</wi>
 <wi type="G" value="5350,11,">habló</wi>
@@ -943,17 +942,18 @@ reserved forever.
 For, uttering great swelling words of emptiness, they
 entice in the lusts of the flesh, by licentiousness, those who are indeed
 escaping from those who live in error;
-<t xml:lang="es"><wi type="G" value="1063,2,">Pues</wi>,
-<wi type="G" value="5350,4,">hablan</wi>
-<wi type="G" value="5246,1,">hinchados</wi>
-<wi type="G" value="3153,3,">de futilidad</wi>,
+<t xml:lang="es"><wi type="G" value="1063,2,">Pues</wi>
+<wi type="G" value="5350,4,">profiriendo</wi>
+<wi type="G" value="5246,1,">palabras hinchadas</wi>
+<wi type="G" value="3153,3,">de vanidad</wi>,
 <wi type="G" value="1185,5,">seducen</wi>
 <wi type="G" value="1722,6,">con</wi>
 <wi type="G" value="1939,7,">los deseos</wi>
 <wi type="G" value="4561,8,">de la carne</wi>
 <wi type="G" value="766,9,">en lujuria</wi>,
-a <wi type="G" value="3689,11,">los limpios</wi>
-<wi type="G" value="668,12,"><wi type="G" value="3588,10,"/>que habían escapado</wi>
+a <wi type="G" value="3588,10,">los</wi>
+<wi type="G" value="668,12,">que habían escapado</wi>
+<wi type="G" value="3689,11,">realmente</wi>
 <wi type="G" value="3588,13,">de los que</wi>
 <wi type="G" value="390,16,">viven</wi>
 <wi type="G" value="1722,14,">en</wi>
