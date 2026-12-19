@@ -1617,7 +1617,7 @@ Lord forever.
 <t xml:lang="es">
 <wi type="G" value="1899,1,">entonces</wi>
 <wi type="G" value="2249,2,">nosotros</wi>
-<wi type="G" value="2198,4,"><wi type="G" value="3588,3,"/>que estamos vivos</wi>,
+<wi type="G" value="3588,3,">que</wi> <wi type="G" value="2198,4,">estamos vivos</wi>,
 <wi type="G" value="3588,5,">los que</wi>
 <wi type="G" value="4035,6,">que quedamos</wi>,
 <wi type="G" value="726,10,">seremos arrebatados</wi>

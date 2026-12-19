@@ -1023,7 +1023,7 @@ practice the same things.
 <wi type="G" value="5599,4,">oh</wi>
 <wi type="G" value="444,5,">hombre</wi>,
 <wi type="G" value="3956,6,">todos los</wi>
-<wi type="G" value="2919,8,"><wi type="G" value="3588,7,"/>que juzguen</wi>.
+<wi type="G" value="3588,7,">que</wi> <wi type="G" value="2919,8,">juzguen</wi>.
 <wi type="G" value="1063,11,">Pues</wi>
 <wi type="G" value="1722,9,">en</wi>
 <wi type="G" value="3739,10,">aquello</wi>
@@ -1229,7 +1229,7 @@ Greek.
 <wi type="G" value="3956,5,">cada</wi>
 <wi type="G" value="5590,6,">alma</wi>
 <wi type="G" value="444,7,">del hombre</wi>
-<wi type="G" value="2716,9,"><wi type="G" value="3588,8,"/>que hace</wi>
+<wi type="G" value="3588,8,">que</wi> <wi type="G" value="2716,9,">hace</wi>
 <wi type="G" value="3588,10,">el</wi>
 <wi type="G" value="2556,11,">mal</wi>,
 <wi type="G" value="4412,14,">primero</wi>
@@ -5013,7 +5013,7 @@ So now it is no more I that do it, but sin which dwells in me.
 <wi type="G" value="2716,5,">haga</wi>,
 <wi type="G" value="235,7,">sino</wi>
 <wi type="G" value="266,12,">el pecado</wi>
-<wi type="G" value="3611,9,"><wi type="G" value="3588,8,"/>que mora</wi>
+<wi type="G" value="3588,8,">que</wi> <wi type="G" value="3611,9,">mora</wi>
 <wi type="G" value="1722,10,">en</wi>
 <wi type="G" value="1698,11,">mí</wi>. 
 </t>
@@ -5096,7 +5096,7 @@ sin which dwells in me.
 <wi type="G" value="2716,11,">haga</wi>,
 <wi type="G" value="235,13,">sino</wi>
 <wi type="G" value="266,18,">el pecado</wi>
-<wi type="G" value="3611,15,"><wi type="G" value="3588,14,"/>que mora</wi>
+<wi type="G" value="3588,14,">que</wi> <wi type="G" value="3611,15,">mora</wi>
 <wi type="G" value="1722,16,">en</wi>
 <wi type="G" value="1698,17,">mí</wi>.
 </t>
@@ -5540,7 +5540,7 @@ who dwells in you.
 <wi type="G" value="1223,25,">por medio de</wi>
 <wi type="G" value="846,28,">Su</wi>
 <wi type="G" value="4151,29,">Espíritu</wi>
-<wi type="G" value="1774,27,"><wi type="G" value="3588,26,"/>que mora</wi>
+<wi type="G" value="3588,26,">que</wi> <wi type="G" value="1774,27,">mora</wi>
 <wi type="G" value="1722,30,">en</wi>
 <wi type="G" value="5213,31,">ustedes</wi>. 
 </t>
@@ -5699,7 +5699,7 @@ to be compared with the glory which will be revealed toward us.
 <wi type="G" value="514,5,">dignos</wi>
 <wi type="G" value="4314,11,">respecto a</wi>
 <wi type="G" value="1391,14,">la gloria</wi>
-<wi type="G" value="3195,13,"><wi type="G" value="3588,12,"/>que será</wi>
+<wi type="G" value="3588,12,">que</wi> <wi type="G" value="3195,13,">será</wi>
 <wi type="G" value="601,15,">revelada</wi>
 <wi type="G" value="1519,16,">en</wi>
 <wi type="G" value="2248,17,">nosotros</wi>. 
@@ -6137,7 +6137,7 @@ el Cristo está aquí, el que está muerto, y más, el que resucitó.´
 </rf>
 </rb>
 <t xml:lang="es">
-<wi type="G" value="599,6,"><wi type="G" value="3588,5,"/>que murió</wi>,
+<wi type="G" value="3588,5,">que</wi> <wi type="G" value="599,6,">murió</wi>,
 <wi type="G" value="1161,8,">sí</wi>,
 <wi type="G" value="3123,7,">más bien</wi>,
 <wi type="G" value="1453,10,">resucitado</wi>,
@@ -7337,7 +7337,7 @@ de la ley, quien en Él crea, es justo.´ </t>
 <wi type="G" value="1519,5,">para</wi>
 <wi type="G" value="1343,6,">justicia</wi>
 <wi type="G" value="3956,7,">de todo aquel</wi>
-<wi type="G" value="4100,9,"><wi type="G" value="3588,8,"/>que crea</wi>. 
+<wi type="G" value="3588,8,">que</wi> <wi type="G" value="4100,9,">crea</wi>. 
 </t>
 </sv>
 
@@ -9000,7 +9000,7 @@ que
 <wi type="G" value="3427,8,">me</wi>
 <wi type="G" value="1325,7,"><wi type="G" value="3588,6,"/>fue dada</wi>,
 <wi type="G" value="3956,9,">a cada hombre</wi>
-<wi type="G" value="5607,11,"><wi type="G" value="3588,10,"/>que está</wi>
+<wi type="G" value="3588,10,">que</wi> <wi type="G" value="5607,11,">está</wi>
 <wi type="G" value="1722,12,">entre</wi>
 <wi type="G" value="5213,13,">ustedes</wi>, que 
 </t>
@@ -10042,7 +10042,7 @@ stand.
 ¿<wi type="G" value="5101,2,">Quién</wi>
 <wi type="G" value="1488,3,">eres</wi>
 <wi type="G" value="4771,1,">tu</wi>,
-<wi type="G" value="2919,5,"><wi type="G" value="3588,4,"/>que juzgas</wi>
+<wi type="G" value="3588,4,">que</wi> <wi type="G" value="2919,5,">juzgas</wi>
 <wi type="G" value="3610,7,">al siervo</wi>
 <wi type="G" value="245,6,">de otro</wi>? Ante
 <wi type="G" value="2398,9,"><wi type="G" value="3588,8,"/>su propio</wi>
@@ -11898,7 +11898,7 @@ the household of Narcissus, who are in the Lord.
 <wi type="G" value="3588,7,">los</wi>
 <wi type="G" value="1537,8,">de</wi>
 <wi type="G" value="3488,10,"><wi type="G" value="3588,9,"/>Narciso</wi>,
-<wi type="G" value="5607,12,"><wi type="G" value="3588,11,"/>quienes están</wi>
+<wi type="G" value="3588,11,">quienes</wi> <wi type="G" value="5607,12,">están</wi>
 <wi type="G" value="1722,13,">en</wi>
 <wi type="G" value="2962,14,">el Señor</wi>. 
 </t>
@@ -12196,7 +12196,7 @@ I, Tertius, who write the letter, greet you in the Lord.
 <t xml:lang="es">
 <wi type="G" value="1473,3,">Yo</wi>,
 <wi type="G" value="5060,4,">Tercio</wi>,
-<wi type="G" value="1125,6,"><wi type="G" value="3588,5,"/>quien escribe</wi>
+<wi type="G" value="3588,5,">quien</wi> <wi type="G" value="1125,6,">escribe</wi>
 <wi type="G" value="3588,7,">la</wi>
 <wi type="G" value="1992,8,">epístola</wi>,
 <wi type="G" value="5209,2,">te</wi>

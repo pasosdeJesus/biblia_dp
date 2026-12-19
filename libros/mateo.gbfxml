@@ -2746,7 +2746,7 @@ For they shall inherit the earth.
 <fr>Blessed are those who hunger and thirst after righteousness,
 <t xml:lang="es">
 <wi type="G" value="3107,1,">Benditos</wi>
-<wi type="G" value="3983,3,"><wi type="G" value="3588,2,"/>quienes tengan hambre</wi>
+<wi type="G" value="3588,2,">quienes</wi> <wi type="G" value="3983,3,">tengan hambre</wi>
 <wi type="G" value="2532,4,">y</wi>
 <wi type="G" value="1372,5,">sed</wi> de
 <wi type="G" value="3588,6,"/>
@@ -4234,7 +4234,7 @@ openly.
 <wi type="G" value="2532,9,">y entonces</wi>
 <wi type="G" value="4675,12,">tu</wi>
 <wi type="G" value="3962,11,"><wi type="G" value="3588,10,"/>Padre</wi>
-<wi type="G" value="991,14,"><wi type="G" value="3588,13,"/>que ve</wi>
+<wi type="G" value="3588,13,">que</wi> <wi type="G" value="991,14,">ve</wi>
 <wi type="G" value="1722,15,">en</wi>
 <wi type="G" value="2927,17,"><wi type="G" value="3588,16,"/>secreto</wi>
 <wi type="G" value="846,18,"><wi type="G" value="591,19,"><wi type="G" value="4671,20,">te recompensará</wi></wi></wi>
@@ -5386,7 +5386,7 @@ seeks finds. To him who knocks it will be opened.
 <wi type="G" value="154,4,">que pida</wi>,
 <wi type="G" value="2983,5,">recibirá</wi>;
 <wi type="G" value="2532,6,">y</wi>
-<wi type="G" value="2212,8,"><wi type="G" value="3588,7,"/>quien busca</wi>,
+<wi type="G" value="3588,7,">quien</wi> <wi type="G" value="2212,8,">busca</wi>,
 <wi type="G" value="2147,9,">encontrará</wi>;
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="3588,11,">a</wi>
@@ -5532,7 +5532,7 @@ the way that leads to destruction, and many are those who enter in by it.
 <wi type="G" value="2149,11,">amplio</wi>
 <wi type="G" value="3588,12,">el</wi>
 <wi type="G" value="3598,13,">camino</wi>
-<wi type="G" value="520,15,"><wi type="G" value="3588,14,"/>que conduce</wi>
+<wi type="G" value="3588,14,">que</wi> <wi type="G" value="520,15,">conduce</wi>
 <wi type="G" value="1519,16,">a</wi>
 <wi type="G" value="3588,17,">la</wi>
 <wi type="G" value="684,18,">destrucción</wi>,
@@ -5576,7 +5576,7 @@ La palabra `angosto´ es tomada de <citebib id="LAT"/>
 es
 <wi type="G" value="3588,7,">el</wi>
 <wi type="G" value="3598,8,">camino</wi>
-<wi type="G" value="520,10,"><wi type="G" value="3588,9,"/>que conduce</wi>
+<wi type="G" value="3588,9,">que</wi> <wi type="G" value="520,10,">conduce</wi>
 <wi type="G" value="1519,11,">a</wi>
 <wi type="G" value="3588,12,">la</wi>
 <wi type="G" value="2222,13,">vida</wi>!
@@ -7102,7 +7102,7 @@ esto,
 <wi type="G" value="1392,7,">dio gloria</wi>
 <wi type="G" value="3588,8,">a</wi>
 <wi type="G" value="2316,9,">Dios</wi>,
-<wi type="G" value="1325,11,"><wi type="G" value="3588,10,"/>quien le había dado</wi>
+<wi type="G" value="3588,10,">quien</wi> <wi type="G" value="1325,11,">le había dado</wi>
 <wi type="G" value="5108,13,">tal</wi>
 <wi type="G" value="1849,12,"><wi type="G" value="3588,14,"/>autoridad</wi>
 <wi type="G" value="444,15,">a los hombres</wi>.
@@ -7988,7 +7988,7 @@ John, his brother;
 <wi type="G" value="5023,8,">estos</wi>:
 <wi type="G" value="4413,9,">el primero</wi>,
 <wi type="G" value="4613,10,">Simón</wi>,
-<wi type="G" value="3004,12,"><wi type="G" value="3588,11,"/>quien es llamado</wi>
+<wi type="G" value="3588,11,">quien</wi> <wi type="G" value="3004,12,">es llamado</wi>
 <wi type="G" value="4074,13,">Pedro</wi>;
 <wi type="G" value="2532,14,"/><wi type="G" value="406,15,">Andrés</wi>,
 <wi type="G" value="846,18,"><wi type="G" value="3588,16,"/>su</wi>
@@ -8026,7 +8026,7 @@ Thaddaeus;
 </t>
 <rb xml:lang="es"><wi type="G" value="2532,13,">y</wi>
 <wi type="G" value="3002,14,">Lebeo</wi>
-<wi type="G" value="1941,16,"><wi type="G" value="3588,15,"/>quien era llamado</wi>
+<wi type="G" value="3588,15,">quien</wi> <wi type="G" value="1941,16,">era llamado</wi>
 <wi type="G" value="2280,17,">Tadeo</wi><rf>
 <citebib id="WEB"/> dice `cuyo apellido era Tadeo,´ <citebib id="Peshitta"/> dice `quien era llamado Tadeo,´ tanto
 <citebib id="DiosHablaHoy"/> como <citebib id="DieBibel"/> como <citebib id="LAT"/> sólo dicen `Tadeo.´
@@ -9536,7 +9536,7 @@ come.
 <fr>
 He who has ears to hear, let him hear.
 <t xml:lang="es">
-<wi type="G" value="2192,2,"><wi type="G" value="3588,1,"/>Quien tenga</wi>
+<wi type="G" value="3588,1,">Quien</wi> <wi type="G" value="2192,2,">tenga</wi>
 <wi type="G" value="3775,3,">oídos</wi>
 <wi type="G" value="191,4,">para escuchar</wi>,
 <wi type="G" value="191,5,">que escuche</wi>.
@@ -9698,7 +9698,7 @@ and ashes.
 <wi type="G" value="1487,8,">si</wi>
 <wi type="G" value="3588,14,">las</wi>
 <wi type="G" value="1411,15,">obras poderosas</wi>
-<wi type="G" value="1096,17,"><wi type="G" value="3588,16,"/>que se han hecho</wi>
+<wi type="G" value="3588,16,">que</wi> <wi type="G" value="1096,17,">se han hecho</wi>
 <wi type="G" value="1722,18,">en</wi>
 <wi type="G" value="5213,19,">ustedes</wi>
 <wi type="G" value="1096,13,">se hubieran hecho</wi>
@@ -9762,7 +9762,7 @@ Sodom which were done in you, it would have remained until this day.
 <t xml:lang="es">
 <wi type="G" value="2532,1,"/><wi type="G" value="4771,2,">Tu</wi>,
 <wi type="G" value="2584,3,">Capernaum</wi>,
-<wi type="G" value="5312,8,"><wi type="G" value="3588,4,"/>que eres exaltada</wi>
+<wi type="G" value="3588,4,">que</wi> <wi type="G" value="5312,8,">eres exaltada</wi>
 <wi type="G" value="2193,5,">hasta</wi>
 <wi type="G" value="3588,6,">el</wi>
 <wi type="G" value="3772,7,">cielo</wi>,
@@ -9773,7 +9773,7 @@ Sodom which were done in you, it would have remained until this day.
 <wi type="G" value="1487,13,">si</wi>
 <wi type="G" value="3588,17,">las</wi>
 <wi type="G" value="1411,18,">poderosas obras</wi>
-<wi type="G" value="1096,20,"><wi type="G" value="3588,19,"/>que se han hecho</wi>
+<wi type="G" value="3588,19,">que</wi> <wi type="G" value="1096,20,">se han hecho</wi>
 <wi type="G" value="1722,21,">en</wi>
 <wi type="G" value="4671,22,">ti</wi>
 <wi type="G" value="1096,16,">se hubieran hecho</wi>
@@ -9917,7 +9917,7 @@ and I will give you rest.
 <wi type="G" value="4314,2,">a</wi>
 <wi type="G" value="3165,3,">mi</wi>,
 <wi type="G" value="3956,4,">todos</wi> ustedes
-<wi type="G" value="2872,6,"><wi type="G" value="3588,5,"/>que trabajan</wi>
+<wi type="G" value="3588,5,">que</wi> <wi type="G" value="2872,6,">trabajan</wi>
 <wi type="G" value="2532,7,">y</wi>
 <wi type="G" value="5412,8,">llevan pesadas cargas</wi>,
 <wi type="G" value="2504,9,">y</wi>
@@ -11653,7 +11653,7 @@ In them the prophecy of Isaiah is fulfilled, which says,
 <wi type="G" value="3588,5,">la</wi>
 <wi type="G" value="4394,6,">profecía</wi>
 <wi type="G" value="2268,7,">de Isaías</wi>,
-<wi type="G" value="3004,9,"><wi type="G" value="3588,8,"/>que dice</wi>,
+<wi type="G" value="3588,8,">que</wi> <wi type="G" value="3004,9,">dice</wi>,
 </t>
 </fr><fp><fr>
 `By hearing you will hear,
@@ -11946,7 +11946,7 @@ deceitfulness of riches choke the word, and he becomes unfruitful.
 <wi type="G" value="173,5,">espinas</wi>,
 <wi type="G" value="2076,8,">es</wi>
 <wi type="G" value="3778,7,">aquel</wi>
-<wi type="G" value="191,12,"><wi type="G" value="3588,9,"/>que escucha</wi>
+<wi type="G" value="3588,9,">que</wi> <wi type="G" value="191,12,">escucha</wi>
 <wi type="G" value="3588,10,">la</wi>
 <wi type="G" value="3056,11,">palabra</wi>,
 <wi type="G" value="2532,13,"/>pero
@@ -11988,7 +11988,7 @@ some one hundred times as much, some sixty, and some thirty.»
 <wi type="G" value="2570,7,"><wi type="G" value="3588,6,"/>buena</wi>,
 <wi type="G" value="2076,10,">es</wi>
 <wi type="G" value="3778,9,">aquel</wi>
-<wi type="G" value="191,14,"><wi type="G" value="3588,11,"/>que escucha</wi>
+<wi type="G" value="3588,11,">que</wi> <wi type="G" value="191,14,">escucha</wi>
 <wi type="G" value="3588,12,">la</wi>
 <wi type="G" value="3056,13,">palabra</wi>
 <wi type="G" value="2532,15,">y</wi> la
@@ -14199,7 +14199,7 @@ into the mouth passes into the belly, and then out of the body?
 <wi type="G" value="3539,2,">entienden</wi>
 <wi type="G" value="3754,3,">que</wi>
 <wi type="G" value="3956,4,">cualquier cosa</wi>
-<wi type="G" value="1531,6,"><wi type="G" value="3588,5,"/>que entre</wi>
+<wi type="G" value="3588,5,">que</wi> <wi type="G" value="1531,6,">entre</wi>
 <wi type="G" value="1519,7,">a</wi>
 <wi type="G" value="3588,8,">la</wi>
 <wi type="G" value="4750,9,">boca</wi>
@@ -14270,7 +14270,7 @@ but to eat with unwashed hands doesn´t defile the man.»
 <t xml:lang="es">
 <wi type="G" value="5023,1,">Estas</wi>
 <wi type="G" value="2076,2,">son</wi> las cosas
-<wi type="G" value="2840,4,"><wi type="G" value="3588,3,"/>que hacen impuro</wi>
+<wi type="G" value="3588,3,">que</wi> <wi type="G" value="2840,4,">hacen impuro</wi>
 <wi type="G" value="3588,5,">al</wi>
 <wi type="G" value="444,6,">hombre</wi>;
 <wi type="G" value="1161,8,"><wi type="G" value="3588,7,"/>pero</wi>
@@ -14450,7 +14450,7 @@ from their masters´ table.»
 <wi type="G" value="575,11,">de</wi>
 <wi type="G" value="3588,12,">los</wi>
 <wi type="G" value="5589,13,">pedazos</wi>
-<wi type="G" value="4098,15,"><wi type="G" value="3588,14,"/>que caen</wi>
+<wi type="G" value="3588,14,">que</wi> <wi type="G" value="4098,15,">caen</wi>
 <wi type="G" value="575,16,">de</wi>
 <wi type="G" value="3588,17,">la</wi>
 <wi type="G" value="5132,18,">mesa</wi>
@@ -16534,7 +16534,7 @@ the depths of the sea.
 <wi type="G" value="3588,6,">de</wi>
 <wi type="G" value="5130,8,">estos</wi>
 <wi type="G" value="3398,7,">pequeños</wi>
-<wi type="G" value="4100,10,"><wi type="G" value="3588,9,"/>que cree</wi>
+<wi type="G" value="3588,9,">que</wi> <wi type="G" value="4100,10,">cree</wi>
 <wi type="G" value="1519,11,">en</wi>
 <wi type="G" value="1691,12,">mi</wi>,
 <wi type="G" value="4851,13,">sería mejor</wi>
@@ -19409,7 +19409,7 @@ Lord! Hosanna in the highest!»
 <wi type="G" value="3793,3,">La multitud</wi>
 <wi type="G" value="3588,1,"/>
 <wi type="G" value="1161,2,"/>
-<wi type="G" value="4254,5,"><wi type="G" value="3588,4,"/>que iba adelante de</wi> Él,
+<wi type="G" value="3588,4,">que</wi> <wi type="G" value="4254,5,">iba adelante de</wi> Él,
 <wi type="G" value="2532,6,">y</wi>
 <wi type="G" value="3588,7,">la</wi>
 <wi type="G" value="190,8,">que lo seguía</wi>
@@ -21877,7 +21877,7 @@ the temple, he is obligated.´
 <wi type="G" value="5213,2,">de ustedes</wi>
 <wi type="G" value="3595,3,">guías</wi>
 <wi type="G" value="5185,4,">ciegos</wi>!
-<wi type="G" value="3004,6,"><wi type="G" value="3588,5,"/>que dicen</wi>,
+<wi type="G" value="3588,5,">que</wi> <wi type="G" value="3004,6,">dicen</wi>,
 `<wi type="G" value="3739,7,">Quien</wi>
 <wi type="G" value="302,8,"/><wi type="G" value="3660,9,">jure</wi>
 <wi type="G" value="1722,10,">por</wi>
@@ -21920,7 +21920,7 @@ the temple that sanctifies the gold?
 <wi type="G" value="2228,10,">o</wi>
 <wi type="G" value="3588,11,">el</wi>
 <wi type="G" value="3485,12,">templo</wi>
-<wi type="G" value="37,14,"><wi type="G" value="3588,13,"/>que santifica</wi>
+<wi type="G" value="3588,13,">que</wi> <wi type="G" value="37,14,">santifica</wi>
 <wi type="G" value="3588,15,">el</wi>
 <wi type="G" value="5557,16,">oro</wi>?
 </t>
@@ -21966,7 +21966,7 @@ or the altar that sanctifies the gift?
 <wi type="G" value="2228,9,">o</wi>
 <wi type="G" value="3588,10,">el</wi>
 <wi type="G" value="2379,11,">altar</wi>
-<wi type="G" value="37,13,"><wi type="G" value="3588,12,"/>que santifica</wi>
+<wi type="G" value="3588,12,">que</wi> <wi type="G" value="37,13,">santifica</wi>
 <wi type="G" value="3588,14,">la</wi>
 <wi type="G" value="1435,15,">ofrenda</wi>?
 </t>
@@ -21999,7 +21999,7 @@ He who swears by the temple, swears by it,
 and by him who was living in it.
 <t xml:lang="es">
 <wi type="G" value="2532,1,">Y</wi>
-<wi type="G" value="3660,3,"><wi type="G" value="3588,2,"/>quien jura</wi>
+<wi type="G" value="3588,2,">quien</wi> <wi type="G" value="3660,3,">jura</wi>
 <wi type="G" value="1722,4,">por</wi>
 <wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="3485,6,">templo</wi>
@@ -22039,7 +22039,7 @@ throne of God, and by him who sits on it.
 <wi type="G" value="2316,12,">Dios</wi>,
 <wi type="G" value="2532,13,">y</wi>
 <wi type="G" value="1722,14,">por</wi>
-<wi type="G" value="2521,16,"><wi type="G" value="3588,15,"/>quien está sentado</wi>
+<wi type="G" value="3588,15,">quien</wi> <wi type="G" value="2521,16,">está sentado</wi>
 <wi type="G" value="1883,17,">sobre</wi>
 <wi type="G" value="846,18,">este</wi>.
 </t>
@@ -22114,7 +22114,7 @@ swallow a camel!
 ¡Ustedes
 <wi type="G" value="3595,1,">guías</wi>
 <wi type="G" value="5185,2,">ciegos</wi>,
-<wi type="G" value="1368,4,"><wi type="G" value="3588,3,"/>que cuelan</wi>
+<wi type="G" value="3588,3,">que</wi> <wi type="G" value="1368,4,">cuelan</wi>
 <wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="2971,6,">mosquito</wi>
 <wi type="G" value="1161,8,"><wi type="G" value="3588,7,"/>pero</wi>
@@ -22472,7 +22472,7 @@ would not!
 <t xml:lang="es">
 «¡<wi type="G" value="2419,1,">Jerusalén</wi>,
 <wi type="G" value="2419,2,">Jerusalén</wi>,
-<wi type="G" value="615,4,"><wi type="G" value="3588,3,"/>que asesinas</wi>
+<wi type="G" value="3588,3,">que</wi> <wi type="G" value="615,4,">asesinas</wi>
 <wi type="G" value="3588,5,">a los</wi>
 <wi type="G" value="4396,6,">profetas</wi>
 <wi type="G" value="2532,7,">y</wi>
@@ -22881,7 +22881,7 @@ holy place (let the reader understand),
 <wi type="G" value="946,5,">abominación</wi>
 <wi type="G" value="3588,6,">de la</wi>
 <wi type="G" value="2050,7,">desolación</wi>
-<wi type="G" value="4483,9,"><wi type="G" value="3588,8,"/>que fue dicha</wi>
+<wi type="G" value="3588,8,">que</wi> <wi type="G" value="4483,9,">fue dicha</wi>
 <wi type="G" value="1223,10,">por</wi>
 <wi type="G" value="1158,11,">Daniel</wi>
 <wi type="G" value="3588,12,">el</wi>
@@ -25193,7 +25193,7 @@ chief priests,
 <wi type="G" value="1520,3,">uno</wi>
 <wi type="G" value="3588,4,">de los</wi>
 <wi type="G" value="1427,5,">doce</wi>,
-<wi type="G" value="3004,7,"><wi type="G" value="3588,6,"/>que se llamaba</wi>
+<wi type="G" value="3588,6,">que</wi> <wi type="G" value="3004,7,">se llamaba</wi>
 <wi type="G" value="2455,8,">Judas</wi>
 <wi type="G" value="2469,9,">Iscariote</wi>,
 <wi type="G" value="4198,2,">fue</wi>
@@ -26161,7 +26161,7 @@ will die by the sword.
 <wi type="G" value="5117,12,"><wi type="G" value="3588,11,"/>lugar</wi>,
 <wi type="G" value="1063,15,">pues</wi>
 <wi type="G" value="3956,14,">aquellos</wi>
-<wi type="G" value="2983,17,"><wi type="G" value="3588,16,"/>que toman</wi>
+<wi type="G" value="3588,16,">que</wi> <wi type="G" value="2983,17,">toman</wi>
 <wi type="G" value="3162,18,">la espada</wi>
 <wi type="G" value="622,21,">morirán</wi>
 <wi type="G" value="1722,19,">con</wi>
@@ -27145,7 +27145,7 @@ to you? Barabbas, or Jesus, who is called Christ?»
 <wi type="G" value="912,12,">Barrabás</wi>,
 <wi type="G" value="2228,13,">o</wi> a
 <wi type="G" value="2424,14,">Jesús</wi>,
-<wi type="G" value="3004,16,"><wi type="G" value="3588,15,"/>quien es llamado</wi>
+<wi type="G" value="3588,15,">quien</wi> <wi type="G" value="3004,16,">es llamado</wi>
 <wi type="G" value="5547,17,">Cristo</wi>?»
 </t>
 </sv>
@@ -27255,7 +27255,7 @@ Christ?»
 <wi type="G" value="4160,7,">debo hacer</wi>
 <wi type="G" value="3767,6,">entonces</wi>
 <wi type="G" value="2424,8,">con Jesús</wi>,
-<wi type="G" value="3004,10,"><wi type="G" value="3588,9,"/>quien es llamado</wi>
+<wi type="G" value="3588,9,">quien</wi> <wi type="G" value="3004,10,">es llamado</wi>
 <wi type="G" value="5547,11,">Cristo</wi>?»
 </t>
 <cl/>
@@ -27791,7 +27791,7 @@ same reproach.
 <wi type="G" value="3588,1,"/>
 <wi type="G" value="1161,2,"/><wi type="G" value="3588,5,">los</wi>
 <wi type="G" value="3027,6,">ladrones</wi>
-<wi type="G" value="4957,8,"><wi type="G" value="3588,7,"/>que estaban crucificados</wi> con
+<wi type="G" value="3588,7,">que</wi> <wi type="G" value="4957,8,">estaban crucificados</wi> con
 <wi type="G" value="846,9,">Él</wi>,
 <wi type="G" value="846,11,">le</wi>
 <wi type="G" value="3679,10,">reprochaban</wi>
@@ -28695,7 +28695,7 @@ So they took the money and did as they were told. This saying was spread
 abroad among the Jews, and continues until this day.
 <t xml:lang="es">
 <wi type="G" value="1161,2,">Así</wi>
-<wi type="G" value="2983,3,"><wi type="G" value="3588,1,"/>que tomaron</wi>
+<wi type="G" value="3588,1,">que</wi> <wi type="G" value="2983,3,">tomaron</wi>
 <wi type="G" value="3588,4,">el</wi>
 <wi type="G" value="694,5,">dinero</wi>
 <wi type="G" value="4160,6,">e hicieron</wi>

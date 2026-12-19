@@ -1762,7 +1762,7 @@ from your pleasures that war in your members?
 <wi type="G" value="1537,9,">de</wi>
 <wi type="G" value="5216,12,">sus</wi>
 <wi type="G" value="2237,11,"><wi type="G" value="3588,10,"/>placeres</wi>
-<wi type="G" value="4754,14,"><wi type="G" value="3588,13,"/>que hacen guerra</wi>
+<wi type="G" value="3588,13,">que</wi> <wi type="G" value="4754,14,">hacen guerra</wi>
 <wi type="G" value="1722,15,">en</wi>
 <wi type="G" value="5216,18,">sus</wi>
 <wi type="G" value="3196,17,"><wi type="G" value="3588,16,"/>miembros</wi>?

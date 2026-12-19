@@ -2159,7 +2159,7 @@ his hand withered,
 <wi type="G" value="2532,1,"/><wi type="G" value="3004,2,">Él le había dicho</wi>
 <wi type="G" value="1519,11,">al</wi>
 <wi type="G" value="444,4,"><wi type="G" value="3588,3,"/>hombre</wi>
-<wi type="G" value="2192,7,"><wi type="G" value="3588,5,"/>que tenía</wi>
+<wi type="G" value="3588,5,">que</wi> <wi type="G" value="2192,7,">tenía</wi>
 <wi type="G" value="3588,8,">la</wi>
 <wi type="G" value="5495,9,">mano</wi>
 <wi type="G" value="3583,6,">seca</wi>, 
@@ -3608,7 +3608,7 @@ and more will be given to you who hear.
 <wi type="G" value="2532,13,">y</wi>
 <wi type="G" value="4369,14,">más se les dará</wi>
 <wi type="G" value="5213,15,">a ustedes</wi>
-<wi type="G" value="191,17,"><wi type="G" value="3588,16,"/>que escuchan</wi>. 
+<wi type="G" value="3588,16,">que</wi> <wi type="G" value="191,17,">escuchan</wi>. 
 </t>
 </fr>
 </sv>
@@ -4392,7 +4392,7 @@ de
 <sv id="Marcos-5-14">
 Those who fed them fled, and told it in the city and in the country.
 <t xml:lang="es">
-<wi type="G" value="1006,3,"><wi type="G" value="3588,1,"/>Quienes alimentaban</wi>
+<wi type="G" value="3588,1,">Quienes</wi> <wi type="G" value="1006,3,">alimentaban</wi>
 <wi type="G" value="1161,2,"/><wi type="G" value="3588,4,">a los</wi>
 <wi type="G" value="5519,5,">cerdos</wi>
 <wi type="G" value="5343,6,">huyeron</wi>,
@@ -5962,9 +5962,9 @@ much as to eat.
 <wi type="G" value="1063,16,">Pues</wi>
 <wi type="G" value="2258,15,">habían</wi>
 <wi type="G" value="4183,22,">muchos</wi>
-<wi type="G" value="2064,18,"><wi type="G" value="3588,17,"/>que venían</wi>
+<wi type="G" value="3588,17,">que</wi> <wi type="G" value="2064,18,">venían</wi>
 <wi type="G" value="2532,19,">y</wi>
-<wi type="G" value="5217,21,"><wi type="G" value="3588,20,"/>que iban</wi>
+<wi type="G" value="3588,20,">que</wi> <wi type="G" value="5217,21,">iban</wi>
 <wi type="G" value="2532,23,">y</wi>
 <wi type="G" value="3761,24,">no</wi>
 <wi type="G" value="2119,26,">tenían tiempo libre</wi>
@@ -9768,7 +9768,7 @@ que otro pueda caer.
 a
 <wi type="G" value="1520,5,">uno</wi> de estos
 <wi type="G" value="3398,7,"><wi type="G" value="3588,6,"/>pequeños</wi>
-<wi type="G" value="4100,9,"><wi type="G" value="3588,8,"/>que creen</wi>
+<wi type="G" value="3588,8,">que</wi> <wi type="G" value="4100,9,">creen</wi>
 <wi type="G" value="1519,10,">en</wi>
 <wi type="G" value="1691,11,">mí</wi>,
 <wi type="G" value="846,14,">le</wi>
@@ -10876,7 +10876,7 @@ eternal life.
 <wi type="G" value="1722,24,">en</wi>
 <wi type="G" value="3588,25,">la</wi>
 <wi type="G" value="165,26,">época</wi>
-<wi type="G" value="2064,28,"><wi type="G" value="3588,27,"/>que viene</wi>:
+<wi type="G" value="3588,27,">que</wi> <wi type="G" value="2064,28,">viene</wi>:
 <wi type="G" value="2222,29,">vida</wi>
 <wi type="G" value="166,30,">eterna</wi>. 
 </t>

@@ -1669,7 +1669,7 @@ ruler of the feast called the bridegroom,
 (
 <wi type="G" value="1161,16,"><wi type="G" value="3588,15,"/>aunque</wi>
 <wi type="G" value="1249,17,">los criados</wi>
-<wi type="G" value="501,20,"><wi type="G" value="3588,19,"/>que habían sacado</wi>
+<wi type="G" value="3588,19,">que</wi> <wi type="G" value="501,20,">habían sacado</wi>
 <wi type="G" value="3588,21,">el</wi>
 <wi type="G" value="5204,22,">agua</wi>
 lo
@@ -2333,7 +2333,7 @@ Spirit.»
 <wi type="G" value="3779,19,">Así</wi>
 <wi type="G" value="2076,20,">es</wi>
 <wi type="G" value="3956,21,">todo aquel</wi>
-<wi type="G" value="1080,23,"><wi type="G" value="3588,22,"/>que nace</wi>
+<wi type="G" value="3588,22,">que</wi> <wi type="G" value="1080,23,">nace</wi>
 <wi type="G" value="1537,24,">del</wi>
 <wi type="G" value="4151,26,"><wi type="G" value="3588,25,"/>Espíritu</wi>.» 
 </t>
@@ -2457,7 +2457,7 @@ is in heaven.
 <wi type="G" value="3588,16,">del</wi>
 <wi type="G" value="444,17,">Hombre</wi>, 
 </t>
-<rb xml:lang="es"><wi type="G" value="5607,19,"><wi type="G" value="3588,18,"/>que está</wi>
+<rb xml:lang="es"><wi type="G" value="3588,18,">que</wi> <wi type="G" value="5607,19,">está</wi>
 <wi type="G" value="1722,20,">en</wi>
 <wi type="G" value="3588,21,">el</wi>
 <wi type="G" value="3772,22,">cielo</wi><rf>
@@ -2502,7 +2502,7 @@ not perish, but have eternal life.
 <t xml:lang="es">
 <wi type="G" value="2443,1,">para que</wi>
 <wi type="G" value="3956,2,">cualquiera</wi>
-<wi type="G" value="4100,4,"><wi type="G" value="3588,3,"/>que crea</wi>
+<wi type="G" value="3588,3,">que</wi> <wi type="G" value="4100,4,">crea</wi>
 <wi type="G" value="1519,5,">en</wi>
 <wi type="G" value="846,6,">Él</wi>
 <wi type="G" value="3361,7,">no</wi>
@@ -2931,7 +2931,7 @@ is made full.
 <wi type="G" value="5384,9,">amigo</wi>
 <wi type="G" value="3588,10,">del</wi>
 <wi type="G" value="3566,11,">novio</wi>,
-<wi type="G" value="2476,13,"><wi type="G" value="3588,12,"/>que se mantiene</wi>
+<wi type="G" value="3588,12,">que</wi> <wi type="G" value="2476,13,">se mantiene</wi>
 <wi type="G" value="2532,14,">y</wi>
 <wi type="G" value="846,16,">lo</wi>
 <wi type="G" value="191,15,">escucha</wi>,
@@ -3083,7 +3083,7 @@ le
 <sv id="Juan-3-36">
 One who believes in the Son has eternal life, but one who
 <t xml:lang="es">
-<wi type="G" value="4100,2,"><wi type="G" value="3588,1,"/>Quien cree</wi>
+<wi type="G" value="3588,1,">Quien</wi> <wi type="G" value="4100,2,">cree</wi>
 <wi type="G" value="1519,3,">en</wi>
 <wi type="G" value="3588,4,">el</wi>
 <wi type="G" value="5207,5,">Hijo</wi>
@@ -6217,7 +6217,7 @@ said, «This is truly the prophet who comes into the world.»
 <wi type="G" value="230,14,">verdaderamente</wi>
 <wi type="G" value="3588,15,">el</wi>
 <wi type="G" value="4396,16,">profeta</wi>
-<wi type="G" value="2064,18,"><wi type="G" value="3588,17,"/>que viene</wi>
+<wi type="G" value="3588,17,">que</wi> <wi type="G" value="2064,18,">viene</wi>
 <wi type="G" value="1519,19,">al</wi>
 <wi type="G" value="2889,21,"><wi type="G" value="3588,20,"/>mundo</wi>.» 
 </t>
@@ -6398,7 +6398,7 @@ but his disciples had gone away alone.
 <wi type="G" value="1887,2,">día siguiente</wi>,
 <wi type="G" value="3588,3,">la</wi>
 <wi type="G" value="3793,4,">multitud</wi>
-<wi type="G" value="2476,6,"><wi type="G" value="3588,5,"/>que estaba</wi>
+<wi type="G" value="3588,5,">que</wi> <wi type="G" value="2476,6,">estaba</wi>
 <wi type="G" value="4008,7,">al otro lado</wi>
 <wi type="G" value="3588,8,">del</wi>
 <wi type="G" value="2281,9,">lago</wi>
@@ -7074,7 +7074,7 @@ has learned, comes to me.
 <wi type="G" value="2316,11,"><wi type="G" value="3588,10,"/>Dios</wi>.´
 <wi type="G" value="3767,13,">Así que</wi>
 <wi type="G" value="3956,12,">todo aquel</wi>
-<wi type="G" value="191,15,"><wi type="G" value="3588,14,"/>que oiga</wi>
+<wi type="G" value="3588,14,">que</wi> <wi type="G" value="191,15,">oiga</wi>
 <wi type="G" value="2532,19,">y</wi>
 <wi type="G" value="3129,20,">que aprenda</wi>
 <wi type="G" value="3844,16,">del</wi>
@@ -13421,7 +13421,7 @@ Thomas therefore, who is called
 <t xml:lang="es">
 <wi type="G" value="3767,2,">Entonces</wi>
 <wi type="G" value="2381,3,">Tomas</wi>,
-<wi type="G" value="3004,5,"><wi type="G" value="3588,4,"/>que era llamado</wi> 
+<wi type="G" value="3588,4,">que</wi> <wi type="G" value="3004,5,">era llamado</wi> 
 </t>
 <rb>Didymus
 <t xml:lang="es">
@@ -13650,7 +13650,7 @@ believes in me will never die. Do you believe this?»
 <t xml:lang="es">
 <wi type="G" value="2532,1,">Y</wi>
 <wi type="G" value="3956,2,">cualquiera</wi>
-<wi type="G" value="2198,4,"><wi type="G" value="3588,3,"/>que viva</wi>
+<wi type="G" value="3588,3,">que</wi> <wi type="G" value="2198,4,">viva</wi>
 <wi type="G" value="2532,5,">y</wi>
 <wi type="G" value="4100,6,">crea</wi>
 <wi type="G" value="1519,7,">en</wi>
@@ -13767,7 +13767,7 @@ followed her, saying, «She is going to the tomb to weep there.»
 <t xml:lang="es">
 <wi type="G" value="3767,2,"><wi type="G" value="3588,1,"/>Entonces cuando</wi>
 <wi type="G" value="2453,3,">los Judíos</wi>
-<wi type="G" value="5607,5,"><wi type="G" value="3588,4,"/>que estaba</wi>
+<wi type="G" value="3588,4,">que</wi> <wi type="G" value="5607,5,">estaba</wi>
 <wi type="G" value="3326,6,">con</wi>
 <wi type="G" value="846,7,">ella</wi>
 <wi type="G" value="1722,8,">en</wi>
@@ -13842,7 +13842,7 @@ with her, he groaned in the spirit, and was troubled,
 <wi type="G" value="2799,6,">llorando</wi>,
 <wi type="G" value="2532,7,">junto con</wi>
 <wi type="G" value="2453,11,">los Judíos</wi>
-<wi type="G" value="4905,9,"><wi type="G" value="3588,8,"/>que venían</wi>
+<wi type="G" value="3588,8,">que</wi> <wi type="G" value="4905,9,">venían</wi>
 <wi type="G" value="2799,12,">llorando</wi>
 <wi type="G" value="846,10,">con ella</wi>,
 <wi type="G" value="1438,18,">Él</wi>
@@ -13919,7 +13919,7 @@ was blind, have also kept this man from dying?»
 «¿<wi type="G" value="3756,6,">No</wi>
 <wi type="G" value="1410,7,">podría</wi>
 <wi type="G" value="3778,8,">este hombre</wi>,
-<wi type="G" value="455,10,"><wi type="G" value="3588,9,"/>que abrió</wi>
+<wi type="G" value="3588,9,">que</wi> <wi type="G" value="455,10,">abrió</wi>
 <wi type="G" value="3588,11,">los</wi>
 <wi type="G" value="3788,12,">ojos</wi>
 <wi type="G" value="3588,13,">del</wi>
@@ -14154,7 +14154,7 @@ believed in him.
 <wi type="G" value="1537,3,">de</wi>
 <wi type="G" value="3588,4,">los</wi>
 <wi type="G" value="2453,5,">Judíos</wi>
-<wi type="G" value="2064,7,"><wi type="G" value="3588,6,"/>que fueron</wi>
+<wi type="G" value="3588,6,">que</wi> <wi type="G" value="2064,7,">fueron</wi>
 <wi type="G" value="4314,8,">donde</wi>
 <wi type="G" value="3137,10,"><wi type="G" value="3588,9,"/>María</wi>
 <wi type="G" value="2532,11,">y</wi>
@@ -14361,7 +14361,7 @@ together into one the children of God who are scattered abroad.
 <wi type="G" value="5043,11,">hijos</wi>
 <wi type="G" value="3588,12,">de</wi>
 <wi type="G" value="2316,13,">Dios</wi>
-<wi type="G" value="1287,15,"><wi type="G" value="3588,14,"/>que están dispersos</wi>. 
+<wi type="G" value="3588,14,">que</wi> <wi type="G" value="1287,15,">están dispersos</wi>. 
 </t>
 </sv>
 
@@ -14838,7 +14838,7 @@ who comes in the name of the Lord, the King of Israel!»
 <wi type="G" value="935,21,">Rey</wi>
 <wi type="G" value="3588,22,">de</wi>
 <wi type="G" value="2474,23,">Israel</wi>
-<wi type="G" value="2064,16,"><wi type="G" value="3588,15,"/>que viene</wi>
+<wi type="G" value="3588,15,">que</wi> <wi type="G" value="2064,16,">viene</wi>
 <wi type="G" value="1722,17,">en</wi>
 <wi type="G" value="3686,18,">el nombre</wi>
 <wi type="G" value="2962,19,">del Señor</wi>!» 
@@ -14933,7 +14933,7 @@ and raised him from the dead, was testifying about it.
 <wi type="G" value="3140,1,">daba testimonio</wi>
 <wi type="G" value="3588,3,">la</wi>
 <wi type="G" value="3793,4,">gente</wi>
-<wi type="G" value="5607,6,"><wi type="G" value="3588,5,"/>que había estado</wi>
+<wi type="G" value="3588,5,">que</wi> <wi type="G" value="5607,6,">había estado</wi>
 <wi type="G" value="3326,7,">con</wi>
 <wi type="G" value="846,8,">Él</wi>
 <wi type="G" value="3753,9,">cuando</wi>
@@ -15248,7 +15248,7 @@ thundered. Others said, «An angel has spoken to him.»
 <wi type="G" value="3767,2,">Entonces</wi>
 <wi type="G" value="3588,1,">la</wi>
 <wi type="G" value="3793,3,">multitud</wi>
-<wi type="G" value="2476,5,"><wi type="G" value="3588,4,"/>que estaba</wi>
+<wi type="G" value="3588,4,">que</wi> <wi type="G" value="2476,5,">estaba</wi>
 <wi type="G" value="2532,6,">y</wi>
 <wi type="G" value="191,7,">escuchó</wi>
 <wi type="G" value="3004,8,">dijo</wi>
@@ -18579,7 +18579,7 @@ es
 <wi type="G" value="4137,3,">se cumpliera</wi>
 <wi type="G" value="3588,4,">la</wi>
 <wi type="G" value="3056,5,">palabra</wi>
-<wi type="G" value="1125,7,"><wi type="G" value="3588,6,"/>que estaba escrita</wi>
+<wi type="G" value="3588,6,">que</wi> <wi type="G" value="1125,7,">estaba escrita</wi>
 <wi type="G" value="1722,8,">en</wi>
 <wi type="G" value="846,11,">su</wi>
 <wi type="G" value="3551,10,"><wi type="G" value="3588,9,"/>ley</wi>,

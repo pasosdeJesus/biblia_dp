@@ -311,7 +311,7 @@ you saw him going into the sky.»
 <wi type="G" value="3772,11,"><wi type="G" value="3588,10,"/>cielo</wi>?
 <wi type="G" value="3778,12,">Este</wi>
 <wi type="G" value="2424,14,"><wi type="G" value="3588,13,"/>Jesús</wi>,
-<wi type="G" value="353,16,"><wi type="G" value="3588,15,"/>quien fue llevado</wi>
+<wi type="G" value="3588,15,">quien</wi> <wi type="G" value="353,16,">fue llevado</wi>
 <wi type="G" value="575,17,">de donde</wi>
 <wi type="G" value="5216,18,">ustedes</wi>
 <wi type="G" value="1519,19,">al</wi>
@@ -874,7 +874,7 @@ They were all amazed and marveled, saying to one another,
 <wi type="G" value="1057,16,">Galileos</wi>
 <wi type="G" value="3956,11,">todos</wi>
 <wi type="G" value="3778,12,">estos</wi>
-<wi type="G" value="2980,15,"><wi type="G" value="3588,14,"/>que hablan</wi>? </t>
+<wi type="G" value="3588,14,">que</wi> <wi type="G" value="2980,15,">hablan</wi>? </t>
 </sv>
 
 <sv id="Hechos-2-8">
@@ -1003,7 +1003,7 @@ let this be known to you, and listen to my words.
 <wi type="G" value="2453,15,">de Judea</wi>,
 <wi type="G" value="2532,16,">y</wi>
 <wi type="G" value="537,20,">todos</wi> ustedes
-<wi type="G" value="2730,18,"><wi type="G" value="3588,17,"/>que viven</wi>
+<wi type="G" value="3588,17,">que</wi> <wi type="G" value="2730,18,">viven</wi>
 <wi type="G" value="2419,19,">en Jerusalén</wi>,
 que
 <wi type="G" value="5124,21,">esto</wi>
@@ -2060,7 +2060,7 @@ people ran together to them in the porch that is called Solomon´s, greatly
 wondering.
 <t xml:lang="es"><wi type="G" value="1161,2,">Y</wi> como
 <wi type="G" value="5560,5,">el incapacitado</wi>
-<wi type="G" value="2390,4,"><wi type="G" value="3588,3,"/>que fue sanado</wi>
+<wi type="G" value="3588,3,">que</wi> <wi type="G" value="2390,4,">fue sanado</wi>
 <wi type="G" value="2902,1,">se quedó</wi> con
 <wi type="G" value="4074,7,"><wi type="G" value="3588,6,"/>Pedro</wi>
 <wi type="G" value="2532,8,">y</wi>
@@ -2073,7 +2073,7 @@ wondering.
 <wi type="G" value="1909,16,"><wi type="G" value="3588,14,"/>en</wi>
 <wi type="G" value="3588,17,">el</wi>
 <wi type="G" value="4745,18,">pórtico</wi>
-<wi type="G" value="2564,20,"><wi type="G" value="3588,19,"/>que es llamado</wi>
+<wi type="G" value="3588,19,">que</wi> <wi type="G" value="2564,20,">es llamado</wi>
 <wi type="G" value="4672,21,">de Salomón</wi>,
 <wi type="G" value="1569,22,">muy asombrados</wi>. </t>
 </sv></cm><cm>
@@ -5675,7 +5675,7 @@ like me.
 <wi type="G" value="2076,2,">es</wi>
 <wi type="GC" value="1">ese</wi>
 <wi type="G" value="3475,4,"><wi type="G" value="3588,3,"/>Moisés</wi>,
-<wi type="G" value="2036,6,"><wi type="G" value="3588,5,"/>que dijo</wi>
+<wi type="G" value="3588,5,">que</wi> <wi type="G" value="2036,6,">dijo</wi>
 <wi type="G" value="3588,7,">a los</wi>
 <wi type="G" value="5207,8,">hijos</wi>
 <wi type="G" value="2474,9,">de Israel</wi>,
@@ -5707,7 +5707,7 @@ in the assembly in the wilderness with the angel that spoke to him on Mount
 Sinai, and with our fathers, who received living oracles to give to us,
 <t xml:lang="es"><wi type="G" value="3778,1,">Este</wi>
 <wi type="G" value="2076,2,">es</wi>
-<wi type="G" value="1096,4,"><wi type="G" value="3588,3,"/>quien estuvo</wi>
+<wi type="G" value="3588,3,">quien</wi> <wi type="G" value="1096,4,">estuvo</wi>
 <wi type="G" value="1722,5,">en</wi>
 <wi type="G" value="1577,7,"><wi type="G" value="3588,6,"/>iglesia</wi>
 <wi type="G" value="1722,8,">en</wi>
@@ -6979,7 +6979,7 @@ As a lamb before his shearer is silent,
 <wi type="G" value="286,17,">un cordero</wi>
 <wi type="G" value="880,22,">silencioso</wi>
 <wi type="G" value="1726,18,">ante</wi>
-<wi type="G" value="2751,20,"><wi type="G" value="3588,19,"/>quien corta</wi>
+<wi type="G" value="3588,19,">quien</wi> <wi type="G" value="2751,20,">corta</wi>
 <wi type="G" value="846,21,">su</wi>
 <wi type="GC" value="20">lana</wi>, </t>
 <cl/>
@@ -10446,7 +10446,7 @@ from him.
 <wi type="G" value="4439,10,">puerta</wi>
 <wi type="G" value="3588,11,">de</wi>
 <wi type="G" value="4603,12,">hierro</wi>
-<wi type="G" value="5342,14,"><wi type="G" value="3588,13,"/>que conduce</wi>
+<wi type="G" value="3588,13,">que</wi> <wi type="G" value="5342,14,">conduce</wi>
 <wi type="G" value="1519,15,">a</wi>
 <wi type="G" value="3588,16,">la</wi>
 <wi type="G" value="4172,17,">ciudad</wi>,
@@ -10849,7 +10849,7 @@ the foster brother of Herod the tetrarch, and Saul.
 <wi type="G" value="5037,14,"><wi type="G" value="3588,13,"/>como</wi>:
 <wi type="G" value="921,15,">Bernabé</wi>,
 <wi type="G" value="2532,16,"/><wi type="G" value="4826,17,">Simón</wi>
-<wi type="G" value="2564,19,"><wi type="G" value="3588,18,"/>quien era llamado</wi>
+<wi type="G" value="3588,18,">quien</wi> <wi type="G" value="2564,19,">era llamado</wi>
 <wi type="G" value="3526,20,">Niger</wi>,
 <wi type="G" value="2532,21,"/><wi type="G" value="3066,22,">Lucio</wi>
 <wi type="G" value="3588,23,">de</wi>
@@ -12211,7 +12211,7 @@ by their hands.
 <wi type="G" value="1909,7,">en</wi>
 <wi type="G" value="3588,8,">el</wi>
 <wi type="G" value="2962,9,">Señor</wi>,
-<wi type="G" value="3140,11,"><wi type="G" value="3588,10,"/>quien daba testimonio</wi>
+<wi type="G" value="3588,10,">quien</wi> <wi type="G" value="3140,11,">daba testimonio</wi>
 <wi type="G" value="3588,12,">a la</wi>
 <wi type="G" value="3056,13,">palabra</wi>
 <wi type="G" value="846,16,">de su</wi>
@@ -12396,7 +12396,7 @@ gates, and would have made a sacrifice along with the multitudes.
 <wi type="G" value="2409,3,">sacerdote</wi>
 <wi type="G" value="1161,2,"/><wi type="G" value="3588,4,">del</wi>
 <wi type="G" value="2203,5,">templo de Júpiter</wi>,
-<wi type="G" value="5607,7,"><wi type="G" value="3588,6,"/>que estaba</wi>
+<wi type="G" value="3588,6,">que</wi> <wi type="G" value="5607,7,">estaba</wi>
 <wi type="G" value="4253,8,">frente</wi>
 <wi type="G" value="846,11,">a su</wi>
 <wi type="G" value="4172,10,"><wi type="G" value="3588,9,"/>ciudad</wi>,
@@ -13211,7 +13211,7 @@ Says the Lord, who does all these things.
 <t xml:lang="es"><wi type="G" value="846,21,">Lo</wi>
 <wi type="G" value="3004,22,">dice</wi>
 <wi type="G" value="2962,23,">el Señor</wi>,
-<wi type="G" value="4160,25,"><wi type="G" value="3588,24,"/>que hace</wi>
+<wi type="G" value="3588,24,">que</wi> <wi type="G" value="4160,25,">hace</wi>
 <wi type="G" value="3956,27,">todas</wi>
 <wi type="G" value="5023,26,">estas cosas</wi>. </t>
 <cl/>
@@ -13692,7 +13692,7 @@ Barnabas planned to take John, who was called Mark, with them also.
 <wi type="G" value="4838,4,">llevar con ellos</wi>
 <wi type="G" value="3588,5,">a</wi>
 <wi type="G" value="2491,6,">Juan</wi>,
-<wi type="G" value="2564,8,"><wi type="G" value="3588,7,"/>quien era llamado</wi>
+<wi type="G" value="3588,7,">quien</wi> <wi type="G" value="2564,8,">era llamado</wi>
 <wi type="G" value="3138,9,">Marco</wi>. </t>
 </sv>
 
@@ -13830,7 +13830,7 @@ knew that his father was a Greek.
 <wi type="G" value="1223,12,">a causa</wi>
 <wi type="G" value="3588,13,">de los</wi>
 <wi type="G" value="2453,14,">judíos</wi>
-<wi type="G" value="5607,16,"><wi type="G" value="3588,15,"/>que estaban</wi>
+<wi type="G" value="3588,15,">que</wi> <wi type="G" value="5607,16,">estaban</wi>
 <wi type="G" value="1722,17,">en</wi>
 <wi type="G" value="1565,20,">aquella</wi>
 <wi type="G" value="5117,19,"><wi type="G" value="3588,18,"/>región</wi>;
@@ -13857,7 +13857,7 @@ the apostles and elders who were at Jerusalem.
 <wi type="G" value="3588,9,">los</wi>
 <wi type="G" value="1378,10,">decretos</wi>
 <wi type="G" value="5442,8,">por guardar</wi>
-<wi type="G" value="2919,12,"><wi type="G" value="3588,11,"/>que habían sido ordenados</wi>
+<wi type="G" value="3588,11,">que</wi> <wi type="G" value="2919,12,">habían sido ordenados</wi>
 <wi type="G" value="5259,13,">por</wi>
 <wi type="G" value="3588,14,">los</wi>
 <wi type="G" value="652,15,">apóstoles</wi>
@@ -15303,7 +15303,7 @@ world and all things in it, he, being Lord of heaven and earth, doesn´t dwell
 in temples made with hands,
 <t xml:lang="es"><wi type="G" value="3588,1,">El</wi>
 <wi type="G" value="2316,2,">Dios</wi>
-<wi type="G" value="4160,4,"><wi type="G" value="3588,3,"/>que creó</wi>
+<wi type="G" value="3588,3,">que</wi> <wi type="G" value="4160,4,">creó</wi>
 <wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="2889,6,">mundo</wi>
 <wi type="G" value="2532,7,">y</wi>
@@ -16070,7 +16070,7 @@ God wills,» he set sail from Ephesus.
 <wi type="G" value="4160,12,">guardar</wi>
 <wi type="G" value="3588,8,">la</wi>
 <wi type="G" value="1859,9,">fiesta</wi>
-<wi type="G" value="2064,11,"><wi type="G" value="3588,10,"/>que se acerca</wi>
+<wi type="G" value="3588,10,">que</wi> <wi type="G" value="2064,11,">se acerca</wi>
 <wi type="G" value="1519,13,">en</wi>
 <wi type="G" value="2414,14,">Jerusalén</wi><rf>
 <citebib id="Gideons"/> no dice `Por todos los medios debo guardar la fiesta que se acerca en
@@ -16680,7 +16680,7 @@ Jesus was magnified.
 <wi type="G" value="2453,6,">los judíos</wi>
 <wi type="G" value="2532,8,">como</wi> por
 <wi type="G" value="1672,9,">los griegos</wi>
-<wi type="G" value="2730,11,"><wi type="G" value="3588,10,"/>que vivían</wi>
+<wi type="G" value="3588,10,">que</wi> <wi type="G" value="2730,11,">vivían</wi>
 <wi type="G" value="2181,13,"><wi type="G" value="3588,12,"/>en Efeso</wi>.
 <wi type="G" value="2532,14,">Y</wi>
 <wi type="G" value="5401,16,">el temor</wi>
@@ -18346,7 +18346,7 @@ and stayed with him.
 <wi type="G" value="5376,17,">de Felipe</wi>
 <wi type="G" value="3588,18,">el</wi>
 <wi type="G" value="2099,19,">evangelista</wi>,
-<wi type="G" value="5607,21,"><wi type="G" value="3588,20,"/>que era</wi> uno
+<wi type="G" value="3588,20,">que</wi> <wi type="G" value="5607,21,">era</wi> uno
 <wi type="G" value="1537,22,">de</wi>
 <wi type="G" value="3588,23,">los</wi>
 <wi type="G" value="2033,24,">siete</wi>,
@@ -18834,7 +18834,7 @@ also brought Greeks into the temple, and has defiled this holy place!»
 <wi type="G" value="2076,6,">es</wi>
 <wi type="G" value="3588,7,">el</wi>
 <wi type="G" value="444,8,">hombre</wi>
-<wi type="G" value="1321,22,"><wi type="G" value="3588,9,"/>que enseña</wi>
+<wi type="G" value="3588,9,">que</wi> <wi type="G" value="1321,22,">enseña</wi>
 <wi type="G" value="3956,20,">a todos</wi>
 <wi type="G" value="3837,21,">en todas partes</wi>
 <wi type="G" value="2596,10,">en contra</wi>
