@@ -12,20 +12,20 @@
 //   H. G3588 traducido dentro de la palabra siguiente (artículo o relativo R2)
 //
 // Uso:
-//   node herram/reporte-fase4.mjs [LIBRO...] [--resumen]
-//   node herram/reporte-fase4.mjs pedro2
-//   node herram/reporte-fase4.mjs --resumen
+//   node herram/g3588.mjs reporte [LIBRO...] [--resumen]
+//   node herram/g3588.mjs reporte pedro2
+//   node herram/g3588.mjs reporte --resumen
 
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
-import { extractMorphFromOsisVerse } from './lib/morphology.js'
-import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from './lib/config.js'
-import { ARTICULO_INICIAL as ART, iniciaRelativo } from './lib/reglas-articulo.js'
+import { extractMorphFromOsisVerse } from '../morphology.js'
+import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from '../config.js'
+import { ARTICULO_INICIAL as ART, iniciaRelativo } from '../reglas-articulo.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const LIBROS = path.join(__dirname, '..', 'libros')
+const LIBROS = path.join(__dirname, '..', '..', '..', 'libros')
 
 function hijos(el) {
   const a = []
@@ -121,7 +121,7 @@ function analizaLibro(libro, resumen) {
         }
       }
       morphMap = new Map()
-      const m = extractMorphFromOsisVerse(path.join(__dirname, '..', osis), +ver, ss)
+      const m = extractMorphFromOsisVerse(path.join(__dirname, '..', '..', '..', osis), +ver, ss)
       for (const [k, v] of m) morphMap.set(k, v)
       return morphMap
     }

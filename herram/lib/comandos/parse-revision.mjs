@@ -4,7 +4,7 @@
 // los números Strong con posición y la morfología Robinson de cada verbo,
 // de un libro + capítulo. Emite JSON a stdout.
 //
-// Uso: node herram/parse-revision.mjs <libro> <capítulo>
+// Uso: node herram/revision.mjs extraer <libro> <capítulo>
 //   <libro>   nombre del archivo en libros/ (ej. mateo, pedro1, santiago)
 //   <capítulo> número de capítulo
 //
@@ -17,13 +17,13 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
-import { BOOK_MAP } from './lib/config.js'
-import { normalize } from './lib/text.js'
-import { parseKjv2003Full } from './lib/parsers/kjv2003-parser.js'
-import { leerEdicionesGriegas } from './lib/parsers/byztxt-parser.js'
+import { BOOK_MAP } from '../config.js'
+import { normalize } from '../text.js'
+import { parseKjv2003Full } from '../parsers/kjv2003-parser.js'
+import { leerEdicionesGriegas } from '../parsers/byztxt-parser.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const BASE = path.join(__dirname, '..')
+const BASE = path.join(__dirname, '..', '..', '..')
 const XML_LANG = 'xml:lang'
 
 // Número (en USFM) y nombre inglés (en RVG/KJV) por libro NT.
@@ -53,7 +53,7 @@ const RVG_NAME = {
 const libro = process.argv[2]
 const ch = parseInt(process.argv[3] || '1', 10)
 if (!libro || !BOOK_MAP[libro]) {
-  console.error('Uso: node herram/parse-revision.mjs <libro> <capítulo>')
+  console.error('Uso: node herram/revision.mjs extraer <libro> <capítulo>')
   console.error('Libros NT disponibles:', Object.keys(BOOK_MAP).filter(k => BOOK_MAP[k].kjv2003).join(', '))
   process.exit(1)
 }

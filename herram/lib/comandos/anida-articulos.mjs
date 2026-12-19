@@ -12,8 +12,8 @@
 // recibe su propio morph de la lista robinson:..., en orden.
 //
 // Uso:
-//   node herram/anida-articulos.mjs mateo          (simulación)
-//   node herram/anida-articulos.mjs mateo --apply  (escribe libros/mateo.gbfxml)
+//   node herram/g3588.mjs anidar --articulos mateo          (simulación)
+//   node herram/g3588.mjs anidar --articulos mateo --apply  (escribe libros/mateo.gbfxml)
 
 import fs from 'fs'
 import path from 'path'
@@ -21,7 +21,7 @@ import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const ROOT = path.join(__dirname, '..')
+const ROOT = path.join(__dirname, '..', '..', '..')
 const KJV = path.join(ROOT, 'ref', 'sword_kjv', 'capitulos2003')
 
 const NOMBRE = {
@@ -182,7 +182,7 @@ function main() {
   const libro = process.argv[2]
   const apply = process.argv.includes('--apply')
   if (!libro) {
-    console.log('Uso: node herram/anida-articulos.mjs <libro> [--apply]')
+    console.log('Uso: node herram/g3588.mjs anidar --articulos <libro> [--apply]')
     process.exit(1)
   }
   const archivo = path.join(ROOT, 'libros', `${libro}.gbfxml`)

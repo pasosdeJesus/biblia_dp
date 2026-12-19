@@ -129,7 +129,7 @@ Ver `evidenciaAT/Genesis-1.md` como ejemplo completo.
     ### Paso 7: Validación
 
     ```
-    $ node herram/validador.mjs {libro} {capitulo} {versiculo}
+    $ node herram/valida-gbfxml.mjs libro {libro} {capitulo} {versiculo}
     {0 discrepancias o ⚠️ con explicación}
     ```
     **Verificación:** ✓ {resumen}
@@ -189,7 +189,7 @@ Ver `evidenciaAT/Genesis-1.md` como ejemplo completo.
   versiones.
 
 **Paso 7 — Validación:**
-- Ejecutar `node herram/validador.mjs {libro} {capitulo} {versiculo}`.
+- Ejecutar `node herram/valida-gbfxml.mjs libro {libro} {capitulo} {versiculo}`.
 - Si hay discrepancia por error real en el GBFXML, corregirla.
 - Si la discrepancia es una variante textual válida (fidelidad al WLC),
   reportarla al usuario como posible excepción.

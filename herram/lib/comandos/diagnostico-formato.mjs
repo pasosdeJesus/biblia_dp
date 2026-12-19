@@ -20,15 +20,15 @@
 //      - TRAS «he aquí» / «vean»: también completivo.
 //
 // Uso:
-//   node herram/diagnostico-formato.mjs            (todo el NT)
-//   node herram/diagnostico-formato.mjs pedro2     (un libro)
+//   node herram/valida-gbfxml.mjs formato            (todo el NT)
+//   node herram/valida-gbfxml.mjs formato pedro2     (un libro)
 
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const BASE = path.join(__dirname, '..')
+const BASE = path.join(__dirname, '..', '..', '..')
 
 const NT_BOOKS = [
   'mateo', 'marcos', 'lucas', 'juan', 'hechos', 'romanos',

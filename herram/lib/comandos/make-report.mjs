@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Genera un reporte de revisión en Markdown a partir de la salida de
-// parse-revision.mjs y de un archivo de hallazgos.
+// revision.mjs extraer y de un archivo de hallazgos.
 //
 // Uso:
-//   node herram/parse-revision.mjs <libro> <cap> > /tmp/rev.json
-//   node herram/make-report.mjs /tmp/rev.json [findings.json]
+//   node herram/revision.mjs extraer <libro> <cap> > /tmp/rev.json
+//   node herram/revision.mjs reporte /tmp/rev.json [findings.json]
 //
 // findings.json (opcional), por versículo:
 //   { "1": ["hallazgo 1", "hallazgo 2"], "2": ["..."] }
@@ -14,14 +14,14 @@
 // SpaTDP/KJV y la verificación (hallazgos + diferencias Strong).
 
 import fs from 'fs'
-import { isException } from './lib/exceptions.js'
+import { isException } from '../exceptions.js'
 
 const jsonPath = process.argv[2]
 const findingsPath = process.argv[3]
 const glosarioPath = process.argv[4]
 
 if (!jsonPath) {
-  console.error('Uso: node herram/make-report.mjs <json> [findings.json] [glosario.json]')
+  console.error('Uso: node herram/revision.mjs reporte <json> [findings.json] [glosario.json]')
   process.exit(1)
 }
 

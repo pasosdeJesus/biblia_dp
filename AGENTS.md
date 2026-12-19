@@ -125,15 +125,15 @@ Documentos auxiliares:
 
 - **[`doc/estilo-gbfxml.md`](doc/estilo-gbfxml.md)** — formato visual (indentación, líneas, wrapping).
 - **[`doc/REVISION-NT.md`](doc/REVISION-NT.md)** — protocolo de revisión por versículo.
-- **[`herram/analizar-anidacion.mjs`](herram/analizar-anidacion.mjs)** — clasificador de anidaciones.
+- **[`herram/g3588.mjs`](herram/g3588.mjs)** — clasificador de anidaciones (subcomando `analizar`).
 
 **Regla dura:** toda edición de `libros/*.gbfxml` requiere leer antes
 `doc/gbfxml.md` §3-4. La verificación posterior es obligatoria:
 
 ```sh
 python3 -c "import xml.etree.ElementTree as ET; ET.parse('libros/LIBRO.gbfxml')"
-node herram/parse-revision.mjs LIBRO CAP   # missing/extra deben quedar vacíos
-node herram/analizar-anidacion.mjs LIBRO
+node herram/revision.mjs extraer LIBRO CAP   # missing/extra deben quedar vacíos
+node herram/g3588.mjs analizar LIBRO
 ```
 
 

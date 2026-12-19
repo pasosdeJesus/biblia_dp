@@ -9,9 +9,9 @@
 //   UTR  ref/tr_parsed/*.UTR             Robinson (lectura base, sin barras)
 //
 // Métrica por versículo: posiciones repetidas + fuera de rango + sin Strong,
-// igual que herram/compara-numeracion-tr.mjs.
+// igual que herram/compara-tr.mjs numeracion.
 //
-// Uso: node herram/compara-ediciones-tr.mjs
+// Uso: node herram/compara-tr.mjs ediciones
 
 import fs from 'fs'
 import path from 'path'
@@ -19,7 +19,7 @@ import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const BASE = path.join(__dirname, '..')
+const BASE = path.join(__dirname, '..', '..', '..')
 const BYZ = path.join(BASE, 'ref', 'www.byztxt.com')
 const UTR = path.join(BASE, 'ref', 'tr_parsed')
 

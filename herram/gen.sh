@@ -4,7 +4,6 @@
 (cd gen/capitulos; ./parte.sh)
 trad=`grep -l "wi type" *gbfxml`
 (for i in $trad; do  n=`echo $i | sed -e "s/.gbfxml//"`; echo $n; ./gbfxml2usfm.sh $i gen/usfm; done)
-node herram/extmorf.mjs
 rm -rf html/* && make multi
 #cp gen/usfm/marcos-*.usfm ia/piedra_fundamental/
 

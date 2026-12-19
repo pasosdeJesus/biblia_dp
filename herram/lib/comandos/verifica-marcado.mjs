@@ -7,8 +7,8 @@
 //   - <rb>/<t> abiertos sin cerrar dentro del mismo versículo
 //
 // Uso:
-//   node herram/verifica-marcado.mjs             (todo el NT)
-//   node herram/verifica-marcado.mjs lucas       (un libro)
+//   node herram/valida-gbfxml.mjs marcado             (todo el NT)
+//   node herram/valida-gbfxml.mjs marcado lucas       (un libro)
 //
 // Solo lectura: no modifica archivos.
 
@@ -18,7 +18,7 @@ import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const BASE = path.join(__dirname, '..')
+const BASE = path.join(__dirname, '..', '..', '..')
 
 const NT_BOOKS = [
   'mateo', 'marcos', 'lucas', 'juan', 'hechos', 'romanos',
@@ -139,7 +139,7 @@ function revisarTexto(libro) {
 function main() {
   const args = process.argv.slice(2)
   if (args.includes('--help') || args.includes('-h')) {
-    console.log('Uso: node herram/verifica-marcado.mjs [libro...]')
+    console.log('Uso: node herram/valida-gbfxml.mjs marcado [libro...]')
     console.log('Sin argumentos revisa todo el NT. Solo lectura.')
     return
   }

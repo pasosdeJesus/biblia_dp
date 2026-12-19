@@ -8,7 +8,7 @@
  *   <wi value="3588,7,">por</wi><wi value="5590,8,">vida</wi> ... (GC eliminado)
  *
  * Uso:
- *   node herram/arregla-sustantivo-funcion.mjs [libro] [--dry-run]
+ *   node herram/g3588.mjs sustantivo-funcion [libro] [--dry-run]
  */
 import fs from 'fs';
 import path from 'path';
@@ -17,7 +17,7 @@ import { DOMParser } from '@xmldom/xmldom';
 import { execSync } from 'node:child_process';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ROOT = path.join(__dirname, '..');
+const ROOT = path.join(__dirname, '..', '..', '..');
 const KJV_DIR = path.join(ROOT, 'ref', 'sword_kjv');
 
 const FUNC = new Set(['de','del','el','la','lo','los','las','a','al','un','una','unos','unas','por','para','en','con','sin','sobre','hacia','según','contra','desde','hasta','entre','ante','tras','mediante','durante']);

@@ -12,20 +12,20 @@
 // palabras intercaladas, ni los que no tienen <wi> después (REQ/10 §9.4).
 //
 // Uso:
-//   node herram/anida-3588.mjs LIBRO           (simulación)
-//   node herram/anida-3588.mjs LIBRO --apply   (escribe)
-//   node herram/anida-3588.mjs --todos         (simulación de todo el NT)
+//   node herram/g3588.mjs anidar LIBRO           (simulación)
+//   node herram/g3588.mjs anidar LIBRO --apply   (escribe)
+//   node herram/g3588.mjs anidar --todos         (simulación de todo el NT)
 
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
-import { extractMorphFromOsisVerse } from './lib/morphology.js'
-import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from './lib/config.js'
-import { ARTICULO_INICIAL, iniciaRelativo, analizaMorf, permiteArticulo } from './lib/reglas-articulo.js'
+import { extractMorphFromOsisVerse } from '../morphology.js'
+import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from '../config.js'
+import { ARTICULO_INICIAL, iniciaRelativo, analizaMorf, permiteArticulo } from '../reglas-articulo.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const LIBROS = process.env.ANIDA_LIBROS || path.join(__dirname, '..', 'libros')
+const LIBROS = process.env.ANIDA_LIBROS || path.join(__dirname, '..', '..', '..', 'libros')
 
 const NT_BOOKS = [
   'mateo', 'marcos', 'lucas', 'juan', 'hechos', 'romanos',
@@ -108,7 +108,7 @@ function procesar(libro, aplicar) {
       .replace('{book_kjv2003}', info.kjv2003)
       .replace('{chapter_padded}', String(mm[1]).padStart(2, '0'))
     let m = new Map()
-    try { m = extractMorphFromOsisVerse(path.join(__dirname, '..', osis), +mm[2], sts) } catch (e) {}
+    try { m = extractMorphFromOsisVerse(path.join(__dirname, '..', '..', '..', osis), +mm[2], sts) } catch (e) {}
     morphCache.set(id, m)
     return m
   }
@@ -192,7 +192,7 @@ function main() {
   }
 
   if (libros.length === 0) {
-    console.error('Uso: node herram/anida-3588.mjs LIBRO [--apply] | --todos [--apply]')
+    console.error('Uso: node herram/g3588.mjs anidar LIBRO [--apply] | --todos [--apply]')
     process.exit(1)
   }
   for (const libro of libros) {

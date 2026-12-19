@@ -19,8 +19,8 @@
 // esas se documentan en herram/data/articulos-tr.json.
 //
 // Uso:
-//   node herram/articulos-indefinidos.mjs [libro] [--verbose]
-//   node herram/articulos-indefinidos.mjs --list   (una línea por caso)
+//   node herram/g3588.mjs indefinidos [libro] [--verbose]
+//   node herram/g3588.mjs indefinidos --list   (una línea por caso)
 
 import fs from 'fs'
 import path from 'path'
@@ -56,7 +56,7 @@ function morfologia(libro, cap) {
   const clave = `${libro}-${cap}`
   if (cacheMorfo.has(clave)) return cacheMorfo.get(clave)
   const nombre = NOMBRE_KJV[libro]
-  const archivo = path.join(__dirname, '..', 'ref', 'sword_kjv', 'capitulos2003',
+  const archivo = path.join(__dirname, '..', '..', '..', 'ref', 'sword_kjv', 'capitulos2003',
     `${nombre}-${String(cap).padStart(2, '0')}.osis.xml`)
   const mapa = new Map()
   if (nombre && fs.existsSync(archivo)) {
@@ -92,7 +92,7 @@ function svOf(node) {
 function main() {
   const args = process.argv.slice(2)
   if (args.includes('--help') || args.includes('-h')) {
-    console.log(`Uso: node herram/articulos-indefinidos.mjs [libro] [--list] [--verbose]
+    console.log(`Uso: node herram/g3588.mjs indefinidos [libro] [--list] [--verbose]
 
 Sin libro revisa todo el NT. Muestra los <wi> de G3588 cuyo texto empieza por
 «un/una/unos/unas». --list da una línea TSV por caso; --verbose añade la
@@ -105,7 +105,7 @@ morfología Robinson y la línea del fichero.`)
   const booksToScan = libros.length ? libros : NT_BOOKS
 
   const tr = (() => {
-    const p = path.join(__dirname, 'data', 'articulos-tr.json')
+    const p = path.join(__dirname, '..', '..', 'data', 'articulos-tr.json')
     if (!fs.existsSync(p)) return {}
     const j = JSON.parse(fs.readFileSync(p, 'utf-8'))
     delete j._comment
@@ -118,7 +118,7 @@ morfología Robinson y la línea del fichero.`)
   const porLibro = {}
 
   for (const libro of booksToScan) {
-    const filepath = path.join(__dirname, '..', 'libros', `${libro}.gbfxml`)
+    const filepath = path.join(__dirname, '..', '..', '..', 'libros', `${libro}.gbfxml`)
     if (!fs.existsSync(filepath)) continue
     const src = fs.readFileSync(filepath, 'utf-8')
     const lineas = src.split('\n')

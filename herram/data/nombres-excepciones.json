@@ -1,5 +1,5 @@
 {
-  "_comentario": "Excepciones de herram/compara-nombres.mjs. Clave: Strong. Cada entrada puede indicar 'formas' (grafías aceptadas como equivalentes en RVG2012/RV1909) y 'razon'. Si el Strong está aquí, sus hallazgos no se reportan como divergencia.",
+  "_comentario": "Excepciones de herram/compara-tr.mjs nombres. Clave: Strong. Cada entrada puede indicar 'formas' (grafías aceptadas como equivalentes en RVG2012/RV1909) y 'razon'. Si el Strong está aquí, sus hallazgos no se reportan como divergencia.",
   "2216": {
     "razon": "SpaTDP y todas las versiones en español dicen Zorobabel; la forma Zerobabel era transcripción del inglés Zerubbabel y se corrigió el 2026-12-03."
   },

@@ -17,14 +17,14 @@
 // la palabra española equivocada.
 //
 // Uso:
-//   node herram/analizar-anidacion.mjs           (todo el NT)
-//   node herram/analizar-anidacion.mjs mateo     (un libro)
+//   node herram/g3588.mjs analizar           (todo el NT)
+//   node herram/g3588.mjs analizar mateo     (un libro)
 
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath, pathToFileURL } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
-import { ARTICULO_INICIAL, iniciaRelativo } from './lib/reglas-articulo.js'
+import { ARTICULO_INICIAL, iniciaRelativo } from '../reglas-articulo.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
@@ -302,7 +302,7 @@ const cacheMorfo = new Map()
 function morfo(libro, cap) {
   const clave = `${libro}-${cap}`
   if (cacheMorfo.has(clave)) return cacheMorfo.get(clave)
-  const archivo = path.join(__dirname, '..', 'ref', 'sword_kjv', 'capitulos2003',
+  const archivo = path.join(__dirname, '..', '..', '..', 'ref', 'sword_kjv', 'capitulos2003',
     `${NOMBRE_KJV[libro]}-${String(cap).padStart(2, '0')}.osis.xml`)
   if (!NOMBRE_KJV[libro] || !fs.existsSync(archivo)) { cacheMorfo.set(clave, []); return [] }
   const texto = fs.readFileSync(archivo, 'utf-8').split(/[\r\n]+/).join(' ')
@@ -396,7 +396,7 @@ const ETIQUETAS = {
 function main() {
   const args = process.argv.slice(2)
   if (args.includes('--help') || args.includes('-h')) {
-    console.log(`Uso: node herram/analizar-anidacion.mjs [libro...] [--solo CATEGORÍA]
+    console.log(`Uso: node herram/g3588.mjs analizar [libro...] [--solo CATEGORÍA]
 
 Sin libro analiza todo el NT. Categorías para --solo:
   separar     solo los «⚠ a separar»
@@ -437,7 +437,7 @@ Sin libro analiza todo el NT. Categorías para --solo:
   let totalNoAbsorben = 0
 
   for (const book of booksToScan) {
-    const filepath = path.join(__dirname, '..', 'libros', `${book}.gbfxml`)
+    const filepath = path.join(__dirname, '..', '..', '..', 'libros', `${book}.gbfxml`)
     const result = analyzeFile(filepath, book)
     if (!result) {
       console.log(`\n${book}: archivo no encontrado o inválido`)

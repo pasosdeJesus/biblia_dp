@@ -4,8 +4,8 @@
 // correspondiente <bib id="X"> en libros/biblio.gbfxml.
 //
 // Uso:
-//   node herram/verifica-citas.mjs            (todo el NT y bibliografía)
-//   node herram/verifica-citas.mjs marcos     (un libro)
+//   node herram/valida-gbfxml.mjs citas            (todo el NT y bibliografía)
+//   node herram/valida-gbfxml.mjs citas marcos     (un libro)
 //
 // También reporta los <citebib id=""/> vacíos: el XSLT los convierte en
 // referencias.html#bib_ sin destino.
@@ -15,7 +15,7 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const LIBROS = path.join(__dirname, '..', 'libros')
+const LIBROS = path.join(__dirname, '..', '..', '..', 'libros')
 
 const NT_BOOKS = [
   'mateo', 'marcos', 'lucas', 'juan', 'hechos', 'romanos',

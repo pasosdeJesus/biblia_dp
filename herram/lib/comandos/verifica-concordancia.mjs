@@ -12,18 +12,18 @@
 // referencia actual del marcado Strong.
 //
 // Uso:
-//   node herram/verifica-concordancia.mjs LIBRO [CAPÍTULO]
-//   node herram/verifica-concordancia.mjs pedro2 3
+//   node herram/g3588.mjs concordancia LIBRO [CAPÍTULO]
+//   node herram/g3588.mjs concordancia pedro2 3
 
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
-import { extractMorphFromOsisVerse } from './lib/morphology.js'
-import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from './lib/config.js'
+import { extractMorphFromOsisVerse } from '../morphology.js'
+import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from '../config.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const LIBROS = path.join(__dirname, '..', 'libros')
+const LIBROS = path.join(__dirname, '..', '..', '..', 'libros')
 
 function childNodesArr(el) {
   const a = []
@@ -146,7 +146,7 @@ function analizarLibro(libro, soloCap, verbose = false) {
     const osis = KJV2003_PATH_TEMPLATE
       .replace('{book_kjv2003}', info.kjv2003)
       .replace('{chapter_padded}', String(cap).padStart(2, '0'))
-    const morphMap = extractMorphFromOsisVerse(path.join(__dirname, '..', osis), ver, strongPositions)
+    const morphMap = extractMorphFromOsisVerse(path.join(__dirname, '..', '..', '..', osis), ver, strongPositions)
 
     // Analiza cada palabra nominal
     const analizadas = []
@@ -246,7 +246,7 @@ function main() {
   const opciones = args.filter(a => a.startsWith('-'))
   const valores = args.filter(a => !a.startsWith('-'))
   if (valores.length === 0) {
-    console.error('Uso: node herram/verifica-concordancia.mjs LIBRO [CAPÍTULO] [--verbose]')
+    console.error('Uso: node herram/g3588.mjs concordancia LIBRO [CAPÍTULO] [--verbose]')
     process.exit(1)
   }
   const libro = valores[0]

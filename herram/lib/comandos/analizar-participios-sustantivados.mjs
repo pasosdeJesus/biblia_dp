@@ -6,18 +6,18 @@
 // Ver doc/morfologia-Robinson.md, «Participio adjetival → cláusula relativa».
 //
 // Uso:
-//   node herram/analizar-participios-sustantivados.mjs           (todo el NT)
-//   node herram/analizar-participios-sustantivados.mjs pedro2    (un libro)
+//   node herram/revision.mjs participios           (todo el NT)
+//   node herram/revision.mjs participios pedro2    (un libro)
 
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
-import { BOOK_MAP } from './lib/config.js'
-import { parseKjv2003Full } from './lib/parsers/kjv2003-parser.js'
+import { BOOK_MAP } from '../config.js'
+import { parseKjv2003Full } from '../parsers/kjv2003-parser.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const BASE = path.join(__dirname, '..')
+const BASE = path.join(__dirname, '..', '..', '..')
 const KJV_DIR = path.join(BASE, 'ref', 'sword_kjv', 'capitulos2003')
 const XML_LANG = 'xml:lang'
 
@@ -78,7 +78,7 @@ function parseGbfWords(filepath) {
   return out
 }
 
-// Detección (igual que en make-report.mjs): participio con artículo G3588
+// Detección (igual que en revision.mjs reporte): participio con artículo G3588
 // cuyo español no contiene relativo.
 function detectar(words, spaWords) {
   const flags = []

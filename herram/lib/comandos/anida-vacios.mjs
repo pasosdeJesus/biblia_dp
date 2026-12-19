@@ -11,8 +11,8 @@
 // marcado corresponde a la referencia inglesa.
 //
 // Uso:
-//   node herram/anida-vacios.mjs mateo          (simulación)
-//   node herram/anida-vacios.mjs mateo --apply  (escribe libros/mateo.gbfxml)
+//   node herram/g3588.mjs anidar --vacios mateo          (simulación)
+//   node herram/g3588.mjs anidar --vacios mateo --apply  (escribe libros/mateo.gbfxml)
 
 import fs from 'fs'
 import path from 'path'
@@ -20,7 +20,7 @@ import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const ROOT = path.join(__dirname, '..')
+const ROOT = path.join(__dirname, '..', '..', '..')
 
 // Cuenta los elementos <wi> de un documento GBFXML. Sirve de comprobación:
 // el reemplazo textual nunca debe crear ni perder marcado.
@@ -94,7 +94,7 @@ function main() {
   const libro = process.argv[2]
   const apply = process.argv.includes('--apply')
   if (!libro) {
-    console.log('Uso: node herram/anida-vacios.mjs <libro> [--apply]')
+    console.log('Uso: node herram/g3588.mjs anidar --vacios <libro> [--apply]')
     process.exit(1)
   }
   const archivo = path.join(ROOT, 'libros', `${libro}.gbfxml`)

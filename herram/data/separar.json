@@ -1,7 +1,7 @@
 {
-  "_comment": "Destinos de los pares <wi> anidados clasificados como «⚠ a separar» por analizar-anidacion.mjs. decision: null = pendiente; \"separar\" = cada Strong con su propia palabra; \"fusion\" = se queda anidado y se justifica; \"locucion\" = expresión fija.",
+  "_comment": "Destinos de los pares <wi> anidados clasificados como «⚠ a separar» por g3588.mjs analizar. decision: null = pendiente; \"separar\" = cada Strong con su propia palabra; \"fusion\" = se queda anidado y se justifica; \"locucion\" = expresión fija.",
   "_generado": "2026-11-24",
-  "_origen": "node herram/analizar-anidacion.mjs --solo separar",
+  "_origen": "node herram/g3588.mjs analizar --solo separar",
   "libros": {
     "mateo": {
       "5": {

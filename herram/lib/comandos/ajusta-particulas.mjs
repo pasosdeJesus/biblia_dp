@@ -13,18 +13,18 @@
 // griego no lo pide, etc.) se quedan fuera y se revisan a mano.
 //
 // Uso:
-//   node herram/ajusta-particulas.mjs LIBRO [--apply] [--verbose]
-//   node herram/ajusta-particulas.mjs --todos
+//   node herram/g3588.mjs particulas LIBRO [--apply] [--verbose]
+//   node herram/g3588.mjs particulas --todos
 
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
-import { extractMorphFromOsisVerse } from './lib/morphology.js'
-import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from './lib/config.js'
+import { extractMorphFromOsisVerse } from '../morphology.js'
+import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from '../config.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const LIBROS = path.join(__dirname, '..', 'libros')
+const LIBROS = path.join(__dirname, '..', '..', '..', 'libros')
 
 const NT_BOOKS = [
   'mateo', 'marcos', 'lucas', 'juan', 'hechos', 'romanos',
@@ -95,7 +95,7 @@ function ajustarLibro(libro, aplicar, verbose) {
       .replace('{book_kjv2003}', info.kjv2003)
       .replace('{chapter_padded}', String(cap).padStart(2, '0'))
     const morphMap = extractMorphFromOsisVerse(
-      path.join(__dirname, '..', osis), ver, new Set(strongs.map(s => `G${s}`)))
+      path.join(__dirname, '..', '..', '..', osis), ver, new Set(strongs.map(s => `G${s}`)))
 
     let nuevo = cuerpo
 
@@ -174,7 +174,7 @@ function main() {
   }
 
   if (libros.length === 0) {
-    console.error('Uso: node herram/ajusta-particulas.mjs LIBRO [--apply] [--verbose] | --todos [--apply]')
+    console.error('Uso: node herram/g3588.mjs particulas LIBRO [--apply] [--verbose] | --todos [--apply]')
     process.exit(1)
   }
   for (const libro of libros) ajustarLibro(libro, aplicar, verbose)

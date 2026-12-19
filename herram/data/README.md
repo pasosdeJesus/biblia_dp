@@ -8,9 +8,9 @@ lectura, otra posición o una descomposición distinta.
 
 Lo consumen:
 
-- `herram/validador.mjs` (vía `herram/lib/validators/concordance.js`): el
+- `herram/valida-gbfxml.mjs libro` (vía `herram/lib/validators/concordance.js`): el
   versículo pasa de «Discrepancias reales» a «Excepciones documentadas».
-- `herram/make-report.mjs`: la diferencia se marca `ℹ️` en vez de reportarse
+- `herram/revision.mjs reporte`: la diferencia se marca `ℹ️` en vez de reportarse
   como problema.
 
 ### Estructura

@@ -11,19 +11,19 @@
 //   3. ref/www.byztxt.com/ST-SCR/*.SS2 → Scrivener 1894
 //
 // Uso:
-//   node herram/diferencias-tr.mjs             (todo el NT)
-//   node herram/diferencias-tr.mjs pedro2      (un libro)
-//   node herram/diferencias-tr.mjs pedro2 3    (un capítulo)
+//   node herram/compara-tr.mjs diferencias             (todo el NT)
+//   node herram/compara-tr.mjs diferencias pedro2      (un libro)
+//   node herram/compara-tr.mjs diferencias pedro2 3    (un capítulo)
 //
 // Solo lectura.
 
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
-import { normalize } from './lib/text.js'
+import { normalize } from '../text.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const BASE = path.join(__dirname, '..')
+const BASE = path.join(__dirname, '..', '..', '..')
 
 const CODIGO = {
   mateo: 'MT', marcos: 'MR', lucas: 'LU', juan: 'JOH', hechos: 'AC',
@@ -131,7 +131,7 @@ function comparar(libro, cap) {
 function main() {
   const args = process.argv.slice(2)
   if (args.includes('--help') || args.includes('-h')) {
-    console.log(`Uso: node herram/diferencias-tr.mjs [libro] [capítulo]
+    console.log(`Uso: node herram/compara-tr.mjs diferencias [libro] [capítulo]
 
 Recorre el NT y señala los versículos donde el .UTR de Robinson trae lecturas
 alternativas (| A | B |). Recuerda que la autoridad de texto es el STV

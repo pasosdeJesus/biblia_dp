@@ -122,7 +122,7 @@ fidelidad respecto al Textus Receptus.
 ### Herramientas
 - `Makefile` - Build system (obsoleto pero funcional)
 - `gbfxml2html.xsl`, `gbfxml2db.xsl` - Conversiones XSLT
-- `herram/parse-revision.mjs <libro> <capítulo>` - Extrae a JSON el texto de
+- `herram/revision.mjs extraer <libro> <capítulo>` - Extrae a JSON el texto de
   las 4 fuentes (WEB, SpaTDP, KJV, RVG2012) **más tres ediciones griegas de
   contraste** de `ref/www.byztxt.com/`: `STV` (bizantino Robinson-Pierpont),
   `SCR` (Scrivener 1894, el TR que refleja el KJV) y `W27` (Westcott-Hort /
@@ -133,10 +133,10 @@ fidelidad respecto al Textus Receptus.
   interlinear completo
   (griego `lemma.TR` + inglés + Strong por palabra) y advertencias
   estructurales/tipográficas. Paso 1 del flujo de revisión.
-- `herram/make-report.mjs <json> [findings.json] [glosario.json]` - Genera el
+- `herram/revision.mjs reporte <json> [findings.json] [glosario.json]` - Genera el
   reporte Markdown verso a verso (4 traducciones + Strong + morfología +
   interlinear + hallazgos). Añade por versículo un bloque **Ediciones
-  griegas** con STV, SCR y W27 tal como las entrega `parse-revision.mjs`,
+  griegas** con STV, SCR y W27 tal como las entrega `revision.mjs extraer`,
   mostrando las variantes entre `[ ]` para que no se confundan con la
   lectura corriente. Incluye detección automática (marca `⚙️`):
   - Morfología: imperfecto indicativo en pretérito, participio activo con
@@ -151,41 +151,41 @@ fidelidad respecto al Textus Receptus.
     versículo coincide exactamente con una entrada de
     `herram/data/excepciones.json`, la diferencia Strong no se reporta como
     problema sino como fidelidad al TR, con la `reason` documentada. Requiere
-    que el JSON traiga `libro` y `cap`, que añade `parse-revision.mjs`.
+    que el JSON traiga `libro` y `cap`, que añade `revision.mjs extraer`.
   Paso 2 del flujo de revisión.
 - `herram/lib/exceptions.js` - Carga `herram/data/excepciones.json` y expone
   `isException(libro, cap, versículo, faltanEnSpaTDP, faltanEnKJV)`. Lo usan
-  `validador.mjs` (vía `lib/validators/concordance.js`) y `make-report.mjs`.
+  `valida-gbfxml.mjs libro` (vía `lib/validators/concordance.js`) y `revision.mjs reporte`.
   Formato y flujo: [`REQ/10.md`](../REQ/10.md) §6.
 - `herram/build-glosario.mjs [libro]` - Construye el glosario
   Strong → { traducción: frecuencia } desde los `<wi>` de `libros/*.gbfxml`
   (o de un solo libro). Paso 0, se ejecuta una vez.
-- `herram/analizar-anidacion.mjs [libro...] [--solo CATEGORÍA]` - Clasifica
+- `herram/g3588.mjs analizar [libro...] [--solo CATEGORÍA]` - Clasifica
   los `<wi>` anidados (fusión / a separar / locución / especial) y los `<wi/>`
   vacíos que deberían anidarse. Sin argumentos recorre todo el NT.
-- `herram/verifica-citas.mjs [libro...] [--resumen]` - Reporta cada
+- `herram/valida-gbfxml.mjs citas [libro...] [--resumen]` - Reporta cada
   `<citebib id="X"/>` que no tiene su `<bib id="X">` en `libros/biblio.gbfxml`
   (citas rotas que el XSLT deja como enlace sin destino), incluidos los
   `<citebib id=""/>` vacíos.
-- `herram/anida-3588.mjs [libro...] [--todos] [--apply]` - Anida los `<wi/>`
+- `herram/g3588.mjs anidar [libro...] [--todos] [--apply]` - Anida los `<wi/>`
   vacíos de G3588 dentro del `<wi>` de la palabra que rigen (REQ/10 §9):
   `<wi 3588,6/><wi 5258,7>sueño</wi>` → `<wi 5258,7><wi 3588,6/>sueño</wi>`.
   Verifica que la firma `Strong,posición` no cambie. Ya aplicado a los 22
   libros traducidos (7.990 anidaciones).
-- `herram/ajusta-particulas.mjs [libro...] [--todos] [--apply] [--verbose]` -
+- `herram/g3588.mjs particulas [libro...] [--todos] [--apply] [--verbose]` -
   Mueve al `<wi>` el relativo español suelto («que», «quien», «cual») cuando
   el Strong del `<wi>` es relativo (`R-*`). Es la única regla que no depende de
   interpretación; el resto de palabras sueltas va a revisión manual
   (REQ/10 §9.8).
-- `herram/verifica-concordancia.mjs [libro] [capítulo] [--verbose]` - Comprueba
+- `herram/g3588.mjs concordancia [libro] [capítulo] [--verbose]` - Comprueba
   concordancia de caso, género y número con la morfología Robinson del
   KJV2003: detecta dos artículos en un `<wi>` con morfología distinta y el
   único artículo del versículo sin concordante (REQ/10 §9.9).
-- `herram/diferencias-tr.mjs [libro] [capítulo]` - Señala los versículos
+- `herram/compara-tr.mjs diferencias [libro] [capítulo]` - Señala los versículos
   donde el `.UTR` de Robinson trae lecturas alternativas entre barras.
   Recuerda la jerarquía: **texto del TR = `*.STV` (Stephanus)**;
   Strong y morfología = `.UTR` (Robinson). Ver `doc/fuentes.md` §4 ter.
-- `herram/compara-nombres.mjs [libro] [capítulo] [--strong G####]` - Compara
+- `herram/compara-tr.mjs nombres [libro] [capítulo] [--strong G####]` - Compara
   los nombres propios que SpaTDP asigna a un Strong con los que aparecen en
   RVG2012 para el mismo versículo. Requiere `/tmp/glosario.json`
   (o `GLOSARIO=ruta`). Los Strong con dos formas capitalizadas en el corpus se
@@ -202,13 +202,13 @@ fidelidad respecto al Textus Receptus.
 node herram/build-glosario.mjs > /tmp/glosario.json
 
 # 1. Extraer datos (Strong, verbos, preposiciones, interlinear, warnings)
-node herram/parse-revision.mjs mateo 2 > /tmp/rev2.json
+node herram/revision.mjs extraer mateo 2 > /tmp/rev2.json
 
 # 2. (opcional) Crear hallazgos por versículo en JSON
 #    { "4": ["G4441 imperfecto «preguntó»→«preguntaba»", ...] }
 
 # 3. Generar el reporte Markdown (con glosario para chequeo léxico)
-node herram/make-report.mjs /tmp/rev2.json /tmp/findings2.json /tmp/glosario.json > /tmp/rev2.md
+node herram/revision.mjs reporte /tmp/rev2.json /tmp/findings2.json /tmp/glosario.json > /tmp/rev2.md
 ```
 
 El parseador extrae **programáticamente** (no manual) todos los Strong con
@@ -225,28 +225,28 @@ parseador lo resuelve.
 
 ```sh
 # Anidación de <wi> (acepta uno o varios libros; sin libro = todo el NT)
-node herram/analizar-anidacion.mjs marcos
-node herram/analizar-anidacion.mjs marcos --solo separar
+node herram/g3588.mjs analizar marcos
+node herram/g3588.mjs analizar marcos --solo separar
 
 # Citas <citebib id="X"/> sin <bib id="X"> en libros/biblio.gbfxml
-node herram/verifica-citas.mjs marcos
-node herram/verifica-citas.mjs --resumen
+node herram/valida-gbfxml.mjs citas marcos
+node herram/valida-gbfxml.mjs citas --resumen
 
 # Nombres propios: SpaTDP frente a RVG2012 versículo por versículo
-node herram/compara-nombres.mjs mateo 1
-node herram/compara-nombres.mjs --strong G2385
+node herram/compara-tr.mjs nombres mateo 1
+node herram/compara-tr.mjs nombres --strong G2385
 
 # Concordancia de artículo con caso/género/número (morfología del KJV2003)
-node herram/verifica-concordancia.mjs pedro2 3
-node herram/verifica-concordancia.mjs pedro2 --verbose
+node herram/g3588.mjs concordancia pedro2 3
+node herram/g3588.mjs concordancia pedro2 --verbose
 
 # Anidar G3588 en la palabra que rige (simulación; --apply escribe)
-node herram/anida-3588.mjs pedro2
-node herram/anida-3588.mjs --todos
+node herram/g3588.mjs anidar pedro2
+node herram/g3588.mjs anidar --todos
 
 # Mover al <wi> el relativo español suelto (simulación; --apply escribe)
-node herram/ajusta-particulas.mjs pedro2
-node herram/ajusta-particulas.mjs --todos
+node herram/g3588.mjs particulas pedro2
+node herram/g3588.mjs particulas --todos
 ```
 
 ## Protocolo de revisión obligatorio

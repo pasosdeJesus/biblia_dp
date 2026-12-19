@@ -18,14 +18,14 @@
 //                       base de git (se comprueba con --diff o --texto)
 //
 // Uso:
-//   node herram/verifica-anidados.mjs             (todo el NT)
-//   node herram/verifica-anidados.mjs mateo       (un libro)
-//   node herram/verifica-anidados.mjs --diff      (solo versículos que
+//   node herram/g3588.mjs verificar             (todo el NT)
+//   node herram/g3588.mjs verificar mateo       (un libro)
+//   node herram/g3588.mjs verificar --diff      (solo versículos que
 //                                                  cambiaron en git diff, más
 //                                                  comprobación de texto)
-//   node herram/verifica-anidados.mjs --texto mateo [--base=REF]
-//   node herram/verifica-anidados.mjs --diff --base=REF
-//   node herram/verifica-anidados.mjs --apply [LIBRO...]  (corrige los
+//   node herram/g3588.mjs verificar --texto mateo [--base=REF]
+//   node herram/g3588.mjs verificar --diff --base=REF
+//   node herram/g3588.mjs verificar --apply [LIBRO...]  (corrige los
 //                                articulo-prep y articulo-relativo seguros)
 // Sale con código 1 si encuentra hallazgos.
 
@@ -34,8 +34,8 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 import { execFileSync } from 'child_process'
 import { DOMParser } from '@xmldom/xmldom'
-import { extractMorphFromOsisChapter } from './lib/morphology.js'
-import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from './lib/config.js'
+import { extractMorphFromOsisChapter } from '../morphology.js'
+import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from '../config.js'
 import { classify, findNestedWi } from './analizar-anidacion.mjs'
 import {
   ARTICULO_INICIAL as ART,
@@ -44,10 +44,10 @@ import {
   analizaMorf,
   permiteArticulo,
   esParticipio,
-} from './lib/reglas-articulo.js'
+} from '../reglas-articulo.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const LIBROS = process.env.VERIFICA_LIBROS || path.join(__dirname, '..', 'libros')
+const LIBROS = process.env.VERIFICA_LIBROS || path.join(__dirname, '..', '..', '..', 'libros')
 
 const NT_BOOKS = [
   'mateo', 'marcos', 'lucas', 'juan', 'hechos', 'romanos',
@@ -226,7 +226,7 @@ function aplicarPrepLibro(libro, filtroVers) {
       const osis = KJV2003_PATH_TEMPLATE
         .replace('{book_kjv2003}', info.kjv2003)
         .replace('{chapter_padded}', String(cap).padStart(2, '0'))
-      capMorphCache.set(cap, extractMorphFromOsisChapter(path.join(__dirname, '..', osis)))
+      capMorphCache.set(cap, extractMorphFromOsisChapter(path.join(__dirname, '..', '..', '..', osis)))
     }
     return capMorphCache.get(cap)
   }
@@ -353,7 +353,7 @@ function aplicarRelativoLibro(libro, filtroVers) {
       const osis = KJV2003_PATH_TEMPLATE
         .replace('{book_kjv2003}', info.kjv2003)
         .replace('{chapter_padded}', String(cap).padStart(2, '0'))
-      capMorphCache.set(cap, extractMorphFromOsisChapter(path.join(__dirname, '..', osis)))
+      capMorphCache.set(cap, extractMorphFromOsisChapter(path.join(__dirname, '..', '..', '..', osis)))
     }
     return capMorphCache.get(cap)
   }
@@ -583,7 +583,7 @@ function revisarLibro(libro, filtroVers) {
       const osis = KJV2003_PATH_TEMPLATE
         .replace('{book_kjv2003}', info.kjv2003)
         .replace('{chapter_padded}', String(cap).padStart(2, '0'))
-      capMorphCache.set(cap, extractMorphFromOsisChapter(path.join(__dirname, '..', osis)))
+      capMorphCache.set(cap, extractMorphFromOsisChapter(path.join(__dirname, '..', '..', '..', osis)))
     }
     return capMorphCache.get(cap)
   }

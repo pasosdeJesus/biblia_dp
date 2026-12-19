@@ -9,7 +9,7 @@
 - **Cada palabra del NT en su propia línea** (un `<wi>` con texto por línea).
 - **Líneas de máximo ~80 caracteres**, excepto URLs largos.
 - **Script de estilo**: `node herram/estilo-gbfxml.mjs [libro]` (sin argumentos = todo el NT).
-- **No confundir con `art3588.mjs`**: primero se convierte G3588, luego se aplica estilo.
+- **No confundir con la normalización de G3588**: primero se normaliza con `node herram/g3588.mjs normalizar`, luego se aplica estilo.
 
 ---
 
@@ -69,7 +69,7 @@ Strong que no esté en el TR.
 Casos:
 
 - **Caso oblicuo del artículo**: `τῷ → «al»`, `τοῦ → «del»` (ya cubierto en
-  `herram/art3588.mjs`).
+  `herram/g3588.mjs normalizar`).
 - **Dativo sin preposición**: el dativo griego se vierte con «en» en español.
   *Lucas 3:22* — `σωματικῷ εἴδει` (G4984 + G1491, ambos dativos):
 

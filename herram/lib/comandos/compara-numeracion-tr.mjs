@@ -15,9 +15,9 @@
 //      - diferencias de número de palabras entre STV y SpaTDP
 //
 // Uso:
-//   node herram/compara-numeracion-tr.mjs             (todo el NT)
-//   node herram/compara-numeracion-tr.mjs pedro2      (un libro)
-//   node herram/compara-numeracion-tr.mjs pedro2 3    (un capítulo)
+//   node herram/compara-tr.mjs numeracion             (todo el NT)
+//   node herram/compara-tr.mjs numeracion pedro2      (un libro)
+//   node herram/compara-tr.mjs numeracion pedro2 3    (un capítulo)
 //
 // Solo lectura.
 
@@ -27,7 +27,7 @@ import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const BASE = path.join(__dirname, '..')
+const BASE = path.join(__dirname, '..', '..', '..')
 const BYZ = path.join(BASE, 'ref', 'www.byztxt.com')
 
 const CODIGO = {
@@ -132,7 +132,7 @@ function compararLibro(libro, capFiltro) {
 function main() {
   const args = process.argv.slice(2)
   if (args.includes('--help') || args.includes('-h')) {
-    console.log(`Uso: node herram/compara-numeracion-tr.mjs [libro] [capítulo]
+    console.log(`Uso: node herram/compara-tr.mjs numeracion [libro] [capítulo]
 
 Compara las posiciones Strong de SpaTDP con la numeración de palabras del
 Textus Receptus de Stephanus (*.STV), que es la referencia de texto.

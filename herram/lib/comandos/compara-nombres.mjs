@@ -7,11 +7,11 @@
 // capitalizadas del versículo contra el nombre que SpaTDP dio al Strong.
 //
 // Uso:
-//   node herram/compara-nombres.mjs [libro] [capítulo] [--strong G####]
+//   node herram/compara-tr.mjs nombres [libro] [capítulo] [--strong G####]
 //
-//   node herram/compara-nombres.mjs mateo 1        solo Mateo 1
-//   node herram/compara-nombres.mjs mateo          todo Mateo
-//   node herram/compara-nombres.mjs --strong G2385 ese Strong en todo el NT
+//   node herram/compara-tr.mjs nombres mateo 1        solo Mateo 1
+//   node herram/compara-tr.mjs nombres mateo          todo Mateo
+//   node herram/compara-tr.mjs nombres --strong G2385 ese Strong en todo el NT
 //
 // Requiere el glosario (para aceptar variantes que el corpus ya usa):
 //   node herram/build-glosario.mjs > /tmp/glosario.json
@@ -21,10 +21,10 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
-import { normalize } from './lib/text.js'
+import { normalize } from '../text.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const BASE = path.join(__dirname, '..')
+const BASE = path.join(__dirname, '..', '..', '..')
 
 const GLOSARIO = (() => {
   const ruta = process.env.GLOSARIO || '/tmp/glosario.json'
@@ -47,7 +47,7 @@ const GLOSARIO = (() => {
 // aquí y el nombre entra en la lista, no se reporta (quedó documentado con
 // su nota o es un desfase de versificación).
 const EXCEPCIONES = (() => {
-  const ruta = path.join(__dirname, 'data', 'nombres-excepciones.json')
+  const ruta = path.join(__dirname, '..', '..', 'data', 'nombres-excepciones.json')
   if (!fs.existsSync(ruta)) return {}
   try {
     const d = JSON.parse(fs.readFileSync(ruta, 'utf-8'))
@@ -311,7 +311,7 @@ function main() {
   const args = process.argv.slice(2)
 
   if (args.includes('--help') || args.includes('-h')) {
-    console.log(`Uso: node herram/compara-nombres.mjs [libro] [capítulo] [--strong G####]
+    console.log(`Uso: node herram/compara-tr.mjs nombres [libro] [capítulo] [--strong G####]
 
 Sin argumentos recorre todo el NT. Compara los nombres propios de SpaTDP con
 los que aparecen en RVG2012 para el mismo versículo.

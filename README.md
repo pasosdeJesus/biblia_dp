@@ -69,10 +69,9 @@ make instala
 | `make instala` | Instalar archivos generados |
 | `bin/m ai:framework` | Cargar marco bayesiano de análisis (para agentes IA) |
 | `bin/m ai:principles` | Cargar principios del proyecto (para agentes IA) |
-| `herram/validador.mjs` | Validar estructura GBFXML y números Strong |
-| `herram/enriquecedor.mjs` | Enriquecer marcado (Strong, morfología) |
-| `herram/corrector_formato.mjs` | Corregir problemas de formato |
-| `herram/analizar-anidacion.mjs` | Analizar patrones de anidamiento wi |
+| `herram/valida-gbfxml.mjs libro` | Validar estructura GBFXML y números Strong |
+| `herram/valida-gbfxml.mjs formato --fix` | Corregir problemas de formato |
+| `herram/g3588.mjs analizar` | Analizar patrones de anidamiento wi |
 
 ## Licencia y Créditos
 

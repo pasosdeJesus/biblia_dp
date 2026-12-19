@@ -12,9 +12,9 @@
 // trunca cuando el versículo lleva «</sv>» dentro de <rb>, <rf> o <fr>.
 //
 // Uso:
-//   node herram/normaliza-3588.mjs mateo            (simulación, todo)
-//   node herram/normaliza-3588.mjs mateo --apply    (escribe)
-//   node herram/normaliza-3588.mjs mateo --verbose  (lista cada caso)
+//   node herram/g3588.mjs normalizar mateo            (simulación, todo)
+//   node herram/g3588.mjs normalizar mateo --apply    (escribe)
+//   node herram/g3588.mjs normalizar mateo --verbose  (lista cada caso)
 //
 // Modos (sin modo se ejecuta todo; con modo se restringe el tipo de arreglo):
 //   --solo-articulos      extrae artículos simples («el», «la», «los»…)
@@ -30,7 +30,7 @@ import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const ROOT = path.join(__dirname, '..')
+const ROOT = path.join(__dirname, '..', '..', '..')
 const KJV = path.join(ROOT, 'ref', 'sword_kjv', 'capitulos2003')
 
 const NOMBRE = {
@@ -402,7 +402,7 @@ function main() {
   const verbose = process.argv.includes('--verbose')
   const modo = modoDesde(process.argv)
   if (!libro) {
-    console.log('Uso: node herram/normaliza-3588.mjs <libro> [--apply] [--verbose]')
+    console.log('Uso: node herram/g3588.mjs normalizar <libro> [--apply] [--verbose]')
     console.log('     [--solo-articulos | --solo-que | --solo-contracciones]')
     process.exit(1)
   }

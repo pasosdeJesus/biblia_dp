@@ -5,7 +5,7 @@
 // según la decisión registrada en herram/data/separar.json.
 //
 // Uso:
-//   node herram/aplicar-separar.mjs <libro> <cap>:<ver> --outer X --inner Y [--apply]
+//   node herram/g3588.mjs separar <libro> <cap>:<ver> --outer X --inner Y [--apply]
 //
 // Sin --apply solo muestra el estado (lectura). Con --apply reescribe el <sv>
 // dejando el <wi> externo y el interno como hermanos, conserva el orden del
@@ -81,11 +81,11 @@ function main() {
   const outerArg = args[args.indexOf('--outer') + 1]
   const innerArg = args[args.indexOf('--inner') + 1]
   if (!libro || !ref || !outerArg || !innerArg || !args.includes('--outer') || !args.includes('--inner')) {
-    console.log('Uso: node herram/aplicar-separar.mjs <libro> <cap>:<ver> --outer X --inner Y [--apply]')
+    console.log('Uso: node herram/g3588.mjs separar <libro> <cap>:<ver> --outer X --inner Y [--apply]')
     process.exit(1)
   }
   const [cap, ver] = ref.split(':').map(Number)
-  const filepath = path.join(__dirname, '..', 'libros', `${libro}.gbfxml`)
+  const filepath = path.join(__dirname, '..', '..', '..', 'libros', `${libro}.gbfxml`)
   if (!fs.existsSync(filepath)) {
     console.error(`No existe ${filepath}`)
     process.exit(1)

@@ -5,12 +5,12 @@ import fs from 'fs';
 import { fileURLToPath } from 'url';
 import path from 'path';
 import { DOMParser } from '@xmldom/xmldom';
-import { parseSpaTdp } from './lib/parsers/spatdp-parser.js';
-import { parseKjv2003 } from './lib/parsers/kjv2003-parser.js';
-import { parseWlc } from './lib/parsers/wlc-parser.js';
-import { analyzeChapterConcordance, sortStrongs } from './lib/validators/concordance.js';
-import { loadExceptions } from './lib/exceptions.js';
-import { BOOK_MAP, KJV2003_PATH_TEMPLATE, WLC_PATH_TEMPLATE } from './lib/config.js'
+import { parseSpaTdp } from '../parsers/spatdp-parser.js';
+import { parseKjv2003 } from '../parsers/kjv2003-parser.js';
+import { parseWlc } from '../parsers/wlc-parser.js';
+import { analyzeChapterConcordance, sortStrongs } from '../validators/concordance.js';
+import { loadExceptions } from '../exceptions.js';
+import { BOOK_MAP, KJV2003_PATH_TEMPLATE, WLC_PATH_TEMPLATE } from '../config.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -38,7 +38,7 @@ function lineasEnNota(content) {
 
 // --- Format Validation ---
 function validateBookFormat(bookLower, bookInfo) {
-  const bookFilepath = path.join(__dirname, '..', `libros/${bookLower}.gbfxml`);
+  const bookFilepath = path.join(__dirname, '..', '..', '..', `libros/${bookLower}.gbfxml`);
   if (!fs.existsSync(bookFilepath)) return;
 
   const content = fs.readFileSync(bookFilepath, 'utf-8');
@@ -107,7 +107,7 @@ let strongMorphMap = null;
 function buildStrongMorphMap() {
   if (strongMorphMap) return strongMorphMap;
   strongMorphMap = new Map();
-  const dir = path.join(__dirname, '..', 'ref', 'sword_kjv');
+  const dir = path.join(__dirname, '..', '..', '..', 'ref', 'sword_kjv');
   for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.osis.xml'))) {
     const text = fs.readFileSync(path.join(dir, f), 'utf-8');
     const re = /<w\b([^>]*?)(?:\/>|>)/g;
@@ -135,7 +135,7 @@ function isNounStrong(strong) {
 }
 
 function validateArticleTagging(bookLower, bookInfo) {
-  const bookFilepath = path.join(__dirname, '..', `libros/${bookLower}.gbfxml`);
+  const bookFilepath = path.join(__dirname, '..', '..', '..', `libros/${bookLower}.gbfxml`);
   if (!fs.existsSync(bookFilepath)) return 0;
 
   const doc = new DOMParser().parseFromString(fs.readFileSync(bookFilepath, 'utf-8'), 'application/xml');
@@ -187,7 +187,7 @@ async function analyzeBookConcordance(bookLower, targetChapter, targetVerse) {
   console.log(`\n\n--- Analizando Concordancia: ${bookInfo.display} ---`);
   console.log("=".repeat(60));
 
-  const spatdpFilepath = path.join(__dirname, '..', `libros/${bookLower}.gbfxml`);
+  const spatdpFilepath = path.join(__dirname, '..', '..', '..', `libros/${bookLower}.gbfxml`);
   if (!fs.existsSync(spatdpFilepath)) {
     console.log(`Archivo no encontrado: ${spatdpFilepath}`);
     return { totalMismatches: 0, totalUntranslated: 0, totalExceptions: 0 };
@@ -210,7 +210,7 @@ async function analyzeBookConcordance(bookLower, targetChapter, targetVerse) {
 
     if (isOT) {
       // AT: usar WLC como referencia
-      const wlcFilepath = path.join(__dirname, '..', WLC_PATH_TEMPLATE.replace('{wlc_code}', bookInfo.wlc));
+      const wlcFilepath = path.join(__dirname, '..', '..', '..', WLC_PATH_TEMPLATE.replace('{wlc_code}', bookInfo.wlc));
       if (!fs.existsSync(wlcFilepath)) {
         console.log(`  Capítulo ${chapter}: archivo WLC no encontrado: ${wlcFilepath}`);
         continue;
@@ -221,7 +221,7 @@ async function analyzeBookConcordance(bookLower, targetChapter, targetVerse) {
     } else {
       // NT: usar KJV2003 como referencia
       const chapterPadded = String(chapter).padStart(2, '0');
-      const kjvFilepath = path.join(__dirname, '..', KJV2003_PATH_TEMPLATE
+      const kjvFilepath = path.join(__dirname, '..', '..', '..', KJV2003_PATH_TEMPLATE
         .replace('{book_kjv2003}', bookInfo.kjv2003)
         .replace('{chapter_padded}', chapterPadded));
       

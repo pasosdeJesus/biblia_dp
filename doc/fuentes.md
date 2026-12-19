@@ -50,7 +50,7 @@ que es la que enlazan las notas `<citebib id="…"/>`:
 | Biblia del Oso / Stendal | `SE` | 325 |
 | Textus Receptus | `TR` | — |
 
-Estado del registro de citas: `node herram/verifica-citas.mjs --resumen` → todas
+Estado del registro de citas: `node herram/valida-gbfxml.mjs citas --resumen` → todas
 resuelven (2026-12-02). Ver [`REQ/11.md`](../REQ/11.md) para el detalle.
 
 ---
@@ -120,7 +120,7 @@ registrar las diferencias como excepciones.
 - **Formato:** encabezado `  C:V texto` y líneas de continuación; transliteración
   ASCII (`h`=η, `w`=ω, `y`=θ, `c`=χ, `f`=φ, `x`=ξ, `q`=ψ); variantes entre
   barras. Lector: `herram/lib/parsers/byztxt-parser.js`.
-- **Uso:** (`herram/parse-revision.mjs`) muestra STV, SCR y W27 por versículo
+- **Uso:** (`herram/revision.mjs extraer`) muestra STV, SCR y W27 por versículo
   en el reporte, para distinguir lectura del TR y variante.
 - **Licencia:** dominio público (textos griegos clásicos). El sitio
   `www.byztxt.com` es de Robinson y Pierpont; conservar `index.html` como
@@ -134,8 +134,8 @@ registrar las diferencias como excepciones.
   (32 archivos, NT completo).
 - **Contenido:** texto en USFM. El encabezado de cada libro dice
   `\id … Reina-Valera Moderna`.
-- **Uso:** cuarta columna de comparación en el reporte (`make-report.mjs`,
-  `parse-revision.mjs`).
+- **Uso:** cuarta columna de comparación en el reporte (`revision.mjs reporte`,
+  `revision.mjs extraer`).
 - **Origen:** edición RVG (Reina-Valera Gómez) según la referencia del
   proyecto. **Licencia:** dominio público, cedido por su autor
   (`ref/reina_valera_geiger_nt/Licencia.txt`).
@@ -197,7 +197,7 @@ registrar las diferencias como excepciones.
 - **Origen:** <https://github.com/openscriptures/morphhb>.
 - **Licencia:** texto WLC en dominio público; el mapeo lemma+morph es
   **CC BY 4.0** (atribución a Open Scriptures Hebrew Bible).
-- **Uso:** validación de Strong y morfología del AT (`validador.mjs`).
+- **Uso:** validación de Strong y morfología del AT (`valida-gbfxml.mjs libro`).
 
 ---
 
