@@ -9,6 +9,7 @@
 //   C. <wi 3588/> vacío entre dos <wi> con texto (sándwich, §9.7.1)
 //   D. <wi 3588/> vacío seguido de palabras españolas antes del siguiente <wi>
 //   E. <wi 3588/> vacío seguido de <wi> con texto: anidable automáticamente
+//   H. G3588 traducido dentro de la palabra siguiente (artículo o relativo R2)
 //
 // Uso:
 //   node herram/reporte-fase4.mjs [LIBRO...] [--resumen]
@@ -21,6 +22,7 @@ import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
 import { extractMorphFromOsisVerse } from './lib/morphology.js'
 import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from './lib/config.js'
+import { ARTICULO_INICIAL as ART, iniciaRelativo } from './lib/reglas-articulo.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const LIBROS = path.join(__dirname, '..', 'libros')
@@ -185,13 +187,24 @@ function analizaLibro(libro, resumen) {
         const prox = siguientes.find(x => !(x.nodeType === 3 && !x.nodeValue.trim()))
 
         const dentroDeWi = padre.nodeType === 1 && padre.tagName === 'wi'
-        // H. el artículo se traduce dentro de la palabra («los nueve», «el trigo»):
-        //    el artículo debe llevar su propio <wi> con texto.
-        const ART = /^(el|la|los|las|lo)\b/i
+        // H. el artículo (o el relativo «que» de R2) se traduce dentro de la
+        // palabra; debe llevar su propio <wi> con texto (doc/gbfxml.md §3.3.2).
         const esArticulo3588 = dentroDeWi && padre.nodeType === 1 && es3588(padre)
         if (!esArticulo3588) {
+          if (dentroDeWi && iniciaRelativo(textoPlano(padre))) {
+            hallazgos.H.push({ ref, detalle: `G3588,${s.pos} con relativo «${textoPlano(padre).slice(0, 40)}» dentro de un <wi>; el relativo va en el <wi> de G3588 (R2)` })
+            return
+          }
+          if (prox && prox.nodeType === 3 && tieneLetras(prox.nodeValue) && iniciaRelativo(prox.nodeValue.trim())) {
+            hallazgos.H.push({ ref, detalle: `G3588,${s.pos} con «${prox.nodeValue.trim().slice(0, 40)}» traducido en el texto (el relativo va en el <wi> de G3588, R2)` })
+            return
+          }
           if (prox && prox.nodeType === 3 && tieneLetras(prox.nodeValue) && ART.test(prox.nodeValue.trim())) {
             hallazgos.H.push({ ref, detalle: `G3588,${s.pos} con «${prox.nodeValue.trim().slice(0, 40)}» traducido en el texto${dentroDeWi ? ' dentro de un <wi>' : ''}` })
+            return
+          }
+          if (prox && esWi(prox) && tieneTexto(prox) && iniciaRelativo(textoPlano(prox))) {
+            hallazgos.H.push({ ref, detalle: `G3588,${s.pos} antes de «${textoPlano(prox).slice(0, 40)}» (el relativo va en el <wi> de G3588, R2)` })
             return
           }
           if (prox && esWi(prox) && tieneTexto(prox) && ART.test(textoPlano(prox))) {

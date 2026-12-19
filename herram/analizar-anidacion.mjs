@@ -24,6 +24,7 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath, pathToFileURL } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
+import { ARTICULO_INICIAL, iniciaRelativo } from './lib/reglas-articulo.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
@@ -149,6 +150,13 @@ export function classify(outerStrong, innerStrong, fullText) {
         !/\s+(le|les|lo|la|los|las|me|nos|te|se)\s/i.test(fullText)) {
       return 'fusion'
     }
+  }
+
+  // 2a. Prioridad R2 (doc/gbfxml.md §3.3.2): un artículo dentro de una palabra
+  // cuyo texto empieza por relativo («que escucha», «el que...») NO es fusión.
+  // El relativo va en el <wi> de G3588 y la palabra en un <wi> hermano.
+  if (outerStrong !== 3588 && innerStrong === 3588 && iniciaRelativo(fullText)) {
+    return 'separar'
   }
 
   // 2b. Cláusula relativa: el texto empieza por relativo («a quien», «quienes»,
@@ -320,12 +328,6 @@ function morfo(libro, cap) {
   return salida
 }
 
-// ¿Puede la palabra española absorber el artículo? Mismo criterio que
-// normaliza-3588.mjs (absorbeArticulo).
-function absorbeArticulo(texto) {
-  return /^(el|la|los|las|lo)\b/i.test((texto || '').trim())
-}
-
 function findSoloVacioSeguido(sv) {
   const candidatos = []
   function walk(n) {
@@ -343,12 +345,12 @@ function findSoloVacioSeguido(sv) {
             outer: value,
             inner: next.getAttribute('value') || '',
             text: texto,
-            // Se anida solo si la palabra siguiente puede absorber este Strong:
-            //   G3588 -> cuando empieza por artículo o relativo («el», «la»...)
-            //   resto -> cuando es una palabra que puede llevar preposición o
-            //            conjunción fundida; ante nombre propio no se anida.
+            // R4 y R5 (doc/gbfxml.md §3.3.2): si la palabra empieza por artículo
+            // traducido (R4) o por relativo con artículo+participio (R2), el
+            // artículo NO se anida vacío: va en su propio <wi> con texto.
+            // El resto queda para las herramientas de detección/corrección.
             absorbe: Number(strong) === 3588
-              ? absorbeArticulo(texto)
+              ? !ARTICULO_INICIAL.test(texto) && !iniciaRelativo(texto)
               : !/^[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+$/.test(texto)
           })
         }

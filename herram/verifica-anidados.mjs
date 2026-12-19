@@ -6,6 +6,9 @@
 //                       palabras no fusionables («su abundancia», «este tiempo»)
 //   articulo-absorbido  G3588 vacío y el artículo traducido va dentro de la
 //                       palabra («los nueve», «el trigo»)
+//   articulo-relativo   G3588 + participio con relativo inicial («que escucha»,
+//                       «el que…»): el relativo va en el <wi> de G3588
+//                       (doc/gbfxml.md §3.3.2 R2), no se anida vacío
 //   articulo-morfologia G3588 vacío anidado en una palabra con la que no
 //                       concuerda (morfología Robinson del KJV2003)
 //   articulo-prep       G3588 con texto propio seguido de una palabra que
@@ -23,7 +26,7 @@
 //   node herram/verifica-anidados.mjs --texto mateo [--base=REF]
 //   node herram/verifica-anidados.mjs --diff --base=REF
 //   node herram/verifica-anidados.mjs --apply [LIBRO...]  (corrige los
-//                                articulo-prep seguros)
+//                                articulo-prep y articulo-relativo seguros)
 // Sale con código 1 si encuentra hallazgos.
 
 import fs from 'fs'
@@ -34,9 +37,17 @@ import { DOMParser } from '@xmldom/xmldom'
 import { extractMorphFromOsisChapter } from './lib/morphology.js'
 import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from './lib/config.js'
 import { classify, findNestedWi } from './analizar-anidacion.mjs'
+import {
+  ARTICULO_INICIAL as ART,
+  recortaRelativo,
+  iniciaRelativo,
+  analizaMorf,
+  permiteArticulo,
+  esParticipio,
+} from './lib/reglas-articulo.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const LIBROS = path.join(__dirname, '..', 'libros')
+const LIBROS = process.env.VERIFICA_LIBROS || path.join(__dirname, '..', 'libros')
 
 const NT_BOOKS = [
   'mateo', 'marcos', 'lucas', 'juan', 'hechos', 'romanos',
@@ -62,37 +73,6 @@ function texto(n) {
 function esWi(n) { return n.nodeType === 1 && n.tagName === 'wi' }
 function es3588(n) { return /^3588,\d+[a-z]*,/.test(n.getAttribute('value') || '') }
 function vacio(n) { return hijos(n).every(c => (c.nodeType === 3 && !c.nodeValue.trim()) || (c.nodeType === 1 && c.tagName === 'rf')) }
-function analizaMorf(m) {
-  if (!m) return null
-  const p = m.split('-')
-  if (p[0] === 'V') {
-    if (p.length === 3) {
-      const f = p[2]
-      return { pos: 'V', mood: p[1].slice(-1), caso: f[0], num: f[1], gen: f[2] || '' }
-    }
-    return { pos: 'V', mood: p[1].slice(-1) }
-  }
-  if (p.length !== 2) return null
-  const r = p[1]
-  if (r === 'NUI') return { pos: 'A', numeral: true }
-  if (p[0] === 'P' && /^[123]/.test(r)) return { pos: 'P', caso: r[1], num: r[2], gen: r[3] || '' }
-  if (!/^[GDANV][SP][MFN]?$/.test(r)) return { pos: p[0], indecl: true }
-  return { pos: p[0], caso: r[0], num: r[1], gen: r[2] || '' }
-}
-function permiteArticulo(ca, co) {
-  if (!ca || ca.pos !== 'T') return false
-  if (!co) return false
-  if (co.pos === 'V') return co.mood === 'P' || co.mood === 'N'
-  if (co.pos === 'P') return !!(ca.caso && co.caso && ca.caso === co.caso && ca.num === co.num && (!co.gen || !ca.gen || co.gen === ca.gen))
-  if (['N', 'A', 'R'].includes(co.pos)) {
-    if (co.numeral || co.indecl) return true
-    if (co.caso && ca.caso && co.caso !== ca.caso) return false
-    if (co.num && ca.num && co.num !== ca.num) return false
-    if (co.gen && ca.gen && co.gen !== ca.gen) return false
-    return !!(co.caso && co.num)
-  }
-  return false
-}
 function valorPos(v) {
   const m = (v || '').match(/^(\d+),(\d+[a-z]*),?/)
   return m ? { strong: m[1], pos: m[2] } : null
@@ -223,7 +203,6 @@ function compararTexto(libro, base, filtroVers) {
   return hallazgos
 }
 
-const ART = /^(el|la|los|las|lo)\b/i
 const PREP_TEXTO = /^(de|del|a|al|en|con|por|para|sin|hacia|desde|ante|entre)\s/i
 const RELATIVO_TEXTO = /\b(que|quien|quienes|cual|cuales)\b/i
 const ARTICULO_SIMPLE = /^(el|la|los|las|lo|aquel|aquella|aquellos|aquellas)$/i
@@ -354,6 +333,159 @@ function aplicarPrepLibro(libro, filtroVers) {
   return aplicados
 }
 
+// R2 (doc/gbfxml.md §3.3.2): pasa el relativo inicial («que», «el que»…) del
+// <wi> del participio al <wi> de G3588, o separa el artículo vacío hermano.
+// Formas que corrige:
+//   <wi G191><wi G3588/>que escucha</wi>
+//   <wi G3588/><wi G191>que escucha</wi>
+// Solo con artículo T-* + participio V-*P* concordantes y si no cambia texto.
+function aplicarRelativoLibro(libro, filtroVers) {
+  const info = BOOK_MAP[libro]
+  const archivo = path.join(LIBROS, `${libro}.gbfxml`)
+  if (!info || !fs.existsSync(archivo)) return []
+  const original = fs.readFileSync(archivo, 'utf8')
+  const docViejo = new DOMParser().parseFromString(original, 'application/xml')
+  const svs = docViejo.getElementsByTagName('sv')
+  const candidatos = []
+  const capMorphCache = new Map()
+  const morphDeCap = (cap) => {
+    if (!capMorphCache.has(cap)) {
+      const osis = KJV2003_PATH_TEMPLATE
+        .replace('{book_kjv2003}', info.kjv2003)
+        .replace('{chapter_padded}', String(cap).padStart(2, '0'))
+      capMorphCache.set(cap, extractMorphFromOsisChapter(path.join(__dirname, '..', osis)))
+    }
+    return capMorphCache.get(cap)
+  }
+
+  for (let i = 0; i < svs.length; i++) {
+    const sv = svs[i]
+    const id = sv.getAttribute('id') || ''
+    if (filtroVers && !filtroVers.has(id)) continue
+    const m = id.match(/^[^-]+-(\d+)-(\d+)$/)
+    if (!m) continue
+    const cap = +m[1]
+    const ver = +m[2]
+    const mv = morphDeCap(cap).get(ver)
+    if (!mv) continue
+    const ref = id.replace(/^[^-]+-/, '').replace('-', ':')
+    const wis = sv.getElementsByTagName('wi')
+    for (let k = 0; k < wis.length; k++) {
+      const w = wis[k]
+      if (!esWi(w) || !es3588(w) || !vacio(w)) continue
+      const s = valorPos(w.getAttribute('value'))
+      if (!s) continue
+      const padre = w.parentNode
+      let tipo = null
+      let outer = null
+      let outerTexto = ''
+      if (padre && padre.nodeType === 1 && parenWi(padre) && !es3588(padre) &&
+          iniciaRelativo(texto(padre))) {
+        tipo = 'anidado'
+        outer = padre
+        outerTexto = texto(padre)
+      } else if (padre && padre.nodeType === 1 && !es3588(padre)) {
+        const hermanos = hijos(padre)
+        let j = hermanos.indexOf(w) + 1
+        while (j < hermanos.length && hermanos[j].nodeType === 3 && !hermanos[j].nodeValue.trim()) j++
+        const sig = hermanos[j]
+        if (sig && esWi(sig) && !es3588(sig) && iniciaRelativo(texto(sig))) {
+          tipo = 'hermano'
+          outer = sig
+          outerTexto = texto(sig)
+        }
+      }
+      if (!tipo || !outer) continue
+      const o = valorPos(outer.getAttribute('value'))
+      if (!o) continue
+      const ma = mv.get(`G3588-${s.pos}`)
+      const mo = mv.get(`G${o.strong}-${o.pos}`)
+      if (!ma || !mo || !esParticipio(mo.morph)) continue
+      if (!permiteArticulo(analizaMorf(ma.morph), analizaMorf(mo.morph))) continue
+      const rel = recortaRelativo(outerTexto)
+      if (!rel || !rel.resto.trim()) continue
+      if (tipo === 'anidado' && outer.getElementsByTagName('wi').length !== 1) continue
+      if (tipo === 'hermano' && outer.getElementsByTagName('wi').length !== 0) continue
+      candidatos.push({
+        svId: id,
+        ref,
+        tipo,
+        artVal: w.getAttribute('value'),
+        outerVal: outer.getAttribute('value'),
+        rel: rel.relativo,
+        resto: rel.resto,
+      })
+    }
+  }
+
+  if (!candidatos.length) return []
+  let contenido = original
+  const aplicados = []
+  const REL = '(?:(?:el|la|los|las)\\s+)?(?:que|quien|quienes|cual|cuales)'
+  for (const c of candidatos) {
+    const ini = contenido.indexOf(`<sv id="${c.svId}">`)
+    if (ini < 0) continue
+    const fin = contenido.indexOf('</sv>', ini)
+    if (fin < 0) continue
+    const bloque = contenido.slice(ini, fin + 5)
+    let hecho = false
+    let bloqueNuevo = bloque
+    if (c.tipo === 'anidado') {
+      const re = new RegExp(
+        `(<wi\\b[^>]*\\bvalue="${escaparRegex(c.outerVal)}"[^>]*>)\\s*` +
+        `(<wi\\b[^>]*\\bvalue="${escaparRegex(c.artVal)}"[^>]*?)/>\\s*` +
+        `(${REL})\\b\\s*([^<]*)</wi>`, 'gi'
+      )
+      bloqueNuevo = bloque.replace(re, (todo, outerOpen, innerAttrs, rel, resto) => {
+        if (hecho || !rel || !resto.trim()) return todo
+        hecho = true
+        const artWi = `${innerAttrs}>${rel}</wi>`
+        return `${artWi} ${outerOpen}${resto.trimStart()}</wi>`
+      })
+    } else {
+      const re = new RegExp(
+        `(<wi\\b[^>]*\\bvalue="${escaparRegex(c.artVal)}"[^>]*?/>)(\\s*)` +
+        `(<wi\\b[^>]*\\bvalue="${escaparRegex(c.outerVal)}"[^>]*>)\\s*` +
+        `(${REL})\\b\\s*([^<]*)</wi>`, 'gi'
+      )
+      bloqueNuevo = bloque.replace(re, (todo, artTag, sep, outerOpen, rel, resto) => {
+        if (hecho || !rel || !resto.trim()) return todo
+        hecho = true
+        const artOpen = artTag.replace(/\s*\/>$/, '>')
+        return `${artOpen}${rel}</wi>${sep}${outerOpen}${resto.trimStart()}</wi>`
+      })
+    }
+    if (!hecho) continue
+    contenido = contenido.slice(0, ini) + bloqueNuevo + contenido.slice(fin + 5)
+    aplicados.push({
+      ...c,
+      artNuevo: c.rel,
+      outerNuevo: c.resto.trimStart(),
+    })
+  }
+  if (!aplicados.length) return []
+
+  const docNuevo = new DOMParser().parseFromString(contenido, 'application/xml')
+  if (docNuevo.getElementsByTagName('parsererror').length) {
+    console.error(`No se escribió ${archivo}: XML inválido tras aplicar R2.`)
+    return []
+  }
+  const tViejo = textosEspanoles(docViejo)
+  const tNuevo = textosEspanoles(docNuevo)
+  let textoIgual = tViejo.size === tNuevo.size
+  if (textoIgual) {
+    for (const [id, val] of tViejo) {
+      if (tNuevo.get(id) !== val) { textoIgual = false; break }
+    }
+  }
+  if (!textoIgual) {
+    console.error(`No se escribió ${archivo}: el texto español cambiaría en la verificación.`)
+    return []
+  }
+  fs.writeFileSync(archivo, contenido)
+  return aplicados
+}
+
 function revisarLibro(libro, filtroVers) {
   const info = BOOK_MAP[libro]
   const archivo = path.join(LIBROS, `${libro}.gbfxml`)
@@ -362,6 +494,7 @@ function revisarLibro(libro, filtroVers) {
   const svs = doc.getElementsByTagName('sv')
   const hallazgos = []
   const pendientesMorf = [] // {ref, outerVal, innerVal, texto}
+  const pendientesRel = []  // R2: artículo vacío + relativo (anidado o hermano)
   const pendientesPrep = [] // {ref, cap, ver, artPos, sigStrong, sigPos, artTexto, sigTexto}
 
   for (let i = 0; i < svs.length; i++) {
@@ -374,37 +507,50 @@ function revisarLibro(libro, filtroVers) {
     const ver = m ? +m[2] : 0
 
     // 1. Anidaciones palabra ⊃ palabra no fusionables (<wi 5216>su <wi 4051>...)
+    // R2 (artículo dentro de palabra con relativo inicial) se reporta aparte
+    // como articulo-relativo; no se duplica aquí como «separar».
     for (const n of findNestedWi(sv)) {
       const o = parseInt((n.outer.match(/^[A-Za-z]*(\d+),/) || [])[1] || '0', 10)
       const inn = parseInt((n.inner.match(/^[A-Za-z]*(\d+),/) || [])[1] || '0', 10)
-      if (classify(o, inn, n.text) === 'separar') {
+      const esRelR2 = o !== 3588 && inn === 3588 && iniciaRelativo(n.text)
+      if (!esRelR2 && classify(o, inn, n.text) === 'separar') {
         hallazgos.push({ ref: capver, tipo: 'separar', detalle: `<wi value="${n.outer}"> contiene <wi value="${n.inner}">  «${n.text}»` })
       }
     }
 
-    // 2. Artículo vacío: absorbido como texto en la palabra siguiente, o morfología
+    // 2. Artículo vacío: R2 relativo, R4 artículo traducido, o morfología R5
     const wis = sv.getElementsByTagName('wi')
     for (let k = 0; k < wis.length; k++) {
       const w = wis[k]
       if (!esWi(w)) continue
       if (es3588(w) && vacio(w)) {
         const padre = w.parentNode
-        if (!(padre && padre.nodeType === 1 && es3588(padre))) {
+        const s = valorPos(w.getAttribute('value'))
+        const dentroDePalabra = padre && padre.nodeType === 1 && parenWi(padre) && !es3588(padre)
+        if (dentroDePalabra && iniciaRelativo(texto(padre))) {
+          const o = valorPos(padre.getAttribute('value'))
+          if (s && o) {
+            pendientesRel.push({ ref: capver, cap, ver, tipo: 'anidado', artPos: s.pos, outerStrong: o.strong, outerPos: o.pos, texto: texto(padre) })
+          }
+        } else if (!(padre && padre.nodeType === 1 && es3588(padre))) {
           const hermanos = hijos(padre)
           const idx = hermanos.indexOf(w)
           let j = idx + 1
           while (j < hermanos.length && hermanos[j].nodeType === 3 && !hermanos[j].nodeValue.trim()) j++
           const sig = hermanos[j]
-          const s = valorPos(w.getAttribute('value'))
-          if (sig && sig.nodeType === 3 && ART.test(sig.nodeValue.trim())) {
+          if (sig && esWi(sig) && !es3588(sig) && iniciaRelativo(texto(sig))) {
+            const o = valorPos(sig.getAttribute('value'))
+            if (s && o) {
+              pendientesRel.push({ ref: capver, cap, ver, tipo: 'hermano', artPos: s.pos, outerStrong: o.strong, outerPos: o.pos, texto: texto(sig) })
+            }
+          } else if (sig && sig.nodeType === 3 && ART.test(sig.nodeValue.trim())) {
             hallazgos.push({ ref: capver, tipo: 'articulo-absorbido', detalle: `G3588,${s ? s.pos : '?'} y «${sig.nodeValue.trim().slice(0, 30)}» (el artículo va en su propio <wi>)` })
           } else if (sig && esWi(sig) && ART.test(texto(sig))) {
             hallazgos.push({ ref: capver, tipo: 'articulo-absorbido', detalle: `G3588,${s ? s.pos : '?'} antes de «${texto(sig).slice(0, 30)}» (el artículo va en su propio <wi>)` })
           }
         }
-        // morfología: artículo anidado dentro de una palabra
-        if (padre && padre.nodeType === 1 && parenWi(padre) && !es3588(padre)) {
-          const s = valorPos(w.getAttribute('value'))
+        // morfología: artículo anidado dentro de una palabra (R5), salvo R2
+        if (dentroDePalabra && !iniciaRelativo(texto(padre))) {
           const o = valorPos(padre.getAttribute('value'))
           if (s && o) pendientesMorf.push({ ref: capver, cap, ver, artPos: s.pos, outerStrong: o.strong, outerPos: o.pos, texto: texto(padre) })
         }
@@ -459,6 +605,26 @@ function revisarLibro(libro, filtroVers) {
       }
     }
   }
+  for (const p of pendientesRel) {
+    const capMorph = morphDeCap(p.cap)
+    const mv = capMorph.get(p.ver)
+    if (!mv) continue
+    const ma = mv.get(`G3588-${p.artPos}`)
+    const mo = mv.get(`G${p.outerStrong}-${p.outerPos}`)
+    if (!ma || !mo) continue
+    if (!esParticipio(mo.morph)) continue
+    if (!permiteArticulo(analizaMorf(ma.morph), analizaMorf(mo.morph))) continue
+    const rel = recortaRelativo(p.texto)
+    const frase = rel ? `«${rel.relativo}…»` : `«${p.texto.slice(0, 30)}»`
+    const donde = p.tipo === 'anidado'
+      ? `dentro de G${p.outerStrong},${p.outerPos}`
+      : `antes de G${p.outerStrong},${p.outerPos}`
+    hallazgos.push({
+      ref: p.ref,
+      tipo: 'articulo-relativo',
+      detalle: `G3588,${p.artPos} (${ma.morph}) ${donde} (${mo.morph}) ${frase}: el relativo va en el <wi> de G3588 (R2)`,
+    })
+  }
   for (const p of pendientesPrep) {
     const capMorph = morphDeCap(p.cap)
     const mv = capMorph.get(p.ver)
@@ -506,6 +672,10 @@ function main() {
         const cambios = aplicarPrepLibro(libro, filtro ? filtro.get(libro) : null)
         for (const c of cambios) {
           console.log(`✏️ ${libro} ${c.ref}: «${c.artTexto}» + «${c.sigTexto}» → «${c.artNuevo}» + «${c.sigNuevo}»`)
+        }
+        const cambiosRel = aplicarRelativoLibro(libro, filtro ? filtro.get(libro) : null)
+        for (const c of cambiosRel) {
+          console.log(`✏️ ${libro} ${c.ref} (R2): «${c.rel}» → <wi G3588>${c.rel}</wi> + <wi>${c.outerNuevo}</wi>`)
         }
       } catch (e) {
         console.error(`Error al aplicar en ${libro}: ${e.message}`)

@@ -22,43 +22,10 @@ import { fileURLToPath } from 'url'
 import { DOMParser } from '@xmldom/xmldom'
 import { extractMorphFromOsisVerse } from './lib/morphology.js'
 import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from './lib/config.js'
+import { ARTICULO_INICIAL, iniciaRelativo, analizaMorf, permiteArticulo } from './lib/reglas-articulo.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const LIBROS = process.env.ANIDA_LIBROS || path.join(__dirname, '..', 'libros')
-
-// Morfología Robinson del KJV2003 para decidir si el artículo puede anidarse
-// sobre la palabra que sigue (concordancia de caso/género/número o verbo
-// participial/de infinitivo). Sin morfología no se anida: queda para manual.
-function analizaMorf(m) {
-  if (!m) return null
-  const p = m.split('-')
-  if (p[0] === 'V') {
-    if (p.length === 3) {
-      const f = p[2]
-      return { pos: 'V', mood: p[1].slice(-1), caso: f[0], num: f[1], gen: f[2] || '' }
-    }
-    return { pos: 'V', mood: p[1].slice(-1) }
-  }
-  if (p.length !== 2) return null
-  const r = p[1]
-  if (r === 'NUI') return { pos: 'A', numeral: true }
-  return { pos: p[0], caso: r[0], num: r[1], gen: r[2] || '' }
-}
-
-function permiteArticulo(ca, co) {
-  if (!ca || ca.pos !== 'T') return false
-  if (!co) return false
-  if (co.pos === 'V') return co.mood === 'P' || co.mood === 'N'
-  if (co.pos === 'P') return !!(ca.caso && co.caso && ca.caso === co.caso && ca.num === co.num)
-  if (['N', 'A', 'R'].includes(co.pos)) {
-    if (co.numeral) return true
-    if (co.caso && ca.caso && co.caso !== ca.caso) return false
-    if (co.num && ca.num && co.num !== ca.num) return false
-    if (co.gen && ca.gen && co.gen !== ca.gen) return false
-    return !!(co.caso && co.num)
-  }
-  return false
-}
 
 const NT_BOOKS = [
   'mateo', 'marcos', 'lucas', 'juan', 'hechos', 'romanos',
@@ -147,7 +114,7 @@ function procesar(libro, aplicar) {
   }
   let omitidosMorf = 0
   let omitidosArt = 0
-  const ARTICULO_INICIAL = /^(el|la|los|las|lo)\b/i
+  let omitidosRel = 0
   for (const m of original.matchAll(PATRON)) {
     actualizarProf(m.index)
     while (rSig < rangos.length - 1 && m.index > rangos[rSig].fin) rSig++
@@ -159,9 +126,14 @@ function procesar(libro, aplicar) {
       const ma = mm ? mm.get(`G3588-${artPos}`) : null
       const mo = mm ? mm.get(`G${m[3]}-${objPos}`) : null
       const textoSig = original.slice(m.index + m[0].length).split(/[<\n]/)[0].trim()
-      if (ARTICULO_INICIAL.test(textoSig)) {
-        // Si el español traduce el artículo en la palabra siguiente («los nueve»),
-        // el artículo debe llevar su propio <wi> con texto.
+      if (iniciaRelativo(textoSig)) {
+        // Prioridad R2 (doc/gbfxml.md §3.3.2): el relativo va en el <wi> de
+        // G3588 («<wi 3588>que</wi> <wi verbo>escucha</wi>»), no se anida
+        // vacío dentro del participio. Lo corrige verifica-anidados --apply.
+        omitidosRel++
+      } else if (ARTICULO_INICIAL.test(textoSig)) {
+        // Prioridad R4: si el español traduce el artículo en la palabra
+        // siguiente («los nueve»), el artículo lleva su propio <wi> con texto.
         omitidosArt++
       } else if (permiteArticulo(ma ? analizaMorf(ma.morph) : null, mo ? analizaMorf(mo.morph) : null)) {
         cambios++
@@ -194,6 +166,7 @@ function procesar(libro, aplicar) {
   const notas = []
   if (omitidosMorf) notas.push(`${omitidosMorf} omitido(s) por morfología`)
   if (omitidosArt) notas.push(`${omitidosArt} omitido(s) por artículo traducido`)
+  if (omitidosRel) notas.push(`${omitidosRel} omitido(s) por relativo (R2)`)
   console.log(`${libro}: ${cambios} artículo(s) anidados, ${wiAntes} <wi>, firma Strong idéntica${notas.length ? ', ' + notas.join(', ') : ''}`)
   if (aplicar && cambios > 0) {
     fs.writeFileSync(archivo, salida)

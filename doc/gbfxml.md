@@ -190,7 +190,8 @@ son contiguos, el «que» va directamente en el `<wi>` del artículo:
 `GC` solo haría falta si ese segundo artículo **no** estuviera contiguo a su
 participio, cosa que no ocurre en la construcción griega normal. **Antes de
 usar `GC`, comprobar que en el griego hay otra palabra intercalada**; si no la
-hay, el «que» va en el `<wi>` del artículo sin más.
+hay, el «que» va en el `<wi>` del artículo sin más. Esta regla tiene prioridad
+sobre la anidación genérica de G3588 (§3.3.2 R2).
 
 `herram/diagnostico-formato.mjs` marca los dos casos por separado: «completivo
 suelto» (hay que moverlo) y «relativo suelto» (a revisar).
@@ -203,6 +204,38 @@ como fusión para no generar ruido.
 
 **Verificación:** `node herram/analizar-anidacion.mjs LIBRO` clasifica cada
 anidación en fusión correcta / separar / locución fija / especial.
+
+### 3.3.2 Prioridad de reglas para G3588 y `<wi>` (fuente única)
+
+Cuando dos reglas pueden aplicarse al mismo caso, se resuelve por este orden.
+Esta sección es la fuente normativa; `REQ/10` y las herramientas la implementan,
+no la redefinen. La implementación compartida vive en
+`herram/lib/reglas-articulo.js`.
+
+| Prioridad | Regla | Marcado |
+| :--- | :--- | :--- |
+| **R0** | **Integridad**: no cambia el texto español ni el conjunto `Strong,posición` de cada versículo. Si no se puede preservar, es revisión manual. | — |
+| **R1** | **Nunca `G3588 ⊃ G3588`**: un artículo no contiene otro artículo; cada uno se asigna a su propio constituyente. | Categoría A de REQ/10 §10 |
+| **R2** | **Artículo + participio con relativo explícito** (`que`, `quien`, `cual`, `el que`…): el relativo pertenece al artículo G3588; el participio va en un `<wi>` hermano. | `<wi G3588,9>que</wi> <wi G191,12>escucha</wi>` |
+| **R3** | **Fusión en una sola palabra**: contracción `al`/`del`, enclítico, sujeto implícito, locución fija. | `<wi G1519,8><wi G3588,9>al</wi></wi>` |
+| **R4** | **Artículo explícito en español**: si el artículo (o la marca de caso, §3.3.0) se traduce como palabra propia, lleva su `<wi>` con texto y la palabra regida su `<wi>` hermano. Si está dentro de la palabra (`los nueve`, `la boca`), se separa. | `<wi G3588,11>la</wi> <wi G1093,12>tierra</wi>` |
+| **R5** | **Artículo vacío**: si el español no traduce el artículo (nombre propio, posesivo, omisión), `<wi G3588/>` se anida en la palabra que rige **solo si** la morfología Robinson lo confirma: concordancia de caso/número/género con N/A/R/numeral/pronombre, o verbo participio/infinitivo. Sin morfología o sin concordancia: manual (categorías B/C/D/F). | `<wi G5258,7><wi G3588,6/>sueño</wi>` |
+| **R6** | **Añadidos sin Strong**: palabras que el español exige y el griego no trae (p. ej. «son» puente) quedan como texto suelto dentro de `<t xml:lang="es">`; nunca dentro de un `<wi>`. Excepción: artículo/preposición exigidos por el caso (§3.3.0, §3.6). | `<wi G3588,13>las cosas que</wi> son <wi G3588,14>de</wi> <wi G2316,15>Dios</wi>` |
+
+Precedencia: **R0 > R1 > R2 > R3 > R4 > R5 > R6**. En particular, R2 manda
+sobre R4/R5: no se anida un artículo vacío dentro de un participio si el español
+dice «que escucha»; se escribe `<wi G3588>que</wi> <wi G191>escucha</wi>`.
+
+**Responsabilidad de cada herramienta** (sin reglas propias):
+
+| Herramienta | Papel |
+| :--- | :--- |
+| `herram/lib/reglas-articulo.js` | Implementación única de R2, R4 y R5 (morfología y relativo inicial). |
+| `herram/analizar-anidacion.mjs` | Clasifica anidaciones; R2 cuenta como `separar` y no como `fusión`. |
+| `herram/verifica-anidados.mjs` | Detecta y corrige con `--apply` R2 (`articulo-relativo`), R4 (`articulo-absorbido`) y R5 (`articulo-morfologia`); también `articulo-prep`, `separar`. |
+| `herram/anida-3588.mjs` | Solo aplica R5: se detiene si R2 o R4 aplican y lo informa. |
+| `herram/reporte-fase4.mjs` | Inventario de la Fase 4 (categorías A–H); no define reglas. |
+| `herram/verifica-concordancia.mjs` | Comprueba la parte morfológica de R4/R5. |
 
 ### 3.4 Palabras vacías y continuación
 
