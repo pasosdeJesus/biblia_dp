@@ -2662,8 +2662,8 @@ rulers of the people, and elders of Israel,
 <wi type="G" value="2992,11,">gente</wi>
 <wi type="G" value="2532,12,">y</wi>
 <wi type="G" value="4245,13,">ancianos</wi>
-<wi type="G" value="3588,14,"/> </t>
-<rb xml:lang="es"><wi type="G" value="2474,15,">de Israel</wi><rf>
+</t>
+<rb xml:lang="es"><wi type="G" value="3588,14,">de</wi> <wi type="G" value="2474,15,">Israel</wi><rf>
 `de Israel´ está en <citebib id="TR"/> y en <citebib id="BYZ"/>, pero no en <citebib id="NU"/>.
 </rf></rb>
 <t xml:lang="es">, </t>
@@ -9024,9 +9024,9 @@ Cornelius said, «Four days ago, I was fasting until this hour, and at
 <wi type="G" value="3778,9,">esta</wi>
 <wi type="G" value="5610,11,"><wi type="G" value="3588,10,"/>hora</wi>,
 <wi type="G" value="2532,14,">y</wi>
-<wi type="G" value="3588,15,"/></t>
+</t>
 <rb>the ninth hour
-<t xml:lang="es">a la <wi type="G" value="1766,16,">novena</wi>
+<t xml:lang="es"><wi type="G" value="3588,15,">a la</wi> <wi type="G" value="1766,16,">novena</wi>
 <wi type="G" value="5610,17,">hora</wi></t><rf>
 3:00 P. M. 
 <t xml:lang="es">3:00 P.M.</t>
@@ -12007,9 +12007,8 @@ For so has the Lord commanded us, saying,
 <cl/>
 That you should bring salvation to the uttermost parts of the earth.´»
 <t xml:lang="es"><wi type="G" value="4571,14,">que</wi>
-<wi type="G" value="3588,12,"/>
 </t>
-<rb xml:lang="es"><wi type="G" value="1511,13,">sean</wi>
+<rb xml:lang="es"><wi type="G" value="1511,13,"><wi type="G" value="3588,12,"/>sean</wi>
 <wi type="G" value="1519,15,">para</wi>
 <wi type="G" value="4991,16,">salvación</wi><rf>
 <citebib id="WEB"/> dice `traigan salvación,´ <citebib id="KJV2003"/> dice `sean para salvación.´
@@ -15462,9 +15461,9 @@ Nature is like gold, or silver, or stone, engraved by art and design of man.
 <wi type="G" value="3756,6,">no</wi>
 <wi type="G" value="3784,7,">deberíamos</wi>
 <wi type="G" value="3543,8,">pensar</wi>
-que la
-<wi type="G" value="3588,19,"/> </t>
-<rb xml:lang="es"><wi type="G" value="2304,20,">Naturaleza Divina</wi><rf>
+que
+</t>
+<rb xml:lang="es"><wi type="G" value="3588,19,">la</wi> <wi type="G" value="2304,20,">Naturaleza Divina</wi><rf>
 <citebib id="WEB"/> dice `Naturaleza Divina,´ <citebib id="KJV2003"/> dice `Godhead´ que puede traducirse como
 dios o como concepto de Dios.
 </rf></rb>
