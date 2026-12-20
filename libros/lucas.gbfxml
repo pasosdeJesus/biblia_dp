@@ -13372,20 +13372,20 @@ de la muerte, o infierno. </t>
 Whoever listens to you listens to me, and whoever rejects you rejects
 me. Whoever rejects me rejects him who sent me.»
 <t xml:lang="es">
-<wi type="G" value="191,2,"><wi type="G" value="3588,1,"/>Quien</wi>
+<wi type="G" value="3588,1,">Quien</wi>
 <wi type="G" value="5216,3,">los</wi>
-<wi type="GC" value="1">escuche</wi>, me
+<wi type="G" value="191,2,">escuche</wi>, me
 <wi type="G" value="191,5,">escucha</wi>
 <wi type="G" value="1700,4,">a mí</wi>,
 <wi type="G" value="2532,6,">y</wi>
-<wi type="G" value="114,8,"><wi type="G" value="3588,7,"/>quien</wi>
+<wi type="G" value="3588,7,">quien</wi>
 <wi type="G" value="5209,9,">los</wi>
-<wi type="GC" value="8">rechace</wi>, me
+<wi type="G" value="114,8,">rechace</wi>, me
 <wi type="G" value="114,11,">rechaza</wi>
 <wi type="G" value="1691,10,">a</wi> mí.
 <wi type="G" value="1161,13,">Y</wi>
-<wi type="G" value="114,15,"><wi type="G" value="3588,12,"/>quien</wi> me
-<wi type="GC" value="15">rechace</wi>
+<wi type="G" value="3588,12,">quien</wi> me
+<wi type="G" value="114,15,">rechace</wi>
 <wi type="G" value="1691,14,">a mí</wi>,
 <wi type="G" value="114,16,">rechaza</wi>
 <wi type="G" value="3588,17,">a</wi>
@@ -26680,7 +26680,9 @@ y
 <wi type="G" value="1628,9,">escapar</wi>
 <wi type="G" value="3956,11,">a todas</wi>
 <wi type="G" value="5023,10,">estas cosas</wi>
-<wi type="G" value="3195,13,"><wi type="G" value="3588,12,"/><wi type="G" value="1096,14,">que pasarán</wi></wi>,
+<wi type="G" value="3588,12,">que</wi>
+<wi type="G" value="3195,13,">han de</wi>
+<wi type="G" value="1096,14,">pasar</wi>,
 <wi type="G" value="2532,15,">y</wi>
 <wi type="G" value="2476,16,">estar</wi>
 <wi type="G" value="1715,17,">frente</wi>

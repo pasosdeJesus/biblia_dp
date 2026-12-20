@@ -3966,7 +3966,9 @@ you and persecute you,
 <t xml:lang="es">
 <wi type="G" value="4336,19,">oren</wi>
 <wi type="G" value="5228,20,">por</wi>
-<wi type="G" value="1908,22,"><wi type="G" value="3588,21,"/><wi type="G" value="5209,23,">quienes los maltratan</wi></wi>
+<wi type="G" value="3588,21,">quienes</wi>
+<wi type="G" value="5209,23,">los</wi>
+<wi type="G" value="1908,22,">maltratan</wi>
 <wi type="G" value="2532,24,">y</wi>
 <wi type="G" value="1377,25,"><wi type="G" value="5209,26,">los persigan</wi></wi>,
 </t>
@@ -12489,12 +12491,12 @@ the Kingdom; and the darnel are the children of the evil one.
 The enemy who sowed them is the devil. The harvest is the end of the age,
 and the reapers are angels.
 <t xml:lang="es">
-<wi type="G" value="2190,3,">el enemigo</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="2190,3,">enemigo</wi>
 <wi type="G" value="1161,2,"/>
-<wi type="G" value="3588,1,"/>
-<wi type="G" value="4687,5,"><wi type="G" value="3588,4,"/>que</wi>
+<wi type="G" value="3588,4,">que</wi>
 <wi type="G" value="846,6,">la</wi>
-<wi type="GC" value="5">sembró</wi>
+<wi type="G" value="4687,5,">sembró</wi>
 <wi type="G" value="2076,7,">es</wi>
 <wi type="G" value="3588,8,">el</wi>
 <wi type="G" value="1228,9,">demonio</wi>.
@@ -25455,9 +25457,9 @@ Judas, who betrayed him, answered, «It isn´t me, is it, Rabbi?»
 <t xml:lang="es">
 <wi type="G" value="1161,2,">Entonces</wi>
 <wi type="G" value="2455,3,">Judas</wi>,
-<wi type="G" value="3860,5,"><wi type="G" value="3588,4,"/>quien</wi>
+<wi type="G" value="3588,4,">quien</wi>
 <wi type="G" value="846,6,">lo</wi>
-<wi type="GC" value="5">había traicionado</wi>,
+<wi type="G" value="3860,5,">había traicionado</wi>,
 <wi type="G" value="611,1,"><wi type="G" value="2036,7,">contestó</wi></wi>,
 <wi type="G" value="3385,8,"/>
 «<wi type="G" value="4461,11,">Maestro</wi>
@@ -26784,9 +26786,9 @@ chief priests and elders,
 <t xml:lang="es">
 <wi type="G" value="5119,1,">Entonces</wi>
 <wi type="G" value="2455,3,">Judas</wi>,
-<wi type="G" value="3860,5,"><wi type="G" value="3588,4,"/>quien</wi>
+<wi type="G" value="3588,4,">quien</wi>
 <wi type="G" value="846,6,">lo</wi>
-<wi type="GC" value="5">había traicionado</wi>,
+<wi type="G" value="3860,5,">había traicionado</wi>,
 <wi type="G" value="1492,2,">cuando vio</wi>
 <wi type="G" value="3754,7,">que</wi>
 Jesús
