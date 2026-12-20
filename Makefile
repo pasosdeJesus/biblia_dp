@@ -10,10 +10,10 @@ SOURCE_GBFXML=libros/mateo.gbfxml libros/marcos.gbfxml libros/lucas.gbfxml libro
 EXT_DOCBOOK=xdbk
 
 # Traduciendo
-VS_LIBRO=pedro2
-VS_SWORDBOOK_I=II Peter
+VS_LIBRO=juan1
+VS_SWORDBOOK_I=I John
 #VS_SWORDBOOK_I=II Corinthians
-VS_SWORDBOOK=II_Peter
+VS_SWORDBOOK=I_John
 #VS_SWORDBOOK=II_Corinthians
 
 # Variables requeridas por comdocbook.mak

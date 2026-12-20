@@ -25,6 +25,7 @@
   <!ENTITY santiago SYSTEM "santiago.gbfxml">
   <!ENTITY pedro1 SYSTEM "pedro1.gbfxml">
   <!ENTITY pedro2 SYSTEM "pedro2.gbfxml">
+  <!ENTITY juan1 SYSTEM "juan1.gbfxml">
 
   <!ENTITY biblio SYSTEM "biblio.gbfxml">
   ]>
@@ -58,7 +59,8 @@
 &hebreos;
 &santiago;
 &pedro1;
- --> 
 &pedro2;
+ --> 
+&juan1;
 &biblio;
 </gbfxml>
