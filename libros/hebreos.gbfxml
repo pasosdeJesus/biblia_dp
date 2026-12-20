@@ -836,8 +836,9 @@ is, the devil,
 <wi type="G" value="1223,16,">por</wi>
 <wi type="G" value="3588,17,">la</wi>
 <wi type="G" value="2288,18,">muerte</wi>
-<wi type="G" value="2192,23,">al que tenía</wi>
-<wi type="G" value="3588,21,"><wi type="G" value="3588,20,"/>la</wi>
+<wi type="G" value="3588,20,">al que</wi>
+<wi type="G" value="2192,23,">tenía</wi>
+<wi type="G" value="3588,21,">la</wi>
 <wi type="G" value="2904,22,">fuerza</wi>
 <wi type="G" value="3588,24,">de la</wi>
 <wi type="G" value="2288,25,">muerte</wi>,
@@ -2207,9 +2208,9 @@ from dead works, of faith toward God,
 <t xml:lang="es">
 <wi type="G" value="1352,1,">Entonces</wi>
 <wi type="G" value="863,2,">dejando</wi>
-<wi type="G" value="3588,4,"><wi type="G" value="3588,3,"/>los</wi>
+<wi type="G" value="3588,4,">los</wi>
 <wi type="G" value="746,5,">principios</wi>
-<wi type="G" value="3056,8,">de la doctrina</wi>
+<wi type="G" value="3056,8,"><wi type="G" value="3588,3,"/>de la doctrina</wi>
 <wi type="G" value="3588,6,">de</wi>
 <wi type="G" value="5547,7,">Cristo</wi>,
 <wi type="G" value="5342,12,">vayamos</wi>
@@ -4036,14 +4037,15 @@ himself, and for the errors of the people.
 <wi type="G" value="2532,18,">y</wi>
 por 
 </t>
-<rb xml:lang="es"><wi type="G" value="51,22,">los pecados de ignorancia</wi><rf>
+<rb xml:lang="es"><wi type="G" value="3588,19,">los</wi>
+<wi type="G" value="51,22,">pecados de ignorancia</wi><rf>
 <citebib id="WEB"/> y <citebib id="KJV2003"/> dice `errores´ <citebib id="RVG2012"/> dice `pecados de ignorancia.´ Según <citebib id="Thayer-BLB"/> la
 palabra griega `αγνοηματων´ se traduce como pecado cometido por ignorancia o sin
 pensar.
 </rf>
 </rb>
 <t xml:lang="es">
-<wi type="G" value="3588,20,"><wi type="G" value="3588,19,"/>del</wi>
+<wi type="G" value="3588,20,">del</wi>
 <wi type="G" value="2992,21,">pueblo</wi>.
 </t>
 </sv>
@@ -5970,11 +5972,11 @@ gladly received the promises was offering up his one and only son;
 <wi type="G" value="11,3,">Abraham</wi>,
 <wi type="G" value="3985,6,">siendo probado</wi>,
 <wi type="G" value="4374,2,">ofreció a</wi>
-<wi type="G" value="2464,5,">Isaac</wi>.
+<wi type="G" value="2464,5,"><wi type="G" value="3588,4,"/>Isaac</wi>.
 <wi type="G" value="2532,7,">Y</wi>,
-<wi type="G" value="3588,4,">aquel</wi> que
+<wi type="G" value="3588,11,">aquel que</wi>
 <wi type="G" value="324,14,">recibió</wi>
-<wi type="G" value="3588,12,"><wi type="G" value="3588,11,"/>la</wi>
+<wi type="G" value="3588,12,">la</wi>
 <wi type="G" value="1860,13,">promesa</wi>
 <wi type="G" value="4374,10,">estaba ofreciendo a</wi>
 <wi type="G" value="3439,9,"><wi type="G" value="3588,8,"/>su único hijo</wi>;

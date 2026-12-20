@@ -1858,8 +1858,9 @@ To those who sold the doves, he said,
 <t xml:lang="es">
 <wi type="G" value="2532,1,">Y</wi>
 <wi type="G" value="2036,6,">dijo</wi>
-<wi type="G" value="4453,5,">a los vendedores</wi>
-<wi type="G" value="3588,3,"><wi type="G" value="3588,2,"/>de</wi>
+<wi type="G" value="3588,2,">a los</wi>
+<wi type="G" value="4453,5,">vendedores</wi>
+<wi type="G" value="3588,3,">de</wi>
 <wi type="G" value="4058,4,">palomas</wi>, 
 </t>
 <fr>«Take these things out of here! Don´t make my Father´s house a
@@ -4644,8 +4645,9 @@ for the moving of the water;
 <wi type="G" value="5560,9,">inválidos</wi> y
 <wi type="G" value="3584,10,">paralíticos</wi>
 <wi type="G" value="1551,11,">que esperaban</wi>
-<wi type="G" value="2796,15,">el movimiento</wi>
-<wi type="G" value="3588,13,"><wi type="G" value="3588,12,"/>del</wi>
+<wi type="G" value="3588,12,">el</wi>
+<wi type="G" value="2796,15,">movimiento</wi>
+<wi type="G" value="3588,13,">del</wi>
 <wi type="G" value="5204,14,">agua</wi>; 
 </t>
 </sv>
@@ -19724,9 +19726,9 @@ the glory which I had with you before the world existed.
 <wi type="G" value="2192,12,">Yo tenía</wi>
 <wi type="G" value="3844,18,"><wi type="G" value="4671,19,">contigo</wi></wi>
 <wi type="G" value="4253,13,">antes</wi> de que
-<wi type="G" value="3588,15,"><wi type="G" value="3588,14,"/>el</wi>
+<wi type="G" value="3588,15,">el</wi>
 <wi type="G" value="2889,16,">mundo</wi>
-<wi type="G" value="1511,17,">existiera</wi>. 
+<wi type="G" value="1511,17,"><wi type="G" value="3588,14,"/>existiera</wi>. 
 </t>
 </fr>
 </sv>
@@ -20619,8 +20621,9 @@ priest´s servant, and cut off his right ear. The servant´s name was Malchus.
 <wi type="G" value="1670,6,">sacó</wi>,
 <wi type="G" value="2532,8,">y</wi>
 <wi type="G" value="3817,9,">hirió</wi>
-<wi type="G" value="1401,13,">al siervo</wi>
-<wi type="G" value="3588,11,"><wi type="G" value="3588,10,"/>del</wi>
+<wi type="G" value="3588,10,">al</wi>
+<wi type="G" value="1401,13,">siervo</wi>
+<wi type="G" value="3588,11,">del</wi>
 <wi type="G" value="749,12,">sumo sacerdote</wi>,
 <wi type="G" value="2532,14,">y</wi>
 le 
@@ -22245,8 +22248,9 @@ and Mary Magdalene.
 <wi type="G" value="79,13,">hermana</wi>
 <wi type="G" value="846,16,">de su</wi>
 <wi type="G" value="3384,15,"><wi type="G" value="3588,14,"/>madre</wi>,
-<wi type="G" value="3137,17,">María</wi> la mujer
-<wi type="G" value="3588,19,"><wi type="G" value="3588,18,"/>de</wi>
+<wi type="G" value="3137,17,">María</wi>
+<wi type="G" value="3588,18,">la</wi> mujer
+<wi type="G" value="3588,19,">de</wi>
 <wi type="G" value="2832,20,">Cleofas</wi>
 <wi type="G" value="2532,21,">y</wi>
 <wi type="G" value="3137,22,">María</wi>

@@ -1620,8 +1620,9 @@ at the tax office, and he said to him,
 <wi type="G" value="2532,1,"/><wi type="G" value="3855,2,">Al pasar</wi>,
 <wi type="G" value="1492,3,">vio</wi>
 <wi type="G" value="3018,4,">a Levi</wi>,
-<wi type="G" value="3588,6,"><wi type="G" value="3588,5,"/>el</wi>
-<wi type="G" value="256,7,">hijo de Alfeo</wi>,
+<wi type="G" value="3588,5,">el</wi> hijo
+<wi type="G" value="3588,6,">de</wi>
+<wi type="G" value="256,7,">Alfeo</wi>,
 <wi type="G" value="2521,8,">sentado</wi>
 <wi type="G" value="1909,9,">en</wi>  
 </t>
@@ -1772,8 +1773,8 @@ but your disciples don´t fast?»
 <wi type="G" value="3101,4,">discípulos</wi>
 <wi type="G" value="2491,5,">de Juan</wi>
 <wi type="G" value="2532,6,">y</wi>
-<wi type="G" value="3588,8,"><wi type="G" value="3588,7,"/>los</wi>
-<wi type="G" value="5330,9,">fariseos</wi>
+<wi type="G" value="3588,7,">los</wi>
+<wi type="G" value="5330,9,"><wi type="G" value="3588,8,"/>fariseos</wi>
 <wi type="G" value="2258,2,">estaban</wi>
 <wi type="G" value="3522,10,">ayunando</wi>.
 <wi type="G" value="2532,11,"/>Algunas personas
@@ -1786,8 +1787,8 @@ but your disciples don´t fast?»
 <wi type="G" value="3101,19,">discípulos</wi>
 <wi type="G" value="2491,20,">de Juan</wi>
 <wi type="G" value="2532,21,">y</wi>
-<wi type="G" value="3588,23,"><wi type="G" value="3588,22,"/>los</wi>
-<wi type="G" value="5330,24,">fariseos</wi>
+<wi type="G" value="3588,22,">los</wi>
+<wi type="G" value="5330,24,"><wi type="G" value="3588,23,"/>fariseos</wi>
 <wi type="G" value="3522,25,">ayunan</wi>
 <wi type="G" value="1161,27,"><wi type="G" value="3588,26,"/>pero</wi>
 <wi type="G" value="4674,28,">tus</wi>
@@ -3192,10 +3193,11 @@ about the parables.
 <wi type="G" value="4012,8,">que estaban alrededor</wi>
 <wi type="G" value="846,9,">suyo</wi>
 <wi type="G" value="4862,10,">junto con</wi>
-<wi type="G" value="1427,12,">los doce</wi>
+<wi type="G" value="3588,11,">los</wi>
+<wi type="G" value="1427,12,">doce</wi>
 <wi type="G" value="846,6,">le</wi>
 <wi type="G" value="2065,5,">preguntaron</wi> sobre
-<wi type="G" value="3588,13,"><wi type="G" value="3588,11,"/>la</wi>
+<wi type="G" value="3588,13,">la</wi>
 <wi type="G" value="3850,14,">parábola</wi>. 
 </t>
 </sv>
@@ -17474,8 +17476,9 @@ Magdalene, and Mary the mother of James the less and of Joses, and Salome;
 <wi type="G" value="3094,14,"><wi type="G" value="3588,13,"/>Magdalena</wi>,
 <wi type="G" value="2532,15,">como</wi>
 <wi type="G" value="3137,16,">María</wi>
-<wi type="G" value="3384,24,">la madre</wi>
-<wi type="G" value="3588,18,"><wi type="G" value="3588,17,"/>de</wi>
+<wi type="G" value="3588,17,">la</wi>
+<wi type="G" value="3384,24,">madre</wi>
+<wi type="G" value="3588,18,">de</wi>
 <wi type="G" value="2385,19,">Santiago</wi>
 <wi type="G" value="3588,20,">el</wi>
 <wi type="G" value="3398,21,">menor</wi>

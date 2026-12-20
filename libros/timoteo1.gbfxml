@@ -2221,11 +2221,11 @@ things.
 <wi type="G" value="1398,13,">sirvan</wi>,
 <wi type="G" value="3754,14,">porque</wi>
 <wi type="G" value="1526,16,">son</wi>
-<wi type="G" value="482,22,">participes</wi>
+<wi type="G" value="482,22,"><wi type="G" value="3588,19,"/>participes</wi>
 <wi type="G" value="4103,15,">fieles</wi>
 <wi type="G" value="2532,17,">y</wi>
 <wi type="G" value="27,18,">amados</wi>
-<wi type="G" value="3588,20,"><wi type="G" value="3588,19,"/>del</wi>
+<wi type="G" value="3588,20,">del</wi>
 <wi type="G" value="2108,21,">beneficio</wi>.
 <wi type="G" value="5023,23,">Estas cosas</wi>
 <wi type="G" value="1321,24,">enseña</wi>

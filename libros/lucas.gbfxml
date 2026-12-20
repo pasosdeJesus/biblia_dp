@@ -3367,8 +3367,9 @@ wilderness.
 <wi type="G" value="1096,6,">llego</wi>
 <wi type="G" value="1909,9,">a</wi>
 <wi type="G" value="2491,10,">Juan</wi>,
-<wi type="G" value="5207,14,">el hijo</wi>
-<wi type="G" value="3588,12,"><wi type="G" value="3588,11,"/>de</wi>
+<wi type="G" value="3588,11,">el</wi>
+<wi type="G" value="5207,14,">hijo</wi>
+<wi type="G" value="3588,12,">de</wi>
 <wi type="G" value="2197,13,">Zacarías</wi>,
 <wi type="G" value="1722,15,">en</wi>
 <wi type="G" value="3588,16,">el</wi>
@@ -5586,11 +5587,11 @@ word of God, that he was standing by the lake of Gennesaret.
 <wi type="G" value="1161,2,">Y</wi>
 <wi type="G" value="1096,1,">ocurrió</wi>
 <wi type="G" value="1722,3,">que</wi>
-<wi type="G" value="3588,5,"><wi type="G" value="3588,4,"/>la</wi>
+<wi type="G" value="3588,5,">la</wi>
 <wi type="G" value="3793,6,">gente</wi> 
 </t>
 <rb xml:lang="es"><wi type="G" value="846,8,">lo</wi>
-<wi type="G" value="1945,7,">presionaba</wi><rf>
+<wi type="G" value="1945,7,"><wi type="G" value="3588,4,"/>presionaba</wi><rf>
 <citebib id="Peshitta"/> dice `se reunía a su alrededor.´
 </rf>
 </rb>
@@ -29423,8 +29424,9 @@ a
 <wi type="G" value="2076,20,">es</wi>
 <wi type="G" value="3588,21,">el</wi>
 <wi type="G" value="5547,22,">Cristo</wi>
-<wi type="G" value="1588,26,">el elegido</wi>
-<wi type="G" value="3588,24,"><wi type="G" value="3588,23,"/>de</wi>
+<wi type="G" value="3588,23,">el</wi>
+<wi type="G" value="1588,26,">elegido</wi>
+<wi type="G" value="3588,24,">de</wi>
 <wi type="G" value="2316,25,">Dios</wi>!» 
 </t>
 </sv>

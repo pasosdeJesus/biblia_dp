@@ -2792,9 +2792,10 @@ Now when they saw the boldness of Peter and John, and had perceived
 that they were unlearned and ignorant men, they marveled. They recognized
 that they had been with Jesus.
 <t xml:lang="es"><wi type="G" value="1161,2,"/><wi type="G" value="2334,1,">Cuando vieron</wi>
-<wi type="G" value="3588,4,"><wi type="G" value="3588,3,"/>la</wi>
+<wi type="G" value="3588,3,">la</wi>
 <wi type="G" value="3954,6,">valentía</wi>
-<wi type="G" value="4074,5,">de Pedro</wi>
+<wi type="G" value="3588,4,">de</wi>
+<wi type="G" value="4074,5,">Pedro</wi>
 <wi type="G" value="2532,7,">y</wi>
 <wi type="G" value="2491,8,">Juan</wi>,
 <wi type="G" value="2532,9,">y</wi>
@@ -4150,9 +4151,9 @@ estas cosas.´
 </rf></rb>
 <t xml:lang="es">; <wi type="G" value="2532,9,">y</wi> así
 <wi type="G" value="1161,12,">también</wi> lo es
-<wi type="G" value="3588,10,"><wi type="G" value="3588,13,"/>el</wi>
+<wi type="G" value="3588,10,">el</wi>
 <wi type="G" value="4151,11,">Espíritu</wi>
-<wi type="G" value="40,14,">Santo</wi>,
+<wi type="G" value="40,14,"><wi type="G" value="3588,13,"/>Santo</wi>,
 <wi type="G" value="3739,15,">que</wi>
 <wi type="G" value="2316,18,"><wi type="G" value="3588,17,"/>Dios</wi>
 <wi type="G" value="1325,16,">ha dado</wi>
@@ -12384,8 +12385,8 @@ They called Barnabas «Jupiter,» and Paul
 <wi type="G" value="3972,9,">a Pablo</wi>,
 <wi type="G" value="1894,11,">porque</wi>
 <wi type="G" value="846,12,"><wi type="G" value="2258,13,">era</wi></wi>
-<wi type="G" value="3588,16,"><wi type="G" value="3588,14,"/>el</wi>
-<wi type="G" value="3056,17,">orador</wi>
+<wi type="G" value="3588,14,">el</wi>
+<wi type="G" value="3056,17,"><wi type="G" value="3588,16,"/>orador</wi>
 <wi type="G" value="2233,15,">principal</wi>. </t>
 </sv>
 
@@ -17294,9 +17295,9 @@ After the uproar had ceased, Paul sent for the disciples, took
 leave of them, and departed to go into Macedonia.
 <t xml:lang="es"><wi type="G" value="3326,1,">Después</wi>
 <wi type="G" value="1161,2,"/>de que
-<wi type="G" value="3588,5,"><wi type="G" value="3588,3,"/>el</wi>
+<wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="2351,6,">tumulto</wi>
-<wi type="G" value="3973,4,">había cesado</wi>,
+<wi type="G" value="3973,4,"><wi type="G" value="3588,3,"/>había cesado</wi>,
 <wi type="G" value="3972,9,"><wi type="G" value="3588,8,"/>Pablo</wi>
 <wi type="G" value="4341,7,">envió</wi> por
 <wi type="G" value="3588,10,">los</wi>
@@ -22940,9 +22941,9 @@ the lee of Cyprus, because the winds were contrary.
 hacía
 <wi type="G" value="2954,5,"><wi type="G" value="3588,4,"/>Chipre</wi>,
 <wi type="G" value="1223,6,">pues</wi>
-<wi type="G" value="3588,8,"><wi type="G" value="3588,7,"/>los</wi>
+<wi type="G" value="3588,8,">los</wi>
 <wi type="G" value="417,9,">vientos</wi>
-<wi type="G" value="1511,10,">eran</wi>
+<wi type="G" value="1511,10,"><wi type="G" value="3588,7,"/>eran</wi>
 <wi type="G" value="1727,11,">contrarios</wi>. </t>
 </sv>
 
@@ -23974,9 +23975,10 @@ hanging from his hand, they said one to another, «No doubt this man is a
 murderer, whom, though he has escaped from the sea, yet Justice has not
 allowed to live.»
 <t xml:lang="es"><wi type="G" value="5613,1,">Cuando</wi>
-<wi type="G" value="1161,2,"/><wi type="G" value="915,5,">los nativos</wi>
+<wi type="G" value="1161,2,"/><wi type="G" value="3588,4,">los</wi>
+<wi type="G" value="915,5,">nativos</wi>
 <wi type="G" value="1492,3,">vieron</wi>
-<wi type="G" value="3588,7,"><wi type="G" value="3588,4,"/>la</wi>
+<wi type="G" value="3588,7,">la</wi>
 <wi type="G" value="2342,8,">criatura</wi>
 <wi type="G" value="2910,6,">colgando</wi>
 <wi type="G" value="1537,9,">de</wi>
