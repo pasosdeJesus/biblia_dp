@@ -3299,10 +3299,9 @@ remember that your brother has anything against you,
 <wi type="G" value="2546,10,">y allí</wi>
 <wi type="G" value="3415,11,">recuerdas</wi>
 <wi type="G" value="3754,12,">que</wi>
-<wi type="G" value="3588,13,"/>
 </t>
 <rb xml:lang="es"><wi type="G" value="4675,15,">tu</wi>
-<wi type="G" value="80,14,">hermano</wi>
+<wi type="G" value="80,14,"><wi type="G" value="3588,13,"/>hermano</wi>
 <wi type="G" value="2192,16,">tiene</wi>
 <wi type="G" value="5100,17,">algo</wi>
 <wi type="G" value="2596,18,">en contra</wi>
@@ -3440,12 +3439,11 @@ comprar mucho de algo. </t>
 <t xml:lang="es">
 «<wi type="G" value="191,1,">Ustedes han oído</wi>
 <wi type="G" value="3754,2,">que</wi>
-<wi type="G" value="4483,3,">se dijo</wi>
-<wi type="G" value="3588,4,"/>,
+<wi type="G" value="4483,3,">se dijo</wi>,
 </t>
 <rb>
 <t xml:lang="es">
-<wi type="G" value="744,5,">a los ancianos</wi>
+<wi type="G" value="3588,4,">a los</wi> <wi type="G" value="744,5,">ancianos</wi>
 </t><rf>
 TR adds «to the ancients,» <t xml:lang="es"> Ni <citebib id="RV1960"/> ni <citebib id="WEB"/> dicen `a los ancianos,´ pero si
 está en <citebib id="KJV2003"/> y en nota al pie <citebib id="WEB"/> dice ` <citebib id="TR"/> agrega «a los ancianos.»´ </t>
@@ -6450,7 +6448,6 @@ saying: «He took our infirmities, and bore our diseases.»
 <wi type="G" value="3588,7,"/>
 <wi type="G" value="3004,9,"/>:
 «<wi type="G" value="846,10,">Él</wi>
-<wi type="G" value="3588,11,"/>
 </t>
 <rb xml:lang="es"><wi type="G" value="2983,14,">tomó</wi><rf>
 En <citebib id="Peshitta"/> está conjugado en futuro.
@@ -6458,7 +6455,7 @@ En <citebib id="Peshitta"/> está conjugado en futuro.
 </rb>
 <t xml:lang="es">
 <wi type="G" value="2257,13,">nuestras</wi>
-<wi type="G" value="769,12,">debilidades</wi>
+<wi type="G" value="769,12,"><wi type="G" value="3588,11,"/>debilidades</wi>
 <wi type="G" value="2532,15,">y</wi>
 <wi type="G" value="941,18,"><wi type="G" value="3588,16,"/>cargó</wi> nuestras
 <wi type="G" value="3554,17,">enfermedades</wi>.»
@@ -6533,14 +6530,13 @@ tienen
 <wi type="G" value="3756,21,">no</wi>
 <wi type="G" value="2192,22,">tiene</wi>
 <wi type="G" value="4226,23,">donde</wi>
-<wi type="G" value="3588,24,"/>
 </t>
 <rb xml:lang="es"><wi type="G" value="2827,26,">reclinar</wi><rf>
 La palabra `reclinar´ es tomada de <citebib id="LAT"/>
 </rf>
 </rb>
 <t xml:lang="es">
-la <wi type="G" value="2776,25,">cabeza</wi>.»
+<wi type="G" value="3588,24,">la</wi> <wi type="G" value="2776,25,">cabeza</wi>.»
 </t>
 </fr>
 </sv>
@@ -8046,16 +8042,15 @@ Marcos 3:18.
 ; <wi type="G" value="2532,4,">y</wi>
 <wi type="G" value="2455,5,">Judas</wi>
 <wi type="G" value="2469,6,">Iscariote</wi>,
-<wi type="G" value="3588,7,"/>
 </t>
-<rb xml:lang="es"><wi type="G" value="3860,9,">quien</wi>
+<rb xml:lang="es"><wi type="G" value="3588,7,">quien</wi>
 <wi type="G" value="2532,8,">también</wi><rf>
 <citebib id="WEB"/>, <citebib id="KJV2003"/> dice `quein también,´ <citebib id="Peshitta"/> y <citebib id="LAT"/> dicen sólo `quien.´
 </rf>
 </rb>
 <t xml:lang="es">
 <wi type="G" value="846,10,">lo</wi>
-<wi type="GC" value="9">traicionó</wi>.
+<wi type="G" value="3860,9,">traicionó</wi>.
 </t>
 </sv>
 </cm><cm>
@@ -8586,10 +8581,9 @@ have gone through the cities of Israel, until the Son of Man has come.
 <wi type="G" value="3778,8,"><wi type="G" value="3588,6,"/>esta</wi>
 <wi type="G" value="4172,7,">ciudad</wi>,
 <wi type="G" value="5343,9,">huyan</wi>
-<wi type="G" value="3588,11,"/>
 </t>
 <rb xml:lang="es"><wi type="G" value="1519,10,">a</wi>
-<wi type="G" value="243,12,">otra</wi><rf>
+<wi type="G" value="243,12,"><wi type="G" value="3588,11,"/>otra</wi><rf>
 <citebib id="WEB"/> dice `a la siguiente,´ <citebib id="KJV2003"/> dice `a otra.´
 </rf>
 </rb>
@@ -18303,12 +18297,11 @@ común por un día de trabajo de un campesino. </t>
 <fr>
 He went out about the
 <t xml:lang="es">
-<wi type="G" value="2532,1,"/><wi type="G" value="4012,3,">Alrededor</wi> de la
-<wi type="G" value="3588,4,"/>
+<wi type="G" value="2532,1,"/><wi type="G" value="4012,3,">Alrededor</wi> de
 </t>
 <rb>third hour
 <t xml:lang="es">
-<wi type="G" value="5154,5,">tercera</wi>
+<wi type="G" value="3588,4,">la</wi> <wi type="G" value="5154,5,">tercera</wi>
 <wi type="G" value="5610,6,">hora</wi>
 </t><rf>
 Time was measured from sunrise to sunset, so the third hour would be about 9:00
@@ -22790,7 +22783,6 @@ Because iniquity will be
 multiplied, the love of many will grow cold.
 <t xml:lang="es">
 <wi type="G" value="2532,1,"/><wi type="G" value="1223,2,">Como</wi>
-<wi type="G" value="3588,3,"/>
 </t>
 <rb xml:lang="es"><wi type="G" value="3588,5,">la</wi>
 <wi type="G" value="458,6,">maldad</wi><rf>
@@ -22798,7 +22790,7 @@ multiplied, the love of many will grow cold.
 </rf>
 </rb>
 <t xml:lang="es">
-<wi type="G" value="4129,4,">abundará</wi>,
+<wi type="G" value="4129,4,"><wi type="G" value="3588,3,"/>abundará</wi>,
 <wi type="G" value="3588,8,">el</wi>
 <wi type="G" value="26,9,">amor</wi>
 <wi type="G" value="3588,10,">de</wi>
@@ -27985,10 +27977,9 @@ the holy city and appeared to many.
 <wi type="G" value="3588,4,">las</wi>
 <wi type="G" value="3419,5,">tumbas</wi>
 <wi type="G" value="3326,6,">después</wi> de
-<wi type="G" value="3588,7,"/>
 </t>
 <rb xml:lang="es"><wi type="G" value="846,9,">su</wi>
-<wi type="G" value="1454,8,">resurrección</wi><rf>
+<wi type="G" value="1454,8,"><wi type="G" value="3588,7,"/>resurrección</wi><rf>
 <citebib id="WEB"/> dice `de su resurrección,´ La traducción de <citebib id="DieBibel"/> y <citebib id="DiosHablaHoy"/> da a entender `de
 la resurrección de Jesucristo.´
 </rf>

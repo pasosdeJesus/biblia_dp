@@ -1357,9 +1357,9 @@ Because you will not leave my soul in Hades,
 Neither will you allow your Holy One to see decay.
 <t xml:lang="es"><wi type="G" value="3761,9,">Ni</wi>
 <wi type="G" value="1325,10,">permitirás</wi> que
-<wi type="G" value="3588,11,"/> </t>
+</t>
 <rb xml:lang="es"><wi type="G" value="4675,13,">tu</wi>
-<wi type="G" value="3741,12,">Santo</wi>
+<wi type="G" value="3741,12,"><wi type="G" value="3588,11,"/>Santo</wi>
 <wi type="G" value="1492,14,">vea</wi>
 <wi type="G" value="1312,15,">la corrupción</wi><rf>
 <citebib id="WEB"/> dice `tu Santo vea la decadencia,´ <citebib id="DieBibel"/> dice `creyente vea la podredumbre,´
@@ -4426,9 +4426,9 @@ multiplying, a complaint arose from the
 <wi type="G" value="3101,8,">discípulos</wi>
 <wi type="GC" value="6">se multiplicaba</wi>,
 <wi type="G" value="1096,9,">se levantó</wi>
-<wi type="G" value="1112,10,">una queja</wi> de los<wi type="G" value="3588,11,"/> </t>
+<wi type="G" value="1112,10,">una queja</wi> </t>
 <rb>Hellenists
-<t xml:lang="es"><wi type="G" value="1675,12,">helenistas</wi></t><rf>
+<t xml:lang="es"><wi type="G" value="3588,11,">de los</wi> <wi type="G" value="1675,12,">helenistas</wi></t><rf>
 The Hellenists used Greek language and culture, even though they were also of
 Hebrew descent. 
 <t xml:lang="es">Los helenistas usaban el lenguaje y la cultura griega,
@@ -16120,12 +16120,12 @@ all the disciples.
 <wi type="G" value="5550,3,">tiempo</wi> allí,
 <wi type="G" value="1831,5,">partió</wi>
 <wi type="G" value="1330,6,">y fue</wi> por
-<wi type="G" value="5561,10,">la región</wi>
+<wi type="G" value="3588,8,">la</wi> <wi type="G" value="5561,10,">región</wi>
 <wi type="G" value="1054,9,">de Galacia</wi>
 <wi type="G" value="2532,11,">y</wi>
 <wi type="G" value="5435,12,">Frigia</wi>
 <wi type="G" value="2517,7,">en orden</wi>
-<wi type="G" value="3588,8,"/> </t>
+</t>
 <rb xml:lang="es"><wi type="G" value="1991,13,">confirmando</wi><rf>
 <citebib id="WEB"/> dice `estableciendo,´ <citebib id="SE"/> dice `confirmando,´ <citebib id="Gideons"/> dice `fortaleciendo.´
 </rf></rb>

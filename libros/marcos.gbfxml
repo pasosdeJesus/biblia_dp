@@ -2196,12 +2196,11 @@ To save a life, or to kill?»
 <wi type="G" value="5590,10,">una vida</wi>,
 <wi type="G" value="2228,12,">o</wi>
 <wi type="G" value="615,13,">matar</wi>?»
-<wi type="G" value="3588,14,"/> 
 </t>
 </fr> But they were silent.
 <t xml:lang="es">
 <wi type="G" value="1161,15,">Pero</wi>
-<wi type="G" value="4623,16,">ellos callaban</wi>. 
+<wi type="G" value="3588,14,">ellos</wi> <wi type="G" value="4623,16,">callaban</wi>. 
 </t>
 </sv>
 
