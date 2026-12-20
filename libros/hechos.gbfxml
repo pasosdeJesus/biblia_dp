@@ -1842,11 +1842,10 @@ Peter and John were going up into the temple at the hour of prayer,
 <wi type="G" value="5610,14,">hora</wi>
 <wi type="G" value="3588,15,">de la</wi>
 <wi type="G" value="4335,16,">oración</wi>,
-<wi type="G" value="3588,17,"/>
 </t>
 <rb>the ninth hour
 <t xml:lang="es">
-era <wi type="G" value="1766,18,">la novena</wi> hora</t>
+era <wi type="G" value="3588,17,">la</wi> <wi type="G" value="1766,18,">novena</wi> hora</t>
 <rf>
 3:00 P.M. 
 <t xml:lang="es">3:00 P.M.</t>
@@ -11678,9 +11677,9 @@ blessings of David.´
 <wi type="G" value="2046,13,">ha dicho</wi>
 <wi type="G" value="3754,14,"/><wi type="G" value="3779,12,">asi</wi>: `<wi type="G" value="5213,16,">Te</wi>
 <wi type="G" value="1325,15,"><wi type="G" value="3588,17,"/>daré</wi>
-<wi type="G" value="3588,20,"/>
 </t>
-<rb xml:lang="es"><wi type="G" value="4103,21,">las seguras</wi>
+<rb xml:lang="es"><wi type="G" value="3588,20,">las</wi>
+<wi type="G" value="4103,21,">seguras</wi>
 <wi type="G" value="3741,18,">misericordias</wi>
 <wi type="G" value="1138,19,">de David</wi><rf>
 <citebib id="WEB"/> dice `la santa y segura bendición de David,´ <citebib id="RV1960"/> dice `os daré las
