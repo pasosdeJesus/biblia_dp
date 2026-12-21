@@ -10,16 +10,16 @@
 <sv id="1_Juan-1-1">
 That which was from the beginning, that which we have heard, that
 which we have seen with our eyes, that which we saw, and our hands touched,
-concerning the Word of life 
-<t xml:lang="es"><wi type="G" value="3739,1,">Lo que</wi> 
-<wi type="G" value="2258,2,">era</wi> 
-<wi type="G" value="575,3,">desde</wi> 
-<wi type="G" value="746,4,">el principio</wi>, 
-<wi type="G" value="3739,5,">lo que</wi> 
+concerning the Word of life
+<t xml:lang="es"><wi type="G" value="3739,1,">Lo que</wi>
+<wi type="G" value="2258,2,">era</wi>
+<wi type="G" value="575,3,">desde</wi>
+<wi type="G" value="746,4,">el principio</wi>,
+<wi type="G" value="3739,5,">lo que</wi>
 <wi type="G" value="191,6,">hemos escuchado</wi>,
-<wi type="G" value="3739,7,">lo que</wi> 
-<wi type="G" value="3708,8,">hemos visto con</wi> 
-<wi type="G" value="2257,11,">nuestros</wi> 
+<wi type="G" value="3739,7,">lo que</wi>
+<wi type="G" value="3708,8,">hemos visto con</wi>
+<wi type="G" value="2257,11,">nuestros</wi>
 <wi type="G" value="3788,10,"><wi type="G" value="3588,9,"/>ojos</wi>,
 <wi type="G" value="3739,12,">lo que</wi> 
 <wi type="G" value="2300,13,">hemos observado</wi>, 
@@ -38,7 +38,30 @@ concerning the Word of life
 <sv id="1_Juan-1-2">
 (and the life was revealed, and we have
 seen, and testify, and declare to you the life, the eternal life, which was
-with the Father, and was revealed to us); 
+with the Father, and was revealed to us);
+<t xml:lang="es">(<wi type="G" value="2532,1,">y</wi>
+<wi type="G" value="3588,2,">la</wi>
+<wi type="G" value="2222,3,">vida</wi>
+<wi type="G" value="5319,4,">se reveló</wi>,
+<wi type="G" value="2532,5,">y</wi>
+<wi type="G" value="3708,6,">hemos visto</wi>,
+<wi type="G" value="2532,7,">y</wi>
+<wi type="G" value="3140,8,">testificado</wi>,
+<wi type="G" value="2532,9,">y</wi> <wi type="G" value="5213,11,">te</wi>
+<wi type="G" value="518,10,">declaramos</wi>
+<wi type="G" value="3588,12,">la</wi>
+<wi type="G" value="3588,12,">la</wi>
+<wi type="G" value="2222,13,">vida</wi>
+<wi type="G" value="3588,14,"/><wi type="G" value="166,15,">eterna</wi>,
+<wi type="G" value="3748,16,">que</wi>
+<wi type="G" value="2258,17,">estaba</wi>
+<wi type="G" value="4314,18,">con</wi>
+<wi type="G" value="3588,19,">el</wi>
+<wi type="G" value="3962,20,">Padre</wi>,
+<wi type="G" value="2532,21,">y</wi>
+<wi type="G" value="2254,23,">nos</wi>
+<wi type="G" value="5319,22,">fue revelada</wi>);
+</t>
 </sv>
 
 <sv id="1_Juan-1-3">
@@ -55,24 +78,24 @@ And we write these things to you, that our joy may be fulfilled.
 
 <sv id="1_Juan-1-5">
 This is the message which we have heard from him and announce to you,
-that God is light, and in him is no darkness at all. 
+that God is light, and in him is no darkness at all.
 </sv>
 
 <sv id="1_Juan-1-6">
 If we say that we
 have fellowship with him and walk in the darkness, we lie, and don´t tell the
-truth. 
+truth.
 </sv>
 
 <sv id="1_Juan-1-7">
 But if we walk in the light, as he is in the light, we have
 fellowship with one another, and the blood of Jesus Christ, his Son, cleanses
-us from all sin. 
+us from all sin.
 </sv>
 
 <sv id="1_Juan-1-8">
 If we say that we have no sin, we deceive ourselves,
-and the truth is not in us. 
+and the truth is not in us.
 </sv>
 
 <sv id="1_Juan-1-9">
@@ -94,7 +117,7 @@ not in us.
 <sv id="1_Juan-2-1">
 My little children, I write these things to you so that you
 
-may not sin. If anyone sins, we have a 
+may not sin. If anyone sins, we have a
 <rb>Counselor
 <t xml:lang="es">
 </t><rf>
@@ -103,11 +126,11 @@ Greek Parakleton: Counselor, Helper, Intercessor, Advocate, and Comfortor. <t xm
 </rf>
 </rb>
  with the Father,
-Jesus Christ, the righteous. 
+Jesus Christ, the righteous.
 </sv>
 
 <sv id="1_Juan-2-2">
-And he is the 
+And he is the
 <rb>atoning
 sacrifice
 <t xml:lang="es">
@@ -118,12 +141,12 @@ wrath because of our sin. <t xml:lang="es"> </t>
 </rf>
 </rb>
  for our sins, and not for
-ours only, but also for the whole world. 
+ours only, but also for the whole world.
 </sv>
 
 <sv id="1_Juan-2-3">
 This is how we know that we
-know him: if we keep his commandments. 
+know him: if we keep his commandments.
 </sv>
 
 <sv id="1_Juan-2-4">
@@ -133,7 +156,7 @@ doesn´t keep his commandments, is a liar, and the truth isn´t in him.
 
 <sv id="1_Juan-2-5">
 But whoever keeps his word, God´s love has most assuredly been perfected
-in him. This is how we know that we are in him: 
+in him. This is how we know that we are in him:
 </sv>
 
 <sv id="1_Juan-2-6">
@@ -147,18 +170,18 @@ Brothers, I write no new commandment to you, but an old commandment
 which you
 had from the beginning. The old commandment is the word which
 you
-heard from the beginning. 
+heard from the beginning.
 </sv>
 
 <sv id="1_Juan-2-8">
 Again, I write a new commandment to
 you, which is true in him and in you; because the darkness is passing away,
-and the true light already shines. 
+and the true light already shines.
 </sv>
 
 <sv id="1_Juan-2-9">
 He who says he is in the light and
-hates his brother, is in the darkness even until now. 
+hates his brother, is in the darkness even until now.
 </sv>
 
 <sv id="1_Juan-2-10">
@@ -206,13 +229,13 @@ have overcome the evil one.
 
 <sv id="1_Juan-2-15">
 Don´t love the world, neither the things that are in the world. If
-anyone loves the world, the Father´s love isn´t in him. 
+anyone loves the world, the Father´s love isn´t in him.
 </sv>
 
 <sv id="1_Juan-2-16">
 For all that is
 in the world, the lust of the flesh, the lust of the eyes, and the pride of
-life, isn´t the Father´s, but is the world´s. 
+life, isn´t the Father´s, but is the world´s.
 </sv>
 
 <sv id="1_Juan-2-17">
@@ -225,34 +248,34 @@ with its lusts, but he who does God´s will remains forever.
 Little children, these are the end times, and as you
 heard that
 the Antichrist is coming, even now many antichrists have arisen. By this we
-know that it is the final hour. 
+know that it is the final hour.
 </sv>
 
 <sv id="1_Juan-2-19">
 They went out from us, but they didn´t
 belong to us; for if they had belonged to us, they would have continued with
 us. But they left, that they might be revealed that none of them belong to
-us. 
+us.
 </sv>
 
 <sv id="1_Juan-2-20">
 You
 have an anointing from the Holy One, and you
 know the
-truth. 
+truth.
 </sv>
 
 <sv id="1_Juan-2-21">
 I have not written to you because you
 don´t know the truth,
 but because you
-know it, and because no lie is of the truth. 
+know it, and because no lie is of the truth.
 </sv>
 
 <sv id="1_Juan-2-22">
 Who
 is the liar but he who denies that Jesus is the Christ? This is the
-Antichrist, he who denies the Father and the Son. 
+Antichrist, he who denies the Father and the Son.
 </sv>
 
 <sv id="1_Juan-2-23">
@@ -268,17 +291,17 @@ heard from
 the beginning. If that which you
 heard from the beginning remains in
 you, you
-also will remain in the Son, and in the Father. 
+also will remain in the Son, and in the Father.
 </sv>
 
 <sv id="1_Juan-2-25">
 This is
-the promise which he promised us, the eternal life. 
+the promise which he promised us, the eternal life.
 </sv>
 
 <sv id="1_Juan-2-26">
 These things I have
-written to you concerning those who would lead you astray. 
+written to you concerning those who would lead you astray.
 </sv>
 
 <sv id="1_Juan-2-27">
@@ -289,13 +312,13 @@ received from him remains in you, and you
 don´t need for anyone to teach you. But as his anointing teaches you
 concerning all things, and is true, and is no lie, and even as it taught you,
 you
-will remain in him. 
+will remain in him.
 </sv>
 
 <sv id="1_Juan-2-28">
 Now, little children, remain in him, that
 when he appears, we may have boldness, and not be ashamed before him at his
-coming. 
+coming.
 </sv>
 
 <sv id="1_Juan-2-29">
@@ -314,29 +337,29 @@ everyone who practices righteousness is born of him.
 <sv id="1_Juan-3-1">
 Behold, how great a love the Father has bestowed on us, that we
 should be called children of God! For this cause the world doesn´t know us,
-because it didn´t know him. 
+because it didn´t know him.
 </sv>
 
 <sv id="1_Juan-3-2">
 Beloved, now we are children of God, and it
 is not yet revealed what we will be. But we know that, when he is revealed,
-we will be like him; for we will see him just as he is. 
+we will be like him; for we will see him just as he is.
 </sv>
 
 <sv id="1_Juan-3-3">
 Everyone who has
-this hope set on him purifies himself, even as he is pure. 
+this hope set on him purifies himself, even as he is pure.
 </sv>
 
 <sv id="1_Juan-3-4">
 Everyone who
-sins also commits lawlessness. Sin is lawlessness. 
+sins also commits lawlessness. Sin is lawlessness.
 </sv>
 
 <sv id="1_Juan-3-5">
 You
 know that he
-was revealed to take away our sins, and in him is no sin. 
+was revealed to take away our sins, and in him is no sin.
 </sv>
 
 <sv id="1_Juan-3-6">
@@ -348,38 +371,38 @@ him.
 
 <sv id="1_Juan-3-7">
 Little children, let no one lead you astray. He who does righteousness
-is righteous, even as he is righteous. 
+is righteous, even as he is righteous.
 </sv>
 
 <sv id="1_Juan-3-8">
 He who sins is of the devil, for
 the devil has been sinning from the beginning. To this end the Son of God was
-revealed, that he might destroy the works of the devil. 
+revealed, that he might destroy the works of the devil.
 </sv>
 
 <sv id="1_Juan-3-9">
 Whoever is born
 of God doesn´t commit sin, because his seed remains in him; and he can´t sin,
-because he is born of God. 
+because he is born of God.
 </sv>
 
 <sv id="1_Juan-3-10">
 In this the children of God are revealed,
 and the children of the devil. Whoever doesn´t do righteousness is not of
-God, neither is he who doesn´t love his brother. 
+God, neither is he who doesn´t love his brother.
 </sv>
 
 <sv id="1_Juan-3-11">
 For this is the
 message which you
 heard from the beginning, that we should love one
-another; 
+another;
 </sv>
 
 <sv id="1_Juan-3-12">
 unlike Cain, who was of the evil one, and killed his brother.
 Why did he kill him? Because his works were evil, and his brother´s
-righteous. 
+righteous.
 </sv>
 
 <sv id="1_Juan-3-13">
@@ -388,7 +411,7 @@ Don´t be surprised, my brothers, if the world hates you.
 
 <sv id="1_Juan-3-14">
 We know that we have passed out of death into life, because we love the
-brothers. He who doesn´t love his brother remains in death. 
+brothers. He who doesn´t love his brother remains in death.
 </sv>
 
 <sv id="1_Juan-3-15">
@@ -401,46 +424,46 @@ eternal life remaining in him.
 
 <sv id="1_Juan-3-16">
 By this we know love, because he laid down his life for us. And we
-ought to lay down our lives for the brothers. 
+ought to lay down our lives for the brothers.
 </sv>
 
 <sv id="1_Juan-3-17">
 But whoever has the
 world´s goods, and sees his brother in need, and closes his heart of
-compassion against him, how does the love of God remain in him? 
+compassion against him, how does the love of God remain in him?
 </sv>
 
 <sv id="1_Juan-3-18">
 My
 little children, let´s not love in word only, neither with the tongue only,
-but in deed and truth. 
+but in deed and truth.
 </sv>
 
 <sv id="1_Juan-3-19">
 And by this we know that we are of the truth,
-and persuade our hearts before him, 
+and persuade our hearts before him,
 </sv>
 
 <sv id="1_Juan-3-20">
 because if our heart condemns us,
-God is greater than our heart, and knows all things. 
+God is greater than our heart, and knows all things.
 </sv>
 
 <sv id="1_Juan-3-21">
 Beloved, if our
-hearts don´t condemn us, we have boldness toward God; 
+hearts don´t condemn us, we have boldness toward God;
 </sv>
 
 <sv id="1_Juan-3-22">
 and whatever we
 ask, we receive from him, because we keep his commandments and do the things
-that are pleasing in his sight. 
+that are pleasing in his sight.
 </sv>
 
 <sv id="1_Juan-3-23">
 This is his commandment, that we should
 believe in the name of his Son, Jesus Christ, and love one another, even as
-he commanded. 
+he commanded.
 </sv>
 
 <sv id="1_Juan-3-24">
@@ -463,7 +486,7 @@ they are of God, because many false prophets have gone out into the world.
 <sv id="1_Juan-4-2">
 By this you
 know the Spirit of God: every spirit who confesses that
-Jesus Christ has come in the flesh is of God, 
+Jesus Christ has come in the flesh is of God,
 </sv>
 
 <sv id="1_Juan-4-3">
@@ -471,19 +494,19 @@ and every spirit who
 doesn´t confess that Jesus Christ has come in the flesh is not of God, and
 this is the spirit of the antichrist, of whom you
 have heard that it
-comes. Now it is in the world already. 
+comes. Now it is in the world already.
 </sv>
 
 <sv id="1_Juan-4-4">
 You
 are of God, little
 children, and have overcome them; because greater is he who is in you than he
-who is in the world. 
+who is in the world.
 </sv>
 
 <sv id="1_Juan-4-5">
 They are of the world. Therefore they speak of the
-world, and the world hears them. 
+world, and the world hears them.
 </sv>
 
 <sv id="1_Juan-4-6">
@@ -495,12 +518,12 @@ of truth, and the spirit of error.
 
 <sv id="1_Juan-4-7">
 Beloved, let us love one another, for love is of God; and everyone who
-loves is born of God, and knows God. 
+loves is born of God, and knows God.
 </sv>
 
 <sv id="1_Juan-4-8">
 He who doesn´t love doesn´t know
-God, for God is love. 
+God, for God is love.
 </sv>
 
 <sv id="1_Juan-4-9">
@@ -510,7 +533,7 @@ has sent his one and only Son into the world that we might live through him.
 
 <sv id="1_Juan-4-10">
 In this is love, not that we loved God, but that he loved us, and sent
-his Son as the 
+his Son as the
 <rb>atoning sacrifice
 <t xml:lang="es">
 </t><rf>
@@ -519,12 +542,12 @@ the means of appeasement or propitiationthe sacrifice that turns away God´s
 wrath because of our sin. <t xml:lang="es"> </t>
 </rf>
 </rb>
- for our sins. 
+ for our sins.
 </sv>
 
 <sv id="1_Juan-4-11">
 Beloved, if God loved us in this way, we also
-ought to love one another. 
+ought to love one another.
 </sv>
 
 <sv id="1_Juan-4-12">
@@ -534,46 +557,46 @@ one another, God remains in us, and his love has been perfected in us.
 
 <sv id="1_Juan-4-13">
 By this we know that we remain in him and he in us, because he has
-given us of his Spirit. 
+given us of his Spirit.
 </sv>
 
 <sv id="1_Juan-4-14">
 We have seen and testify that the Father has
-sent the Son as the Savior of the world. 
+sent the Son as the Savior of the world.
 </sv>
 
 <sv id="1_Juan-4-15">
 Whoever confesses that Jesus
-is the Son of God, God remains in him, and he in God. 
+is the Son of God, God remains in him, and he in God.
 </sv>
 
 <sv id="1_Juan-4-16">
 We know and have
 believed the love which God has for us. God is love, and he who remains in
-love remains in God, and God remains in him. 
+love remains in God, and God remains in him.
 </sv>
 
 <sv id="1_Juan-4-17">
 In this love has been made
 perfect among us, that we may have boldness in the day of judgment, because
-as he is, even so are we in this world. 
+as he is, even so are we in this world.
 </sv>
 
 <sv id="1_Juan-4-18">
 There is no fear in love; but
 perfect love casts out fear, because fear has punishment. He who fears is not
-made perfect in love. 
+made perfect in love.
 </sv>
 
 <sv id="1_Juan-4-19">
-We love Him, because he first loved us. 
+We love Him, because he first loved us.
 </sv>
 
 <sv id="1_Juan-4-20">
 If
 a man says, «I love God,» and hates his brother, he is a liar; for he who
 doesn´t love his brother whom he has seen, how can he love God whom he has
-not seen? 
+not seen?
 </sv>
 
 <sv id="1_Juan-4-21">
@@ -589,35 +612,35 @@ should also love his brother.
 
 <sv id="1_Juan-5-1">
 Whoever believes that Jesus is the Christ is born of God. Whoever
-loves the father also loves the child who is born of him. 
+loves the father also loves the child who is born of him.
 </sv>
 
 <sv id="1_Juan-5-2">
 By this we
 know that we love the children of God, when we love God and keep his
-commandments. 
+commandments.
 </sv>
 
 <sv id="1_Juan-5-3">
 For this is the love of God, that we keep his
-commandments. His commandments are not grievous. 
+commandments. His commandments are not grievous.
 </sv>
 
 <sv id="1_Juan-5-4">
 For whatever is born of
 God overcomes the world. This is the victory that has overcome the world:
-your faith. 
+your faith.
 </sv>
 
 <sv id="1_Juan-5-5">
 Who is he who overcomes the world, but he who believes that
-Jesus is the Son of God? 
+Jesus is the Son of God?
 </sv>
 
 <sv id="1_Juan-5-6">
 This is he who came by water and blood, Jesus
 Christ; not with the water only, but with the water and the blood. It is the
-Spirit who testifies, because the Spirit is the truth. 
+Spirit who testifies, because the Spirit is the truth.
 </sv>
 
 <sv id="1_Juan-5-7">
@@ -631,18 +654,18 @@ Spirit; and these three are one. And there are three that testify on earth» <t 
 </t>
 </rf>
 </rb>
-: 
+:
 </sv>
 
 <sv id="1_Juan-5-8">
 the Spirit, and the water, and the
-blood; and the three agree as one. 
+blood; and the three agree as one.
 </sv>
 
 <sv id="1_Juan-5-9">
 If we receive the witness of men, the
 witness of God is greater; for this is God´s testimony which he has testified
-concerning his Son. 
+concerning his Son.
 </sv>
 
 <sv id="1_Juan-5-10">
@@ -653,12 +676,12 @@ not believed in the testimony that God has given concerning his Son.
 
 <sv id="1_Juan-5-11">
 The testimony is this, that God gave to us eternal life, and this life
-is in his Son. 
+is in his Son.
 </sv>
 
 <sv id="1_Juan-5-12">
 He who has the Son has the life. He who doesn´t have
-God´s Son doesn´t have the life. 
+God´s Son doesn´t have the life.
 </sv>
 
 <sv id="1_Juan-5-13">
@@ -671,7 +694,7 @@ God.
 
 <sv id="1_Juan-5-14">
 This is the boldness which we have toward him, that, if we ask anything
-according to his will, he listens to us. 
+according to his will, he listens to us.
 </sv>
 
 <sv id="1_Juan-5-15">
@@ -685,12 +708,12 @@ asked of him.
 If anyone sees his brother sinning a sin not leading to death, he shall
 ask, and God will give him life for those who sin not leading to death. There
 is a sin leading to death. I don´t say that he should make a request
-concerning this. 
+concerning this.
 </sv>
 
 <sv id="1_Juan-5-17">
 All unrighteousness is sin, and there is a sin not
-leading to death. 
+leading to death.
 </sv>
 
 <sv id="1_Juan-5-18">
@@ -700,7 +723,7 @@ he who was born of God keeps himself, and the evil one doesn´t touch him.
 
 <sv id="1_Juan-5-19">
 We know that we are of God, and the whole world lies in the power of
-the evil one. 
+the evil one.
 </sv>
 
 <sv id="1_Juan-5-20">
