@@ -581,15 +581,14 @@ let no one dwell therein,´
 </fp>
 <cl/>
 and,
-<t xml:lang="es"><wi type="G" value="2532,18,">y</wi>
-<wi type="G" value="3588,19,"/> </t>
+<t xml:lang="es"><wi type="G" value="2532,18,">y</wi> </t>
 <cl/><fp>
 `Let another take his office.´
 <t xml:lang="es">`<wi type="G" value="2983,22,">Que</wi>
 <wi type="G" value="2087,23,">otro</wi>
 <wi type="GC" value="22">tome</wi>
 <wi type="G" value="846,21,">su</wi>
-<wi type="G" value="1984,20,">oficio</wi>.´ </t>
+<wi type="G" value="1984,20,"><wi type="G" value="3588,19,"/>oficio</wi>.´ </t>
 </fp>
 
 </sv></cm><cm>
@@ -605,14 +604,14 @@ Jesus went in and out among us,
 <wi type="G" value="1722,7,"/><wi type="G" value="3956,8,">todo</wi>
 <wi type="G" value="5550,9,">el tiempo</wi>
 <wi type="G" value="1722,10,"/><wi type="G" value="3739,11,">mientras</wi>
-<wi type="G" value="2962,18,">el Señor</wi>
+<wi type="G" value="3588,17,">el</wi> <wi type="G" value="2962,18,">Señor</wi>
 <wi type="G" value="2424,19,">Jesús</wi>
 <wi type="G" value="1525,12,">llegó</wi>
 <wi type="G" value="2532,13,">y</wi>
 <wi type="G" value="1831,14,">se fue</wi>
 <wi type="G" value="1909,15,">de entre</wi>
 <wi type="G" value="2248,16,">nosotros</wi>,
-<wi type="G" value="3588,17,"/></t>
+</t>
 </sv>
 
 <sv id="Hechos-1-22">
@@ -6011,11 +6010,11 @@ lo <wi type="G" value="3004,12,">dice</wi>, </t>
 es
 <wi type="G" value="3427,3,">mi</wi>
 <wi type="G" value="2362,4,">trono</wi>,
-<wi type="G" value="3588,5,"/> </t>
+</t>
 <cl/>
 And the earth a footstool for my feet.
 <t xml:lang="es"><wi type="G" value="1161,6,">y</wi>
-<wi type="G" value="1093,7,">la tierra</wi> un
+<wi type="G" value="3588,5,">la</wi> <wi type="G" value="1093,7,">tierra</wi> un
 <wi type="G" value="5286,8,">estrado</wi> para
 <wi type="G" value="3450,11,">mis</wi>
 <wi type="G" value="4228,10,"><wi type="G" value="3588,9,"/>pies</wi>. </t>
@@ -6481,7 +6480,7 @@ saying, «This man is that great power of God.»
 <wi type="G" value="3004,8,">diciendo</wi>,
 «<wi type="G" value="3778,9,">Este hombre</wi>
 <wi type="G" value="2076,10,">es</wi> </t>
-<rb xml:lang="es"><wi type="G" value="3173,16,">gran</wi>
+<rb xml:lang="es"><wi type="G" value="3173,16,"><wi type="G" value="3588,15,"/>gran</wi>
 <wi type="G" value="1411,12,"><wi type="G" value="3588,11,"/>poder</wi>
 <wi type="G" value="3588,13,">de</wi>
 <wi type="G" value="2316,14,">Dios</wi><rf>
@@ -6489,7 +6488,7 @@ saying, «This man is that great power of God.»
 <citebib id="SE"/> dice `Esta es la gran virtud de Dios,´ <citebib id="Gideons"/> dice `Esta es la fuerza de
 Dios, que ha sido llamada grande.´
 </rf></rb>
-<t xml:lang="es">.» <wi type="G" value="3588,15,"/> </t>
+<t xml:lang="es">.» </t>
 </sv>
 
 <sv id="Hechos-8-11">
@@ -10157,9 +10156,8 @@ dijo
 <sv id="Hechos-11-29">
 As any of the disciples had plenty, each determined
 to send relief to the brothers who lived in Judea;
-<t xml:lang="es"><wi type="G" value="3588,1,"/></t>
 <rb xml:lang="es"><wi type="G" value="1161,2,">Entonces</wi>
-<wi type="G" value="3101,3,">los discípulos</wi>,
+<wi type="G" value="3588,1,">los</wi> <wi type="G" value="3101,3,">discípulos</wi>,
 <wi type="G" value="1538,8,">cada</wi>
 <wi type="G" value="5100,6,">uno</wi>
 <wi type="G" value="2531,4,">de acuerdo</wi>
@@ -12074,9 +12072,8 @@ borders.
 <wi type="G" value="1135,7,">mujeres</wi>
 <wi type="G" value="4576,6,">devotas</wi>
 <wi type="G" value="2532,8,">y</wi>
-<wi type="G" value="3588,9,"/>
 </t>
-<rb xml:lang="es"><wi type="G" value="2158,10,">distinguidas</wi><rf>
+<rb xml:lang="es"><wi type="G" value="2158,10,"><wi type="G" value="3588,9,"/>distinguidas</wi><rf>
 <citebib id="SE"/> dice `honestas.´
 </rf></rb>
 <t xml:lang="es">
@@ -17149,10 +17146,9 @@ que
 de la gran diosa Diana,´ la palabra templo no está en <citebib id="TR-KJV2003"/>, según <citebib id="Thayer-BLB"/> la
 palabra griega `νεωκόρος´ significa tanto cuidador como adorador.
 </rf></rb>
-<t xml:lang="es">, <wi type="G" value="2532,26,">y</wi>
-<wi type="G" value="3588,27,"/> </t>
+<t xml:lang="es">, <wi type="G" value="2532,26,">y</wi> </t>
 
-<rb xml:lang="es">de l<wi type="G" value="1356,28,">a imagen
+<rb xml:lang="es"><wi type="G" value="3588,27,">de la</wi> <wi type="G" value="1356,28,">imagen
 que cayó de Zeus</wi><rf>
 <citebib id="Gideons"/> dice `del cielo,´ <citebib id="WEB"/> y <citebib id="KJV2003"/> dicen `que cayó de Zeus/Jupiter,´ según <citebib id="Thayer-BLB"/>
 la palabra griega `διοπετής´ se traduce como caido de Zeus o del cielo, así como
@@ -17720,10 +17716,10 @@ teaching you publicly and from house to house,
 <wi type="GC" value="2">todo</wi>
 <wi type="G" value="3588,4,">lo que</wi>
 <wi type="G" value="4851,5,">es provechoso</wi>,
-<wi type="G" value="3588,6,"/> </t>
+</t>
 <rb xml:lang="es"><wi type="G" value="3361,7,">sino</wi> que
 <wi type="G" value="5213,9,">les</wi>
-<wi type="G" value="312,8,">mostré</wi><rf>
+<wi type="G" value="312,8,"><wi type="G" value="3588,6,"/>mostré</wi><rf>
 <citebib id="TR-BLB"/> incluye `μὴ ἀναγγεῖλαι ὑμῖν´ que <citebib id="KJV2003"/> traduce como `pero les mostré.´
 </rf></rb>
 <t xml:lang="es"> <wi type="G" value="2532,10,">y</wi>
@@ -20946,7 +20942,7 @@ make my defense,
 <wi type="G" value="3004,9,">para hablar</wi>,
 <wi type="G" value="3972,4,"><wi type="G" value="3588,3,"/>Pablo</wi>
 <wi type="G" value="611,1,">contestó</wi>,
-«<wi type="G" value="4012,22,">Porque</wi>
+«<wi type="G" value="4012,22,"><wi type="G" value="3588,21,"/>Porque</wi>
 <wi type="G" value="1987,19,">se</wi> que
 <wi type="G" value="5607,13,"><wi type="G" value="4571,14,">haz sido</wi></wi>
 <wi type="G" value="2923,15,">un juez</wi>
@@ -20957,8 +20953,7 @@ make my defense,
 <wi type="G" value="2094,12,">años</wi>,
 hago <wi type="G" value="1683,23,">mi</wi>
 <wi type="G" value="626,24,">defensa</wi>
-<wi type="G" value="2115,20,">con ánimo</wi>
-<wi type="G" value="3588,21,"/></t>
+<wi type="G" value="2115,20,">con ánimo</wi></t>
 </sv>
 
 <sv id="Hechos-24-11">
@@ -22144,7 +22139,7 @@ Therefore I beg you to hear me patiently.
 <sv id="Hechos-26-4">
 «Indeed, all the Jews know my way of life from my youth up, which was
 from the beginning among my own nation and at Jerusalem;
-<t xml:lang="es"><wi type="G" value="3588,1,"/>«</t>
+<t xml:lang="es">«</t>
 <rb xml:lang="es"><wi type="G" value="3303,2,">De hecho</wi><rf>
 <citebib id="WEB"/> dice `De hecho,´ <citebib id="KJV2003"/> no lo dice `De hecho,´ pero en su marcación Strong
 está sin referenciar la palabra `μέν´ que según <citebib id="Thayer-BLB"/> se puede traducir como de
@@ -22156,7 +22151,7 @@ hecho, ciertamente.
 <wi type="G" value="2453,22,">judíos</wi>
 <wi type="G" value="2467,19,">conocen</wi>
 <wi type="G" value="3450,5,">mi</wi>
-<wi type="G" value="981,4,">forma de vida</wi>
+<wi type="G" value="981,4,"><wi type="G" value="3588,1,"/>forma de vida</wi>
 <wi type="G" value="1537,7,"><wi type="G" value="3588,6,"/>desde</wi>
 <wi type="G" value="3503,8,">la juventud</wi>,
 <wi type="G" value="3588,9,">que</wi>
@@ -23307,8 +23302,8 @@ que se hunda.
 On the third day, they threw out the
 ship´s tackle with their own hands.
 <t xml:lang="es"><wi type="G" value="2532,1,">Y</wi>
-<wi type="G" value="5154,3,">al tercer día</wi>,
-<wi type="G" value="3588,2,"/> </t>
+<wi type="G" value="3588,2,">al</wi> <wi type="G" value="5154,3,">tercer día</wi>,
+</t>
 <rb xml:lang="es"><wi type="G" value="4496,9,">lanzaron</wi>
 <wi type="G" value="3588,5,">los</wi>
 <wi type="G" value="4631,6,">aparatos</wi>
