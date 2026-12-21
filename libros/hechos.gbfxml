@@ -4192,9 +4192,7 @@ put the apostles out for a little while.
 <wi type="G" value="1059,9,">Gamaliel</wi>,
 <wi type="G" value="3547,10,">un maestro de la ley</wi>,
 <wi type="G" value="5093,11,">honrado</wi>
-<wi type="G" value="3588,13,"/>
-por <wi type="G" value="3956,12,">toda</wi>
-<wi type="G" value="2992,14,">la gente</wi> quien
+por <wi type="G" value="3956,12,">toda</wi> <wi type="G" value="3588,13,">la</wi> <wi type="G" value="2992,14,">gente</wi> quien
 <wi type="G" value="2753,15,">ordenó</wi>
 <wi type="G" value="5100,18,"/><wi type="G" value="4160,21,"><wi type="G" value="1854,16,">sacar</wi></wi>
 a <wi type="G" value="3588,19,">los</wi>
@@ -15482,8 +15480,8 @@ dios o como concepto de Dios.
 <sv id="Hechos-17-30">
 The times of ignorance therefore God overlooked. But now he commands
 that all people everywhere should repent,
-<t xml:lang="es"><wi type="G" value="3588,1,"/>En
-<wi type="G" value="5550,4,">los tiempos</wi>
+<t xml:lang="es">En
+<wi type="G" value="3588,1,">los</wi> <wi type="G" value="5550,4,">tiempos</wi>
 <wi type="G" value="3303,2,"/> <wi type="G" value="3767,3,"/><wi type="G" value="3588,5,">de la</wi>
 <wi type="G" value="52,6,">ignorancia</wi>
 <wi type="G" value="2316,9,"><wi type="G" value="3588,8,"/>Dios</wi>

@@ -9451,8 +9451,7 @@ take it by force.
 <t xml:lang="es">
 <wi type="G" value="1161,2,">Y</wi>
 <wi type="G" value="575,1,">desde</wi>
-<wi type="G" value="3588,3,"/>
-en los <wi type="G" value="2250,4,">días</wi>
+en <wi type="G" value="3588,3,">los</wi> <wi type="G" value="2250,4,">días</wi>
 <wi type="G" value="2491,5,">de Juan</wi>
 <wi type="G" value="3588,6,">el</wi>
 <wi type="G" value="910,7,">Bautista</wi>
@@ -11941,8 +11940,7 @@ deceitfulness of riches choke the word, and he becomes unfruitful.
 <wi type="G" value="2532,19,">y</wi>
 <wi type="G" value="3588,20,">la</wi>
 <wi type="G" value="539,21,">inclinación</wi>
-<wi type="G" value="3588,22,"/>
-por las <wi type="G" value="4149,23,">riquezas</wi>
+por <wi type="G" value="3588,22,">las</wi> <wi type="G" value="4149,23,">riquezas</wi>
 <wi type="G" value="4846,24,">sofocan</wi>
 <wi type="G" value="3588,25,">la</wi>
 <wi type="G" value="3056,26,">palabra</wi>,
@@ -12173,8 +12171,7 @@ my barn.»´»
 <wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="2326,6,">tiempo de la recolección</wi>,
 <wi type="G" value="2532,7,"/><wi type="G" value="1722,8,">en</wi>
-<wi type="G" value="3588,9,"/>ese
-<wi type="G" value="2540,10,">momento</wi>
+<wi type="G" value="3588,9,">ese</wi> <wi type="G" value="2540,10,">momento</wi>
 <wi type="G" value="3588,11,"/>
 <wi type="G" value="2326,12,"/><wi type="G" value="2046,13,">le diré</wi>
 <wi type="G" value="3588,14,">a los</wi>
@@ -23385,9 +23382,8 @@ Tanto <citebib id="DieBibel"/> como <citebib id="DiosHablaHoy"/> agregan `ni el 
 «As the days of Noah were, so will be the coming of the Son of Man.
 <t xml:lang="es">
 «<wi type="G" value="5618,1,">Así como</wi>
-<wi type="G" value="1161,2,"/>fue
-<wi type="G" value="3588,3,"/>
-en los <wi type="G" value="2250,4,">días</wi>
+<wi type="G" value="1161,2,"/>fue en
+<wi type="G" value="3588,3,">los</wi> <wi type="G" value="2250,4,">días</wi>
 <wi type="G" value="3588,5,">de</wi>
 <wi type="G" value="3575,6,">Noé</wi>,
 <wi type="G" value="3779,7,">así</wi>
@@ -27652,9 +27648,7 @@ vuelves a
 <wi type="G" value="2316,18,">Dios</wi>
 <wi type="G" value="2597,19,">baja</wi>
 <wi type="G" value="575,20,">de</wi>
-<wi type="G" value="3588,21,"/>
-esa
-<wi type="G" value="4716,22,">cruz</wi>!»
+<wi type="G" value="3588,21,">esa</wi> <wi type="G" value="4716,22,">cruz</wi>!»
 </t>
 </sv>
 </cm><cm>

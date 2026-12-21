@@ -4594,8 +4594,7 @@ block to the weak.
 <wi type="G" value="5216,6,">tuya</wi>
 <wi type="G" value="1096,9,">sea</wi>
 <wi type="G" value="4348,8,">una piedra de tropiezo</wi>
-<wi type="G" value="3588,10,"/>para
-<wi type="G" value="770,11,">el débil</wi>.
+para <wi type="G" value="3588,10,">el</wi> <wi type="G" value="770,11,">débil</wi>.
 </t>
 </sv>
 
