@@ -637,9 +637,8 @@ him, and took his wife to himself;
 <wi type="G" value="2501,4,">José</wi>
 <wi type="G" value="1326,1,"><wi type="G" value="3588,3,"/>despertó</wi>
 <wi type="G" value="575,5,">de</wi>
-<wi type="G" value="3588,6,"/>
 su
-<wi type="G" value="5258,7,">sueño</wi> e
+<wi type="G" value="5258,7,"><wi type="G" value="3588,6,"/>sueño</wi> e
 <wi type="G" value="4160,8,">hizo</wi>
 <wi type="G" value="5613,9,">como</wi>
 <wi type="G" value="3588,12,">el</wi>
@@ -7005,9 +7004,8 @@ to say, `Get up, and walk?´
 <wi type="G" value="2076,3,">es</wi>
 <wi type="G" value="2123,4,">más fácil</wi>,
 <wi type="G" value="2036,5,">decir</wi>
-<wi type="G" value="3588,8,"/>
 `Tus
-<wi type="G" value="266,9,">pecados</wi>
+<wi type="G" value="266,9,"><wi type="G" value="3588,8,"/>pecados</wi>
 <wi type="G" value="4671,7,">te</wi>
 <wi type="G" value="863,6,">son perdonados</wi>;´
 <wi type="G" value="2228,10,">o</wi>
@@ -11688,9 +11686,8 @@ Their ears are dull of hearing,
 <t xml:lang="es">
 <wi type="G" value="2532,8,">Y</wi> de
 <wi type="G" value="191,12,">escuchar</wi>,
-<wi type="G" value="3588,9,"/>
 sus
-<wi type="G" value="3775,10,">oídos</wi>
+<wi type="G" value="3775,10,"><wi type="G" value="3588,9,"/>oídos</wi>
 <wi type="G" value="917,11,">no entienden</wi>,
 </t>
 <cl/>
@@ -12619,8 +12616,8 @@ has, and buys that field.
 <wi type="G" value="2532,17,">Y</wi>
 <wi type="G" value="846,21,">entonces</wi>
 <wi type="G" value="575,18,">para</wi>
-<wi type="G" value="3588,19,"/>su
-<wi type="G" value="5479,20,">felicidad</wi>
+su
+<wi type="G" value="5479,20,"><wi type="G" value="3588,19,"/>felicidad</wi>
 <wi type="G" value="5217,22,">va</wi>
 <wi type="G" value="2532,23,">y</wi>
 <wi type="G" value="4453,27,">vende</wi>
@@ -13285,8 +13282,7 @@ they may go into the villages, and buy themselves food.»
 <wi type="G" value="846,5,">a Él</wi>
 <wi type="G" value="3004,9,">diciendo</wi>,
 «<wi type="G" value="2076,11,">Este</wi>
-<wi type="G" value="5117,13,">lugar</wi>
-<wi type="G" value="3588,12,"/>
+<wi type="G" value="5117,13,"><wi type="G" value="3588,12,"/>lugar</wi>
 está
 <wi type="G" value="2048,10,">desierto</wi>,
 <wi type="G" value="2532,14,">y</wi>
@@ -17815,9 +17811,8 @@ uno.´
 <wi type="G" value="18,10,">bueno</wi>
 <wi type="G" value="1487,11,">excepto</wi>
 <wi type="G" value="3361,12,"/><wi type="G" value="1520,13,">uno</wi>, que
-<wi type="G" value="3588,14,"/>
 es
-<wi type="G" value="2316,15,">Dios</wi>.
+<wi type="G" value="2316,15,"><wi type="G" value="3588,14,"/>Dios</wi>.
 <wi type="G" value="1161,17,">Pero</wi>
 <wi type="G" value="1487,16,">si</wi>
 <wi type="G" value="2309,18,">quieres</wi>
@@ -20035,8 +20030,8 @@ believe him.
 <wi type="G" value="5210,21,">ustedes</wi>
 <wi type="G" value="3756,24,">no</wi>
 <wi type="G" value="3338,25,">se arrepintieron</wi>
-<wi type="G" value="3588,27,"/> para
-<wi type="G" value="4100,28,"><wi type="G" value="846,29,">poder creerle</wi></wi>.
+para
+<wi type="G" value="4100,28,"><wi type="G" value="846,29,">poder creerle</wi><wi type="G" value="3588,27,"/></wi>.
 </t>
 <cl/>
 </fr>
@@ -20490,8 +20485,8 @@ ready. Come to the marriage feast!»´
 <wi type="G" value="3450,16,">Mis</wi>
 <wi type="G" value="5022,15,">toros</wi>
 <wi type="G" value="2532,17,">y</wi>
-<wi type="G" value="3588,18,"/> mis
-<wi type="G" value="4619,19,">animales engordados</wi>
+mis
+<wi type="G" value="4619,19,"><wi type="G" value="3588,18,"/>animales engordados</wi>
 fueron
 <wi type="G" value="2380,20,">sacrificados</wi>,
 <wi type="G" value="2532,21,">y</wi>
@@ -23603,10 +23598,9 @@ Blessed is that
 servant whom his lord finds doing so when he comes.
 <t xml:lang="es">
 <wi type="G" value="3107,1,">Bendito</wi>
-<wi type="G" value="3588,2,"/>
 es
 <wi type="G" value="1565,4,">aquel</wi>
-<wi type="G" value="1401,3,">siervo</wi>
+<wi type="G" value="1401,3,"><wi type="G" value="3588,2,"/>siervo</wi>
 <wi type="G" value="3739,5,">a quien</wi>
 <wi type="G" value="846,9,">su</wi>
 <wi type="G" value="2962,8,">señor</wi>
@@ -27906,9 +27900,8 @@ Jesus cried again with a loud voice, and yielded up his spirit.
 <wi type="G" value="5456,6,">voz</wi>,
 y
 <wi type="G" value="863,8,">entregó</wi>
-<wi type="G" value="3588,9,"/>
 su
-<wi type="G" value="4151,10,">espíritu</wi>.
+<wi type="G" value="4151,10,"><wi type="G" value="3588,9,"/>espíritu</wi>.
 </t>
 </sv>
 <sv id="Mateo-27-51">

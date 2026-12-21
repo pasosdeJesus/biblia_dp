@@ -3042,8 +3042,7 @@ puede traducirse como maestro, Señor. Y cita como sinonimo de Trench `κύρι
 </rf></rb>
 <t xml:lang="es">
 <wi type="G" value="4771,13,">tu</wi>
-<wi type="G" value="3588,14,"/>
-eres <wi type="G" value="2316,15,">Dios</wi>
+eres <wi type="G" value="2316,15,"><wi type="G" value="3588,14,"/>Dios</wi>
 <wi type="G" value="3588,16,">que</wi>
 <wi type="G" value="4160,17,">has creado</wi>
 <wi type="G" value="3588,18,">el</wi>
@@ -4056,9 +4055,8 @@ Jerusalem with your teaching, and intend to bring this man´s blood on us.»
 <wi type="G" value="4137,14,">han llenado</wi>
 <wi type="G" value="3588,15,">a</wi>
 <wi type="G" value="2419,16,">Jerusalén</wi>
-<wi type="G" value="3588,17,"/>
 con <wi type="G" value="5216,19,">sus</wi>
-<wi type="G" value="1322,18,">enseñanzas</wi>,
+<wi type="G" value="1322,18,"><wi type="G" value="3588,17,"/>enseñanzas</wi>,
 <wi type="G" value="2532,20,">y</wi>
 <wi type="G" value="1014,21,">pretenden</wi>
 <wi type="G" value="1863,22,">traer</wi>
@@ -6397,8 +6395,7 @@ which he did.
 a <wi type="G" value="5259,7,"/><wi type="G" value="3588,5,">lo que</wi>
 <wi type="G" value="5376,9,"><wi type="G" value="3588,8,"/>Felipe</wi>
 <wi type="G" value="3004,6,">decía</wi>,
-<wi type="G" value="3588,12,"/>
-mientras <wi type="G" value="191,13,">escuchaban</wi>
+mientras <wi type="G" value="191,13,"><wi type="G" value="3588,12,"/>escuchaban</wi>
 <wi type="G" value="846,14,"/><wi type="G" value="2532,15,">y</wi>
 <wi type="G" value="991,16,">veían</wi>
 <wi type="G" value="3588,17,">los</wi>
@@ -22646,8 +22643,7 @@ are crazy! Your great learning is driving you insane!»
 <wi type="G" value="5456,9,"><wi type="G" value="3588,8,"/>voz</wi>,
 «¡<wi type="G" value="3972,12,">Pablo</wi>,
 <wi type="G" value="3105,11,">estás loco</wi>!
-<wi type="G" value="3588,13,"/>
-¡Tu <wi type="G" value="4183,14,">gran</wi>
+¡Tu <wi type="G" value="4183,14,"><wi type="G" value="3588,13,"/>gran</wi>
 <wi type="G" value="1121,16,">conocimiento</wi>
 <wi type="G" value="1519,17,"/><wi type="G" value="4571,15,">te</wi>
 <wi type="G" value="4062,19,">está llevando</wi>
