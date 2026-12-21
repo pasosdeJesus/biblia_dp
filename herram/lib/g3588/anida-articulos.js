@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Anida el artículo griego G3588 dentro de la palabra española que determina,
 // usando la morfología Robinson de la KJV.
@@ -178,9 +177,9 @@ function contarWi(contenido) {
   return { total: doc.getElementsByTagName('wi').length }
 }
 
-function main() {
-  const libro = process.argv[2]
-  const apply = process.argv.includes('--apply')
+function main(args) {
+  const libro = args[0]
+  const apply = args.includes('--apply')
   if (!libro) {
     console.log('Uso: node herram/g3588.mjs anidar --articulos <libro> [--apply]')
     process.exit(1)
@@ -235,4 +234,4 @@ function main() {
   }
 }
 
-main()
+export function run(args = []) { return main(args) }

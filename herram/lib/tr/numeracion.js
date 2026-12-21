@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Compara la numeración de posiciones que SpaTDP asigna a cada Strong con la
 // secuencia de palabras del Textus Receptus de Stephanus (*.STV), que es la
@@ -129,8 +128,7 @@ function compararLibro(libro, capFiltro) {
   return hallazgos
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   if (args.includes('--help') || args.includes('-h')) {
     console.log(`Uso: node herram/compara-tr.mjs numeracion [libro] [capítulo]
 
@@ -180,4 +178,4 @@ Reporta posiciones repetidas, fuera de rango y posiciones sin Strong.`)
   console.log('='.repeat(72))
 }
 
-main()
+export function run(args = []) { return main(args) }

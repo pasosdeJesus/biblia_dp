@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Verifica que cada <citebib id="X"/> de los libros GBFXML tenga su
 // correspondiente <bib id="X"> en libros/biblio.gbfxml.
@@ -47,8 +46,7 @@ function citasDeLibro(libro) {
   return citas
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   const libros = args.filter(a => !a.startsWith('-'))
   const soloResumen = args.includes('--resumen')
   const aEscanear = libros.length > 0 ? libros : NT_BOOKS
@@ -107,4 +105,4 @@ function main() {
   if (faltantesGlobal.size > 0) process.exitCode = 1
 }
 
-main()
+export function run(args = []) { return main(args) }

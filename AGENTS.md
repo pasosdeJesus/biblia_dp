@@ -125,7 +125,8 @@ Documentos auxiliares:
 
 - **[`doc/estilo-gbfxml.md`](doc/estilo-gbfxml.md)** — formato visual (indentación, líneas, wrapping).
 - **[`doc/REVISION-NT.md`](doc/REVISION-NT.md)** — protocolo de revisión por versículo.
-- **[`herram/g3588.mjs`](herram/g3588.mjs)** — clasificador de anidaciones (subcomando `analizar`).
+- **[`herram/valida-gbfxml.mjs`](herram/valida-gbfxml.mjs)** — herramienta única de validación; clasificador de anidaciones con subcomando `analizar`.
+- **[`herram/g3588.mjs`](herram/g3588.mjs)** — correcciones de G3588 con `--apply`.
 
 **Regla dura:** toda edición de `libros/*.gbfxml` requiere leer antes
 `doc/gbfxml.md` §3-4. La verificación posterior es obligatoria:
@@ -133,7 +134,7 @@ Documentos auxiliares:
 ```sh
 python3 -c "import xml.etree.ElementTree as ET; ET.parse('libros/LIBRO.gbfxml')"
 node herram/revision.mjs extraer LIBRO CAP   # missing/extra deben quedar vacíos
-node herram/g3588.mjs analizar LIBRO
+node herram/valida-gbfxml.mjs analizar LIBRO
 ```
 
 

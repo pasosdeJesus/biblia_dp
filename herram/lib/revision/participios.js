@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Busca participios sustantivados (artículo G3588 + participio) cuya
 // traducción española no lleva relativo («que/quien»), señal de que falta
@@ -142,8 +141,7 @@ function analyzeBook(book) {
   return { book, display: cfg.display, findings }
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   const books = args.length > 0 ? args : NT_BOOKS
 
   console.log('='.repeat(70))
@@ -175,4 +173,4 @@ function main() {
   console.log('='.repeat(70))
 }
 
-main()
+export function run(args = []) { return main(args) }

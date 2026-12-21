@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 
 import fs from 'fs';
@@ -8,7 +7,7 @@ import { DOMParser } from '@xmldom/xmldom';
 import { parseSpaTdp } from '../parsers/spatdp-parser.js';
 import { parseKjv2003 } from '../parsers/kjv2003-parser.js';
 import { parseWlc } from '../parsers/wlc-parser.js';
-import { analyzeChapterConcordance, sortStrongs } from '../validators/concordance.js';
+import { analyzeChapterConcordance, sortStrongs } from './concordance.js';
 import { loadExceptions } from '../exceptions.js';
 import { BOOK_MAP, KJV2003_PATH_TEMPLATE, WLC_PATH_TEMPLATE } from '../config.js'
 
@@ -295,8 +294,7 @@ async function analyzeBookConcordance(bookLower, targetChapter, targetVerse) {
 }
 
 // --- Main ---
-async function main() {
-  const args = process.argv.slice(2);
+async function main(args) {
   const validationModeArg = args.find(arg => arg.startsWith('--modo-de-validacion='));
   const validationMode = validationModeArg ? validationModeArg.split('=')[1] : 'todo';
   
@@ -388,4 +386,4 @@ async function main() {
   console.log("\nAnálisis completado.");
 }
 
-main();
+export function run(args = []) { return main(args) }

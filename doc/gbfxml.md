@@ -69,7 +69,7 @@ todos los demás casos se **separa** en `<wi>` hermanos, cada uno con su palabra
 | Preposición + reflexivo fundidos en «consigo» | `consigo mismo` (Lucas 12:17, ἐν ἑαυτῷ) | G1722 + G1438 |
 | Reflexivo incorporado al imperativo | `Ten cuidado` (Lucas 17:3, προσέχετε ἑαυτοῖς) | G4337 + G1438 |
 | Término arameo con Strong duplicado | `Ven Señor` (1 Co 16:22, μαραναθά) | G3134 + G3134 |
-| Locución fija | `de ninguna manera`, `a menos que`, `por qué` | ver `herram/g3588.mjs analizar` |
+| Locución fija | `de ninguna manera`, `a menos que`, `por qué` | ver `herram/valida-gbfxml.mjs analizar` |
 
 ```xml
 <!-- «al» = G1519 (εἰς «a») + G3588 (τήν «el») -->
@@ -202,7 +202,7 @@ son válidos y no se fuerza la uniformidad. Ejemplo: el hebraísmo ἀποκρι
 `<wi 611,1>respondió</wi> <wi 2036,5>diciendo</wi>`. El clasificador lo trata
 como fusión para no generar ruido.
 
-**Verificación:** `node herram/g3588.mjs analizar LIBRO` clasifica cada
+**Verificación:** `node herram/valida-gbfxml.mjs analizar LIBRO` clasifica cada
 anidación en fusión correcta / separar / locución fija / especial.
 
 ### 3.3.2 Prioridad de reglas para G3588 y `<wi>` (fuente única)
@@ -231,11 +231,12 @@ dice «que escucha»; se escribe `<wi G3588>que</wi> <wi G191>escucha</wi>`.
 | Herramienta | Papel |
 | :--- | :--- |
 | `herram/lib/reglas-articulo.js` | Implementación única de R2, R4 y R5 (morfología y relativo inicial). |
-| `herram/g3588.mjs analizar` | Clasifica anidaciones; R2 cuenta como `separar` y no como `fusión`. |
-| `herram/g3588.mjs verificar` | Detecta y corrige con `--apply` R2 (`articulo-relativo`), R4 (`articulo-absorbido`) y R5 (`articulo-morfologia`); también `articulo-prep`, `separar`. |
+| `herram/valida-gbfxml.mjs analizar` | Clasifica anidaciones; R2 cuenta como `separar` y no como `fusión`. |
+| `herram/valida-gbfxml.mjs verificar` | Detecta R2 (`articulo-relativo`), R4 (`articulo-absorbido`), R5 (`articulo-morfologia`), `articulo-prep` y `separar` (solo lectura). |
+| `herram/g3588.mjs corregir --apply` | Aplica las correcciones seguras de R2 (`articulo-relativo`) y `articulo-prep`. |
 | `herram/g3588.mjs anidar` | Solo aplica R5: se detiene si R2 o R4 aplican y lo informa. |
-| `herram/g3588.mjs reporte` | Inventario de la Fase 4 (categorías A–H); no define reglas. |
-| `herram/g3588.mjs concordancia` | Comprueba la parte morfológica de R4/R5. |
+| `herram/valida-gbfxml.mjs reporte` | Inventario de la Fase 4 (categorías A–H); no define reglas. |
+| `herram/valida-gbfxml.mjs concordancia` | Comprueba la parte morfológica de R4/R5. |
 
 ### 3.4 Palabras vacías y continuación
 
@@ -373,7 +374,7 @@ citas de los profetas.
 ```sh
 python3 -c "import xml.etree.ElementTree as ET; ET.parse('libros/LIBRO.gbfxml')"
 node herram/revision.mjs extraer LIBRO CAP          # missing/extra vacíos
-node herram/g3588.mjs analizar LIBRO          # clasificación de anidados
+node herram/valida-gbfxml.mjs analizar LIBRO          # clasificación de anidados
 node herram/valida-gbfxml.mjs formato LIBRO         # texto fuera de <wi>
 ```
 

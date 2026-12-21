@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 /**
  * Corrige <wi> de sustantivos etiquetados con una palabra funcional
@@ -50,8 +49,7 @@ function childNodesArr(el) { const a = []; for (let i = 0; i < el.childNodes.len
 function textOf(n) { const p = []; function w(x){ if(x.nodeType===3){p.push(x.nodeValue);return;} if(x.nodeType!==1)return; if(x.tagName==='rf')return; for(const c of childNodesArr(x)) w(c);} w(n); return p.join(''); }
 function verseIdOf(node) { let cur = node; while (cur) { if (cur.tagName === 'sv') return cur.getAttribute('id'); cur = cur.parentNode; } return '?'; }
 
-function main() {
-  const args = process.argv.slice(2);
+function main(args) {
   const dryRun = args.includes('--dry-run');
   const book = args.find(a => !a.startsWith('--')) || 'mateo';
   const fp = path.join(ROOT, 'libros', `${book}.gbfxml`);
@@ -139,4 +137,4 @@ function setWiText(wi, text) {
   wi.appendChild(wi.ownerDocument.createTextNode(text));
 }
 
-main();
+export function run(args = []) { return main(args) }

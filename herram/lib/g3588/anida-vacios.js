@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Anida cada <wi/> vacío dentro del <wi> que traduce su conjunto, para que la
 // concordancia asocie el número griego a la palabra española que le
@@ -90,9 +89,9 @@ function anidarArchivo(contenido) {
   return { texto: salida.join(''), anidados: total, pendientes }
 }
 
-function main() {
-  const libro = process.argv[2]
-  const apply = process.argv.includes('--apply')
+function main(args) {
+  const libro = args[0]
+  const apply = args.includes('--apply')
   if (!libro) {
     console.log('Uso: node herram/g3588.mjs anidar --vacios <libro> [--apply]')
     process.exit(1)
@@ -129,4 +128,4 @@ function main() {
   }
 }
 
-main()
+export function run(args = []) { return main(args) }

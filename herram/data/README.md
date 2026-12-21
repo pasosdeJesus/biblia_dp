@@ -12,6 +12,10 @@ Lo consumen:
   versículo pasa de «Discrepancias reales» a «Excepciones documentadas».
 - `herram/revision.mjs reporte`: la diferencia se marca `ℹ️` en vez de reportarse
   como problema.
+- `herram/valida-gbfxml.mjs verificar`: las diferencias de `morphology` sustituyen la
+  morfología KJV2003 por la del TR al comprobar la concordancia del artículo.
+- `herram/compara-tr.mjs morfologia`: compara KJV2003 con `ref/tr_parsed/*.UTR`
+  y marca como documentadas las diferencias registradas aquí.
 
 ### Estructura
 
@@ -29,6 +33,29 @@ Lo consumen:
 }
 ```
 
+Para diferencias de **morfología** entre KJV2003 y el TR de Robinson se añade
+la lista `morphology`:
+
+```json
+{
+  "tito": {
+    "2": {
+      "11": {
+        "morphology": [
+          {
+            "strong": "G4992-8",
+            "kjv2003": "A-NSM",
+            "tr": "A-NSF",
+            "reason": "KJV2003 etiqueta σωτήριος como A-NSM; el TR da A-NSF…"
+          }
+        ],
+        "reason": "Diferencia de morfología en G4992-8; no es discrepancia de Strong."
+      }
+    }
+  }
+}
+```
+
 Los nombres de libro son los de `herram/lib/config.js` (`mateo`, `corintios1`,
 `timoteo2`, …) y las claves de capítulo y versículo son números **sin ceros a
 la izquierda**.
@@ -37,6 +64,7 @@ la izquierda**.
 | :--- | :--- | :--- |
 | `missingInSpatdp` | `Strong-posición` presentes en KJV2003 y ausentes en SpaTDP | No |
 | `missingKjv2003` | `Strong-posición` presentes en SpaTDP y ausentes en KJV2003 | No |
+| `morphology` | Lista `{strong, kjv2003, tr, reason}` para diferencias de morfología | No |
 | `reason` | Por qué la diferencia es correcta | **Sí** |
 
 `missingInKjv2003` se acepta como sinónimo de `missingKjv2003` (entradas

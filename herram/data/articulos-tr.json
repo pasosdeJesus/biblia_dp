@@ -1,6 +1,6 @@
 {
   "_comment": "Artículos G3588 que no tienen fila en Robinson de KJV2003 (variante textual del TR, o palabra que la base KJV no marca). El texto español puede traducirlos con artículo determinado o dejar el <wi/> vacío; lo que no debe es asignarles «un/una», porque el artículo griego es determinado. Las claves son el nombre del fichero en libros/*.gbfxml.",
-  "_como_se_usa": "Lo consume herram/g3588.mjs indefinidos. La estructura es libro -> capítulo -> versículo -> { articulo, razon }. Añade entradas solo tras verificar el TR.",
+  "_como_se_usa": "Lo consume herram/valida-gbfxml.mjs indefinidos. La estructura es libro -> capítulo -> versículo -> { articulo, razon }. Añade entradas solo tras verificar el TR.",
   "corintios1": {
     "11": {
       "23": {

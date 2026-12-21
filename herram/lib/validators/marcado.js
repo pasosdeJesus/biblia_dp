@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Detecta marcado GBFXML mal formado en libros/*.gbfxml:
 //   - línea que abre <rb xml:lang="es"> sin haber cerrado un <t xml:lang="es">
@@ -136,8 +135,7 @@ function revisarTexto(libro) {
   return hallazgos
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   if (args.includes('--help') || args.includes('-h')) {
     console.log('Uso: node herram/valida-gbfxml.mjs marcado [libro...]')
     console.log('Sin argumentos revisa todo el NT. Solo lectura.')
@@ -165,4 +163,4 @@ function main() {
   console.log('='.repeat(72))
 }
 
-main()
+export function run(args = []) { return main(args) }

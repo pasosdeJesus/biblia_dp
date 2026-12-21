@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Mueve al <wi> la palabra española que realiza una palabra griega y que hoy
 // queda suelta entre etiquetas. Solo dos reglas, las que no dependen de
@@ -159,8 +158,7 @@ function ajustarLibro(libro, aplicar, verbose) {
   return cambios
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   const aplicar = args.includes('--apply')
   const verbose = args.includes('--verbose')
   const todos = args.includes('--todos')
@@ -180,4 +178,4 @@ function main() {
   for (const libro of libros) ajustarLibro(libro, aplicar, verbose)
 }
 
-main()
+export function run(args = []) { return main(args) }

@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Genera un reporte de revisión en Markdown a partir de la salida de
 // revision.mjs extraer y de un archivo de hallazgos.
@@ -16,9 +15,10 @@
 import fs from 'fs'
 import { isException } from '../exceptions.js'
 
-const jsonPath = process.argv[2]
-const findingsPath = process.argv[3]
-const glosarioPath = process.argv[4]
+export function run(argv = []) {
+const jsonPath = argv[0]
+const findingsPath = argv[1]
+const glosarioPath = argv[2]
 
 if (!jsonPath) {
   console.error('Uso: node herram/revision.mjs reporte <json> [findings.json] [glosario.json]')
@@ -339,3 +339,5 @@ for (const v of Object.keys(gbf).sort((a, b) => a - b)) {
 }
 
 console.log(out.join('\n'))
+
+}

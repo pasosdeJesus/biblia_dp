@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Normaliza el artículo griego G3588 en un libro GBFXML.
 //
@@ -396,11 +395,11 @@ function grupoDe(art) {
   return 'determinados'
 }
 
-function main() {
-  const libro = process.argv[2]
-  const apply = process.argv.includes('--apply')
-  const verbose = process.argv.includes('--verbose')
-  const modo = modoDesde(process.argv)
+function main(args) {
+  const libro = args[0]
+  const apply = args.includes('--apply')
+  const verbose = args.includes('--verbose')
+  const modo = modoDesde(args)
   if (!libro) {
     console.log('Uso: node herram/g3588.mjs normalizar <libro> [--apply] [--verbose]')
     console.log('     [--solo-articulos | --solo-que | --solo-contracciones]')
@@ -546,4 +545,4 @@ function main() {
   }
 }
 
-main()
+export function run(args = []) { return main(args) }

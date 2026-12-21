@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Extrae, para revisión, el texto de las 4 fuentes (WEB, SpaTDP, KJV, RVG),
 // los números Strong con posición y la morfología Robinson de cada verbo,
@@ -22,6 +21,7 @@ import { normalize } from '../text.js'
 import { parseKjv2003Full } from '../parsers/kjv2003-parser.js'
 import { leerEdicionesGriegas } from '../parsers/byztxt-parser.js'
 
+export function run(argv = []) {
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const BASE = path.join(__dirname, '..', '..', '..')
 const XML_LANG = 'xml:lang'
@@ -50,8 +50,8 @@ const RVG_NAME = {
   juan3: '3_John', judas: 'Jude', apocalipsis: 'Revelation'
 }
 
-const libro = process.argv[2]
-const ch = parseInt(process.argv[3] || '1', 10)
+const libro = argv[0]
+const ch = parseInt(argv[1] || '1', 10)
 if (!libro || !BOOK_MAP[libro]) {
   console.error('Uso: node herram/revision.mjs extraer <libro> <capítulo>')
   console.error('Libros NT disponibles:', Object.keys(BOOK_MAP).filter(k => BOOK_MAP[k].kjv2003).join(', '))
@@ -335,3 +335,5 @@ for (const v of Object.keys(gbf)) {
 const griego = leerEdicionesGriegas(libro, ch)
 
 console.log(JSON.stringify({ libro, cap: ch, gbf, kjv, rvg, griego }, null, 2))
+
+}

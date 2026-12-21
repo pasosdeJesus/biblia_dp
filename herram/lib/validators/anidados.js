@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Revisa errores frecuentes en <wi> anidados y en el artículo G3588:
 //
@@ -18,14 +17,14 @@
 //                       base de git (se comprueba con --diff o --texto)
 //
 // Uso:
-//   node herram/g3588.mjs verificar             (todo el NT)
-//   node herram/g3588.mjs verificar mateo       (un libro)
-//   node herram/g3588.mjs verificar --diff      (solo versículos que
+//   node herram/valida-gbfxml.mjs verificar             (todo el NT)
+//   node herram/valida-gbfxml.mjs verificar mateo       (un libro)
+//   node herram/valida-gbfxml.mjs verificar --diff      (solo versículos que
 //                                                  cambiaron en git diff, más
 //                                                  comprobación de texto)
-//   node herram/g3588.mjs verificar --texto mateo [--base=REF]
-//   node herram/g3588.mjs verificar --diff --base=REF
-//   node herram/g3588.mjs verificar --apply [LIBRO...]  (corrige los
+//   node herram/valida-gbfxml.mjs verificar --texto mateo [--base=REF]
+//   node herram/valida-gbfxml.mjs verificar --diff --base=REF
+//   node herram/g3588.mjs corregir [LIBRO...] --apply  (corrige los
 //                                articulo-prep y articulo-relativo seguros)
 // Sale con código 1 si encuentra hallazgos.
 
@@ -36,7 +35,9 @@ import { execFileSync } from 'child_process'
 import { DOMParser } from '@xmldom/xmldom'
 import { extractMorphFromOsisChapter } from '../morphology.js'
 import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from '../config.js'
-import { classify, findNestedWi } from './analizar-anidacion.mjs'
+import { classify, findNestedWi } from '../g3588/anidacion.js'
+import { getMorphException } from '../exceptions.js'
+import { hijos, texto, esWi, es3588, vacio, valorPos } from '../gbfxml.js'
 import {
   ARTICULO_INICIAL as ART,
   recortaRelativo,
@@ -56,27 +57,6 @@ const NT_BOOKS = [
   'timoteo2', 'tito', 'filemon', 'hebreos', 'santiago', 'pedro1',
   'pedro2', 'juan1', 'juan2', 'juan3', 'judas', 'apocalipsis'
 ]
-
-function hijos(el) {
-  const a = []
-  for (let i = 0; i < el.childNodes.length; i++) a.push(el.childNodes[i])
-  return a
-}
-function texto(n) {
-  let s = ''
-  for (const c of hijos(n)) {
-    if (c.nodeType === 3) s += c.nodeValue
-    else if (c.nodeType === 1 && c.tagName !== 'rf') s += texto(c)
-  }
-  return s.trim()
-}
-function esWi(n) { return n.nodeType === 1 && n.tagName === 'wi' }
-function es3588(n) { return /^3588,\d+[a-z]*,/.test(n.getAttribute('value') || '') }
-function vacio(n) { return hijos(n).every(c => (c.nodeType === 3 && !c.nodeValue.trim()) || (c.nodeType === 1 && c.tagName === 'rf')) }
-function valorPos(v) {
-  const m = (v || '').match(/^(\d+),(\d+[a-z]*),?/)
-  return m ? { strong: m[1], pos: m[2] } : null
-}
 
 function versiculosModificados(base) {
   const out = new Map()
@@ -587,6 +567,10 @@ function revisarLibro(libro, filtroVers) {
     }
     return capMorphCache.get(cap)
   }
+  const morphConExcepcion = (cap, ver, clave, morph) => {
+    const ex = getMorphException(libro, cap, ver, clave)
+    return ex && ex.kjv2003 === morph ? ex.tr : morph
+  }
   const porCap = new Map()
   for (const p of pendientesMorf) {
     if (!porCap.has(p.cap)) porCap.set(p.cap, [])
@@ -597,9 +581,11 @@ function revisarLibro(libro, filtroVers) {
     for (const p of lista) {
       const mv = capMorph.get(p.ver)
       if (!mv) continue
-      const ma = mv.get(`G3588-${p.artPos}`)
-      const mo = mv.get(`G${p.outerStrong}-${p.outerPos}`)
-      if (!ma || !mo) continue // sin morfología: no se afirma error
+      const maRaw = mv.get(`G3588-${p.artPos}`)
+      const moRaw = mv.get(`G${p.outerStrong}-${p.outerPos}`)
+      if (!maRaw || !moRaw) continue // sin morfología: no se afirma error
+      const ma = { ...maRaw, morph: morphConExcepcion(cap, p.ver, `G3588-${p.artPos}`, maRaw.morph) }
+      const mo = { ...moRaw, morph: morphConExcepcion(cap, p.ver, `G${p.outerStrong}-${p.outerPos}`, moRaw.morph) }
       if (!permiteArticulo(analizaMorf(ma.morph), analizaMorf(mo.morph))) {
         hallazgos.push({ ref: p.ref, tipo: 'articulo-morfologia', detalle: `G3588,${p.artPos} (${ma.morph}) anidado en G${p.outerStrong},${p.outerPos} (${mo.morph}) «${p.texto.replace(/\s+/g, ' ').slice(0, 30)}»` })
       }
@@ -609,9 +595,11 @@ function revisarLibro(libro, filtroVers) {
     const capMorph = morphDeCap(p.cap)
     const mv = capMorph.get(p.ver)
     if (!mv) continue
-    const ma = mv.get(`G3588-${p.artPos}`)
-    const mo = mv.get(`G${p.outerStrong}-${p.outerPos}`)
-    if (!ma || !mo) continue
+    const maRaw = mv.get(`G3588-${p.artPos}`)
+    const moRaw = mv.get(`G${p.outerStrong}-${p.outerPos}`)
+    if (!maRaw || !moRaw) continue
+    const ma = { ...maRaw, morph: morphConExcepcion(p.cap, p.ver, `G3588-${p.artPos}`, maRaw.morph) }
+    const mo = { ...moRaw, morph: morphConExcepcion(p.cap, p.ver, `G${p.outerStrong}-${p.outerPos}`, moRaw.morph) }
     if (!esParticipio(mo.morph)) continue
     if (!permiteArticulo(analizaMorf(ma.morph), analizaMorf(mo.morph))) continue
     const rel = recortaRelativo(p.texto)
@@ -649,8 +637,7 @@ function revisarLibro(libro, filtroVers) {
 
 function parenWi(n) { return n && n.nodeType === 1 && n.tagName === 'wi' }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   const diff = args.includes('--diff')
   const aplicar = args.includes('--apply')
   const texto = args.includes('--texto') || diff
@@ -702,4 +689,4 @@ function main() {
   process.exitCode = total ? 1 : 0
 }
 
-main()
+export function run(args = []) { return main(args) }

@@ -160,7 +160,7 @@ fidelidad respecto al Textus Receptus.
 - `herram/build-glosario.mjs [libro]` - Construye el glosario
   Strong → { traducción: frecuencia } desde los `<wi>` de `libros/*.gbfxml`
   (o de un solo libro). Paso 0, se ejecuta una vez.
-- `herram/g3588.mjs analizar [libro...] [--solo CATEGORÍA]` - Clasifica
+- `herram/valida-gbfxml.mjs analizar [libro...] [--solo CATEGORÍA]` - Clasifica
   los `<wi>` anidados (fusión / a separar / locución / especial) y los `<wi/>`
   vacíos que deberían anidarse. Sin argumentos recorre todo el NT.
 - `herram/valida-gbfxml.mjs citas [libro...] [--resumen]` - Reporta cada
@@ -177,7 +177,7 @@ fidelidad respecto al Textus Receptus.
   el Strong del `<wi>` es relativo (`R-*`). Es la única regla que no depende de
   interpretación; el resto de palabras sueltas va a revisión manual
   (REQ/10 §9.8).
-- `herram/g3588.mjs concordancia [libro] [capítulo] [--verbose]` - Comprueba
+- `herram/valida-gbfxml.mjs concordancia [libro] [capítulo] [--verbose]` - Comprueba
   concordancia de caso, género y número con la morfología Robinson del
   KJV2003: detecta dos artículos en un `<wi>` con morfología distinta y el
   único artículo del versículo sin concordante (REQ/10 §9.9).
@@ -225,8 +225,8 @@ parseador lo resuelve.
 
 ```sh
 # Anidación de <wi> (acepta uno o varios libros; sin libro = todo el NT)
-node herram/g3588.mjs analizar marcos
-node herram/g3588.mjs analizar marcos --solo separar
+node herram/valida-gbfxml.mjs analizar marcos
+node herram/valida-gbfxml.mjs analizar marcos --solo separar
 
 # Citas <citebib id="X"/> sin <bib id="X"> en libros/biblio.gbfxml
 node herram/valida-gbfxml.mjs citas marcos
@@ -237,8 +237,8 @@ node herram/compara-tr.mjs nombres mateo 1
 node herram/compara-tr.mjs nombres --strong G2385
 
 # Concordancia de artículo con caso/género/número (morfología del KJV2003)
-node herram/g3588.mjs concordancia pedro2 3
-node herram/g3588.mjs concordancia pedro2 --verbose
+node herram/valida-gbfxml.mjs concordancia pedro2 3
+node herram/valida-gbfxml.mjs concordancia pedro2 --verbose
 
 # Anidar G3588 en la palabra que rige (simulación; --apply escribe)
 node herram/g3588.mjs anidar pedro2

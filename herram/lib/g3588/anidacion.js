@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Analiza la anidación de <wi> en archivos GBF, listando los versículos
 // que contienen <wi> anidados (un <wi> dentro de otro <wi>) y los clasifica:
@@ -17,8 +16,8 @@
 // la palabra española equivocada.
 //
 // Uso:
-//   node herram/g3588.mjs analizar           (todo el NT)
-//   node herram/g3588.mjs analizar mateo     (un libro)
+//   node herram/valida-gbfxml.mjs analizar           (todo el NT)
+//   node herram/valida-gbfxml.mjs analizar mateo     (un libro)
 
 import fs from 'fs'
 import path from 'path'
@@ -393,10 +392,9 @@ const ETIQUETAS = {
   especial: '🔍 especial'
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   if (args.includes('--help') || args.includes('-h')) {
-    console.log(`Uso: node herram/g3588.mjs analizar [libro...] [--solo CATEGORÍA]
+    console.log(`Uso: node herram/valida-gbfxml.mjs analizar [libro...] [--solo CATEGORÍA]
 
 Sin libro analiza todo el NT. Categorías para --solo:
   separar     solo los «⚠ a separar»
@@ -490,4 +488,4 @@ Sin libro analiza todo el NT. Categorías para --solo:
   console.log('='.repeat(70))
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1] || '').href) main()
+export function run(args = []) { return main(args) }

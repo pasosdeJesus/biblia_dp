@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Diagnóstico de formato GBFXML sobre el TEXTO original (solo lectura).
 //
@@ -160,8 +159,7 @@ function revisar(libro, texto) {
   return hallazgos
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   const books = args.length > 0 ? args : NT_BOOKS
 
   console.log('='.repeat(70))
@@ -196,4 +194,4 @@ function main() {
   console.log('='.repeat(70))
 }
 
-main()
+export function run(args = []) { return main(args) }

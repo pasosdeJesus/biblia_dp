@@ -31,6 +31,12 @@ export function getException(book, chapter, verse) {
   return exceptions[book]?.[chapter]?.[verse] || null;
 }
 
+export function getMorphException(book, chapter, verse, key) {
+  const exception = getException(book, chapter, verse);
+  if (!exception || !Array.isArray(exception.morphology)) return null;
+  return exception.morphology.find((item) => item.strong === key) || null;
+}
+
 // herram/lib/exceptions.js
 export function isException(book, chapter, verse, missingInSpatdp, missingInKjv2003) {
   const exception = getException(book, chapter, verse);

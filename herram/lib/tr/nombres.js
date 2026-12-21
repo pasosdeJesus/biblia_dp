@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Compara los nombres propios que SpaTDP usa para un Strong (G o H) con los
 // que aparecen en RVG2012, versículo por versículo.
@@ -26,7 +25,10 @@ import { normalize } from '../text.js'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const BASE = path.join(__dirname, '..', '..', '..')
 
-const GLOSARIO = (() => {
+let GLOSARIO = null
+let EXCEPCIONES = null
+function inicializarDatos() {
+if (GLOSARIO === null) GLOSARIO = (() => {
   const ruta = process.env.GLOSARIO || '/tmp/glosario.json'
   if (!fs.existsSync(ruta)) {
     console.error(`Aviso: no hay glosario en ${ruta}; se compara solo contra RVG2012.`)
@@ -46,7 +48,7 @@ const GLOSARIO = (() => {
 // Excepciones: grafías aceptadas y casos ya revisados. Si un Strong figura
 // aquí y el nombre entra en la lista, no se reporta (quedó documentado con
 // su nota o es un desfase de versificación).
-const EXCEPCIONES = (() => {
+if (EXCEPCIONES === null) EXCEPCIONES = (() => {
   const ruta = path.join(__dirname, '..', '..', 'data', 'nombres-excepciones.json')
   if (!fs.existsSync(ruta)) return {}
   try {
@@ -61,6 +63,8 @@ const EXCEPCIONES = (() => {
     return {}
   }
 })()
+
+}
 
 // Normaliza un nombre: sin acentos, minúsculas, sin diacríticos de edición.
 function claveNombre(x) {
@@ -307,9 +311,7 @@ function comparar(libro, soloCap, filtroStrong) {
   return { iguales, distintos, faltan, ambiguos, porExcepcion, hallazgos, desfases }
 }
 
-function main() {
-  const args = process.argv.slice(2)
-
+function main(args) {
   if (args.includes('--help') || args.includes('-h')) {
     console.log(`Uso: node herram/compara-tr.mjs nombres [libro] [capítulo] [--strong G####]
 
@@ -393,4 +395,4 @@ Requiere el glosario para aceptar variantes ya usadas por el corpus:
   console.log('='.repeat(72))
 }
 
-main()
+export function run(args = []) { inicializarDatos(); return main(args) }

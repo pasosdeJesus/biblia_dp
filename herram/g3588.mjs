@@ -1,32 +1,31 @@
 #!/usr/bin/env node
 // -*- coding: utf-8 -*-
-// CLI unificado para G3588, artículos y anidación (REQ/14).
-import { ejecutar, esAyuda, uso } from './lib/cli.js'
+import { esAyuda, uso, ejecutarRun } from './lib/cli.js'
+import * as anida from './lib/g3588/anida.js'
+import * as anidaArticulos from './lib/g3588/anida-articulos.js'
+import * as anidaVacios from './lib/g3588/anida-vacios.js'
+import * as normalizar from './lib/g3588/normalizar.js'
+import * as particulas from './lib/g3588/particulas.js'
+import * as sustantivoFuncion from './lib/g3588/sustantivo-funcion.js'
+import * as separar from './lib/g3588/separar.js'
+import * as anidados from './lib/validators/anidados.js'
 
 const SUB = {
-  analizar: 'analizar-anidacion.mjs',
-  verificar: 'verifica-anidados.mjs',
-  concordancia: 'verifica-concordancia.mjs',
-  reporte: 'reporte-fase4.mjs',
-  indefinidos: 'articulos-indefinidos.mjs',
-  anidar: 'anida-3588.mjs',
-  normalizar: 'normaliza-3588.mjs',
-  particulas: 'ajusta-particulas.mjs',
-  'sustantivo-funcion': 'arregla-sustantivo-funcion.mjs',
-  separar: 'aplicar-separar.mjs',
+  anidar: anida,
+  normalizar,
+  particulas,
+  'sustantivo-funcion': sustantivoFuncion,
+  separar,
+  corregir: anidados,
 }
 
 const AYUDA = {
-  analizar: 'clasifica <wi> anidados y vacíos (--solo separar|fusion|locucion|especial|anidar)',
-  verificar: 'detecta/corrige anidación, artículo y R2 (--diff, --texto, --apply)',
-  concordancia: 'concordancia artículo↔sustantivo (--verbose)',
-  reporte: 'inventario Fase 4 A–H (--resumen)',
-  indefinidos: 'busca un/una en G3588 (--verbose, --list)',
   anidar: 'anida artículos vacíos por R5 (--apply, --todos, --vacios, --articulos)',
   normalizar: 'normaliza G3588 (--apply, --solo-articulos, --solo-que, --solo-contracciones)',
-  particulas: 'mueve partículas/relativos al <wi> (--apply, --todos, --verbose)',
+  particulas: 'mueve partículas y relativos al <wi> (--apply, --todos, --verbose)',
   'sustantivo-funcion': 'corrige sustantivo etiquetado como palabra funcional (--dry-run)',
   separar: 'aplica decisiones de herram/data/separar.json',
+  corregir: 'aplica R2 y artículo-prep (--apply, --diff, --texto, --base=REF)',
 }
 
 const args = process.argv.slice(2)
@@ -38,8 +37,7 @@ if (!cmd || esAyuda(args) || !SUB[cmd]) {
 }
 
 let resto = args.slice(1)
-let script = SUB[cmd]
-
+let modulo = SUB[cmd]
 if (cmd === 'anidar') {
   const modoVacios = resto.includes('--vacios')
   const modoArticulos = resto.includes('--articulos')
@@ -47,9 +45,9 @@ if (cmd === 'anidar') {
     console.error('g3588.mjs anidar: --vacios y --articulos son excluyentes')
     process.exit(1)
   }
-  resto = resto.filter(a => a !== '--vacios' && a !== '--articulos')
-  if (modoVacios) script = 'anida-vacios.mjs'
-  else if (modoArticulos) script = 'anida-articulos.mjs'
+  resto = resto.filter((a) => a !== '--vacios' && a !== '--articulos')
+  if (modoVacios) modulo = anidaVacios
+  else if (modoArticulos) modulo = anidaArticulos
 }
 
-process.exit(ejecutar(script, resto))
+await ejecutarRun(modulo.run, resto)

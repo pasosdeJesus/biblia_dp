@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Reporte de la Fase 4 de REQ/10: casos de G3588 que necesitan decisión manual.
 // Solo lectura: no modifica libros/*.gbfxml.
@@ -12,9 +11,9 @@
 //   H. G3588 traducido dentro de la palabra siguiente (artículo o relativo R2)
 //
 // Uso:
-//   node herram/g3588.mjs reporte [LIBRO...] [--resumen]
-//   node herram/g3588.mjs reporte pedro2
-//   node herram/g3588.mjs reporte --resumen
+//   node herram/valida-gbfxml.mjs reporte [LIBRO...] [--resumen]
+//   node herram/valida-gbfxml.mjs reporte pedro2
+//   node herram/valida-gbfxml.mjs reporte --resumen
 
 import fs from 'fs'
 import path from 'path'
@@ -287,8 +286,7 @@ function analizaLibro(libro, resumen) {
   return { libro, totales, markdown: lineas.join('\n') + '\n' }
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   const resumen = args.includes('--resumen')
   const libros = args.filter(a => !a.startsWith('-'))
   const objetivo = libros.length
@@ -325,4 +323,4 @@ function main() {
   console.log(`\n  A: ${totales.A}  B: ${totales.B}  D: ${totales.D}  E: ${totales.E}  F: ${totales.F}  G: ${totales.G}  H: ${totales.H}`)
 }
 
-main()
+export function run(args = []) { return main(args) }

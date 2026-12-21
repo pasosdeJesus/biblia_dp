@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Verifica la concordancia griega de los <wi> del texto español:
 //
@@ -12,8 +11,8 @@
 // referencia actual del marcado Strong.
 //
 // Uso:
-//   node herram/g3588.mjs concordancia LIBRO [CAPÍTULO]
-//   node herram/g3588.mjs concordancia pedro2 3
+//   node herram/valida-gbfxml.mjs concordancia LIBRO [CAPÍTULO]
+//   node herram/valida-gbfxml.mjs concordancia pedro2 3
 
 import fs from 'fs'
 import path from 'path'
@@ -241,12 +240,11 @@ function concuerda(a, n) {
     (a.genero === '' || n.genero === '' || a.genero === n.genero)
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   const opciones = args.filter(a => a.startsWith('-'))
   const valores = args.filter(a => !a.startsWith('-'))
   if (valores.length === 0) {
-    console.error('Uso: node herram/g3588.mjs concordancia LIBRO [CAPÍTULO] [--verbose]')
+    console.error('Uso: node herram/valida-gbfxml.mjs concordancia LIBRO [CAPÍTULO] [--verbose]')
     process.exit(1)
   }
   const libro = valores[0]
@@ -255,4 +253,4 @@ function main() {
   process.exitCode = n > 0 ? 1 : 0
 }
 
-main()
+export function run(args = []) { return main(args) }

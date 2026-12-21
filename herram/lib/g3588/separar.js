@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 //
 // Fase 3 de REQ/10: separa un par <wi> anidado clasificado como «⚠ a separar»
@@ -73,8 +72,7 @@ function svRegion(src, svId) {
   return { start: i, end: j, texto: src.slice(i, j), sv: svs[0] }
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   const apply = args.includes('--apply')
   const pos = args.filter(a => !a.startsWith('--'))
   const [libro, ref] = pos
@@ -160,4 +158,4 @@ function main() {
   console.log(`verificado: ${sigDespues.split(';').filter(Boolean).length} <wi> con Strong idéntico`)
 }
 
-main()
+export function run(args = []) { return main(args) }

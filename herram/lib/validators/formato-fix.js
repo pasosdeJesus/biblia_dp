@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 
 /**
@@ -14,9 +13,10 @@
 import fs from 'fs';
 import path from 'path';
 
+export function run(argv = []) {
 const projectRoot = process.cwd();
 
-const args = process.argv.slice(2);
+const args = argv;
 const dryRun = args.includes('--dry-run');
 const filesArg = args.filter(a => !a.startsWith('--'));
 
@@ -89,4 +89,6 @@ if (filesChanged > 0) {
   if (!dryRun) console.log("Puedes verificar los cambios y, si todo es correcto, eliminar los archivos .bak");
 } else {
   console.log("\nNo se encontraron errores de formato para corregir en los archivos especificados.");
+}
+
 }

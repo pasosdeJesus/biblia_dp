@@ -557,5 +557,20 @@
         "reason": "Fidelidad al TR. blb.org (Stephanus 1550) dice δι᾽ ὧν ὁ τότε κόσμος ὕδατι κατακλυσθεὶς ἀπώλετο: la posición 3 es el artículo ὁ (G3588). KJV2003 la etiqueta con G388 (κηρύσσω, «predicar») al fusionar strong:G388 strong:G2889 en la misma palabra."
       }
     }
+  },
+  "tito": {
+    "2": {
+      "11": {
+        "morphology": [
+          {
+            "strong": "G4992-8",
+            "kjv2003": "A-NSM",
+            "tr": "A-NSF",
+            "reason": "KJV2003 etiqueta σωτήριος como A-NSM; el TR de Robinson (ref/tr_parsed/tito.UTR) da A-NSF, en concordancia con el artículo ἡ (T-NSF) y con χάρις «gracia». La forma σωτήριος es de dos terminaciones y el parser de KJV2003 la asignó al masculino."
+          }
+        ],
+        "reason": "Diferencia de morfología en G4992-8: KJV2003 A-NSM frente al TR A-NSF; no es discrepancia de Strong ni del texto."
+      }
+    }
   }
 }

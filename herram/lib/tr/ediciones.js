@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Mide cuánto se desvía la numeración de posiciones de SpaTDP respecto a cada
 // edición griega disponible, para decidir cuál conviene como referencia.
@@ -113,7 +112,7 @@ function evaluar(spa, edicion) {
   return { versos, versosConProblema, repetidas, fuera, faltan }
 }
 
-function main() {
+function main(args) {
   const spa = leerSpatdp()
   const cache = {}
   const cargar = (tipo) => (cod) => {
@@ -144,4 +143,4 @@ function main() {
   console.log('='.repeat(72))
 }
 
-main()
+export function run(args = []) { return main(args) }

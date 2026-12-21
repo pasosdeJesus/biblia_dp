@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Anida los <wi/> vacíos de G3588 dentro del <wi> de la palabra española que
 // rigen, según REQ/10.md §9:
@@ -175,8 +174,7 @@ function procesar(libro, aplicar) {
   return cambios
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   const aplicar = args.includes('--apply')
   const todos = args.includes('--todos')
   const libros = args.filter(a => !a.startsWith('-'))
@@ -204,4 +202,4 @@ function main() {
   }
 }
 
-main()
+export function run(args = []) { return main(args) }

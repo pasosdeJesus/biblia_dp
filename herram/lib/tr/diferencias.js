@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 // Compara el texto del TR de referencia con las ediciones griegas locales y
 // avisa de los puntos donde hay que preferir una u otra.
@@ -128,8 +127,7 @@ function comparar(libro, cap) {
   return hallazgos
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   if (args.includes('--help') || args.includes('-h')) {
     console.log(`Uso: node herram/compara-tr.mjs diferencias [libro] [capítulo]
 
@@ -160,4 +158,4 @@ alternativas (| A | B |). Recuerda que la autoridad de texto es el STV
   console.log('='.repeat(72))
 }
 
-main()
+export function run(args = []) { return main(args) }

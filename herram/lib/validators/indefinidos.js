@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 // -*- coding: utf-8 -*-
 //
 // Busca <wi> de G3588 que llevan un artículo INDETERMINADO («un/una/unos/
@@ -19,8 +18,8 @@
 // esas se documentan en herram/data/articulos-tr.json.
 //
 // Uso:
-//   node herram/g3588.mjs indefinidos [libro] [--verbose]
-//   node herram/g3588.mjs indefinidos --list   (una línea por caso)
+//   node herram/valida-gbfxml.mjs indefinidos [libro] [--verbose]
+//   node herram/valida-gbfxml.mjs indefinidos --list   (una línea por caso)
 
 import fs from 'fs'
 import path from 'path'
@@ -89,10 +88,9 @@ function svOf(node) {
   return p && p.tagName === 'sv' ? p : null
 }
 
-function main() {
-  const args = process.argv.slice(2)
+function main(args) {
   if (args.includes('--help') || args.includes('-h')) {
-    console.log(`Uso: node herram/g3588.mjs indefinidos [libro] [--list] [--verbose]
+    console.log(`Uso: node herram/valida-gbfxml.mjs indefinidos [libro] [--list] [--verbose]
 
 Sin libro revisa todo el NT. Muestra los <wi> de G3588 cuyo texto empieza por
 «un/una/unos/unas». --list da una línea TSV por caso; --verbose añade la
@@ -174,4 +172,4 @@ morfología Robinson y la línea del fichero.`)
   }
 }
 
-main()
+export function run(args = []) { return main(args) }

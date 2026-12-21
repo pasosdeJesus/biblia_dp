@@ -1,12 +1,14 @@
 #!/usr/bin/env node
 // -*- coding: utf-8 -*-
-// CLI unificado de revisión (REQ/14): extraer, reporte, participios.
-import { ejecutar, esAyuda, uso } from './lib/cli.js'
+import { esAyuda, uso, ejecutarRun } from './lib/cli.js'
+import * as extraer from './lib/revision/extraer.js'
+import * as reporte from './lib/revision/reporte.js'
+import * as participios from './lib/revision/participios.js'
 
 const SUB = {
-  extraer: 'parse-revision.mjs',
-  reporte: 'make-report.mjs',
-  participios: 'analizar-participios-sustantivados.mjs',
+  extraer,
+  reporte,
+  participios,
 }
 
 const AYUDA = {
@@ -23,4 +25,4 @@ if (!cmd || esAyuda(args) || !SUB[cmd]) {
   process.exit(cmd && !esAyuda(args) ? 1 : 0)
 }
 
-process.exit(ejecutar(SUB[cmd], args.slice(1)))
+await ejecutarRun(SUB[cmd].run, args.slice(1))
