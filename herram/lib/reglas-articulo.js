@@ -42,6 +42,15 @@ export function analizaMorf(m) {
   const r = p[1]
   if (r === 'NUI') return { pos: 'A', numeral: true }
   if (p[0] === 'P' && /^[123]/.test(r)) return { pos: 'P', caso: r[1], num: r[2], gen: r[3] || '' }
+  if (p[0] === 'S' && /^[123]/.test(r)) {
+    // UTR/Robinson: S-1PNSF = posesivo, persona+poseedor, caso, número, género.
+    let m = r.match(/^([123])([PS])([GDANV])([SP])([MFN])$/)
+    if (m) return { pos: 'S', caso: m[3], num: m[4], gen: m[5], persona: m[1], poseedorNum: m[2] }
+    // Sword 2.9: S-1NPF = omite el número del poseedor; conserva persona,
+    // caso, número y género (aunque en G2251 Sword deja P en el número).
+    m = r.match(/^([123])([GDANV])([SP])([MFN])$/)
+    if (m) return { pos: 'S', caso: m[2], num: m[3], gen: m[4], persona: m[1] }
+  }
   if (!/^[GDANV][SP][MFN]?$/.test(r)) return { pos: p[0], indecl: true }
   return { pos: p[0], caso: r[0], num: r[1], gen: r[2] || '' }
 }
@@ -52,8 +61,8 @@ export function esParticipio(morph) {
 }
 
 // P4: ¿puede el artículo G3588 anidarse en el destino según la morfología?
-// N/A/R por concordancia de caso/número/género; verbo participio o infinitivo;
-// pronombre compatible. Sin morfología no se afirma que se pueda.
+// N/A/R/S por concordancia de caso/número/género; verbo participio o infinitivo;
+// pronombre personal compatible. Sin morfología no se afirma que se pueda.
 export function permiteArticulo(ca, co) {
   if (!ca || ca.pos !== 'T') return false
   if (!co) return false
@@ -62,7 +71,7 @@ export function permiteArticulo(ca, co) {
     return !!(ca.caso && co.caso && ca.caso === co.caso && ca.num === co.num &&
       (!co.gen || !ca.gen || co.gen === ca.gen))
   }
-  if (['N', 'A', 'R'].includes(co.pos)) {
+  if (['N', 'A', 'R', 'S'].includes(co.pos)) {
     if (co.numeral || co.indecl) return true
     if (co.caso && ca.caso && co.caso !== ca.caso) return false
     if (co.num && ca.num && co.num !== ca.num) return false

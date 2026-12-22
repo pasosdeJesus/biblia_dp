@@ -558,6 +558,21 @@
       }
     }
   },
+  "juan1": {
+    "1": {
+      "3": {
+        "morphology": [
+          {
+            "strong": "G2251-19",
+            "kjv2003": "S-1NPF",
+            "tr": "S-1PNSF",
+            "reason": "KJV2003 (Sword 2.9) etiqueta ἡμετέρα como S-1NPF, omitiendo el número del poseedor y dejando P en el lugar del número (parece plural); el TR de Robinson (ref/tr_parsed/juan1.UTR) da S-1PNSF (posesivo 1ª plural, nominativo singular femenino), en concordancia con el artículo ἡ (T-NSF) y con κοινωνία (N-NSF)."
+          }
+        ],
+        "reason": "Diferencia de morfología en G2251-19: KJV2003 S-1NPF frente al TR S-1PNSF; no es discrepancia de Strong ni del texto."
+      }
+    }
+  },
   "tito": {
     "2": {
       "11": {
