@@ -216,7 +216,7 @@ no la redefinen. La implementación compartida vive en
 | :--- | :--- | :--- |
 | **R0** | **Integridad**: no cambia el texto español ni el conjunto `Strong,posición` de cada versículo. Si no se puede preservar, es revisión manual. | — |
 | **R1** | **Nunca `G3588 ⊃ G3588`**: un artículo no contiene otro artículo; cada uno se asigna a su propio constituyente. | Categoría A de REQ/10 §10 |
-| **R2** | **Artículo + participio con relativo explícito** (`que`, `quien`, `cual`, `el que`…): el relativo pertenece al artículo G3588; el participio va en un `<wi>` hermano. | `<wi G3588,9>que</wi> <wi G191,12>escucha</wi>` |
+| **R2** | **Artículo + participio con relativo o pronombre explícito** (`que`, `quien`, `cual`, `el que`…, `Él`, `ellos`…): el relativo o pronombre pertenece al artículo G3588; el participio va en un `<wi>` hermano. | `<wi G3588,9>que</wi> <wi G191,12>escucha</wi>`; `<wi G3588,1>Él</wi> <wi G611,3>contestó</wi>` |
 | **R3** | **Fusión en una sola palabra**: contracción `al`/`del`, enclítico, sujeto implícito, locución fija. | `<wi G1519,8><wi G3588,9>al</wi></wi>` |
 | **R4** | **Artículo explícito en español**: si el artículo (o la marca de caso, §3.3.0) se traduce como palabra propia, lleva su `<wi>` con texto y la palabra regida su `<wi>` hermano. Si está dentro de la palabra (`los nueve`, `la boca`), se separa. | `<wi G3588,11>la</wi> <wi G1093,12>tierra</wi>` |
 | **R5** | **Artículo vacío**: si el español no traduce el artículo (nombre propio, posesivo, omisión), `<wi G3588/>` se anida en la palabra que rige **solo si** la morfología Robinson lo confirma: concordancia de caso/número/género con N/A/R/numeral/pronombre, o verbo participio/infinitivo. Sin morfología o sin concordancia: manual (categorías B/C/D/F). | `<wi G5258,7><wi G3588,6/>sueño</wi>` |
@@ -224,7 +224,8 @@ no la redefinen. La implementación compartida vive en
 
 Precedencia: **R0 > R1 > R2 > R3 > R4 > R5 > R6**. En particular, R2 manda
 sobre R4/R5: no se anida un artículo vacío dentro de un participio si el español
-dice «que escucha»; se escribe `<wi G3588>que</wi> <wi G191>escucha</wi>`.
+dice «que escucha» o «Él contestó»; se escribe `<wi G3588>que</wi>
+<wi G191>escucha</wi>` o `<wi G3588>Él</wi> <wi G611>contestó</wi>`.
 
 **Responsabilidad de cada herramienta** (sin reglas propias):
 

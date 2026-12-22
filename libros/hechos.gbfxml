@@ -2962,9 +2962,9 @@ for we can´t help telling the things which we saw and heard.»
 When they had further threatened them, they let them go, finding no way
 to punish them, because of the people; for everyone glorified God for that
 which was done.
-<t xml:lang="es"><wi type="G" value="3588,1,"/>Después
+<t xml:lang="es">Después
 <wi type="G" value="1161,2,"/> de
-<wi type="G" value="4324,3,">haberlos amenazado más</wi>,
+<wi type="G" value="4324,3,"><wi type="G" value="3588,1,"/>haberlos amenazado más</wi>,
 <wi type="G" value="846,5,">los</wi>
 <wi type="G" value="630,4,">dejaron ir</wi>,
 <wi type="G" value="3367,6,">sin</wi>
@@ -4163,9 +4163,9 @@ estas cosas.´
 <sv id="Hechos-5-33">
 But they, when they heard this, were cut to the heart, and determined
 to kill them.
-<t xml:lang="es"><wi type="G" value="3588,1,"/>Pero
+<t xml:lang="es">Pero
 <wi type="G" value="1161,2,">cuando</wi>
-<wi type="G" value="191,3,">escucharon</wi> esto, </t>
+<wi type="G" value="191,3,"><wi type="G" value="3588,1,"/>escucharon</wi> esto, </t>
 <rb xml:lang="es"><wi type="G" value="1282,4,">fueron traspasados</wi>
 hasta el corazón<rf>
 <citebib id="WEB"/> y <citebib id="KJV2003"/> dicen `fueron traspasados hasta el corazón,´ <citebib id="RV1960"/> dice
@@ -6929,7 +6929,7 @@ Philip ran to him, and heard him reading Isaiah the prophet, and said,
 <sv id="Hechos-8-31">
 He said, «How can I, unless someone explains it to me?» He begged
 Philip to come up and sit with him.
-<t xml:lang="es"><wi type="G" value="3588,1,"/>Él
+<t xml:lang="es"><wi type="G" value="3588,1,">Él</wi>
 <wi type="G" value="1161,2,"/>
 le
 <wi type="G" value="2036,3,">dijo</wi>,

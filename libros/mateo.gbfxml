@@ -7283,8 +7283,6 @@ long as the bridegroom is with them? But the days will come when the
 bridegroom will be taken away from them, and then they will fast.
 <t xml:lang="es">
 «¿<wi type="G" value="3361,6,"/><wi type="G" value="1410,7,">Pueden</wi>
-<wi type="G" value="3588,8,"/>
-<wi type="G" value="3588,10,"/>
 estar
 <wi type="G" value="3996,12,">tristes</wi>
 </t>
@@ -8053,12 +8051,11 @@ Marcos 3:18.
 <sv id="Mateo-10-5">
 Jesus sent these twelve out, and charged them, saying,
 <t xml:lang="es">
-<wi type="G" value="2424,6,">Jesús</wi>
+<wi type="G" value="2424,6,"><wi type="G" value="3588,5,"/>Jesús</wi>
 <wi type="G" value="649,4,">envió</wi>
 a
 <wi type="G" value="5128,1,">estos</wi>
 <wi type="G" value="1427,3,"><wi type="G" value="3588,2,"/>doce</wi>,
-<wi type="G" value="3588,5,"/>
 y
 <wi type="G" value="846,8,">les</wi>
 <wi type="G" value="3853,7,">encargó</wi>,
@@ -12352,9 +12349,10 @@ that it might be fulfilled which was spoken through the prophet, saying,
 <wi type="G" value="3588,3,">lo que</wi>
 <wi type="G" value="4483,4,">fue dicho</wi>
 <wi type="G" value="1223,5,">por</wi>
-<wi type="G" value="3588,6,"/>
 intermedio
-<wi type="G" value="3004,8,"/><wi type="G" value="4396,7,">del profeta</wi>:
+<wi type="G" value="3588,6,">del</wi>
+<wi type="G" value="3004,8,"/>
+<wi type="G" value="4396,7,">profeta</wi>:
 </t>
 <cl/><fp>
 «I will open my mouth in parables;
@@ -12793,7 +12791,7 @@ They answered him, «Yes, Lord.»
 He said to them,
 <t xml:lang="es">
 <wi type="G" value="1161,2,">Entonces</wi>
-<wi type="G" value="3588,1,"/>Él
+<wi type="G" value="3588,1,">Él</wi>
 <wi type="G" value="846,4,">les</wi>
 <wi type="G" value="2036,3,">dijo</wi>,
 </t>
@@ -14766,10 +14764,10 @@ que
 <sv id="Mateo-16-2">
 But he answered them,
 <t xml:lang="es">
-<wi type="G" value="3588,1,"/>Pero
-<wi type="G" value="611,3,">Él</wi>
+Pero
+<wi type="G" value="3588,1,">Él</wi>
 <wi type="G" value="846,5,">les</wi>
-<wi type="GC" value="3">contestó</wi>
+<wi type="G" value="611,3,">contestó</wi>
 <wi type="G" value="1161,2,"/>
 <wi type="G" value="2036,4,"/>,
 </t>
@@ -18610,12 +18608,11 @@ Or is your eye evil, because I am good?´
 <wi type="G" value="3588,9,">lo que</wi>
 <wi type="G" value="1699,10,">poseo</wi>?
 <wi type="G" value="1487,11,"/>
-<wi type="G" value="3588,12,"/>
 ¿O
 <wi type="G" value="2076,16,">es</wi>
 <wi type="G" value="4675,14,">tu</wi>
 </t>
-<rb xml:lang="es"><wi type="G" value="3788,13,">ojo</wi>
+<rb xml:lang="es"><wi type="G" value="3788,13,"><wi type="G" value="3588,12,"/>ojo</wi>
 <wi type="G" value="4190,15,">malo</wi><rf>
 <citebib id="DiosHablaHoy"/> dice `¿O es que te da envidia que yo sea bondadoso?´ <citebib id="RV1960"/> dice `¿O tienes
 tu envidia, porque yo soy bueno?
@@ -22870,13 +22867,13 @@ mountains.
 Let him who is on the housetop not go down to take out
 things that are in his house.
 <t xml:lang="es">
-<wi type="G" value="2597,6,">El que</wi>
-<wi type="G" value="3588,1,"/>esté
+<wi type="G" value="3588,1,">El que</wi>
+esté
 <wi type="G" value="1909,2,">en</wi>
 <wi type="G" value="3588,3,">la</wi>
 <wi type="G" value="1430,4,">azotea</wi>
 <wi type="G" value="3361,5,">que no</wi>
-<wi type="GC" value="6">baje</wi>
+<wi type="G" value="2597,6,">baje</wi>
 <wi type="G" value="142,7,">a recoger</wi>
 <wi type="G" value="5100,8,">las cosas</wi>
 <wi type="G" value="1537,9,">de</wi>
@@ -28091,12 +28088,11 @@ body. Then Pilate commanded the body to be given up.
 <sv id="Mateo-27-59">
 Joseph took the body, and wrapped it in a clean linen cloth,
 <t xml:lang="es">
-<wi type="G" value="2532,1,"/><wi type="G" value="2501,6,">José</wi>
+<wi type="G" value="2501,6,"><wi type="G" value="3588,5,"/>José</wi>
 <wi type="G" value="2983,2,">tomó</wi>
 <wi type="G" value="3588,3,">el</wi>
 <wi type="G" value="4983,4,">cuerpo</wi>,
-<wi type="G" value="3588,5,"/>
-y
+<wi type="G" value="2532,1,">y</wi>
 <wi type="G" value="846,8,">lo</wi>
 <wi type="G" value="1794,7,">envolvió en</wi>
 <wi type="G" value="4616,9,">una tela de lino</wi>

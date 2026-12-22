@@ -611,9 +611,15 @@ corresponde a dos o más palabras en griego (contracción «al»/«del», enclí
 ### Uso demostrativo del artículo (G3588)
 
 En griego koiné, el artículo (ὁ/ἡ/τό) puede funcionar como demostrativo
-débil («este, ese, aquel»), especialmente ante participios sustantivados.
-En estos casos, **después de analizar el contexto**, G3588 debe recibir
-el demostrativo español en lugar de quedar vacío.
+débil («este, ese, aquel») o como pronombre personal («Él», «ellos»),
+especialmente ante participios sustantivados, en `ὁ δέ` / `οἱ δέ` o como
+sujeto pronominal. En estos casos, **después de analizar el contexto**,
+G3588 debe recibir el demostrativo o pronombre español en lugar de quedar
+vacío; si el español trae pronombre explícito y el griego es artículo +
+participio, el pronombre va en el `<wi>` de G3588 y el participio en un `<wi>`
+hermano (R2 de `doc/gbfxml.md` §3.3.2): `<wi 3588,1>Él</wi>
+<wi 611,3>contestó</wi>` (Mateo 16:2). Si el sujeto español queda implícito
+en el verbo, no se inventa «Él».
 
 **Ejemplo donde SÍ aplica** (participio sustantivado, el artículo funciona
 como pronombre demostrativo):
