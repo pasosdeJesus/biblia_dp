@@ -3253,8 +3253,9 @@ of the council; and whoever shall say, `You fool!´ shall be in danger of the
 fire of
 <t xml:lang="es">
 !´ <wi type="G" value="2071,26,">estará</wi>
-<wi type="G" value="1777,25,"><wi type="G" value="3588,27,"/>en peligro</wi>
-<wi type="G" value="4892,28,">del Consejo</wi>;
+<wi type="G" value="1777,25,">en peligro</wi>
+<wi type="G" value="3588,27,">del</wi>
+<wi type="G" value="4892,28,">Consejo</wi>;
 <wi type="G" value="1161,30,">y</wi>
 <wi type="G" value="3739,29,">cualquiera</wi>
 <wi type="G" value="302,31,"/><wi type="G" value="2036,32,">que le diga</wi>,
@@ -3262,12 +3263,11 @@ fire of
 <wi type="G" value="2071,35,">estará</wi>
 <wi type="G" value="1777,34,">en peligro</wi>
 <wi type="G" value="1519,36,">del</wi>
-<wi type="G" value="3588,37,"/>
 <wi type="G" value="4442,40,"><wi type="G" value="3588,39,"/>fuego</wi> de
 </t>
 <rb>Gehenna
 <t xml:lang="es">
-<wi type="G" value="1067,38,">Gehena</wi>
+<wi type="G" value="1067,38,"><wi type="G" value="3588,37,"/>Gehena</wi>
 </t><rf>
 Gehenna is another name for Hell that brings to mind an image of a burning
 garbage dump with dead bodies in it. <t xml:lang="es"> Gehena es otro nombre para infierno,
@@ -11014,15 +11014,15 @@ earth.
 <wi type="G" value="5618,1,">así como</wi>
 <wi type="G" value="2495,4,">Jonás</wi>
 <wi type="G" value="2258,3,">estuvo</wi>
-<wi type="G" value="3588,6,"/>
-<wi type="G" value="5140,10,"><wi type="G" value="3588,8,"/>tres</wi>
+<wi type="G" value="5140,10,">tres</wi>
 <wi type="G" value="2250,11,">días</wi>
 <wi type="G" value="2532,12,">y</wi>
 <wi type="G" value="5140,13,">tres</wi>
 <wi type="G" value="3571,14,">noches</wi>
 <wi type="G" value="1722,5,">en</wi>
-<wi type="G" value="2836,7,">el estómago</wi> de
-<wi type="G" value="2785,9,">una ballena</wi>,
+<wi type="G" value="3588,6,">el</wi>
+<wi type="G" value="2836,7,">estómago</wi> de
+<wi type="G" value="2785,9,"><wi type="G" value="3588,8,"/>una ballena</wi>,
 <wi type="G" value="3779,15,">así</wi>
 <wi type="G" value="2071,16,">estará</wi>
 <wi type="G" value="3588,17,">el</wi>
@@ -15898,12 +15898,13 @@ of Man will also suffer by them.»
 <wi type="G" value="2309,17,">quisieron</wi>.
 <wi type="G" value="3779,18,">Así</wi>
 <wi type="G" value="2532,19,">también</wi>
-<wi type="G" value="3588,20,"/>
-<wi type="G" value="3195,24,"><wi type="G" value="3588,22,"/><wi type="G" value="3958,25,">sufrirá</wi></wi>
+<wi type="G" value="3195,24,"><wi type="G" value="3958,25,">sufrirá</wi></wi>
 <wi type="G" value="5259,26,">por</wi> causa de
 <wi type="G" value="846,27,">ellos</wi>
-<wi type="G" value="5207,21,">el Hijo</wi>
-<wi type="G" value="444,23,">del Hombre</wi>.»
+<wi type="G" value="3588,20,">el</wi>
+<wi type="G" value="5207,21,">Hijo</wi>
+<wi type="G" value="3588,22,">del</wi>
+<wi type="G" value="444,23,">Hombre</wi>.»
 </t>
 </fr>
 </sv>
@@ -17022,19 +17023,20 @@ Therefore the Kingdom of Heaven is like a certain
 king, who wanted to reconcile accounts with his servants.
 <t xml:lang="es">
 <wi type="G" value="1223,1,"/><wi type="G" value="5124,2,">Porque</wi>
-<wi type="G" value="932,5,">el Reino</wi>
-<wi type="G" value="3772,7,">de los Cielos</wi>
+<wi type="G" value="3588,4,">el</wi>
+<wi type="G" value="932,5,">Reino</wi>
+<wi type="G" value="3588,6,">de los</wi>
+<wi type="G" value="3772,7,">Cielos</wi>
 <wi type="G" value="3666,3,">es como</wi>
-<wi type="G" value="3588,4,"/>
-<wi type="G" value="444,8,"><wi type="G" value="3588,6,"/>cierto</wi>
+<wi type="G" value="444,8,">cierto</wi>
 <wi type="G" value="935,9,">rey</wi>,
 <wi type="G" value="3739,10,">que</wi>
 <wi type="G" value="2309,11,">quería</wi>
 <wi type="G" value="4868,12,">conciliar</wi>
 <wi type="G" value="3056,13,">cuentas</wi>
 <wi type="G" value="3326,14,">con</wi>
-<wi type="G" value="846,17,"><wi type="G" value="3588,15,"/>sus</wi>
-<wi type="G" value="1401,16,">siervos</wi>.
+<wi type="G" value="846,17,">sus</wi>
+<wi type="G" value="1401,16,"><wi type="G" value="3588,15,"/>siervos</wi>.
 </t>
 </fr>
 </sv>
@@ -17126,17 +17128,18 @@ you all!´
 The lord of that servant, being moved with compassion,
 released him, and forgave him the debt.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"/><wi type="G" value="2962,4,">El señor</wi>
-<wi type="G" value="3588,3,"/>
+<wi type="G" value="1161,2,"/><wi type="G" value="3588,3,">El</wi>
+<wi type="G" value="2962,4,">señor</wi>
 <wi type="G" value="1401,6,"><wi type="G" value="3588,5,"/>de</wi>
 <wi type="G" value="1565,7,">ese</wi>
 <wi type="GC" value="6">siervo</wi>,
 <wi type="G" value="4697,1,">siendo movido por la compasión</wi>,
 <wi type="G" value="630,8,"><wi type="G" value="846,9,">lo liberó</wi></wi>
 <wi type="G" value="2532,10,">y</wi>
-<wi type="G" value="846,14,"><wi type="G" value="3588,11,"/>le</wi>
+<wi type="G" value="846,14,">le</wi>
 <wi type="G" value="863,13,">perdonó</wi>
-<wi type="G" value="1156,12,">la deuda</wi>.
+<wi type="G" value="3588,11,">la</wi>
+<wi type="G" value="1156,12,">deuda</wi>.
 </t>
 <cl/>
 </fr>
@@ -20098,11 +20101,11 @@ farmers, to receive his fruit.
 The farmers took his servants, beat one, killed
 another, and stoned another.
 <t xml:lang="es">
-<wi type="G" value="2532,1,"/><wi type="G" value="1092,4,">Los granjeros</wi>
+<wi type="G" value="2532,1,"/><wi type="G" value="3588,3,">Los</wi>
+<wi type="G" value="1092,4,">granjeros</wi>
 <wi type="G" value="2983,2,">cogieron</wi> a
-<wi type="G" value="3588,3,"/>
-<wi type="G" value="846,7,"><wi type="G" value="3588,5,"/>sus</wi>
-<wi type="G" value="1401,6,">siervos</wi>
+<wi type="G" value="846,7,">sus</wi>
+<wi type="G" value="1401,6,"><wi type="G" value="3588,5,"/>siervos</wi>
 <wi type="G" value="3303,9,"/><wi type="G" value="1194,10,">golpearon</wi>
 <wi type="G" value="3739,8,">a uno</wi>,
 <wi type="G" value="1161,12,"/><wi type="G" value="615,13,">mataron</wi>
@@ -24135,12 +24138,13 @@ He who received the five talents came and brought
 another five talents, saying, `Lord, you delivered to me five talents.
 Behold, I have gained another five talents besides them.´
 <t xml:lang="es">
-<wi type="G" value="2532,1,"/><wi type="G" value="2983,7,">El que recibió</wi>
-<wi type="G" value="4002,5,">los cinco</wi>
+<wi type="G" value="2532,1,"/><wi type="G" value="3588,3,">El que</wi>
+<wi type="G" value="2983,7,">recibió</wi>
+<wi type="G" value="3588,4,">los</wi>
+<wi type="G" value="4002,5,">cinco</wi>
 <wi type="G" value="5007,6,">talentos</wi>
 <wi type="G" value="4334,2,">llegó</wi>
-<wi type="G" value="3588,3,"/>
-<wi type="G" value="4374,8,"><wi type="G" value="3588,4,"/>y trajo</wi>
+<wi type="G" value="4374,8,">y trajo</wi>
 <wi type="G" value="243,9,">otros</wi>
 <wi type="G" value="4002,10,">cinco</wi>
 <wi type="G" value="5007,11,">talentos</wi>,
@@ -24199,8 +24203,8 @@ the joy of your lord.´
 «He also who got the two talents came and said, `Lord, you delivered to
 me two talents. Behold, I have gained another two talents besides them.´
 <t xml:lang="es">
-<wi type="G" value="1161,2,"/>«<wi type="G" value="2983,8,">El que recibió</wi>
-<wi type="G" value="3588,4,"/>
+<wi type="G" value="1161,2,"/>«<wi type="G" value="3588,4,">El que</wi>
+<wi type="G" value="2983,8,">recibió</wi>
 <wi type="G" value="1417,6,"><wi type="G" value="3588,5,"/>dos</wi>
 <wi type="G" value="5007,7,">talentos</wi>
 <wi type="G" value="2532,3,">también</wi>
@@ -24263,8 +24267,8 @@ where you did not scatter.
 <t xml:lang="es">
 «<wi type="G" value="1161,2,">Entonces</wi>
 <wi type="G" value="4334,1,">vino</wi>
-<wi type="G" value="2532,3,"/><wi type="G" value="2983,8,">el que había recibido</wi>
-<wi type="G" value="3588,4,"/>
+<wi type="G" value="2532,3,"/><wi type="G" value="3588,4,">el que</wi>
+<wi type="G" value="2983,8,">había recibido</wi>
 <wi type="G" value="1520,6,"><wi type="G" value="3588,5,"/>un</wi>
 <wi type="G" value="5007,7,">talento</wi>
 <wi type="G" value="2036,9,">y dijo</wi>,
@@ -25202,9 +25206,9 @@ traduce como `pan sin levadura.´
 </rf>
 </rb>
 <t xml:lang="es">
-, <wi type="G" value="3101,8,">los discípulos</wi>
+, <wi type="G" value="3588,7,">los</wi>
+<wi type="G" value="3101,8,">discípulos</wi>
 <wi type="G" value="4334,6,">fueron</wi>
-<wi type="G" value="3588,7,"/>
 <wi type="G" value="2424,10,"><wi type="G" value="3588,9,"/>donde Jesús</wi>,
 <wi type="G" value="3004,11,"><wi type="G" value="846,12,">diciéndole</wi></wi>,
 «¿<wi type="G" value="4226,13,">Dónde</wi>
@@ -25424,9 +25428,8 @@ He said to him,
 As they were eating, Jesus took bread,
 <t xml:lang="es">
 <wi type="G" value="1161,2,"/><wi type="G" value="2068,1,"><wi type="G" value="846,3,">Mientras estaban comiendo</wi></wi> ,
-<wi type="G" value="2424,6,">Jesús</wi>
+<wi type="G" value="2424,6,"><wi type="G" value="3588,5,"/>Jesús</wi>
 <wi type="G" value="2983,4,">tomó</wi>
-<wi type="G" value="3588,5,"/>
 <wi type="G" value="740,8,"><wi type="G" value="3588,7,"/>pan</wi>,
 <wi type="G" value="2532,9,"/>
 </t>
@@ -25454,8 +25457,8 @@ Lo
 <wi type="G" value="5315,19,">coman</wi>;
 <wi type="G" value="5124,20,">este</wi>
 <wi type="G" value="2076,21,">es</wi>
-<wi type="G" value="3450,24,"><wi type="G" value="3588,22,"/>mi</wi>
-<wi type="G" value="4983,23,">cuerpo</wi>.»
+<wi type="G" value="3450,24,">mi</wi>
+<wi type="G" value="4983,23,"><wi type="G" value="3588,22,"/>cuerpo</wi>.»
 </t>
 </fr>
 </sv>

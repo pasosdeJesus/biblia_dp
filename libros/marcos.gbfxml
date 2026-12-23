@@ -847,11 +847,10 @@ surrounding area.
 <wi type="G" value="1161,2,"/><wi type="G" value="2117,6,">de inmediato</wi>
 <wi type="G" value="1519,7,">en</wi>
 <wi type="G" value="3650,8,">toda</wi>
-<wi type="G" value="3588,9,"/> 
 <wi type="G" value="1056,12,"><wi type="G" value="3588,11,"/>Galilea</wi>
 </t>
 <rb xml:lang="es">
-y <wi type="G" value="4066,10,">las áreas vecinas</wi><rf>
+y <wi type="G" value="3588,9,">las</wi> <wi type="G" value="4066,10,">áreas vecinas</wi><rf>
 <citebib id="Peshitta"/> no dice `y las áreas vecinas.´
 </rf>
 </rb>
@@ -8832,9 +8831,8 @@ A cloud came, overshadowing them, and a voice came out of the cloud,
 «<wi type="G" value="3778,13,">Este</wi>
 <wi type="G" value="2076,14,">es</wi>
 <wi type="G" value="3450,17,">mi</wi>
-<wi type="G" value="3588,18,"/> 
 <wi type="G" value="5207,16,"><wi type="G" value="3588,15,"/>Hijo</wi>
-<wi type="G" value="27,19,">amado</wi>.
+<wi type="G" value="27,19,"><wi type="G" value="3588,18,"/>amado</wi>.
 <wi type="G" value="191,21,"><wi type="G" value="846,20,">Escúchenlo</wi></wi>.» 
 </t>
 </sv>
@@ -10625,8 +10623,8 @@ the Kingdom of God!»
 <t xml:lang="es">
 «¡<wi type="G" value="4459,9,">Que</wi>
 <wi type="G" value="1423,10,">difícil</wi>
-<wi type="G" value="2192,14,">para los que tienen</wi>
-<wi type="G" value="3588,11,"/> 
+para <wi type="G" value="3588,11,">los que</wi>
+<wi type="G" value="2192,14,">tienen</wi>
 <wi type="G" value="5536,13,"><wi type="G" value="3588,12,"/>riquezas</wi>
 <wi type="G" value="1525,20,">les será entrar</wi>
 <wi type="G" value="1519,15,">en</wi>
@@ -12866,16 +12864,15 @@ He said to them,
 <wi type="G" value="3778,10,">esta</wi>
 <wi type="G" value="1504,9,"><wi type="G" value="3588,8,"/>imagen</wi>
 <wi type="G" value="2532,11,">e</wi>
-<wi type="G" value="3588,14,"/> 
 <wi type="G" value="1923,13,"><wi type="G" value="3588,12,"/>inscripción</wi>?» 
 </t>
 </fr>
 <cl/>
 They said to him, «Caesar´s.»
 <t xml:lang="es">
-<wi type="G" value="1161,15,"/><wi type="G" value="2036,16,">Ellos</wi>
-<wi type="G" value="846,17,">le</wi>
-<wi type="GC" value="16">contestaron</wi>,
+<wi type="G" value="3588,14,">Ellos</wi>
+<wi type="G" value="1161,15,"/><wi type="G" value="846,17,">le</wi>
+<wi type="G" value="2036,16,">contestaron</wi>,
 «<wi type="G" value="2541,18,">Del Cesar</wi>.» 
 </t>
 </sv>

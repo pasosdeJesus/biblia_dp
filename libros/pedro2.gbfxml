@@ -1049,13 +1049,14 @@ to wallowing in the mire.»
 <t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="846,3,">les</wi>
 <wi type="G" value="4819,1,">ha ocurrido</wi>
-<wi type="G" value="3942,7,">de acuerdo al refrán</wi>
-<wi type="G" value="3588,4,"/><wi type="G" value="227,6,"><wi type="G" value="3588,5,"/>cierto</wi>,
+de acuerdo <wi type="G" value="3588,4,">al</wi>
+<wi type="G" value="3942,7,">refrán</wi>
+<wi type="G" value="227,6,"><wi type="G" value="3588,5,"/>cierto</wi>,
 «<wi type="G" value="2965,8,">El perro</wi>
 <wi type="G" value="1994,9,">regresa</wi>
 <wi type="G" value="1909,10,">a</wi>
-su <wi type="G" value="2398,12,"><wi type="G" value="3588,11,"/>propio</wi>
-<wi type="G" value="1829,13,">vómito</wi>,»
+su <wi type="G" value="2398,12,">propio</wi>
+<wi type="G" value="1829,13,"><wi type="G" value="3588,11,"/>vómito</wi>,»
 <wi type="G" value="2532,14,">y</wi>
 «<wi type="G" value="5300,15,">la cerda</wi>
 que

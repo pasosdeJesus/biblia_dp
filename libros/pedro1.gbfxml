@@ -404,9 +404,10 @@ work, pass the time of your living as strangers here in reverent fear:
 <wi type="G" value="3588,9,">de</wi>
 <wi type="G" value="1538,10,">cada quien</wi>,
 <wi type="G" value="390,19,">pasen</wi>
-<wi type="G" value="5550,18,">el tiempo</wi>
+<wi type="G" value="3588,14,">el</wi>
+<wi type="G" value="5550,18,">tiempo</wi>
 <wi type="G" value="5216,17,">de su</wi>
-<wi type="G" value="3588,14,"/> <wi type="G" value="3940,16,"><wi type="G" value="3588,15,"/>peregrinar</wi>
+<wi type="G" value="3940,16,"><wi type="G" value="3588,15,"/>peregrinar</wi>
 <wi type="G" value="1722,12,">en</wi>
 <wi type="G" value="5401,13,">temor reverente</wi>:</t>
 </sv>
@@ -1638,9 +1639,9 @@ that is, eight souls, were saved through water.
 <t xml:lang="es"><wi type="G" value="4218,2,">que antes</wi>
 <wi type="G" value="544,1,">habían desobedecido</wi>,
 <wi type="G" value="3753,3,">cuando</wi>
-<wi type="G" value="3588,6,"/><wi type="G" value="2316,8,"><wi type="G" value="3588,7,"/>Dios</wi>
+<wi type="G" value="2316,8,"><wi type="G" value="3588,7,"/>Dios</wi>
 <wi type="G" value="530,4,"/><wi type="G" value="1551,5,">esperaba</wi>
-<wi type="G" value="3115,9,">pacientemente</wi>
+<wi type="G" value="3115,9,"><wi type="G" value="3588,6,"/>pacientemente</wi>
 <wi type="G" value="1722,10,">en</wi>
 <wi type="G" value="2250,11,">los días</wi>
 <wi type="G" value="3575,12,">de Noé</wi>,

@@ -685,8 +685,8 @@ this ministry and apostleship from which Judas fell away, that he might go to
 his own place.»
 <t xml:lang="es"><wi type="G" value="2983,1,">para tomar</wi>
 <wi type="G" value="2819,3,"><wi type="G" value="3588,2,"/>parte</wi>
-<wi type="G" value="3778,6,"><wi type="G" value="3588,4,"/>en este</wi>
-<wi type="G" value="1248,5,">ministerio</wi>
+<wi type="G" value="3778,6,">en este</wi>
+<wi type="G" value="1248,5,"><wi type="G" value="3588,4,"/>ministerio</wi>
 <wi type="G" value="2532,7,">y</wi>
 <wi type="G" value="651,8,">apostolado</wi>
 <wi type="G" value="1537,9,">del</wi>
@@ -700,8 +700,8 @@ partir, salir, abandonar su confianza.´
 <t xml:lang="es">, </t>
 <rb xml:lang="es"><wi type="G" value="4198,13,">para ir</wi>
 <wi type="G" value="1519,14,">a</wi>
-<wi type="G" value="3588,15,"/> <wi type="G" value="2398,18,"><wi type="G" value="3588,17,"/>su propio</wi>
-<wi type="G" value="5117,16,">lugar</wi><rf>
+<wi type="G" value="2398,18,"><wi type="G" value="3588,17,"/>su propio</wi>
+<wi type="G" value="5117,16,"><wi type="G" value="3588,15,"/>lugar</wi><rf>
 <citebib id="DieBibel"/> dice `y ha ido al lugar al que correspondía,´ <citebib id="Gideons"/> dice `para que vaya al
 lugar que a él le pertencia.´
 </rf></rb>
@@ -9221,9 +9221,9 @@ even Jesus of Nazareth, how God anointed him with the Holy
 Spirit and with power, who went about doing good and healing all who were
 oppressed by the devil, for God was with him.
 <t xml:lang="es"><wi type="G" value="5613,5,">Como</wi>
-<wi type="G" value="3588,2,"/> <wi type="G" value="2316,9,"><wi type="G" value="3588,8,"/>Dios</wi>
+<wi type="G" value="2316,9,"><wi type="G" value="3588,8,"/>Dios</wi>
 <wi type="G" value="5548,6,">ungió</wi>
-a <wi type="G" value="2424,1,">Jesús</wi>
+a <wi type="G" value="2424,1,"><wi type="G" value="3588,2,"/>Jesús</wi>
 <wi type="G" value="575,3,">de</wi>
 <wi type="G" value="3478,4,">Nazaret</wi>,
 con <wi type="G" value="4151,10,">Espíritu</wi>
@@ -9240,8 +9240,9 @@ a <wi type="G" value="3956,19,">todos</wi>
 <wi type="G" value="3588,20,">los que</wi>
 <wi type="G" value="2616,21,">estaban oprimidos</wi>
 <wi type="G" value="5259,22,">por</wi>
-<wi type="G" value="1228,24,">el diablo</wi>,
-<wi type="G" value="3754,25,"><wi type="G" value="3588,23,"/>pues</wi>
+<wi type="G" value="3588,23,">el</wi>
+<wi type="G" value="1228,24,">diablo</wi>,
+<wi type="G" value="3754,25,">pues</wi>
 <wi type="G" value="2316,27,"><wi type="G" value="3588,26,"/>Dios</wi>
 <wi type="G" value="2258,28,">estaba</wi>
 <wi type="G" value="3326,29,">con</wi>
@@ -15672,13 +15673,13 @@ Macedonia, Paul was compelled by the Spirit, testifying to the Jews that
 Jesus was the Christ.
 <t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="5613,1,">cuando</wi>
-<wi type="G" value="5037,8,"/><wi type="G" value="4609,9,">Silas</wi>
+<wi type="G" value="5037,8,"/><wi type="G" value="4609,9,"><wi type="G" value="3588,7,"/>Silas</wi>
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="5095,12,"><wi type="G" value="3588,11,"/>Timoteo</wi>
 <wi type="G" value="2718,3,">llegaron</wi>
 <wi type="G" value="575,4,">de</wi>
 <wi type="G" value="3109,6,"><wi type="G" value="3588,5,"/>Macedonia</wi>,
-<wi type="G" value="3588,7,"/> <wi type="G" value="3972,17,"><wi type="G" value="3588,16,"/>Pablo</wi>
+<wi type="G" value="3972,17,"><wi type="G" value="3588,16,"/>Pablo</wi>
 </t>
 <rb xml:lang="es"><wi type="G" value="4912,13,">fue impulsado</wi>
 <wi type="G" value="3588,14,">por el</wi>
@@ -16275,8 +16276,8 @@ passed through the upper country, came to Ephesus, and found certain
 disciples.
 <t xml:lang="es"><wi type="G" value="1096,1,">Ocurrió</wi>
 <wi type="G" value="1161,2,"/><wi type="G" value="1722,3,">que</wi>
-<wi type="G" value="3588,4,"/> <wi type="G" value="625,6,"><wi type="G" value="3588,5,"/>mientras Apolos</wi>
-<wi type="G" value="1511,7,">estaba</wi>
+<wi type="G" value="625,6,"><wi type="G" value="3588,5,"/>mientras Apolos</wi>
+<wi type="G" value="1511,7,"><wi type="G" value="3588,4,"/>estaba</wi>
 <wi type="G" value="1722,8,">en</wi>
 <wi type="G" value="2882,9,">Corinto</wi>.
 <wi type="G" value="3972,10,">Pablo</wi>,
