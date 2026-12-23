@@ -17134,7 +17134,8 @@ released him, and forgave him the debt.
 <wi type="G" value="1565,7,">ese</wi>
 <wi type="GC" value="6">siervo</wi>,
 <wi type="G" value="4697,1,">siendo movido por la compasión</wi>,
-<wi type="G" value="630,8,"><wi type="G" value="846,9,">lo liberó</wi></wi>
+<wi type="G" value="846,9,">lo</wi>
+<wi type="G" value="630,8,">liberó</wi>
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="846,14,">le</wi>
 <wi type="G" value="863,13,">perdonó</wi>
@@ -25214,7 +25215,9 @@ traduce como `pan sin levadura.´
 «¿<wi type="G" value="4226,13,">Dónde</wi>
 <wi type="G" value="2309,14,">quieres que</wi>
 <wi type="G" value="2090,15,">preparemos</wi>
-<wi type="G" value="4671,16,"><wi type="G" value="5315,17,">para que comas</wi></wi>
+<wi type="G" value="4671,16,">para</wi>
+que
+<wi type="G" value="5315,17,">comas</wi>
 <wi type="G" value="3588,18,">las</wi>
 <wi type="G" value="3957,19,">Pascua</wi>?»
 </t>

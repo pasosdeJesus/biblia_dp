@@ -24042,17 +24042,19 @@ Now in the neighborhood of that place were lands belonging to the chief
 man of the island, named Publius, who received us, and courteously
 entertained us for three days.
 <t xml:lang="es"><wi type="G" value="1722,1,">En</wi>
-<wi type="G" value="1161,2,"/> </t>
+<wi type="G" value="1161,2,"/>
+<wi type="G" value="3588,3,">los</wi>
+<wi type="G" value="4012,4,">alrededores de</wi> </t>
 <rb xml:lang="es"><wi type="G" value="1565,7,">ese</wi><rf>
 <citebib id="WEB"/> dice `cercanía de aquel lugar,´ <citebib id="KJV2003"/> dice `en ese mismo lugar,´ según <citebib id="Thayer-BLB"/>
 la palabra `ἐκεῖνον´ es pronombre.
 </rf></rb>
 <t xml:lang="es">
-<wi type="G" value="3588,3,"/> <wi type="G" value="5117,6,"><wi type="G" value="3588,5,"/>lugar</wi>
+<wi type="G" value="5117,6,"><wi type="G" value="3588,5,"/>lugar</wi>
 <wi type="G" value="5225,8,">había</wi>
 <wi type="G" value="5564,9,">tierras</wi>
-<wi type="G" value="4012,4,">del</wi>
-<wi type="G" value="4413,11,"><wi type="G" value="3588,10,"/>jefe</wi>
+<wi type="G" value="3588,10,">del</wi>
+<wi type="G" value="4413,11,">jefe</wi>
 <wi type="G" value="3588,12,">de la</wi>
 <wi type="G" value="3520,13,">isla</wi>,
 <wi type="G" value="3686,14,">llamado</wi>

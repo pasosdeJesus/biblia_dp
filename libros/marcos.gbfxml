@@ -12847,7 +12847,8 @@ Bring me a denarius, that I may see it.»
 <sv id="Marcos-12-16">
 They brought it.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi> se lo
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">ellos</wi> se lo
 <wi type="G" value="5342,3,">trajeron</wi>. 
 </t>
 <cl/>
