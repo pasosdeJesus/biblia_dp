@@ -6216,9 +6216,9 @@ this,´ and he does it.»
 <wi type="G" value="2532,21,">y</wi>
 <wi type="G" value="2064,22,">él viene</wi>;
 <wi type="G" value="2532,23,">y</wi>
-<wi type="G" value="1401,25,"><wi type="G" value="3588,24,"/>a</wi>
+<wi type="G" value="3588,24,">a</wi>
 <wi type="G" value="3450,26,">mi</wi>
-<wi type="GC" value="25">siervo</wi>,
+<wi type="G" value="1401,25,">siervo</wi>,
 `<wi type="G" value="4160,27,">Haz</wi>
 <wi type="G" value="5124,28,">esto</wi>,´
 <wi type="G" value="2532,29,">y</wi>
@@ -24930,8 +24930,8 @@ kill him.
 <wi type="G" value="2532,1,"/>Ellos
 <wi type="G" value="4823,2,">deliberaron</wi>
 <wi type="G" value="2443,3,">para</wi>
-<wi type="G" value="2902,6,"><wi type="G" value="3588,4,"/>atrapar</wi> a
-<wi type="G" value="2424,5,">Jesús</wi>
+<wi type="G" value="2902,6,">atrapar</wi> a
+<wi type="G" value="2424,5,"><wi type="G" value="3588,4,"/>Jesús</wi>
 <wi type="G" value="1388,7,">con alguna trampa</wi>
 <wi type="G" value="2532,8,">y</wi>
 <wi type="G" value="615,9,">matarlo</wi>.

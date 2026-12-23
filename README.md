@@ -4,6 +4,13 @@ Nuevo Testamento de Dominio Público con concordancia Strong, fiel al Textus Rec
 
 En este repositorio se encuentra el código fuente de la traducción en formato GBFXML, así como las herramientas necesarias para su verificación y conversión a otros formatos.
 
+## Prioridades de la traducción
+
+1. **Literalidad y fidelidad al Textus Receptus** (Stephanus 1550).
+2. **Legibilidad en español moderno de Latinoamérica**.
+
+Cuando ambos criterios entren en conflicto, prevalece la fidelidad al Textus Receptus; las excepciones por legibilidad se documentan y justifican (ver `doc/REVISION-NT.md`).
+
 ## Instalación y Generación
 
 ### Requisitos del Sistema

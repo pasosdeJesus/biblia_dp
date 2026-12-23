@@ -50,6 +50,16 @@ Palabras pueden estar divididas en ambas referencias (KJV y tu traducción)
 Revisar parte de la traducción del nuevo testamento SpaTDP que es en español 
 moderno estilo latinoamericano, de dominio público, al momento priorizando 
 fidelidad respecto al Textus Receptus.
+
+**Prioridades de la traducción:**
+1. **Literalidad y fidelidad al Textus Receptus** (Stephanus 1550).
+2. **Legibilidad en español moderno de Latinoamérica**.
+
+Cuando ambos criterios entren en conflicto, prevalece la fidelidad al TR. Las
+excepciones por legibilidad deben documentarse y justificarse; las diferencias
+de Strong o morfología frente a KJV2003 se registran en
+`herram/data/excepciones.json` (ver `REQ/10.md` §6).
+
 - Fuente base: WEB (World English Bible, dominio público, inglés)
 - Formato: GBFXML con números Strong del griego
 - Referencia para números strong: KJV con Strong (Textus Receptus)

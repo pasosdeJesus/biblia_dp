@@ -570,6 +570,24 @@
           }
         ],
         "reason": "Diferencia de morfología en G2251-19: KJV2003 S-1NPF frente al TR S-1PNSF; no es discrepancia de Strong ni del texto."
+      },
+      "4": {
+        "missingInSpatdp": [
+          "G5216-8"
+        ],
+        "missingKjv2003": [
+          "G2257-8"
+        ],
+        "reason": "SpaTDP sigue el TR (Stephanus 1550 según BLB: ἡ χαρὰ ἡμῶν, G2257, «nuestro gozo»); KJV2003 trae ὑμῶν (G5216, «vuestro/su»). Se sigue el TR sobre KJV2003."
+      },
+      "5": {
+        "missingInSpatdp": [
+          "G31-5"
+        ],
+        "missingKjv2003": [
+          "G1860-5"
+        ],
+        "reason": "SpaTDP sigue el TR (Stephanus 1550 según BLB: ἡ ἐπαγγελία, G1860, «promesa»); KJV2003 trae ἀγγελία (G31, «mensaje»), lectura del texto crítico. Se sigue el TR sobre KJV2003."
       }
     }
   },
