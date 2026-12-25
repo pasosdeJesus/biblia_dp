@@ -1751,7 +1751,7 @@ naked and laid open before the eyes of him with whom we have to do.
 <wi type="G" value="846,15,">de aquel</wi>
 <wi type="G" value="4314,16,">a</wi>
 <wi type="G" value="3739,17,">quien</wi>
-<wi type="G" value="2254,18,"><wi type="G" value="3588,19,"/><wi type="G" value="3056,20,">respondemos</wi></wi>.
+<wi type="G" value="2254,18,"><wi type="G" value="3056,20,"><wi type="G" value="3588,19,"/>respondemos</wi></wi>.
 </t>
 </sv>
 
@@ -2487,11 +2487,11 @@ promises.
 For when God made a promise to Abraham, since he could swear
 by none greater, he swore by himself,
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Pues</wi>
+<wi type="G" value="1063,2,">Pues</wi>
 cuando
 <wi type="G" value="2316,6,"><wi type="G" value="3588,5,"/>Dios</wi>
 <wi type="G" value="1861,4,">prometió</wi>
-<wi type="G" value="11,3,">Abraham</wi>,
+<wi type="G" value="11,3,"><wi type="G" value="3588,1,"/>Abraham</wi>,
 <wi type="G" value="1893,7,">como</wi>
 <wi type="G" value="3762,9,">no</wi>
 <wi type="G" value="2192,10,">podía</wi>
@@ -5642,8 +5642,8 @@ before his translation he had been well pleasing to God.
 <wi type="G" value="4102,1,">Por la fe</wi>,
 <wi type="G" value="1802,2,">Enoc</wi>
 <wi type="G" value="3346,3,">fue trasladado</wi>,
-<wi type="G" value="3361,5,"><wi type="G" value="3588,4,"/>para que no</wi>
-<wi type="G" value="1492,6,">viera</wi>
+<wi type="G" value="3361,5,">para que no</wi>
+<wi type="G" value="1492,6,"><wi type="G" value="3588,4,"/>viera</wi>
 <wi type="G" value="2288,7,">la muerte</wi>,
 <wi type="G" value="2532,8,">y</wi>
 <wi type="G" value="3756,9,">no</wi>
@@ -7634,10 +7634,10 @@ continually, that is, the fruit of lips which make confession to his name.
 But don´t forget to be doing good and sharing, for with such sacrifices
 God is well pleased.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
+<wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="3361,6,">no</wi>
 <wi type="G" value="1950,7,">olvides</wi>
-<wi type="G" value="2140,3,">hacer bien</wi>
+<wi type="G" value="2140,3,"><wi type="G" value="3588,1,"/>hacer bien</wi>
 <wi type="G" value="2532,4,">y</wi>
 <wi type="G" value="2842,5,">compartir</wi>,
 <wi type="G" value="1063,9,">pues</wi>

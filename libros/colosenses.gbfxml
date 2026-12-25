@@ -995,7 +995,7 @@ after the elements of the world, and not after Christ.
 <wi type="G" value="3361,2,">no sea que</wi>
 <wi type="G" value="5100,3,">alguien</wi>
 <wi type="G" value="5209,4,">los</wi>
-<wi type="G" value="2071,5,"><wi type="G" value="3588,6,"/><wi type="G" value="4812,7,">desvíe</wi></wi>
+<wi type="G" value="2071,5,"><wi type="G" value="4812,7,"><wi type="G" value="3588,6,"/>desvíe</wi></wi>
 <wi type="G" value="1223,8,">con</wi>
 <wi type="G" value="5385,10,"><wi type="G" value="3588,9,"/>filosofía</wi>
 <wi type="G" value="2532,11,">y</wi>

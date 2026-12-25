@@ -1368,10 +1368,10 @@ followed.
 But refuse profane and old wives´ fables. Exercise yourself
 toward godliness.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
+<wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="3868,7,">rechaza</wi>
 <wi type="G" value="3454,6,">las fábulas</wi>
-<wi type="G" value="952,3,">profanas</wi>
+<wi type="G" value="952,3,"><wi type="G" value="3588,1,"/>profanas</wi>
 <wi type="G" value="2532,4,">y</wi>
 <wi type="G" value="1126,5,">antiguas</wi>.
 <wi type="G" value="1161,9,">Más</wi>

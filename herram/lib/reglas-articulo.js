@@ -30,7 +30,8 @@ export function recortaRelativo(texto) {
 // Morfología Robinson: T-NSM, N-GPM, V-PAP-NSM, A-NUI, P-2DP, etc.
 export function analizaMorf(m) {
   if (!m) return null
-  const p = m.split('-')
+  let p = m.split('-')
+  if (p.length === 3 && (p[2] === 'C' || p[2] === 'S')) p = [p[0], p[1]]
   if (p[0] === 'V') {
     if (p.length === 3) {
       const f = p[2]

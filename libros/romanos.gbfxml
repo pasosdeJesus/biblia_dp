@@ -556,8 +556,8 @@ Dios.´
 <wi type="G" value="5318,6,">revelado</wi>
 <wi type="G" value="1722,8,">en</wi>
 <wi type="G" value="846,9,">ellos</wi>,
-<wi type="G" value="1063,11,"><wi type="G" value="3588,10,"/>pues</wi>
-<wi type="G" value="2316,12,">Dios</wi>
+<wi type="G" value="1063,11,">pues</wi>
+<wi type="G" value="2316,12,"><wi type="G" value="3588,10,"/>Dios</wi>
 <wi type="G" value="846,13,">se los</wi>
 <wi type="G" value="5319,14,">revela</wi>. 
 </t>
@@ -2402,8 +2402,8 @@ los pecados, que se cometieron antes en el tiempo de su Paciencia.´
 <wi type="G" value="846,10,">su</wi>
 <wi type="G" value="1343,9,"><wi type="G" value="3588,8,"/>justicia</wi>
 <wi type="G" value="1722,11,">en</wi>
-<wi type="G" value="3568,13,"><wi type="G" value="3588,12,"/>este</wi>
-<wi type="G" value="2540,14,">tiempo</wi>;
+<wi type="G" value="3568,13,">este</wi>
+<wi type="G" value="2540,14,"><wi type="G" value="3588,12,"/>tiempo</wi>;
 <wi type="G" value="1519,15,">que</wi>
 <wi type="G" value="846,18,">Él mismo</wi>
 <wi type="G" value="1511,17,"><wi type="G" value="3588,16,"/>es</wi>
@@ -4538,9 +4538,9 @@ For the woman that has a husband is bound by law to the husband
 while he lives, but if the husband dies, she is discharged from the
 law of the husband.
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Pues</wi>
+<wi type="G" value="1063,2,">Pues</wi>
 <wi type="G" value="1135,4,">la mujer</wi>
-<wi type="G" value="5220,3,">casada</wi>
+<wi type="G" value="5220,3,"><wi type="G" value="3588,1,"/>casada</wi>
 <wi type="G" value="1210,8,">está atada</wi>
 <wi type="G" value="3551,9,">por la ley</wi>
 <wi type="G" value="435,7,">al marido</wi>
@@ -4586,8 +4586,8 @@ no adulteress, though she is joined to another man.
 <wi type="G" value="3588,20,">la</wi>
 <wi type="G" value="3551,21,">ley</wi>,
 <wi type="G" value="846,25,">ella</wi>
-<wi type="G" value="3361,23,"><wi type="G" value="3588,22,"/>no</wi>
-<wi type="G" value="1511,24,">es</wi>
+<wi type="G" value="3361,23,">no</wi>
+<wi type="G" value="1511,24,"><wi type="G" value="3588,22,"/>es</wi>
 <wi type="G" value="3428,26,">adultera</wi>, aún cuando
 <wi type="G" value="1096,27,">se junte</wi> con
 <wi type="G" value="2087,29,">otro</wi>
@@ -4615,7 +4615,7 @@ raised from the dead, that we might bring forth fruit to God.
 <wi type="G" value="3588,12,">de</wi>
 <wi type="G" value="5547,13,">Cristo</wi>,
 <wi type="G" value="1519,14,">para que</wi>
-<wi type="G" value="5209,17,"><wi type="G" value="3588,15,"/><wi type="G" value="1096,16,">pudieran juntarse</wi></wi>
+<wi type="G" value="5209,17,"><wi type="G" value="1096,16,"><wi type="G" value="3588,15,"/>pudieran juntarse</wi></wi>
 <wi type="G" value="2087,18,">a otro</wi>,
 <wi type="G" value="3588,19,">a aquel</wi>
 <wi type="G" value="1453,22,">que resucitó</wi>
@@ -5042,10 +5042,10 @@ find it doing that which is good.
 <wi type="G" value="2309,17,">el deseo</wi>
 <wi type="G" value="3873,18,">está presente</wi>
 <wi type="G" value="3427,19,">en mí</wi>,
-<wi type="G" value="1161,21,"><wi type="G" value="3588,20,"/>y</wi>
+<wi type="G" value="1161,21,">y</wi>
 <wi type="G" value="3756,25,">no</wi>
 <wi type="G" value="2147,26,">encuentro</wi>
-<wi type="G" value="2716,22,">hacer</wi>
+<wi type="G" value="2716,22,"><wi type="G" value="3588,20,"/>hacer</wi>
 <wi type="G" value="3588,23,">lo</wi>
 <wi type="G" value="2570,24,">bueno</wi><rf>
 <citebib id="WEB"/> dice `pero no lo hayo haciendo aquello que es bueno,´ <citebib id="SE"/> dice `porque
@@ -6773,11 +6773,11 @@ withstands his will?»
 </rb>
 <t xml:lang="es">
 ?
-¿<wi type="G" value="1063,8,"><wi type="G" value="3588,7,"/>Pues</wi>
+¿<wi type="G" value="1063,8,">Pues</wi>
 <wi type="G" value="5101,11,">quien</wi>
 <wi type="G" value="436,12,">contradice</wi>
 <wi type="G" value="846,10,">su</wi>
-<wi type="G" value="1013,9,">voluntad</wi>?» 
+<wi type="G" value="1013,9,"><wi type="G" value="3588,7,"/>voluntad</wi>?» 
 </t>
 </sv>
 
@@ -8006,8 +8006,8 @@ a remnant according to the election of grace.
 <wi type="G" value="3767,2,">Entonces</wi>
 <wi type="G" value="3779,1,">así</wi>
 <wi type="G" value="1722,4,">en</wi> este
-<wi type="G" value="2540,7,">tiempo</wi>
-<wi type="G" value="3568,6,"><wi type="G" value="3588,5,"/>presente</wi>
+<wi type="G" value="2540,7,"><wi type="G" value="3588,5,"/>tiempo</wi>
+<wi type="G" value="3568,6,">presente</wi>
 <wi type="G" value="2532,3,">también</wi>
 <wi type="G" value="1096,12,">hay</wi>
 <wi type="G" value="3005,8,">un remanente</wi>
@@ -8115,8 +8115,8 @@ de
 <wi type="G" value="3361,16,">no</wi>
 <wi type="G" value="191,17,">escuchaban</wi>,
 <wi type="G" value="2193,18,">hasta</wi>
-<wi type="G" value="4594,20,"><wi type="G" value="3588,19,"/>este</wi>
-<wi type="G" value="2250,21,">día</wi>.» 
+<wi type="G" value="4594,20,">este</wi>
+<wi type="G" value="2250,21,"><wi type="G" value="3588,19,"/>día</wi>.» 
 </t>
 </sv>
 
@@ -8171,8 +8171,8 @@ Let their eyes be darkened, that they may not see.
 Que <wi type="G" value="846,4,">sus</wi>
 <wi type="G" value="3788,3,"><wi type="G" value="3588,2,"/>ojos</wi>
 <wi type="G" value="4654,1,">se oscurescan</wi>, para que
-<wi type="G" value="3361,6,"><wi type="G" value="3588,5,"/>no</wi>
-<wi type="G" value="991,7,">puedan ver</wi>. 
+<wi type="G" value="3361,6,">no</wi>
+<wi type="G" value="991,7,"><wi type="G" value="3588,5,"/>puedan ver</wi>. 
 </t>
 <cl/>
 Bow down their back always.»
@@ -9997,8 +9997,8 @@ eats only vegetables.
 <wi type="G" value="5315,4,">que coma</wi>
 <wi type="G" value="3956,5,">todas las cosas</wi>,
 pero 
-<wi type="G" value="1161,7,"><wi type="G" value="3588,6,"/>otro</wi>
-<wi type="G" value="770,8,">débil</wi>
+<wi type="G" value="1161,7,">otro</wi>
+<wi type="G" value="770,8,"><wi type="G" value="3588,6,"/>débil</wi>
 <wi type="G" value="2068,10,">que coma</wi>
 <wi type="G" value="3001,9,">vegetales</wi>. 
 </t>
@@ -10522,8 +10522,8 @@ Es
 </rf>
 </rb>
 <t xml:lang="es">
-<wi type="G" value="3361,3,"><wi type="G" value="3588,2,"/>no</wi>
-<wi type="G" value="5315,4,">comer</wi>
+<wi type="G" value="3361,3,">no</wi>
+<wi type="G" value="5315,4,"><wi type="G" value="3588,2,"/>comer</wi>
 <wi type="G" value="2907,5,">carne</wi>,
 <wi type="G" value="3366,6,">ni</wi>
 <wi type="G" value="4095,7,">beber</wi>
@@ -10744,8 +10744,8 @@ consolación.
 </rb>
 <t xml:lang="es">
 <wi type="G" value="5213,10,">les</wi>
-<wi type="G" value="1325,9,"><wi type="G" value="3588,11,"/>conceda</wi>
-<wi type="G" value="846,12,"/><wi type="G" value="5426,13,">ser de una misma mente</wi>
+<wi type="G" value="1325,9,">conceda</wi>
+<wi type="G" value="846,12,"><wi type="G" value="3588,11,"/></wi><wi type="G" value="5426,13,">ser de una misma mente</wi>
 <wi type="G" value="1722,14,">unos</wi>
 <wi type="G" value="240,15,">con otros</wi>
 <wi type="G" value="2596,16,">de acuerdo</wi>

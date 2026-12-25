@@ -104,8 +104,8 @@ about God´s Kingdom.
 <wi type="G" value="3936,3,">mostró</wi>
 <wi type="G" value="2198,5,">vivo</wi>
 <wi type="G" value="3326,6,">después</wi> de
-<wi type="G" value="846,9,"><wi type="G" value="3588,7,"/>su</wi>
-<wi type="G" value="3958,8,">sufrimiento</wi>
+<wi type="G" value="846,9,">su</wi>
+<wi type="G" value="3958,8,"><wi type="G" value="3588,7,"/>sufrimiento</wi>
 <wi type="G" value="1722,10,">con</wi>
 <wi type="G" value="4183,11,">muchas</wi>
 <wi type="G" value="5039,12,">pruebas</wi>,
@@ -179,8 +179,8 @@ now restoring the kingdom to Israel?»
 <wi type="G" value="3004,7,"/>,
 «<wi type="G" value="2962,8," sacred="yes">Señor</wi>,
 ¿<wi type="G" value="1722,10,">En</wi>
-<wi type="G" value="5129,13,"><wi type="G" value="3588,11,"/>este</wi>
-<wi type="G" value="5550,12,">tiempo</wi>
+<wi type="G" value="5129,13,">este</wi>
+<wi type="G" value="5550,12,"><wi type="G" value="3588,11,"/>tiempo</wi>
 <wi type="G" value="1487,9,"><wi type="G" value="600,14,">restaurarás</wi></wi>
 <wi type="G" value="3588,15,">el</wi>
 <wi type="G" value="932,16,">Reino</wi>
@@ -413,8 +413,8 @@ women, and Mary the mother of Jesus, and with his brothers.
 <wi type="G" value="2424,18,">Jesús</wi>
 <wi type="G" value="2532,19,">y</wi>
 <wi type="G" value="4862,20,">con</wi>
-<wi type="G" value="846,23,"><wi type="G" value="3588,21,"/>sus</wi>
-<wi type="G" value="80,22,">hermanos</wi>. </t>
+<wi type="G" value="846,23,">sus</wi>
+<wi type="G" value="80,22,"><wi type="G" value="3588,21,"/>hermanos</wi>. </t>
 
 </sv></cm><cm>
 
@@ -422,8 +422,8 @@ women, and Mary the mother of Jesus, and with his brothers.
 In these days, Peter stood up in the midst of the disciples (and the
 number of names was about one hundred twenty), and said,
 <t xml:lang="es"><wi type="G" value="2532,1,"/><wi type="G" value="1722,2,">En</wi>
-<wi type="G" value="3778,5,"><wi type="G" value="3588,3,"/>esos</wi>
-<wi type="G" value="2250,4,">días</wi>,
+<wi type="G" value="3778,5,">esos</wi>
+<wi type="G" value="2250,4,"><wi type="G" value="3588,3,"/>días</wi>,
 <wi type="G" value="4074,7,">Pedro</wi>
 <wi type="G" value="450,6,">se levantó</wi>
 <wi type="G" value="1722,8,">en</wi>
@@ -840,8 +840,8 @@ When this sound was heard, the multitude came
 together, and were bewildered, because everyone heard them speaking in his
 own language.
 <t xml:lang="es"><wi type="G" value="1161,2,"/><wi type="G" value="1096,1,">Cuando se escuchó</wi>
-<wi type="G" value="3778,5,"><wi type="G" value="3588,3,"/>este</wi>
-<wi type="G" value="5456,4,">sonido</wi>,
+<wi type="G" value="3778,5,">este</wi>
+<wi type="G" value="5456,4,"><wi type="G" value="3588,3,"/>sonido</wi>,
 <wi type="G" value="4128,8,">la multitud</wi>
 <wi type="G" value="4905,6,">se reunió</wi>,
 <wi type="G" value="2532,9,"><wi type="G" value="3588,7,"/>y</wi>
@@ -882,9 +882,9 @@ How do we hear, everyone in our own native language?
 los
 <wi type="G" value="191,4,"><wi type="G" value="2249,3,">escuchamos</wi></wi>
 <wi type="G" value="1538,5,">cada cual</wi>
-<wi type="G" value="1722,10,"><wi type="G" value="3588,6,"/>en</wi>
+<wi type="G" value="1722,10,">en</wi>
 <wi type="G" value="2257,9,">su</wi>
-<wi type="G" value="2398,7,">propia</wi>
+<wi type="G" value="2398,7,"><wi type="G" value="3588,6,"/>propia</wi>
 <wi type="G" value="1258,8,">lengua</wi>
 <wi type="G" value="3739,11,"/><wi type="G" value="1080,12,">nativa</wi>? </t>
 </sv>
@@ -1011,8 +1011,8 @@ que
 <wi type="G" value="5213,22,">por ustedes</wi>
 <wi type="G" value="2532,25,">y</wi>
 <wi type="G" value="1801,26,">escuchen</wi>
-<wi type="G" value="3450,29,"><wi type="G" value="3588,27,"/>mis</wi>
-<wi type="G" value="4487,28,">palabras</wi>. </t>
+<wi type="G" value="3450,29,">mis</wi>
+<wi type="G" value="4487,28,"><wi type="G" value="3588,27,"/>palabras</wi>. </t>
 </sv>
 
 <sv id="Hechos-2-15">
@@ -1077,8 +1077,8 @@ Your sons and your daughters will prophesy.
 <t xml:lang="es"><wi type="G" value="2532,18,"/><wi type="G" value="5216,22,">Sus</wi>
 <wi type="G" value="5207,21,"><wi type="G" value="3588,20,"/>hijos</wi>
 <wi type="G" value="2532,23,">y</wi>
-<wi type="G" value="5216,26,"><wi type="G" value="3588,24,"/>sus</wi>
-<wi type="G" value="2364,25,">hijas</wi>
+<wi type="G" value="5216,26,">sus</wi>
+<wi type="G" value="2364,25,"><wi type="G" value="3588,24,"/>hijas</wi>
 <wi type="G" value="4395,19,">profetizarán</wi>. </t>
 <cl/>
 Your young men will see visions.
@@ -1099,18 +1099,18 @@ Yes, and on my servants and
 <t xml:lang="es"><wi type="G" value="2532,1,">Y</wi>
 <wi type="G" value="1065,2,">en verdad</wi>,
 <wi type="G" value="1909,3,">sobre</wi>
-<wi type="G" value="3450,6,"><wi type="G" value="3588,4,"/>mis</wi>
-<wi type="G" value="1401,5,">servidores</wi>
+<wi type="G" value="3450,6,">mis</wi>
+<wi type="G" value="1401,5,"><wi type="G" value="3588,4,"/>servidores</wi>
 <wi type="G" value="2532,7,">y</wi> </t>
 <cl/>
 on my handmaidens in those days,
 <t xml:lang="es">
 <wi type="G" value="1909,8,">sobre</wi>
-<wi type="G" value="3450,11,"><wi type="G" value="3588,9,"/>mis</wi>
-<wi type="G" value="1399,10,">servidoras</wi>
+<wi type="G" value="3450,11,">mis</wi>
+<wi type="G" value="1399,10,"><wi type="G" value="3588,9,"/>servidoras</wi>
 <wi type="G" value="1722,12,">en</wi>
-<wi type="G" value="1565,15,"><wi type="G" value="3588,13,"/>esos</wi>
-<wi type="G" value="2250,14,">días</wi>, </t>
+<wi type="G" value="1565,15,">esos</wi>
+<wi type="G" value="2250,14,"><wi type="G" value="3588,13,"/>días</wi>, </t>
 <cl/>
 I will pour out my Spirit, and they will prophesy.
 <t xml:lang="es"><wi type="G" value="1632,16,">derramaré</wi>
@@ -1178,8 +1178,8 @@ explicitamente `pπρίν ἤ´ y en particular con referencia a Hechos 2:20.
 <t xml:lang="es">
 <wi type="G" value="2064,13,">llegue</wi>
 <wi type="G" value="3588,14,">el</wi>
-<wi type="G" value="3173,18,">gran</wi>
-<wi type="G" value="2532,19,"><wi type="G" value="3588,17,"/>y</wi>
+<wi type="G" value="3173,18,"><wi type="G" value="3588,17,"/>gran</wi>
+<wi type="G" value="2532,19,">y</wi>
 <wi type="G" value="2016,20,">glorioso</wi>
 <wi type="G" value="2250,15,">día</wi>
 <wi type="G" value="2962,16,">del Señor</wi>. </t>
@@ -1209,8 +1209,8 @@ midst of you, even as you yourselves know,
 <t xml:lang="es">«<wi type="G" value="435,1,">Hombres</wi>
 <wi type="G" value="2475,2,">de Israel</wi>,
 ¡<wi type="G" value="191,3,">escuchen</wi>
-<wi type="G" value="5128,6,"><wi type="G" value="3588,4,"/>estas</wi>
-<wi type="G" value="3056,5,">palabras</wi>!
+<wi type="G" value="5128,6,">estas</wi>
+<wi type="G" value="3056,5,"><wi type="G" value="3588,4,"/>palabras</wi>!
 <wi type="G" value="2424,7,">Jesús</wi>
 <wi type="G" value="3588,8,">de</wi>
 <wi type="G" value="3480,9,">Nazaret</wi>,
@@ -1318,17 +1318,17 @@ For he is on my right hand, that I should not be moved.
 Therefore my heart was glad, and my tongue rejoiced.
 <t xml:lang="es"><wi type="G" value="1223,1,">Así que</wi>
 <wi type="G" value="5124,2,"/><wi type="G" value="3450,6,">mi</wi>
-<wi type="G" value="2588,5,">corazón</wi>
-<wi type="G" value="2165,3,"><wi type="G" value="3588,4,"/>se alegró</wi>
+<wi type="G" value="2588,5,"><wi type="G" value="3588,4,"/>corazón</wi>
+<wi type="G" value="2165,3,">se alegró</wi>
 <wi type="G" value="2532,7,">y</wi>
-<wi type="G" value="3450,11,"><wi type="G" value="3588,9,"/>mi</wi>
-<wi type="G" value="1100,10,">lengua</wi>
+<wi type="G" value="3450,11,">mi</wi>
+<wi type="G" value="1100,10,"><wi type="G" value="3588,9,"/>lengua</wi>
 <wi type="G" value="21,8,">se regocijó</wi>. </t>
 <cl/>
 Moreover my flesh also will dwell in hope;
 <t xml:lang="es"><wi type="G" value="2089,12,">Además</wi>
-<wi type="G" value="3450,17,"><wi type="G" value="3588,15,"/>mi</wi>
-<wi type="G" value="4561,16,">carne</wi>
+<wi type="G" value="3450,17,">mi</wi>
+<wi type="G" value="4561,16,"><wi type="G" value="3588,15,"/>carne</wi>
 <wi type="G" value="1161,13,">también</wi>
 <wi type="G" value="2532,14,"/>
 </t>
@@ -1345,10 +1345,10 @@ Moreover my flesh also will dwell in hope;
 Because you will not leave my soul in Hades,
 <t xml:lang="es"><wi type="G" value="3754,1,">Porque</wi>
 <wi type="G" value="1459,3,">tu</wi>
-<wi type="G" value="3756,2,"><wi type="G" value="3588,4,"/>no</wi>
+<wi type="G" value="3756,2,">no</wi>
 <wi type="GC" value="3">dejarás</wi>
 <wi type="G" value="3450,6,">mi</wi>
-<wi type="G" value="5590,5,">alma</wi>
+<wi type="G" value="5590,5,"><wi type="G" value="3588,4,"/>alma</wi>
 <wi type="G" value="1519,7,">en</wi>
 <wi type="G" value="86,8,">el infierno</wi>, </t>
 <cl/>
@@ -1401,14 +1401,14 @@ died and was buried, and his tomb is with us to this day.
 <wi type="G" value="2532,16,">y</wi>
 <wi type="G" value="2290,17,">fue sepultado</wi>,
 <wi type="G" value="2532,18,">y</wi>
-<wi type="G" value="846,21,"><wi type="G" value="3588,19,"/>su</wi>
-<wi type="G" value="3418,20,">tumba</wi>
+<wi type="G" value="846,21,">su</wi>
+<wi type="G" value="3418,20,"><wi type="G" value="3588,19,"/>tumba</wi>
 <wi type="G" value="2076,22,">está</wi>
 <wi type="G" value="1722,23,">con</wi>
 <wi type="G" value="2254,24,">nosotros</wi>
 <wi type="G" value="891,25,">hasta</wi>
-<wi type="G" value="3778,28,"><wi type="G" value="3588,26,"/>este</wi>
-<wi type="G" value="2250,27,">día</wi>. </t>
+<wi type="G" value="3778,28,">este</wi>
+<wi type="G" value="2250,27,"><wi type="G" value="3588,26,"/>día</wi>. </t>
 </sv>
 
 <sv id="Hechos-2-30">
@@ -1422,9 +1422,9 @@ to sit on his throne,
 <wi type="G" value="2532,4,">y</wi>
 <wi type="G" value="1492,5,">sabiendo</wi>
 <wi type="G" value="3754,6,">que</wi>
-<wi type="G" value="2316,11,">Dios</wi>
+<wi type="G" value="2316,11,"><wi type="G" value="3588,10,"/>Dios</wi>
 <wi type="G" value="846,9,">le</wi>
-<wi type="G" value="3660,8,"><wi type="G" value="3588,10,"/>había afirmado</wi> con
+<wi type="G" value="3660,8,">había afirmado</wi> con
 <wi type="G" value="3727,7,">un juramento</wi>
 que
 <wi type="G" value="1537,12,">del</wi>
@@ -1466,8 +1466,8 @@ decay.
 <wi type="G" value="1519,14,">en</wi>
 <wi type="G" value="86,15,">el infierno</wi>,
 <wi type="G" value="3761,16,">ni</wi>
-<wi type="G" value="846,19,"><wi type="G" value="3588,17,"/>Su</wi>
-<wi type="G" value="4561,18,">carne</wi>
+<wi type="G" value="846,19,">Su</wi>
+<wi type="G" value="4561,18,"><wi type="G" value="3588,17,"/>carne</wi>
 <wi type="G" value="1492,20,">vería</wi>
 <wi type="G" value="1312,21,">corrupción</wi>. </t>
 </sv>
@@ -1645,8 +1645,8 @@ will call to himself.»
 <wi type="G" value="3588,4,">la</wi>
 <wi type="G" value="1860,5,">promesa</wi>,
 <wi type="G" value="2532,6,">y</wi> para
-<wi type="G" value="5216,9,"><wi type="G" value="3588,7,"/>sus</wi>
-<wi type="G" value="5043,8,">hijos</wi>,
+<wi type="G" value="5216,9,">sus</wi>
+<wi type="G" value="5043,8,"><wi type="G" value="3588,7,"/>hijos</wi>,
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="3956,11,">para todos</wi>
 <wi type="G" value="3588,12,">los que</wi>
@@ -1654,8 +1654,8 @@ will call to himself.»
 <wi type="G" value="3112,14,">lejos</wi>,
 <wi type="G" value="3745,15,">tantos como</wi>
 <wi type="G" value="302,16,"/><wi type="G" value="2962,18,">el Señor</wi>
-<wi type="G" value="2257,21,"><wi type="G" value="3588,19,"/>nuestro</wi>
-<wi type="G" value="2316,20,">Dios</wi> </t>
+<wi type="G" value="2257,21,">nuestro</wi>
+<wi type="G" value="2316,20,"><wi type="G" value="3588,19,"/>Dios</wi> </t>
 <rb xml:lang="es"><wi type="G" value="4341,17,">llame</wi>.»<rf>
 <citebib id="WEB"/> dice `llame hacía si.´
 </rf></rb>
@@ -1676,9 +1676,9 @@ los <wi type="G" value="3870,7,">exhortó</wi>,
 <wi type="G" value="3004,8,">diciendo</wi>,
 «¡<wi type="G" value="4982,9,">Salvense</wi> ustedes
 <wi type="G" value="575,10,">de</wi>
-<wi type="G" value="3778,15,"><wi type="G" value="3588,11,"/>esta</wi>
+<wi type="G" value="3778,15,">esta</wi>
 <wi type="G" value="4646,14,"><wi type="G" value="3588,13,"/>torcida</wi>
-<wi type="G" value="1074,12,">generación</wi>!» </t>
+<wi type="G" value="1074,12,"><wi type="G" value="3588,11,"/>generación</wi>!» </t>
 </sv></cm>
 <cm>
 
@@ -1830,11 +1830,11 @@ participio.
 <sv id="Hechos-3-1">
 Peter and John were going up into the temple at the hour of prayer,
 <t xml:lang="es"><wi type="G" value="1161,4,"/><wi type="G" value="4074,5,">Pedro</wi>
-<wi type="G" value="846,3,"/><wi type="G" value="2532,6,">y</wi>
+<wi type="G" value="846,3,"><wi type="G" value="3588,2,"/></wi><wi type="G" value="2532,6,">y</wi>
 <wi type="G" value="2491,7,">Juan</wi>
 <wi type="G" value="305,8,">subían</wi>
 <wi type="G" value="1909,1,">juntos</wi>
-<wi type="G" value="1519,9,"><wi type="G" value="3588,2,"/>al</wi>
+<wi type="G" value="1519,9,">al</wi>
 <wi type="G" value="2411,11,"><wi type="G" value="3588,10,"/>templo</wi>
 <wi type="G" value="1909,12,">a</wi>
 <wi type="G" value="3588,13,">la</wi>
@@ -2132,8 +2132,8 @@ and denied in the presence of Pilate, when he had determined to release him.
 <wi type="G" value="2257,12,">nuestros</wi>
 <wi type="G" value="3962,11,">padres</wi>
 <wi type="G" value="1392,13,">ha dado gloria</wi> a
-<wi type="G" value="846,16,"><wi type="G" value="3588,14,"/>su</wi> </t>
-<rb xml:lang="es"><wi type="G" value="3816,15,">Hijo</wi><rf>
+<wi type="G" value="846,16,">su</wi> </t>
+<rb xml:lang="es"><wi type="G" value="3816,15,"><wi type="G" value="3588,14,"/>Hijo</wi><rf>
 <citebib id="WEB"/> dice `Siervo,´ <citebib id="SE"/> y <citebib id="KJV2003"/> dicen `Hijo,´ según <citebib id="Thayer-BLB"/> la palabra griega
 `παῖς´ se traduce tanto como niño o niña, o como siervo.
 </rf></rb>
@@ -2171,9 +2171,9 @@ Holy and Righteous One, and asked for a murderer to be granted to you,
 <sv id="Hechos-3-15">
 and killed the Prince of life, whom God raised from the dead, to which
 we are witnesses.
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>y</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">y</wi>
 <wi type="G" value="615,6,">mataron</wi> al </t>
-<rb xml:lang="es"><wi type="G" value="747,3,">Príncipe</wi>
+<rb xml:lang="es"><wi type="G" value="747,3,"><wi type="G" value="3588,1,"/>Príncipe</wi>
 <wi type="G" value="3588,4,">de la</wi>
 <wi type="G" value="2222,5,">vida</wi><rf>
 <citebib id="DieBibel"/> dice `Iniciador de la vida,´ <citebib id="SE"/> dice `autor de la vida,´ <citebib id="DiosHablaHoy"/> dice `al
@@ -2203,14 +2203,14 @@ given him this perfect soundness in the presence of you all.
 <wi type="G" value="846,7,">su</wi>
 <wi type="G" value="3686,6,">nombre</wi>,
 <wi type="G" value="846,16,">su</wi>
-<wi type="G" value="3686,15,">nombre</wi>
+<wi type="G" value="3686,15,"><wi type="G" value="3588,14,"/>nombre</wi>
 <wi type="G" value="4732,13,">ha hecho fuerte</wi> a
 <wi type="G" value="5126,8,">este hombre</wi>,
 <wi type="G" value="3739,9,">a quien</wi>
 <wi type="G" value="2334,10,">ustedes ven</wi>
 <wi type="G" value="2532,11,">y</wi>
 <wi type="G" value="1492,12,">conocen</wi>.
-<wi type="G" value="2532,17,"><wi type="G" value="3588,14,"/>Si</wi>,
+<wi type="G" value="2532,17,">Si</wi>,
 <wi type="G" value="3588,18,">la</wi>
 <wi type="G" value="4102,19,">fe</wi>
 <wi type="G" value="3588,20,">que</wi> </t>
@@ -2249,8 +2249,8 @@ as did also your rulers.
 <wi type="G" value="52,7,">ignorancia</wi>,
 <wi type="G" value="5618,9,">como</wi>
 <wi type="G" value="2532,10,">también</wi>
-<wi type="G" value="5216,13,"><wi type="G" value="3588,11,"/>sus</wi>
-<wi type="G" value="758,12,">dirigentes</wi>. </t>
+<wi type="G" value="5216,13,">sus</wi>
+<wi type="G" value="758,12,"><wi type="G" value="3588,11,"/>dirigentes</wi>. </t>
 </sv>
 
 <sv id="Hechos-3-18">
@@ -2264,8 +2264,8 @@ that Christ should suffer, he thus fulfilled.
 <wi type="G" value="1223,6,">por</wi>
 <wi type="G" value="4750,7,">boca</wi>
 <wi type="G" value="3956,8,">de todos</wi>
-<wi type="G" value="846,11,"><wi type="G" value="3588,9,"/>sus</wi>
-<wi type="G" value="4396,10,">profetas</wi>,
+<wi type="G" value="846,11,">sus</wi>
+<wi type="G" value="4396,10,"><wi type="G" value="3588,9,"/>profetas</wi>,
 <wi type="G" value="3958,12,">que</wi>
 <wi type="G" value="5547,14,"><wi type="G" value="3588,13,"/>Cristo</wi>
 <wi type="GC" value="12">sufriría</wi>, </t>
@@ -2286,9 +2286,9 @@ presence of the Lord,
 <wi type="G" value="2532,3,">y</wi>
 <wi type="G" value="1994,4,">conviertanse</wi>,
 <wi type="G" value="1519,5,">para que</wi>
-<wi type="G" value="5216,8,"><wi type="G" value="3588,6,"/>sus</wi>
+<wi type="G" value="5216,8,">sus</wi>
 <wi type="G" value="266,10,"><wi type="G" value="3588,9,"/>pecados</wi>
-<wi type="G" value="1813,7,">puedan ser cancelados</wi>, </t>
+<wi type="G" value="1813,7,"><wi type="G" value="3588,6,"/>puedan ser cancelados</wi>, </t>
 <rb xml:lang="es"><wi type="G" value="3704,11,">y así</wi>
 <wi type="G" value="2064,13,">puedan llegar</wi>
 <wi type="G" value="302,12,"/><wi type="G" value="2540,14,">momentos</wi>
@@ -2400,8 +2400,8 @@ not listen to that prophet will be utterly destroyed from among the people.´
 <wi type="G" value="3748,5,">que</wi>
 <wi type="G" value="3361,7,">no</wi>
 <wi type="G" value="191,8,">escuche</wi> a
-<wi type="G" value="1565,11,"><wi type="G" value="3588,9,"/>ese</wi>
-<wi type="G" value="4396,10,">profeta</wi>
+<wi type="G" value="1565,11,">ese</wi>
+<wi type="G" value="4396,10,"><wi type="G" value="3588,9,"/>profeta</wi>
 </t>
 <rb xml:lang="es"><wi type="G" value="1842,12,">será destruida</wi><rf>
 <citebib id="SE"/> dice `desarraigada.´
@@ -2426,8 +2426,8 @@ many as have spoken, they also told of these days.
 <wi type="G" value="3745,11,">tantos</wi>
 <wi type="G" value="2980,12,">como han hablado</wi>,
 <wi type="G" value="2532,13,"/><wi type="G" value="4293,14,">han anunciado</wi>
-<wi type="G" value="3778,17,"><wi type="G" value="3588,15,"/>estos</wi>
-<wi type="G" value="2250,16,">días</wi>. </t>
+<wi type="G" value="3778,17,">estos</wi>
+<wi type="G" value="2250,16,"><wi type="G" value="3588,15,"/>días</wi>. </t>
 </sv>
 
 <sv id="Hechos-3-25">
@@ -2444,18 +2444,18 @@ be blessed.´
 <wi type="G" value="3588,7,">de la</wi>
 <wi type="G" value="1242,8,">alianza</wi>
 <wi type="G" value="3739,9,">que</wi>
-<wi type="G" value="2316,12,">Dios</wi>
+<wi type="G" value="2316,12,"><wi type="G" value="3588,11,"/>Dios</wi>
 <wi type="G" value="1303,10,">hizo</wi>
-<wi type="G" value="4314,13,"><wi type="G" value="3588,11,"/>con</wi>
-<wi type="G" value="2257,16,"><wi type="G" value="3588,14,"/>nuestros</wi>
-<wi type="G" value="3962,15,">padres</wi>,
+<wi type="G" value="4314,13,">con</wi>
+<wi type="G" value="2257,16,">nuestros</wi>
+<wi type="G" value="3962,15,"><wi type="G" value="3588,14,"/>padres</wi>,
 <wi type="G" value="3004,17,">diciéndole</wi>
 <wi type="G" value="4314,18,">a</wi>
 <wi type="G" value="11,19,">Abraham</wi>
 `<wi type="G" value="2532,20,">Y</wi> en
 <wi type="G" value="4675,23,">tu</wi>
-<wi type="G" value="4690,22,">semilla</wi>
-<wi type="G" value="1757,24,"><wi type="G" value="3588,21,"/>serán bendecidas</wi>
+<wi type="G" value="4690,22,"><wi type="G" value="3588,21,"/>semilla</wi>
+<wi type="G" value="1757,24,">serán bendecidas</wi>
 <wi type="G" value="3956,25,">todas</wi>
 <wi type="G" value="3588,26,">las</wi>
 <wi type="G" value="3965,27,">familias</wi>
@@ -2475,8 +2475,8 @@ wickedness.»
 primero,´ <citebib id="KJV2003"/> dice `Para ustedes primero Dios ha levantado a su Hijo Jesús.´
 </rf></rb>
 <t xml:lang="es">
- a <wi type="G" value="846,8,"><wi type="G" value="3588,6,"/>su</wi> </t>
-<rb xml:lang="es"><wi type="G" value="3816,7,">Hijo</wi><rf>
+ a <wi type="G" value="846,8,">su</wi> </t>
+<rb xml:lang="es"><wi type="G" value="3816,7,"><wi type="G" value="3588,6,"/>Hijo</wi><rf>
 <citebib id="WEB"/> dice `siervo,´ <citebib id="KJV2003"/> dice `Hijo,´ según <citebib id="Thayer-BLB"/> la palabra griega `παῖς´ puede
 traducirse niño, niña o siervo.
 </rf></rb>
@@ -2543,9 +2543,9 @@ They laid hands on them, and put them in custody until the next day,
 for it was now evening.
 <t xml:lang="es"><wi type="G" value="2532,1,">Y</wi>
 <wi type="G" value="1911,2,">pusieron</wi> sus
-<wi type="G" value="5495,5,">manos</wi>
+<wi type="G" value="5495,5,"><wi type="G" value="3588,4,"/>manos</wi>
 <wi type="G" value="846,3,">sobre ellos</wi>
-<wi type="G" value="2532,6,"><wi type="G" value="3588,4,"/>y</wi> los
+<wi type="G" value="2532,6,">y</wi> los
 <wi type="G" value="5087,7,">dejaron</wi>
 <wi type="G" value="1519,8,">en</wi>
 <wi type="G" value="5084,9,">custodia</wi>
@@ -2730,14 +2730,14 @@ fue <wi type="G" value="1722,11,">en</wi>
 He is `the stone which was regarded as worthless by you, the builders,
 which has become the head of the corner.´
 <rb xml:lang="es"><wi type="G" value="3778,1,">Este</wi>
-<wi type="G" value="2076,2,"><wi type="G" value="3588,5,"/>es</wi>
+<wi type="G" value="2076,2,">es</wi>
 `<wi type="G" value="3588,3,">la</wi>
 <wi type="G" value="3037,4,">piedra</wi><rf>
 <citebib id="WEB"/> dice `Él es la piedra,´ <citebib id="KJV2003"/> dice `Este es la piedra,´ según <citebib id="Thayer-BLB"/> la
 palabra griega `οὗτος´ se traduce como este, estos, aunque muestra que en
 algunos casos se ha traducido como ella, ellos, él, el mismo.
 </rf></rb>
-<t xml:lang="es"> <wi type="G" value="1848,6,">despreciada</wi>
+<t xml:lang="es"> <wi type="G" value="1848,6,"><wi type="G" value="3588,5,"/>despreciada</wi>
 <wi type="G" value="5259,7,">por</wi>
 <wi type="G" value="5216,8,">ustedes</wi>,
 <wi type="G" value="3618,10,"><wi type="G" value="3588,9,"/>edificadores</wi>,
@@ -2758,7 +2758,7 @@ neither is there any other name under heaven, that is given among men, by
 which we must be saved!»
 <t xml:lang="es"><wi type="G" value="3777,9,">No</wi>
 <wi type="G" value="2532,1,"/> <wi type="G" value="3756,2,"/><wi type="G" value="2076,3,">hay</wi> </t>
-<rb xml:lang="es"><wi type="G" value="4991,8,">salvación</wi><rf>
+<rb xml:lang="es"><wi type="G" value="4991,8,"><wi type="G" value="3588,7,"/>salvación</wi><rf>
 <citebib id="SE"/> dice `salud.´
 </rf></rb>
 <t xml:lang="es">
@@ -2766,7 +2766,7 @@ which we must be saved!»
 <wi type="G" value="243,5,">ningún otro</wi>,
 <wi type="G" value="1063,10,">pues</wi>
 <wi type="G" value="3762,6,">no</wi>
-<wi type="G" value="2076,12,"><wi type="G" value="3588,7,"/>hay</wi>
+<wi type="G" value="2076,12,">hay</wi>
 <wi type="G" value="2087,13,">otro</wi>
 <wi type="G" value="3686,11,">nombre</wi>
 <wi type="G" value="5259,14,">bajo</wi>
@@ -2854,8 +2854,8 @@ notable miracle has been done through them, as can be plainly seen by all who
 dwell in Jerusalem, and we can´t deny it.
 <t xml:lang="es"><wi type="G" value="3004,1,">diciendo</wi>, «¿<wi type="G" value="5101,2,">Qué</wi>
 <wi type="G" value="4160,3,">hacemos</wi> con
-<wi type="G" value="5125,6,"><wi type="G" value="3588,4,"/>estos</wi>
-<wi type="G" value="444,5,">hombres</wi>?
+<wi type="G" value="5125,6,">estos</wi>
+<wi type="G" value="444,5,"><wi type="G" value="3588,4,"/>hombres</wi>?
 <wi type="G" value="1063,9,">Pues</wi>
 <wi type="G" value="3754,7,"/><wi type="G" value="3303,8,">de hecho</wi>
 <wi type="G" value="1223,13,">por</wi>
@@ -2893,8 +2893,8 @@ speak to anyone in this name.»
 <wi type="G" value="2980,14,">hablen</wi> a
 <wi type="G" value="444,20,">hombre alguno</wi>
 <wi type="G" value="1909,15,">en</wi>
-<wi type="G" value="5129,18,"><wi type="G" value="3588,16,"/>este</wi>
-<wi type="G" value="3686,17,">Nombre</wi>.» </t>
+<wi type="G" value="5129,18,">este</wi>
+<wi type="G" value="3686,17,"><wi type="G" value="3588,16,"/>Nombre</wi>.» </t>
 </sv>
 
 <sv id="Hechos-4-18">
@@ -2921,8 +2921,8 @@ to speak at all nor teach in the name of Jesus.
 <sv id="Hechos-4-19">
 But Peter and John answered them, «Whether it is right in the sight of
 God to listen to you rather than to God, judge for yourselves,
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="4074,3,">Pedro</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="4074,3,"><wi type="G" value="3588,1,"/>Pedro</wi>
 <wi type="G" value="2532,4,">y</wi>
 <wi type="G" value="2491,5,">Juan</wi>
 <wi type="G" value="4314,7,"/><wi type="G" value="846,8,">les</wi>
@@ -2994,8 +2994,8 @@ performed was more than forty years old.
 <wi type="G" value="1909,8,">en</wi>
 <wi type="G" value="3739,9,">quien</wi>
 <wi type="G" value="1096,10,">se realizó</wi>
-<wi type="G" value="5124,13,"><wi type="G" value="3588,11,"/>este</wi>
-<wi type="G" value="4592,12,"><wi type="G" value="3588,14,"/>milagro</wi>
+<wi type="G" value="5124,13,">este</wi>
+<wi type="G" value="4592,12,"><wi type="G" value="3588,11,"/><wi type="G" value="3588,14,"/>milagro</wi>
 <wi type="G" value="2392,15,">de sanidad</wi>
 <wi type="G" value="2258,3,">era</wi>  de
 <wi type="G" value="4119,4,">más</wi>
@@ -3128,8 +3128,8 @@ reunirse o juntarse está conjugado en aoristo, pasivo, indicativo.
 <cl/>
 Against the Lord, and against his
 <t xml:lang="es">
-<wi type="G" value="1909,10,"><wi type="G" value="3588,11,"/>en</wi>
-<wi type="G" value="846,12,"/><wi type="G" value="2596,13,">contra</wi>
+<wi type="G" value="1909,10,">en</wi>
+<wi type="G" value="846,12,"><wi type="G" value="3588,11,"/></wi><wi type="G" value="2596,13,">contra</wi>
 <wi type="G" value="3588,14,">del</wi>
 <wi type="G" value="2962,15,">Señor</wi>,
 <wi type="G" value="2532,16,">y</wi>
@@ -3154,8 +3154,8 @@ Israel, were gathered together
 <wi type="G" value="225,4,">en verdad</wi>, en esta ciudad,
 <wi type="G" value="4863,1,">se unieron</wi>
 <wi type="G" value="1909,3,"/><wi type="G" value="1909,5,">contra</wi>
-<wi type="G" value="4675,9,"><wi type="G" value="3588,6,"/>tu</wi>
-<wi type="G" value="40,7,">santo</wi> </t>
+<wi type="G" value="4675,9,">tu</wi>
+<wi type="G" value="40,7,"><wi type="G" value="3588,6,"/>santo</wi> </t>
 <rb xml:lang="es"><wi type="G" value="3816,8,">Siervo</wi><rf>
 <citebib id="WEB"/> dice `siervo,´ <citebib id="KJV2003"/> dice `niño,´ la palabra griega `παῖς´ según <citebib id="Thayer-BLB"/> puede
 traducirse como `niño, niña, niños, siervo, esclavo´ en varias partes de <citebib id="KJV2003"/> se
@@ -3181,11 +3181,11 @@ traduce como hijo.
 to do whatever your hand and your council foreordained to happen.
 <t xml:lang="es"><wi type="G" value="4160,1,">para hacer</wi>
 <wi type="G" value="3745,2,">lo que</wi>
-<wi type="G" value="4675,5,"><wi type="G" value="3588,3,"/>tu</wi>
-<wi type="G" value="5495,4,">mano</wi>
+<wi type="G" value="4675,5,">tu</wi>
+<wi type="G" value="5495,4,"><wi type="G" value="3588,3,"/>mano</wi>
 <wi type="G" value="2532,6,">y</wi>
-<wi type="G" value="4675,9,"><wi type="G" value="3588,7,"/>tu</wi>
-<wi type="G" value="1012,8,">concejo</wi>
+<wi type="G" value="4675,9,">tu</wi>
+<wi type="G" value="1012,8,"><wi type="G" value="3588,7,"/>concejo</wi>
 <wi type="G" value="4309,10,">habían predispuesto</wi>
 <wi type="G" value="1096,11,">que ocurriera</wi>. </t>
 </sv>
@@ -3197,8 +3197,8 @@ grant to your servants to speak your word with all boldness,
 <wi type="G" value="3568,3,"><wi type="G" value="3588,2,"/>ahora</wi>,
 <wi type="G" value="2962,4,">Señor</wi>,
 <wi type="G" value="1896,5,">mira</wi>
-<wi type="G" value="1909,6,"/> <wi type="G" value="846,9,"><wi type="G" value="3588,7,"/>sus</wi>
-<wi type="G" value="547,8,">amenazas</wi>,
+<wi type="G" value="1909,6,"/> <wi type="G" value="846,9,">sus</wi>
+<wi type="G" value="547,8,"><wi type="G" value="3588,7,"/>amenazas</wi>,
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="1325,11,">concede</wi>
 <wi type="G" value="3588,12,">a</wi>
@@ -3206,8 +3206,8 @@ grant to your servants to speak your word with all boldness,
 <wi type="G" value="1401,13,">siervos</wi>
 <wi type="G" value="3326,15,">que</wi>
 <wi type="G" value="2980,18,">puedan hablar</wi>
-<wi type="G" value="4675,21,"><wi type="G" value="3588,19,"/>tu</wi>
-<wi type="G" value="3056,20,">palabra</wi> con </t>
+<wi type="G" value="4675,21,">tu</wi>
+<wi type="G" value="3056,20,"><wi type="G" value="3588,19,"/>palabra</wi> con </t>
 <rb xml:lang="es"><wi type="G" value="3956,17,">toda</wi>
 <wi type="G" value="3954,16,">valentía</wi><rf>
 <citebib id="SE"/> dice `toda confianza.´
@@ -3221,8 +3221,8 @@ stretch out your hand to heal; and that signs and wonders may be done through
 the name of your holy Servant Jesus.»
 <rb xml:lang="es"><wi type="G" value="1722,1,">mientras</wi>
 <wi type="G" value="1614,6,"><wi type="G" value="3588,2,"/>extiendes</wi>
-<wi type="G" value="4675,5,"><wi type="G" value="3588,3,"/>tu</wi>
-<wi type="G" value="5495,4,">mano</wi><rf>
+<wi type="G" value="4675,5,">tu</wi>
+<wi type="G" value="5495,4,"><wi type="G" value="3588,3,"/>mano</wi><rf>
 <citebib id="WEB"/> dice `mientras extiendes tu mano,´ <citebib id="Gideons"/> dice `estira tu mano.´
 </rf></rb>
 <t xml:lang="es">
@@ -3282,8 +3282,8 @@ possessed was his own, but they had all things in common.
 <wi type="G" value="1520,12,">de un</wi>
 <wi type="G" value="2588,8,"><wi type="G" value="3588,7,"/>corazón</wi>
 <wi type="G" value="2532,9,">y</wi>
-<wi type="G" value="2532,13,"><wi type="G" value="3588,10,"/>un</wi>
-<wi type="G" value="5590,11,">alma</wi>.
+<wi type="G" value="2532,13,">un</wi>
+<wi type="G" value="5590,11,"><wi type="G" value="3588,10,"/>alma</wi>.
 <wi type="G" value="3761,14,"><wi type="G" value="5100,16,">Ninguno</wi></wi>
 <wi type="G" value="1520,15,"/><wi type="G" value="3004,20,">proclamaba</wi>
 <wi type="G" value="3588,17,">que</wi>
@@ -3438,8 +3438,8 @@ and kept back part of the price, his wife also being aware
 of it, and brought a certain part, and laid it at the apostles´ feet.
 <t xml:lang="es"><wi type="G" value="2532,1,">y</wi>
 <wi type="G" value="3557,2,">retuvo</wi> parte
-<wi type="G" value="575,3,"><wi type="G" value="3588,4,"/>del</wi>
-<wi type="G" value="5092,5,">precio</wi>,
+<wi type="G" value="575,3,">del</wi>
+<wi type="G" value="5092,5,"><wi type="G" value="3588,4,"/>precio</wi>,
 <wi type="G" value="4894,6,">estando</wi>
 <wi type="G" value="2532,7,">también</wi>
 <wi type="G" value="846,10,">su</wi>
@@ -3467,8 +3467,8 @@ Holy Spirit, and to keep back part of the price of the land?
 ¿<wi type="G" value="5101,6,">por qué</wi>
 <wi type="G" value="4137,7,">llenó</wi>
 <wi type="G" value="4567,9,"><wi type="G" value="3588,8,"/>Satanás</wi>
-<wi type="G" value="4675,12,"><wi type="G" value="3588,10,"/>tu</wi>
-<wi type="G" value="2588,11,">corazón</wi>
+<wi type="G" value="4675,12,">tu</wi>
+<wi type="G" value="2588,11,"><wi type="G" value="3588,10,"/>corazón</wi>
 <wi type="G" value="5574,13,">para mentirle</wi>
 <wi type="G" value="4571,14,"/><wi type="G" value="3588,15,">al</wi>
 <wi type="G" value="4151,16,">Espíritu</wi>
@@ -3498,11 +3498,11 @@ haven´t lied to men, but to God.»
 <wi type="G" value="1849,10,">potestad</wi>?
 ¿<wi type="G" value="5101,12,">Por qué</wi>
 <wi type="G" value="3754,13,"/><wi type="G" value="5087,14,">has concebido</wi>
-<wi type="G" value="4229,20,">algo</wi>
+<wi type="G" value="4229,20,"><wi type="G" value="3588,19,"/>algo</wi>
 <wi type="G" value="5124,21,">así</wi>
 <wi type="G" value="1722,15,">en</wi>
-<wi type="G" value="4675,18,"><wi type="G" value="3588,16,"/>tu</wi>
-<wi type="G" value="2588,17,"><wi type="G" value="3588,19,"/>corazón</wi>?
+<wi type="G" value="4675,18,">tu</wi>
+<wi type="G" value="2588,17,"><wi type="G" value="3588,16,"/>corazón</wi>?
 <wi type="G" value="3756,22,">No</wi>
 <wi type="G" value="5574,23,">has mentido</wi>
 <wi type="G" value="444,24,">a hombres</wi>
@@ -3565,9 +3565,9 @@ knowing what had happened, came in.
 <sv id="Hechos-5-8">
 Peter answered her, «Tell me whether you
  sold the land for so much.»
-<t xml:lang="es"><wi type="G" value="1161,2,"/><wi type="G" value="4074,5,">Pedro</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,"/><wi type="G" value="4074,5,"><wi type="G" value="3588,4,"/>Pedro</wi>
 <wi type="G" value="846,3,">le</wi>
-<wi type="G" value="611,1,"><wi type="G" value="3588,4,"/>dijo</wi>,
+<wi type="G" value="611,1,">dijo</wi>,
 «<wi type="G" value="2036,6,"><wi type="G" value="3427,7,">Dime</wi></wi>
 <wi type="G" value="1487,8,">si</wi>
 <wi type="G" value="591,12,">vendieron</wi>
@@ -3588,8 +3588,8 @@ But Peter asked her, «How is it that you
  have agreed together to
 tempt the Spirit of the Lord? Behold, the feet of those who have buried your
 husband are at the door, and they will carry you out.»
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="4074,3,">Pedro</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="4074,3,"><wi type="G" value="3588,1,"/>Pedro</wi>
 <wi type="G" value="4314,5,"/><wi type="G" value="846,6,">le</wi>
 <wi type="G" value="2036,4,">dijo</wi>,
 «¿<wi type="G" value="5101,7,">Cómo es</wi>
@@ -3622,8 +3622,8 @@ and found her dead, and they carried her out and buried her by her husband.
 <t xml:lang="es"><wi type="G" value="1161,2,"/><wi type="G" value="4098,1,">Ella cayó</wi>
 <wi type="G" value="3916,3,">de inmediato</wi>
 <wi type="G" value="3844,4,">a</wi>
-<wi type="G" value="846,7,"><wi type="G" value="3588,5,"/>sus</wi>
-<wi type="G" value="4228,6,">pies</wi>
+<wi type="G" value="846,7,">sus</wi>
+<wi type="G" value="4228,6,"><wi type="G" value="3588,5,"/>pies</wi>
 <wi type="G" value="2532,8,">y</wi>
 <wi type="G" value="1634,9,">murió</wi>.
 <wi type="G" value="3588,12,">Los</wi>
@@ -3952,8 +3952,8 @@ become of this.
 <wi type="G" value="3588,16,">los</wi>
 <wi type="G" value="749,17,">jefes de los sacerdotes</wi>
 <wi type="G" value="191,3,">escucharon</wi>
-<wi type="G" value="5128,6,"><wi type="G" value="3588,4,"/>estas</wi>
-<wi type="G" value="3056,5,"><wi type="G" value="3588,7,"/>cosas</wi>, </t>
+<wi type="G" value="5128,6,">estas</wi>
+<wi type="G" value="3056,5,"><wi type="G" value="3588,4,"/><wi type="G" value="3588,7,"/>cosas</wi>, </t>
 <rb xml:lang="es"><wi type="G" value="1280,18,">dudaron</wi><rf>
 <citebib id="WEB"/> dice `quedaron perplejos,´ <citebib id="KJV2003"/> dice `dudaron,´ <citebib id="RV1960"/> dice `dudaban en que
 vendría a parar aquello,´ según <citebib id="Thayer-BLB"/> el verbo griego `διαπορέω´ puede traducirse
@@ -4114,9 +4114,9 @@ killed, hanging him on a tree.
 <sv id="Hechos-5-31">
 God exalted him with his right hand to be a Prince and a
 Savior, to give repentance to Israel, and remission of sins.
-<t xml:lang="es"><wi type="G" value="2316,3,">Dios</wi>
+<t xml:lang="es"><wi type="G" value="2316,3,"><wi type="G" value="3588,2,"/>Dios</wi>
 <wi type="G" value="5126,1,">lo</wi>
-<wi type="G" value="5312,7,"><wi type="G" value="3588,2,"/>exaltó</wi>
+<wi type="G" value="5312,7,">exaltó</wi>
 con
 <wi type="G" value="846,10,">su</wi>
 <wi type="G" value="1188,9,"><wi type="G" value="3588,8,"/>mano derecha</wi> para que fuera
@@ -4436,7 +4436,7 @@ because their widows were neglected in the daily service.
 <wi type="G" value="3588,14,">los</wi>
 <wi type="G" value="1445,15,">hebreos</wi>,
 <wi type="G" value="3754,16,">porque</wi>
-<wi type="G" value="846,25,"><wi type="G" value="3588,21,"/>sus</wi>
+<wi type="G" value="846,25,">sus</wi>
 <wi type="G" value="5503,24,"><wi type="G" value="3588,23,"/>viudas</wi>
 </t>
 <rb xml:lang="es"><wi type="G" value="3865,17,">eran ignoradas</wi><rf>
@@ -4445,7 +4445,7 @@ because their widows were neglected in the daily service.
 <t xml:lang="es"> <wi type="G" value="1722,18,">en</wi>
 <wi type="G" value="3588,19,">los</wi>
 <wi type="G" value="1248,20,">servicios</wi>
-<wi type="G" value="2522,22,">diarios</wi>.  </t>
+<wi type="G" value="2522,22,"><wi type="G" value="3588,21,"/>diarios</wi>.  </t>
 </sv>
 
 <sv id="Hechos-6-2">
@@ -5243,8 +5243,8 @@ de <wi type="G" value="2257,5,">nuestra</wi>
 <wi type="G" value="846,15,">sus</wi>
 <wi type="G" value="1025,14,"><wi type="G" value="3588,13,"/>bebes</wi>,
 <wi type="G" value="1519,16,">con el fin</wi> que
-<wi type="G" value="3361,18,"><wi type="G" value="3588,17,"/>no</wi>
-<wi type="G" value="2225,19,">sobrevivieran</wi><rf>
+<wi type="G" value="3361,18,">no</wi>
+<wi type="G" value="2225,19,"><wi type="G" value="3588,17,"/>sobrevivieran</wi><rf>
 <citebib id="SE"/> dice `a fin de que pusiesen en peligro de muerte sus niños, para que cesase
 la generación.´
 </rf></rb>
@@ -5494,8 +5494,8 @@ se cumplieron</wi>
 When
 Moses saw it, he wondered at the sight. As he came close to see, a voice of
 the Lord came to him,
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Cuando</wi>
-<wi type="G" value="3475,3,">Moisés</wi> la
+<t xml:lang="es"><wi type="G" value="1161,2,">Cuando</wi>
+<wi type="G" value="3475,3,"><wi type="G" value="3588,1,"/>Moisés</wi> la
 <wi type="G" value="1492,4,">vio</wi>,
 <wi type="G" value="2296,5,">se maravilló</wi> ante
 <wi type="G" value="3588,6,">lo que</wi>
@@ -5765,9 +5765,9 @@ don´t know what has become of him.´
 <wi type="G" value="3739,7,">para que</wi>
 <wi type="G" value="4313,8,">vayan delante</wi>
 <wi type="G" value="2257,9,">de nosotros</wi>,
-<wi type="G" value="1063,11,"><wi type="G" value="3588,10,"/>pues</wi>
+<wi type="G" value="1063,11,">pues</wi>
 de <wi type="G" value="3778,13,">este</wi>
-<wi type="G" value="3475,12,">Moisés</wi>,
+<wi type="G" value="3475,12,"><wi type="G" value="3588,10,"/>Moisés</wi>,
 <wi type="G" value="3739,14,">quien</wi>
 <wi type="G" value="2248,16,">nos</wi>
 <wi type="G" value="1806,15,">sacó</wi>
@@ -6407,11 +6407,11 @@ For unclean spirits came out of many of those who had
 them. They came out, crying with a loud voice. Many who had been paralyzed
 and lame were healed.
 <t xml:lang="es"><wi type="G" value="1063,2,">Pues</wi>
-<wi type="G" value="1831,10,"><wi type="G" value="3588,3,"/>salieron</wi>
+<wi type="G" value="1831,10,">salieron</wi>
 <wi type="G" value="4151,5,">espíritus</wi>
 <wi type="G" value="169,6,">impuros</wi>
 <wi type="G" value="4183,1,">de muchos</wi> que
-<wi type="G" value="2192,4,">estaban poseídos</wi>.
+<wi type="G" value="2192,4,"><wi type="G" value="3588,3,"/>estaban poseídos</wi>.
 Salieron, <wi type="G" value="994,7,">gritando</wi>
 <wi type="G" value="3173,8,">con fuerte</wi>
 <wi type="G" value="5456,9,">voz</wi>.
@@ -6532,8 +6532,8 @@ the name of Jesus Christ, they were baptized, both men and women.
 Simon
 himself also believed. Being baptized, he continued with Philip. Seeing signs
 and great miracles occuring, he was amazed.
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="4613,3,">Simón</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="4613,3,"><wi type="G" value="3588,1,"/>Simón</wi>
 <wi type="G" value="846,5,">mismo</wi>
 <wi type="G" value="2532,4,">también</wi>
 <wi type="G" value="4100,6,">creyó</wi>.
@@ -6638,7 +6638,7 @@ money,
 <wi type="G" value="3754,5,">que</wi>
 <wi type="G" value="3588,14,">el</wi>
 <wi type="G" value="4151,15,">Espíritu</wi>
-<wi type="G" value="40,17,">Santo</wi>
+<wi type="G" value="40,17,"><wi type="G" value="3588,16,"/>Santo</wi>
 <wi type="G" value="1325,13,">era dado</wi>
 <wi type="G" value="1223,6,">por</wi>
 <wi type="G" value="3588,7,">la</wi>
@@ -6647,7 +6647,7 @@ money,
 <wi type="G" value="5495,10,">manos</wi>
 <wi type="G" value="3588,11,">de los</wi>
 <wi type="G" value="652,12,">apóstoles</wi>,
-<wi type="G" value="846,19,"><wi type="G" value="3588,16,"/>les</wi>
+<wi type="G" value="846,19,">les</wi>
 <wi type="G" value="4374,18,">ofreció</wi>
 <wi type="G" value="5536,20,">dinero</wi>, </t>
 </sv>
@@ -6706,9 +6706,9 @@ isn´t right before God.
 <wi type="G" value="1722,7,">en</wi>
 <wi type="G" value="5129,10,">este</wi>
 <wi type="G" value="3056,9,"><wi type="G" value="3588,8,"/>asunto</wi>,
-<wi type="G" value="1063,12,"><wi type="G" value="3588,11,"/>pues</wi>
+<wi type="G" value="1063,12,">pues</wi>
 <wi type="G" value="4675,14,">tu</wi>
-<wi type="G" value="2588,13,">corazón</wi>
+<wi type="G" value="2588,13,"><wi type="G" value="3588,11,"/>corazón</wi>
 <wi type="G" value="3756,15,">no</wi>
 <wi type="G" value="2076,16,">es</wi>
 <wi type="G" value="2117,17,">correcto</wi>
@@ -6997,7 +6997,7 @@ In his humiliation, his judgment was taken away.
 <wi type="G" value="846,4,">su</wi>
 <wi type="G" value="5014,3,"><wi type="G" value="3588,2,"/>humillación</wi>,
 le <wi type="G" value="142,8,">fue retirado</wi>
-<wi type="G" value="846,7,"><wi type="G" value="3588,9,"/>Su</wi>
+<wi type="G" value="846,7,">Su</wi>
 <wi type="G" value="2920,6,"><wi type="G" value="3588,5,"/>juicio</wi>.
 <wi type="G" value="1161,10,"/> </t>
 <cl/>
@@ -7005,7 +7005,7 @@ Who will declare His generation?
 <t xml:lang="es">¿<wi type="G" value="5101,13,">Quién</wi>
 <wi type="G" value="1334,14,">declarará</wi>
 <wi type="G" value="846,12,">Su</wi>
-<wi type="G" value="1074,11,">generación</wi>? </t>
+<wi type="G" value="1074,11,"><wi type="G" value="3588,9,"/>generación</wi>? </t>
 <cl/>
 For his life is taken from the earth.»
 <t xml:lang="es"><wi type="G" value="3754,15,">Pues</wi>
@@ -7141,8 +7141,8 @@ the water, both Philip and the eunuch, and he baptized him.
 <wi type="G" value="2597,7,">descendieron</wi>
 <wi type="G" value="1519,9,"/><wi type="G" value="3588,10,">al</wi>
 <wi type="G" value="5204,11,">agua</wi>,
-<wi type="G" value="5037,13,"><wi type="G" value="3588,12,"/>tanto</wi>
-<wi type="G" value="5376,14,">Felipe</wi>
+<wi type="G" value="5037,13,">tanto</wi>
+<wi type="G" value="5376,14,"><wi type="G" value="3588,12,"/>Felipe</wi>
 <wi type="G" value="2532,15,">como</wi> el
 <wi type="G" value="2135,17,"><wi type="G" value="3588,16,"/>eunuco</wi>,
 <wi type="G" value="2532,18,">y</wi>
@@ -7209,8 +7209,8 @@ the Good News to all the cities, until he came to Caesarea.
 <sv id="Hechos-9-1">
 But Saul, still breathing threats and slaughter against the
 disciples of the Lord, went to the high priest,
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Más</wi>
-<wi type="G" value="4569,3,">Saulo</wi>,
+<t xml:lang="es"><wi type="G" value="1161,2,">Más</wi>
+<wi type="G" value="4569,3,"><wi type="G" value="3588,1,"/>Saulo</wi>,
 <wi type="G" value="2089,4,">aún</wi>
 <wi type="G" value="1709,5,">respirando</wi>
 <wi type="G" value="547,6,">amenazas</wi>
@@ -8383,9 +8383,9 @@ and saying to him, «Cornelius!»
 <sv id="Hechos-10-4">
 He, fastening his eyes on him, and being frightened, said, «What is it,
 Lord?»
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Y</wi>
 <wi type="G" value="846,4,">lo</wi>
-<wi type="G" value="816,3,">miró</wi>
+<wi type="G" value="816,3,"><wi type="G" value="3588,1,"/>miró</wi>
 <wi type="G" value="1719,6,"><wi type="G" value="1096,7,">asustado</wi></wi>
 <wi type="G" value="2532,5,">y</wi>
 <wi type="G" value="2036,8,">dijo</wi>,
@@ -8618,8 +8618,8 @@ A voice came to him,
 <sv id="Hechos-10-14">
 But Peter said, «Not so, Lord; for I have never eaten anything that is
 common or unclean.»
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="4074,3,">Pedro</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="4074,3,"><wi type="G" value="3588,1,"/>Pedro</wi>
 <wi type="G" value="2036,4,">dijo</wi>,
 «<wi type="G" value="3365,5,">No así</wi>,
 <wi type="G" value="2962,6," sacred="yes">Señor</wi>;
@@ -8742,8 +8742,8 @@ was surnamed Peter, was lodging there.
 <sv id="Hechos-10-19">
 While Peter was pondering the
 vision, the Spirit said to him, «Behold,
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Mientras</wi>
-<wi type="G" value="4074,3,">Pedro</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Mientras</wi>
+<wi type="G" value="4074,3,"><wi type="G" value="3588,1,"/>Pedro</wi>
 <wi type="G" value="1760,4,">pensaba</wi>
 <wi type="G" value="4012,5,">sobre</wi>
 <wi type="G" value="3588,6,">la</wi>
@@ -8901,8 +8901,8 @@ together his relatives and his near friends.
 <wi type="G" value="4328,12,">estaba esperando</wi>, tras
 <wi type="G" value="2258,11,">haber</wi>
 <wi type="G" value="4779,14,">llamado</wi> a
-<wi type="G" value="846,17,"><wi type="G" value="3588,15,"/>sus</wi>
-<wi type="G" value="4773,16,">parientes</wi>
+<wi type="G" value="846,17,">sus</wi>
+<wi type="G" value="4773,16,"><wi type="G" value="3588,15,"/>parientes</wi>
 <wi type="G" value="2532,18,">y</wi>
 <wi type="G" value="5384,21,"><wi type="G" value="3588,19,"/>amigos</wi>
 <wi type="G" value="316,20,">cercanos</wi>. </t>
@@ -8926,8 +8926,8 @@ con <wi type="G" value="846,8,">él</wi>,
 
 <sv id="Hechos-10-26">
 But Peter raised him up, saying, «Stand up! I myself am also a man.»
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="4074,3,">Pedro</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="4074,3,"><wi type="G" value="3588,1,"/>Pedro</wi>
 <wi type="G" value="846,4,">lo</wi>
 <wi type="G" value="1453,5,">tomó</wi>
 <wi type="G" value="3004,6,">diciendo</wi>,
@@ -9324,7 +9324,7 @@ to us, who ate and drank with him after he rose from the dead.
 <wi type="G" value="4844,16,">bebimos</wi>
 <wi type="G" value="846,17,">con Él</wi>
 <wi type="G" value="3326,18,">después</wi> de que
-<wi type="G" value="846,21,"><wi type="G" value="3588,19,"/><wi type="G" value="450,20,">resucitó</wi></wi>
+<wi type="G" value="846,21,"><wi type="G" value="450,20,"><wi type="G" value="3588,19,"/>resucitó</wi></wi>
 <wi type="G" value="1537,22,">de</wi>
 <wi type="G" value="3498,23,">los muertos</wi>. </t>
 </sv>
@@ -9462,10 +9462,10 @@ para que
 <wi type="G" value="907,9,">sean bautizados</wi>
 <wi type="G" value="5128,10,">estos</wi>
 <wi type="G" value="3748,11,">que</wi>
-<wi type="G" value="2983,16,"><wi type="G" value="3588,14,"/>han recibido</wi>
+<wi type="G" value="2983,16,">han recibido</wi>
 <wi type="G" value="3588,12,">el</wi>
 <wi type="G" value="4151,13,">Espíritu</wi>
-<wi type="G" value="40,15,">Santo</wi>,
+<wi type="G" value="40,15,"><wi type="G" value="3588,14,"/>Santo</wi>,
 <wi type="G" value="2531,17,">al igual</wi>
 <wi type="G" value="2532,18,">que</wi>
 <wi type="G" value="2249,19,">nosotros</wi>?» </t>
@@ -9740,10 +9740,10 @@ traducirse como disciminar y como dudar.
 </rf></rb>.
 <t xml:lang="es"> <wi type="G" value="1161,11,">Y</wi>
 <wi type="G" value="3778,18,">estos</wi>
-<wi type="G" value="1803,16,">seis</wi>
+<wi type="G" value="1803,16,"><wi type="G" value="3588,15,"/>seis</wi>
 <wi type="G" value="80,17,">hermanos</wi>
 <wi type="G" value="2532,14,">también</wi>
-<wi type="G" value="1698,13,"><wi type="G" value="3588,15,"/>me</wi>
+<wi type="G" value="1698,13,">me</wi>
 <wi type="G" value="4862,12,"/><wi type="G" value="2064,10,">acompañaron</wi>,
 <wi type="G" value="2532,19,">y</wi>
 <wi type="G" value="1525,20,">entramos</wi>
@@ -9804,15 +9804,15 @@ will be saved, you and all your house.´
 As I began to speak, the Holy
 Spirit fell on them, even as on us at the beginning.
 <t xml:lang="es"><wi type="G" value="1161,2,">Y</wi>
-<wi type="G" value="1722,1,"><wi type="G" value="3588,3,"/>mientras</wi>
+<wi type="G" value="1722,1,">mientras</wi>
 <wi type="G" value="3165,5,">yo</wi>
-<wi type="G" value="756,4,">comenzaba</wi>
+<wi type="G" value="756,4,"><wi type="G" value="3588,3,"/>comenzaba</wi>
 <wi type="G" value="2980,6,">a hablar</wi>,
 <wi type="G" value="3588,8,">el</wi>
 <wi type="G" value="4151,9,">Espíritu</wi>
-<wi type="G" value="40,11,">Santo</wi>
+<wi type="G" value="40,11,"><wi type="G" value="3588,10,"/>Santo</wi>
 <wi type="G" value="1968,7,">llegó</wi>
-<wi type="G" value="1909,12,"><wi type="G" value="3588,10,"/>a</wi>
+<wi type="G" value="1909,12,">a</wi>
 <wi type="G" value="846,13,">ellos</wi>,
 <wi type="G" value="5618,14,">así como</wi>
 <wi type="G" value="2532,15,"/><wi type="G" value="1909,16,">a</wi>
@@ -10588,8 +10588,8 @@ loca</wi>!»
 <sv id="Hechos-12-16">
 But Peter continued knocking. When they
 had opened, they saw him, and were amazed.
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="4074,3,">Pedro</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="4074,3,"><wi type="G" value="3588,1,"/>Pedro</wi>
 <wi type="G" value="1961,4,">continuaba</wi>
 <wi type="G" value="2925,5,">golpeando</wi>.
 <wi type="G" value="1161,7,"/><wi type="G" value="455,6,">Cuando le abrieron</wi>
@@ -10720,9 +10720,9 @@ el <wi type="G" value="2846,20,"><wi type="G" value="3588,19,"/>camarero</wi>
 <wi type="G" value="154,23,">le pidieron</wi>
 <wi type="G" value="1515,24,">paz</wi>,
 <wi type="G" value="1223,25,">porque</wi>
-<wi type="G" value="846,28,"><wi type="G" value="3588,26,"/>su</wi>
+<wi type="G" value="846,28,">su</wi>
 <wi type="G" value="5561,30,"><wi type="G" value="3588,29,"/>país</wi>
-<wi type="G" value="5142,27,">era alimentado</wi>
+<wi type="G" value="5142,27,"><wi type="G" value="3588,26,"/>era alimentado</wi>
 <wi type="G" value="575,31,">por</wi>
 <wi type="G" value="3588,32,">el del</wi>
 <wi type="G" value="937,33,">rey</wi>. </t>
@@ -10841,8 +10841,8 @@ the foster brother of Herod the tetrarch, and Saul.
 <wi type="G" value="4396,10,"><wi type="G" value="3588,7,"/>profetas</wi>
 <wi type="G" value="2532,11,">y</wi>
 <wi type="G" value="1320,12,">maestros</wi>
-<wi type="G" value="5037,14,"><wi type="G" value="3588,13,"/>como</wi>:
-<wi type="G" value="921,15,">Bernabé</wi>,
+<wi type="G" value="5037,14,">como</wi>:
+<wi type="G" value="921,15,"><wi type="G" value="3588,13,"/>Bernabé</wi>,
 <wi type="G" value="2532,16,"/><wi type="G" value="4826,17,">Simón</wi>
 <wi type="G" value="3588,18,">quien</wi> <wi type="G" value="2564,19,">era llamado</wi>
 <wi type="G" value="3526,20,">Niger</wi>,
@@ -11568,8 +11568,8 @@ y lo
 
 <sv id="Hechos-13-30">
 But God raised him from the dead,
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="2316,3,">Dios</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="2316,3,"><wi type="G" value="3588,1,"/>Dios</wi>
 <wi type="G" value="846,5,">lo</wi>
 <wi type="G" value="1453,4,">resucitó</wi>
 <wi type="G" value="1537,6,">de entre</wi>
@@ -11669,11 +11669,11 @@ blessings of David.´
 <wi type="G" value="1312,11,">la descomposición</wi>,
 <wi type="G" value="2046,13,">ha dicho</wi>
 <wi type="G" value="3754,14,"/><wi type="G" value="3779,12,">asi</wi>: `<wi type="G" value="5213,16,">Te</wi>
-<wi type="G" value="1325,15,"><wi type="G" value="3588,17,"/>daré</wi>
+<wi type="G" value="1325,15,">daré</wi>
 </t>
 <rb xml:lang="es"><wi type="G" value="3588,20,">las</wi>
 <wi type="G" value="4103,21,">seguras</wi>
-<wi type="G" value="3741,18,">misericordias</wi>
+<wi type="G" value="3741,18,"><wi type="G" value="3588,17,"/>misericordias</wi>
 <wi type="G" value="1138,19,">de David</wi><rf>
 <citebib id="WEB"/> dice `la santa y segura bendición de David,´ <citebib id="RV1960"/> dice `os daré las
 misericordias fieles de David,´ <citebib id="SE"/> dice `las misecricordias fieles,´ <citebib id="KJV2003"/> dice
@@ -12162,10 +12162,10 @@ of Greeks believed.
 
 <sv id="Hechos-14-2">
 But the
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="2453,4,">los judíos</wi> </t>
 <rb>disbelieving
-<t xml:lang="es"><wi type="G" value="544,3,">incrédulos</wi></t><rf>
+<t xml:lang="es"><wi type="G" value="544,3,"><wi type="G" value="3588,1,"/>incrédulos</wi></t><rf>
 or, disobedient. 
 <t xml:lang="es">O `desobedientes.´</t>
 </rf>
@@ -13430,8 +13430,8 @@ to choose out men and send them to you with our beloved Barnabas and Paul,
 <wi type="G" value="4314,8,">donde</wi>
 <wi type="G" value="5209,9,">ustedes</wi>
 <wi type="G" value="4862,10,">con</wi>
-<wi type="G" value="2257,13,"><wi type="G" value="3588,11,"/>nuestros</wi>
-<wi type="G" value="27,12,">amados</wi>
+<wi type="G" value="2257,13,">nuestros</wi>
+<wi type="G" value="27,12,"><wi type="G" value="3588,11,"/>amados</wi>
 <wi type="G" value="921,14,">Bernabé</wi>
 <wi type="G" value="2532,15,">y</wi>
 <wi type="G" value="3972,16,">Pablo</wi>, </t>
@@ -13726,8 +13726,8 @@ to Cyprus,
 <wi type="G" value="846,6,">uno</wi>
 <wi type="G" value="575,7,">del</wi>
 <wi type="G" value="240,8,">otro</wi>.
-<wi type="G" value="5037,10,"><wi type="G" value="3588,9,"/>Asi que</wi>
-<wi type="G" value="921,11,">Bernabé</wi>
+<wi type="G" value="5037,10,">Asi que</wi>
+<wi type="G" value="921,11,"><wi type="G" value="3588,9,"/>Bernabé</wi>
 <wi type="G" value="3880,12,">tomó</wi>
 <wi type="G" value="3588,13,">a</wi>
 <wi type="G" value="3138,14,">Marco</wi>
@@ -14007,8 +14007,8 @@ following to Neapolis;
 <wi type="G" value="2113,6,">fuimos directo</wi>
 <wi type="G" value="1519,7,">a</wi>
 <wi type="G" value="4543,8,">Samotracia</wi>,
-<wi type="G" value="5037,10,"><wi type="G" value="3588,9,"/>y</wi> al día
-<wi type="G" value="1966,11,">siguiente</wi>
+<wi type="G" value="5037,10,">y</wi> al día
+<wi type="G" value="1966,11,"><wi type="G" value="3588,9,"/>siguiente</wi>
 <wi type="G" value="1519,12,">a</wi>
 <wi type="G" value="3496,13,">Neápolis</wi>; </t>
 </sv>
@@ -14604,8 +14604,8 @@ But Paul said to them, «They have beaten us publicly, without a trial,
 men who are Romans, and have cast us into prison! Do they now release us
 secretly? No, most assuredly, but let them come themselves and bring us
 out!»
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="3972,3,">Pablo</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3972,3,"><wi type="G" value="3588,1,"/>Pablo</wi>
 <wi type="G" value="4314,5,"/><wi type="G" value="846,6,">les</wi>
 <wi type="G" value="5346,4,">dijo</wi>, «¡<wi type="G" value="2248,8,">Nos</wi>
 <wi type="G" value="1194,7,">han golpeado</wi>
@@ -14719,8 +14719,8 @@ came to Thessalonica, where there was a synagogue of the Jews.
 Paul, as was his custom, went in to them, and for three Sabbath days
 reasoned with them from the Scriptures,
 <t xml:lang="es"><wi type="G" value="1161,2,"/> <wi type="G" value="3972,6,"><wi type="G" value="3588,5,"/>Pablo</wi>,
-<wi type="G" value="2596,1,"><wi type="G" value="3588,3,"/>como</wi>
-<wi type="G" value="1486,4,">era su costumbre</wi>,
+<wi type="G" value="2596,1,">como</wi>
+<wi type="G" value="1486,4,"><wi type="G" value="3588,3,"/>era su costumbre</wi>,
 <wi type="G" value="1525,7,">entró</wi>
 <wi type="G" value="4314,8,">con</wi>
 <wi type="G" value="846,9,">ellos</wi>,
@@ -14785,10 +14785,10 @@ Greeks a great multitude, and not a few of the chief women.
 <wi type="G" value="4128,18,">multitud</wi>
 <wi type="G" value="4576,15,"><wi type="G" value="1672,16,">de griegos</wi></wi>
 <wi type="G" value="5037,20,">y</wi>
-<wi type="G" value="3756,23,"><wi type="G" value="3588,21,"/>no</wi>
+<wi type="G" value="3756,23,">no</wi>
 <wi type="G" value="3641,24,">pocas</wi>
 <wi type="G" value="1135,19,">mujeres</wi>
-<wi type="G" value="4413,22,">principales</wi>. </t>
+<wi type="G" value="4413,22,"><wi type="G" value="3588,21,"/>principales</wi>. </t>
 </sv>
 
 <sv id="Hechos-17-5">
@@ -15436,9 +15436,9 @@ some of your own poets have said, `For we are also his offspring.´
 <wi type="G" value="2070,8,">tenemos nuestro ser</wi>.´
 <wi type="G" value="5613,9,">Como</wi>
 <wi type="G" value="2532,10,"/><wi type="G" value="5100,11,">algunos</wi>
-<wi type="G" value="2596,13,"><wi type="G" value="3588,12,"/>de</wi>
+<wi type="G" value="2596,13,">de</wi>
 <wi type="G" value="5209,14,">sus mismos</wi>
-<wi type="G" value="4163,15,">poetas</wi> lo
+<wi type="G" value="4163,15,"><wi type="G" value="3588,12,"/>poetas</wi> lo
 <wi type="G" value="2046,16,">han dicho</wi>,
 <wi type="G" value="3588,17,"/>
 `<wi type="G" value="1063,18,">Pues</wi>
@@ -15625,8 +15625,8 @@ quien <wi type="G" value="4373,10,">recientemente</wi>
 <wi type="G" value="1135,17,">esposa</wi>
 <wi type="G" value="4252,16,">Pricila</wi>,
 <wi type="G" value="1223,19,">porque</wi>
-<wi type="G" value="2804,22,"><wi type="G" value="3588,20,"/>Claudio</wi>
-<wi type="G" value="1299,21,">había ordenado</wi>
+<wi type="G" value="2804,22,">Claudio</wi>
+<wi type="G" value="1299,21,"><wi type="G" value="3588,20,"/>había ordenado</wi>
 <wi type="G" value="3956,24,">que todos</wi>
 <wi type="G" value="3588,25,">los</wi>
 <wi type="G" value="2453,26,">judíos</wi>
@@ -17237,10 +17237,10 @@ about other matters, it will be settled in the regular assembly.
 <wi type="G" value="4012,4,">sobre</wi>
 <wi type="G" value="2087,5,">otros asuntos</wi>,
 esto <wi type="G" value="1956,11,">será establecido</wi>
-<wi type="G" value="1722,7,"><wi type="G" value="3588,8,"/>en</wi>
+<wi type="G" value="1722,7,">en</wi>
 </t>
 <rb xml:lang="es"><wi type="G" value="1577,10,">una asamblea</wi>
-<wi type="G" value="1772,9,">acorde a la ley</wi><rf>
+<wi type="G" value="1772,9,"><wi type="G" value="3588,8,"/>acorde a la ley</wi><rf>
 <citebib id="WEB"/> dice `asamblea regular,´ <citebib id="KJV2003"/> dice `asamble legal,´ según <citebib id="Thayer-BLB"/> la palabra
 `ἔννομος´ se traduce como legal, acorde a la ley, o regular.
 </rf></rb>
@@ -17504,9 +17504,9 @@ se <wi type="G" value="846,6,">le</wi>
 <wi type="G" value="4843,8,">abrazándolo</wi>
 <wi type="G" value="2036,9,">dijo</wi>, «<wi type="G" value="3361,10,">No</wi>
 <wi type="G" value="2350,11,">se preocupen</wi>,
-<wi type="G" value="1063,13,"><wi type="G" value="3588,12,"/>pues</wi>
+<wi type="G" value="1063,13,">pues</wi>
 <wi type="G" value="846,15,">su</wi>
-<wi type="G" value="5590,14,">vida</wi>
+<wi type="G" value="5590,14,"><wi type="G" value="3588,12,"/>vida</wi>
 <wi type="G" value="2076,18,">está</wi>
 <wi type="G" value="1722,16,">en</wi>
 <wi type="G" value="846,17,">él</wi>.» </t>
@@ -17605,8 +17605,8 @@ to Miletus.
 <citebib id="Gideons"/> no dice `y nos quedamos en Trogilio.´
 </rf></rb>
 <t xml:lang="es">, y al día
-<wi type="G" value="2192,19,">siguiente</wi>
-<wi type="G" value="2064,20,"><wi type="G" value="3588,18,"/>fuimos</wi>
+<wi type="G" value="2192,19,"><wi type="G" value="3588,18,"/>siguiente</wi>
+<wi type="G" value="2064,20,">fuimos</wi>
 <wi type="G" value="1519,21,">a</wi>
 <wi type="G" value="3399,22,">Mileto</wi>. </t>
 </sv>
@@ -17872,8 +17872,8 @@ Therefore I testify to you this day that I am clean from the blood of all men,
 <t xml:lang="es"><wi type="G" value="1352,1,">Por esto</wi>
 <wi type="G" value="5213,3,">les</wi>
 <wi type="G" value="3143,2,">doy testimonio</wi>
-<wi type="G" value="1722,4,"/> <wi type="G" value="4594,6,"><wi type="G" value="3588,5,"/>este</wi>
-<wi type="G" value="2250,7,">día</wi>,
+<wi type="G" value="1722,4,"/> <wi type="G" value="4594,6,">este</wi>
+<wi type="G" value="2250,7,"><wi type="G" value="3588,5,"/>día</wi>,
 <wi type="G" value="3754,8,">que</wi>
 <wi type="G" value="1473,10,"/> estoy
 <wi type="G" value="2513,9,">limpio</wi>
@@ -17889,8 +17889,8 @@ for I didn´t shrink from declaring to you the whole counsel of God.
 <t xml:lang="es"><wi type="G" value="1063,2,">pues</wi>
 <wi type="G" value="3756,1,">no</wi>
 <wi type="G" value="5288,3,">dejé</wi>
-<wi type="G" value="3361,5,"><wi type="G" value="3588,4,"/>de</wi>
-<wi type="G" value="312,6,"><wi type="G" value="5213,7,">declararles</wi></wi>
+<wi type="G" value="3361,5,">de</wi>
+<wi type="G" value="312,6,"><wi type="G" value="3588,4,"/><wi type="G" value="5213,7,">declararles</wi></wi>
 <wi type="G" value="3588,9,">el</wi>
 <wi type="G" value="1012,10,">consejo</wi>
 <wi type="G" value="3956,8,">completo</wi>
@@ -17913,9 +17913,9 @@ Spirit has made you overseers, to shepherd the assembly of
 <wi type="G" value="3739,9,">cual</wi>
 <wi type="G" value="3588,11,">el</wi>
 <wi type="G" value="4151,12,">Espíritu</wi>
-<wi type="G" value="40,14,">Santo</wi>
+<wi type="G" value="40,14,"><wi type="G" value="3588,13,"/>Santo</wi>
 <wi type="G" value="5209,10,">los</wi>
-<wi type="G" value="5087,15,"><wi type="G" value="3588,13,"/>ha hecho</wi>
+<wi type="G" value="5087,15,">ha hecho</wi>
 <wi type="G" value="1985,16,">supervisores</wi>,
 <wi type="G" value="4165,17,">para pastorear</wi>
 <wi type="G" value="3588,18,">la</wi>
@@ -18433,10 +18433,10 @@ not to go up to Jerusalem.
 <wi type="G" value="2532,8,">como</wi>
 <wi type="G" value="3588,9,">los de</wi>
 <wi type="G" value="1786,10,">ese lugar</wi>
-<wi type="G" value="3870,5,"><wi type="G" value="3588,11,"/>le</wi>
+<wi type="G" value="3870,5,">le</wi>
 <wi type="G" value="846,14,">pedimos</wi> que
 <wi type="G" value="3361,12,">no</wi>
-<wi type="G" value="305,13,">fuera</wi>
+<wi type="G" value="305,13,"><wi type="G" value="3588,11,"/>fuera</wi>
 <wi type="G" value="1519,15,">a</wi>
 <wi type="G" value="2419,16,">Jerusalén</wi>. </t>
 </sv>
@@ -18584,8 +18584,8 @@ de <wi type="G" value="846,18,">su</wi>
 They, when they heard it, glorified God. They said to him, «You see,
 brother, how many thousands there are among the Jews of those who have
 believed, and they are all zealous for the law.
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Entonces</wi>,
-<wi type="G" value="191,3,">cuando lo escucharon</wi>,
+<t xml:lang="es"><wi type="G" value="1161,2,">Entonces</wi>,
+<wi type="G" value="191,3,"><wi type="G" value="3588,1,"/>cuando lo escucharon</wi>,
 <wi type="G" value="1392,4,">dieron gloria</wi>
 <wi type="G" value="3588,5,">a</wi>
 <wi type="G" value="2962,6,">Dios</wi>.
@@ -18738,8 +18738,8 @@ y <wi type="G" value="2919,8,">concluido</wi>
 <wi type="G" value="1487,13,">excepto</wi>
 <wi type="G" value="3361,14,">que</wi>
 <wi type="G" value="5442,15,"><wi type="G" value="846,16,">deben cuidarse</wi></wi>
-<wi type="G" value="5037,18,"><wi type="G" value="3588,17,"/>de</wi> lo
-<wi type="G" value="1494,19,">ofrecidos a ídolos</wi>,
+<wi type="G" value="5037,18,">de</wi> lo
+<wi type="G" value="1494,19,"><wi type="G" value="3588,17,"/>ofrecidos a ídolos</wi>,
 <wi type="G" value="2532,20,"/><wi type="G" value="3588,21,">de</wi>
 <wi type="G" value="129,22,">sangre</wi>,
 <wi type="G" value="2532,23,"/><wi type="G" value="4156,24,">de cosas ahogadas</wi>
@@ -18851,9 +18851,9 @@ also brought Greeks into the temple, and has defiled this holy place!»
 <wi type="G" value="2411,30,"><wi type="G" value="3588,29,"/>templo</wi>,
 <wi type="G" value="2532,31,">y</wi>
 <wi type="G" value="2840,32,">ha hecho impuro</wi>
-<wi type="G" value="5126,36,"><wi type="G" value="3588,33,"/>este</wi>
+<wi type="G" value="5126,36,">este</wi>
 <wi type="G" value="5117,35,">lugar</wi>
-<wi type="G" value="40,34,">santo</wi>!» </t>
+<wi type="G" value="40,34,"><wi type="G" value="3588,33,"/>santo</wi>!» </t>
 </sv>
 
 <sv id="Hechos-21-29">
@@ -18935,8 +18935,8 @@ captain and the soldiers, stopped beating Paul.
 <wi type="G" value="2701,7,">y corrió</wi>
 <wi type="G" value="1909,8,">donde</wi>
 <wi type="G" value="846,9,">ellos</wi>.
-<wi type="G" value="1161,11,"><wi type="G" value="3588,10,"/>Y</wi>
-<wi type="G" value="1492,12,">cuando vieron</wi>
+<wi type="G" value="1161,11,">Y</wi>
+<wi type="G" value="1492,12,"><wi type="G" value="3588,10,"/>cuando vieron</wi>
 <wi type="G" value="3588,13,">al</wi>
 <wi type="G" value="5506,14,">capitán en jefe</wi>
 <wi type="G" value="2532,15,">y</wi>
@@ -19990,8 +19990,8 @@ judged!»
 <wi type="G" value="3313,8,">parte</wi>
 <wi type="G" value="2076,9,">eran</wi>
 <wi type="G" value="4523,10,">Saduceos</wi>
-<wi type="G" value="1161,12,"><wi type="G" value="3588,11,"/>y</wi>
-<wi type="G" value="2087,13,">otros</wi>
+<wi type="G" value="1161,12,">y</wi>
+<wi type="G" value="2087,13,"><wi type="G" value="3588,11,"/>otros</wi>
 <wi type="G" value="5330,14,">Fariseos</wi>,
 <wi type="G" value="2896,15,">gritó</wi>
 <wi type="G" value="1722,16,">en</wi>
@@ -20240,7 +20240,7 @@ We are ready to kill him before he comes near.»
 <wi type="G" value="2092,29,"><wi type="G" value="3588,31,"/>listos</wi>
 <wi type="G" value="337,32,"><wi type="G" value="846,33,">para matarlo</wi></wi>
 <wi type="G" value="4253,25,">antes</wi> de que
-<wi type="G" value="846,28,"><wi type="G" value="3588,26,"/><wi type="G" value="1448,27,">se acerque</wi></wi>.» </t>
+<wi type="G" value="846,28,"><wi type="G" value="1448,27,"><wi type="G" value="3588,26,"/>se acerque</wi></wi>.» </t>
 
 </sv></cm><cm>
 
@@ -21514,8 +21514,8 @@ to be brought.
 <t xml:lang="es">, <wi type="G" value="2597,9,">regresó</wi>
 <wi type="G" value="1519,10,">a</wi>
 <wi type="G" value="2542,11,">Cesarea</wi>,
-<wi type="G" value="1887,13,"><wi type="G" value="3588,12,"/>y al día siguiente</wi>
-<wi type="G" value="2523,14,">se sentó</wi>
+<wi type="G" value="1887,13,">y al día siguiente</wi>
+<wi type="G" value="2523,14,"><wi type="G" value="3588,12,"/>se sentó</wi>
 <wi type="G" value="1909,15,">en</wi>
 <wi type="G" value="3588,16,">la</wi>
 <wi type="G" value="968,17,">silla de
@@ -21833,11 +21833,11 @@ Paul affirmed to be alive.
 <t xml:lang="es"><wi type="G" value="1161,2,">pero</wi>
 <wi type="G" value="2192,8,">tenían</wi>
 <wi type="G" value="5100,3,">algunas</wi>
-<wi type="G" value="2213,1,"><wi type="G" value="3588,5,"/>cuestiones</wi>
+<wi type="G" value="2213,1,">cuestiones</wi>
 <wi type="G" value="4314,9,">en contra</wi>
 <wi type="G" value="846,10,">de él</wi>
 <wi type="G" value="4012,4,">por</wi>
-<wi type="G" value="2398,6,">su propia</wi> </t>
+<wi type="G" value="2398,6,"><wi type="G" value="3588,5,"/>su propia</wi> </t>
 <rb xml:lang="es"><wi type="G" value="1175,7,">religión</wi><rf>
 <citebib id="SE"/> y <citebib id="KJV2003"/> dicen `superstición,´ según <citebib id="Thayer-BLB"/> puede traducirse como supersticion
 o religión.
@@ -21876,8 +21876,8 @@ judged concerning these matters.
 But when Paul had appealed to be kept
 for the decision of the emperor, I commanded him to be kept until I could
 send him to Caesar.»
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="3972,3,">cuando Pablo</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3972,3,"><wi type="G" value="3588,1,"/>cuando Pablo</wi>
 <wi type="G" value="1941,4,">apeló</wi> </t>
 <rb xml:lang="es"><wi type="G" value="5083,5,"><wi type="G" value="846,6,">reservandose</wi></wi>
 <wi type="G" value="1519,7,">a</wi> la
@@ -22181,9 +22181,9 @@ of our religion I lived a Pharisee.
 <wi type="G" value="2596,8,">siguiendo</wi>
 <wi type="G" value="3588,9,">la</wi>
 <wi type="G" value="139,11,">secta</wi>
-<wi type="G" value="196,10,"><wi type="G" value="3588,12,"/>más estricta</wi>
+<wi type="G" value="196,10,">más estricta</wi>
 <wi type="G" value="2251,13,">de nuestra</wi>
-<wi type="G" value="2356,14,">religión</wi>,
+<wi type="G" value="2356,14,"><wi type="G" value="3588,12,"/>religión</wi>,
 como
 <wi type="G" value="5330,16,">fariseo</wi>. </t>
 </sv>
@@ -22487,7 +22487,7 @@ del </t>
 <wi type="G" value="1909,15,">hacía</wi>
 <wi type="G" value="2316,17,"><wi type="G" value="3588,16,"/>Dios</wi>,
 y así
-<wi type="G" value="846,20,"><wi type="G" value="3588,18,"/><wi type="G" value="2983,19,">puedan recibir</wi></wi>
+<wi type="G" value="846,20,"><wi type="G" value="2983,19,"><wi type="G" value="3588,18,"/>puedan recibir</wi></wi>
 <wi type="G" value="859,21,">redención</wi>
 <wi type="G" value="266,22,">de pecados</wi>
 <wi type="G" value="2532,23,">y</wi>
@@ -22722,8 +22722,8 @@ King Agrippa, do you believe the prophets? I know that you believe.»
 <sv id="Hechos-26-28">
 Agrippa said to Paul, «With a little persuasion are you trying to make
 me a Christian?»
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Entonces</wi>
-<wi type="G" value="67,3,">Agripa</wi> le
+<t xml:lang="es"><wi type="G" value="1161,2,">Entonces</wi>
+<wi type="G" value="67,3,"><wi type="G" value="3588,1,"/>Agripa</wi> le
 <wi type="G" value="5346,7,">dijo</wi>
 <wi type="G" value="1722,8,"/><wi type="G" value="4314,4,">a</wi>
 <wi type="G" value="3972,6,"><wi type="G" value="3588,5,"/>Pablo</wi>,
@@ -22745,8 +22745,8 @@ cristiano,´ <citebib id="KJV2003"/> dice `Casi me persuades para ser Cristiano.
 Paul said, «I pray to God, that whether with little or with much, not
 only you, but also all that hear me this day, might become such as I am,
 except for these bonds.»
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="3972,3,">Pablo</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3972,3,"><wi type="G" value="3588,1,"/>Pablo</wi>
 <wi type="G" value="2036,4,">dijo</wi>, «le <wi type="G" value="2172,5,">ruego</wi>
 <wi type="G" value="302,6,"/><wi type="G" value="3588,7,">a</wi>
 <wi type="G" value="2316,8,">Dios</wi>, </t>
@@ -22768,8 +22768,8 @@ que traduce `y en poco y en mucho.´
 <wi type="G" value="235,18,">sino</wi>
 <wi type="G" value="2532,19,">también</wi>
 <wi type="G" value="3956,20,">todo aquel</wi> que
-<wi type="G" value="3450,23,"><wi type="G" value="3588,21,"/>me</wi>
-<wi type="G" value="191,22,">escuche</wi>
+<wi type="G" value="3450,23,">me</wi>
+<wi type="G" value="191,22,"><wi type="G" value="3588,21,"/>escuche</wi>
 <wi type="G" value="4594,24,">este día</wi>, pueda
 <wi type="G" value="1096,25,">llegar a ser</wi>
 <wi type="G" value="5108,26,"><wi type="G" value="3697,27,">como</wi></wi>
@@ -22794,8 +22794,8 @@ them.
 <wi type="G" value="2532,8,">con</wi>
 <wi type="G" value="3588,9,">el</wi>
 <wi type="G" value="2232,10,">gobernador</wi>
-<wi type="G" value="5037,12,"><wi type="G" value="3588,11,"/>y</wi>
-<wi type="G" value="959,13,">Berenice</wi>
+<wi type="G" value="5037,12,">y</wi>
+<wi type="G" value="959,13,"><wi type="G" value="3588,11,"/>Berenice</wi>
 <wi type="G" value="2532,14,">y</wi>
 <wi type="G" value="3588,15,">aquellos</wi>
 <wi type="G" value="4775,16,">que se sentaban</wi>
@@ -22850,7 +22850,7 @@ delivered Paul and certain other prisoners to a centurion named Julius, of
 the Augustan band.
 <t xml:lang="es"><wi type="G" value="5613,1,">Cuando</wi>
 <wi type="G" value="1161,2,"/><wi type="G" value="2919,3,">se determinó que</wi>
-<wi type="G" value="2248,6,"><wi type="G" value="3588,4,"/><wi type="G" value="636,5,">debíamos zarpar</wi></wi>
+<wi type="G" value="2248,6,"><wi type="G" value="636,5,"><wi type="G" value="3588,4,"/>debíamos zarpar</wi></wi>
 <wi type="G" value="1519,7,">a</wi>
 <wi type="G" value="2482,9,"><wi type="G" value="3588,8,"/>Italia</wi>,
 <wi type="G" value="3860,10,">enviaron</wi>
@@ -23920,8 +23920,8 @@ present rain, and because of the cold.
 <wi type="G" value="1161,2,"/><wi type="G" value="2254,9,">nos</wi>
 <wi type="G" value="3930,4,">mostraron</wi>
 <wi type="G" value="5363,8,">una amabilidad</wi>
-<wi type="G" value="3756,5,"><wi type="G" value="3588,6,"/>no</wi>
-<wi type="G" value="5177,7,">pequeña</wi>,
+<wi type="G" value="3756,5,">no</wi>
+<wi type="G" value="5177,7,"><wi type="G" value="3588,6,"/>pequeña</wi>,
 <wi type="G" value="1063,11,">pues</wi>
 <wi type="G" value="381,10,">encendieron</wi>
 <wi type="G" value="4443,12,">un fuego</wi> y

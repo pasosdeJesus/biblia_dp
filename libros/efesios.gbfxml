@@ -269,7 +269,7 @@ to the end that
 we should be to the praise of his glory, we who had before hoped in Christ:
 <t xml:lang="es">
 <wi type="G" value="1519,1,">para que</wi>
-<wi type="G" value="2248,4,"><wi type="G" value="3588,2,"/><wi type="G" value="1511,3,">seamos</wi></wi>
+<wi type="G" value="2248,4,"><wi type="G" value="1511,3,"><wi type="G" value="3588,2,"/>seamos</wi></wi>
 <wi type="G" value="1519,5,">para</wi>
 <wi type="G" value="1868,6,">la alabanza</wi>
 <wi type="G" value="846,9,">de Su</wi>
@@ -684,8 +684,8 @@ conducirse, comportarse, vivir.
 But God, being rich
 in mercy, for his great love with which he loved us,
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="2316,3,">Dios</wi>,
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="2316,3,"><wi type="G" value="3588,1,"/>Dios</wi>,
 <wi type="G" value="5607,5,">siendo</wi>
 <wi type="G" value="4145,4,">rico</wi>
 <wi type="G" value="1722,6,">en</wi>
@@ -2206,8 +2206,8 @@ neighbor. For we are members one of another.
 <wi type="G" value="2980,5,">hablen</wi>
 <wi type="G" value="225,6,">la verdad</wi>
 <wi type="G" value="3326,8,">con</wi>
-<wi type="G" value="846,11,">su</wi>
-<wi type="G" value="4139,10,"><wi type="G" value="3588,9,"/>prójimo</wi>.
+<wi type="G" value="846,11,"><wi type="G" value="3588,9,"/>su</wi>
+<wi type="G" value="4139,10,">prójimo</wi>.
 <wi type="G" value="3754,12,">Pues</wi>
 <wi type="G" value="2070,13,">somos</wi>
 <wi type="G" value="3196,15,">miembros</wi>
@@ -2290,8 +2290,8 @@ Que
 <wi type="G" value="18,13,">buena</wi>
 <wi type="G" value="4314,14,">para</wi>
 la 
-<wi type="G" value="5532,17,">necesaria</wi>
-<wi type="G" value="3619,15,"><wi type="G" value="3588,16,"/>edificación</wi>,
+<wi type="G" value="5532,17,"><wi type="G" value="3588,16,"/>necesaria</wi>
+<wi type="G" value="3619,15,">edificación</wi>,
 <wi type="G" value="2443,18,">que</wi>
 <wi type="G" value="1325,19,">den</wi>
 <wi type="G" value="5485,20,">gracia</wi> a

@@ -1836,8 +1836,8 @@ and overthrew their tables.
 <wi type="G" value="1537,8,">fuera</wi>
 <wi type="G" value="3588,9,">del</wi>
 <wi type="G" value="2411,10,">templo</wi>,
-<wi type="G" value="5037,12,"><wi type="G" value="3588,11,"/>junto con</wi>
-<wi type="G" value="4263,13,">ovejas</wi>
+<wi type="G" value="5037,12,">junto con</wi>
+<wi type="G" value="4263,13,"><wi type="G" value="3588,11,"/>ovejas</wi>
 <wi type="G" value="2532,14,">y</wi>
 <wi type="G" value="1016,16,"><wi type="G" value="3588,15,"/>bueyes</wi>,
 <wi type="G" value="2532,17,">y</wi>
@@ -3236,8 +3236,8 @@ from his journey, sat down by the well. It was about
 <t xml:lang="es">
 <wi type="G" value="2258,1,">estaba</wi>
 <wi type="G" value="1563,3,">allí</wi>.
-<wi type="G" value="2424,9,">Jesús</wi>
-<wi type="G" value="3767,8,"><wi type="G" value="3588,7,"/>entonces</wi>,
+<wi type="G" value="2424,9,"><wi type="G" value="3588,7,"/>Jesús</wi>
+<wi type="G" value="3767,8,">entonces</wi>,
 <wi type="G" value="2872,10,">cansado</wi>
 <wi type="G" value="1537,11,">de</wi> su
 <wi type="G" value="3597,13,"><wi type="G" value="3588,12,"/>viaje</wi>,
@@ -3287,9 +3287,9 @@ Noon. <t xml:lang="es"> Medio día. </t>
 <sv id="Juan-4-8">
 For his disciples had gone away into the city to buy food.
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Porque</wi>
+<wi type="G" value="1063,2,">Porque</wi>
 <wi type="G" value="846,4,">sus</wi>
-<wi type="G" value="3101,3,">discípulos</wi>
+<wi type="G" value="3101,3,"><wi type="G" value="3588,1,"/>discípulos</wi>
 <wi type="G" value="565,5,">habían ido</wi>
 <wi type="G" value="1519,6,">a</wi>
 <wi type="G" value="3588,7,">la</wi>
@@ -3474,14 +3474,14 @@ water springing up to eternal life.»
 <wi type="G" value="3756,12,"><wi type="G" value="3361,13,">nunca más</wi></wi>
 <wi type="G" value="1372,14,">tendrá sed</wi>;
 <wi type="G" value="1519,15,"/> 
-<wi type="G" value="235,18,"><wi type="G" value="3588,16,"/>sino que</wi>
+<wi type="G" value="235,18,">sino que</wi>
 <wi type="G" value="3588,19,">el</wi>
 <wi type="G" value="5204,20,">agua</wi>
 <wi type="G" value="3739,21,">que</wi>
 <wi type="G" value="846,23,">le</wi>
 <wi type="G" value="1325,22,">daré</wi>
 <wi type="G" value="1096,24,">será</wi>
-<wi type="G" value="165,17,">siempre</wi>
+<wi type="G" value="165,17,"><wi type="G" value="3588,16,"/>siempre</wi>
 <wi type="G" value="1722,25,">en</wi>
 <wi type="G" value="846,26,">él</wi>
 <wi type="G" value="4077,27,">una fuente</wi>
@@ -3726,8 +3726,8 @@ for the Father seeks such to be his worshippers.
 <wi type="G" value="2532,4,">y</wi>
 <wi type="G" value="3568,5,">ahora</wi>
 <wi type="G" value="2076,6,">es</wi>,
-<wi type="G" value="3753,7,"><wi type="G" value="3588,8,"/>cuando</wi> los
-<wi type="G" value="228,9,">verdaderos</wi>
+<wi type="G" value="3753,7,">cuando</wi> los
+<wi type="G" value="228,9,"><wi type="G" value="3588,8,"/>verdaderos</wi>
 <wi type="G" value="4353,10,">adoradores</wi>
 <wi type="G" value="4352,11,">adorarán</wi>
 <wi type="G" value="3588,12,">al</wi>
@@ -4914,8 +4914,8 @@ a crowd being in the place.
 <wi type="G" value="1492,5,">sabía</wi>
 <wi type="G" value="5101,6,">quien</wi>
 <wi type="G" value="2076,7,">había sido</wi>,
-<wi type="G" value="1063,9,"><wi type="G" value="3588,8,"/>porque</wi>
-<wi type="G" value="2424,10,">Jesús</wi> 
+<wi type="G" value="1063,9,">porque</wi>
+<wi type="G" value="2424,10,"><wi type="G" value="3588,8,"/>Jesús</wi> 
 </t>
 <rb xml:lang="es"><wi type="G" value="1593,11,">se había ido</wi><rf>
 <citebib id="Peshitta"/> dice `había sido presionado por la multitud.´
@@ -5012,8 +5012,8 @@ because he did these things on the Sabbath.
 <sv id="Juan-5-17">
 But Jesus answered them,
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="2424,3,">Jesús</wi>
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="2424,3,"><wi type="G" value="3588,1,"/>Jesús</wi>
 <wi type="G" value="846,5,">les</wi>
 <wi type="G" value="611,4,">contestó</wi>, 
 </t>
@@ -7356,9 +7356,9 @@ eternal life, and I will raise him up at the last day.
 For my flesh is
 food indeed, and my blood is drink indeed.
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Porque</wi>
+<wi type="G" value="1063,2,">Porque</wi>
 <wi type="G" value="3450,4,">mi</wi>
-<wi type="G" value="4561,3,">carne</wi>,
+<wi type="G" value="4561,3,"><wi type="G" value="3588,1,"/>carne</wi>,
 <wi type="G" value="230,5,">ciertamente</wi>,
 <wi type="G" value="2076,6,">es</wi>
 <wi type="G" value="1035,7,">alimento</wi>,
@@ -7937,9 +7937,9 @@ time is always ready.
 <wi type="G" value="2540,7,"><wi type="G" value="3588,6,"/>hora</wi>
 <wi type="G" value="3768,10,">no</wi>
 <wi type="G" value="3918,11,">ha llegado</wi>,
-<wi type="G" value="1161,13,"><wi type="G" value="3588,12,"/>pero</wi>
+<wi type="G" value="1161,13,">pero</wi>
 <wi type="G" value="5212,16,"><wi type="G" value="3588,15,"/>su</wi>
-<wi type="G" value="2540,14,">tiempo</wi>
+<wi type="G" value="2540,14,"><wi type="G" value="3588,12,"/>tiempo</wi>
 <wi type="G" value="3842,17,">siempre</wi>
 <wi type="G" value="2076,18,">está</wi>
 <wi type="G" value="2092,19,">listo</wi>. 
@@ -9051,8 +9051,8 @@ accursed.»
 <wi type="G" value="3778,4,">esta</wi>
 <wi type="G" value="3793,3,"><wi type="G" value="3588,2,"/>multitud</wi>
 que
-<wi type="G" value="3361,6,"><wi type="G" value="3588,5,"/>no</wi>
-<wi type="G" value="1097,7,">conoce</wi>
+<wi type="G" value="3361,6,">no</wi>
+<wi type="G" value="1097,7,"><wi type="G" value="3588,5,"/>conoce</wi>
 <wi type="G" value="3588,8,">la</wi>
 <wi type="G" value="3551,9,">ley</wi>
 <wi type="G" value="1526,11,">está</wi>
@@ -11962,9 +11962,9 @@ sin; but now you say, `We see.´ Therefore your sin remains.
 <wi type="G" value="3568,12,">ahora</wi>
 <wi type="G" value="3004,14,">dicen</wi>
 `<wi type="G" value="3754,15,"/><wi type="G" value="991,16,">Vemos</wi>.´
-<wi type="G" value="3767,18,"><wi type="G" value="3588,17,"/>Entonces</wi>
+<wi type="G" value="3767,18,">Entonces</wi>
 <wi type="G" value="5216,20,">su</wi>
-<wi type="G" value="266,19,">pecado</wi>
+<wi type="G" value="266,19,"><wi type="G" value="3588,17,"/>pecado</wi>
 <wi type="G" value="3306,21,">permanece</wi>.
 </t>
 </fr>
@@ -12693,7 +12693,7 @@ them out of my hand.
 <wi type="G" value="166,3,">eterna</wi>.
 <wi type="G" value="2532,6,">Y</wi>
 <wi type="G" value="1519,10,"/> 
-<wi type="G" value="3756,7,"><wi type="G" value="3588,11,"/><wi type="G" value="3361,8,"><wi type="G" value="165,12,">nunca</wi></wi></wi>
+<wi type="G" value="3756,7,"><wi type="G" value="3361,8,"><wi type="G" value="165,12,"><wi type="G" value="3588,11,"/>nunca</wi></wi></wi>
 <wi type="G" value="622,9,">perecerán</wi>,
 <wi type="G" value="2532,13,"/><wi type="G" value="3756,14,">ni</wi>
 <wi type="G" value="5100,16,">nadie</wi>
@@ -13526,9 +13526,9 @@ brother.
 Then when Martha heard that Jesus was coming, she went and met
 him, but Mary stayed in the house.
 <t xml:lang="es">
-<wi type="G" value="3767,2,"><wi type="G" value="3588,1,"/>Entonces</wi>
+<wi type="G" value="3767,2,">Entonces</wi>
 <wi type="G" value="5613,4,">tan pronto</wi>
-<wi type="G" value="3136,3,">Marta</wi>
+<wi type="G" value="3136,3,"><wi type="G" value="3588,1,"/>Marta</wi>
 <wi type="G" value="191,5,">escucho</wi>
 <wi type="G" value="3754,6,">que</wi>
 <wi type="G" value="2424,8,"><wi type="G" value="3588,7,"/>Jesús</wi>
@@ -13665,7 +13665,7 @@ believes in me will never die. Do you believe this?»
 <wi type="G" value="1691,8,">mí</wi>
 <wi type="G" value="3756,9,">no</wi>
 <wi type="G" value="599,11,">morirá</wi>
-<wi type="G" value="3361,10,"><wi type="G" value="3588,13,"/><wi type="G" value="165,14,">jamás</wi></wi>.
+<wi type="G" value="3361,10,"><wi type="G" value="165,14,"><wi type="G" value="3588,13,"/>jamás</wi></wi>.
 <wi type="G" value="1519,12,"/>¿<wi type="G" value="4100,15,">Crees</wi>
 <wi type="G" value="5124,16,">esto</wi>?» 
 </t>
@@ -13810,9 +13810,9 @@ Therefore when Mary came to where Jesus was, and saw him, she fell down
 at his feet, saying to him, «Lord, if you would have been here, my brother
 wouldn´t have died.»
 <t xml:lang="es">
-<wi type="G" value="3767,2,"><wi type="G" value="3588,1,"/>Entonces</wi>
+<wi type="G" value="3767,2,">Entonces</wi>
 <wi type="G" value="5613,4,">cuando</wi>
-<wi type="G" value="3137,3,">María</wi>
+<wi type="G" value="3137,3,"><wi type="G" value="3588,1,"/>María</wi>
 <wi type="G" value="2064,5,">fue</wi>
 <wi type="G" value="3699,6,">donde</wi>
 <wi type="G" value="2424,9,"><wi type="G" value="3588,8,"/>Jesús</wi>
@@ -14045,8 +14045,8 @@ del sitio
 <wi type="G" value="3588,7,">el</wi>
 <wi type="G" value="2348,8,">muerto</wi>
 <wi type="G" value="2258,6,"><wi type="G" value="2749,9,"/>yacia</wi>.
-<wi type="G" value="1161,11,"><wi type="G" value="3588,10,"/>Y</wi>
-<wi type="G" value="2424,12,">Jesús</wi>
+<wi type="G" value="1161,11,">Y</wi>
+<wi type="G" value="2424,12,"><wi type="G" value="3588,10,"/>Jesús</wi>
 <wi type="G" value="507,16,"/><wi type="G" value="142,13,">levantó</wi> sus
 <wi type="G" value="3788,15,"><wi type="G" value="3588,14,"/>ojos</wi>,
 <wi type="G" value="2532,17,">y</wi>
@@ -14520,13 +14520,13 @@ anyone knew where he was, he should report it, that they might seize him.
 Then six days before the Passover, Jesus came to Bethany, where
 Lazarus was, who had been dead, whom he raised from the dead.
 <t xml:lang="es">
-<wi type="G" value="3767,2,"><wi type="G" value="3588,1,"/>Entonces</wi>,
+<wi type="G" value="3767,2,">Entonces</wi>,
 <wi type="G" value="1803,5,">seis</wi>
 <wi type="G" value="2250,6,">días</wi>
 <wi type="G" value="4253,4,">antes</wi>
 <wi type="G" value="3588,7,">de la</wi>
 <wi type="G" value="3957,8,">Pascua</wi>,
-<wi type="G" value="2424,3,">Jesús</wi>
+<wi type="G" value="2424,3,"><wi type="G" value="3588,1,"/>Jesús</wi>
 <wi type="G" value="2064,9,">fue</wi>
 <wi type="G" value="1519,10,">a</wi>
 <wi type="G" value="963,11,">Betania</wi>,
@@ -14555,8 +14555,8 @@ at the table with him.
 <wi type="G" value="2532,6,">y</wi>
 <wi type="G" value="3136,8,"><wi type="G" value="3588,7,"/>Marta</wi>
 <wi type="G" value="1247,9,">sirvió</wi>,
-<wi type="G" value="1161,11,"><wi type="G" value="3588,10,"/>mientras</wi>
-<wi type="G" value="2976,12,">Lázaro</wi>
+<wi type="G" value="1161,11,">mientras</wi>
+<wi type="G" value="2976,12,"><wi type="G" value="3588,10,"/>Lázaro</wi>
 <wi type="G" value="2258,14,">fue</wi>
 <wi type="G" value="1520,13,">uno</wi>
 <wi type="G" value="3588,15,">de los que</wi>
@@ -14568,8 +14568,8 @@ at the table with him.
 <sv id="Juan-12-3">
 Mary, therefore, took a
 <t xml:lang="es">
-<wi type="G" value="3767,2,"><wi type="G" value="3588,1,"/>Entonces</wi>
-<wi type="G" value="3137,3,">María</wi>
+<wi type="G" value="3767,2,">Entonces</wi>
+<wi type="G" value="3137,3,"><wi type="G" value="3588,1,"/>María</wi>
 <wi type="G" value="2983,4,">tomó</wi> 
 </t>
 <rb>pound
@@ -15078,8 +15078,8 @@ and they told Jesus.
 <sv id="Juan-12-23">
 Jesus answered them,
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="2424,3,">Jesús</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="2424,3,"><wi type="G" value="3588,1,"/>Jesús</wi>
 <wi type="G" value="846,5,">les</wi>
 <wi type="G" value="611,4,">contestó</wi>
 <wi type="G" value="3004,6,">diciendo</wi>, 
@@ -19025,7 +19025,7 @@ se
 <fr>
 All things whatever the Father has are mine; therefore I said that he
 <t xml:lang="es">
-<wi type="G" value="3956,1,"><wi type="G" value="3588,13,"/>Todas las cosas</wi>
+<wi type="G" value="3956,1,">Todas las cosas</wi>
 <wi type="G" value="3745,2,">que</wi>
 <wi type="G" value="3588,4,">el</wi>
 <wi type="G" value="3962,5,">Padre</wi>
@@ -19047,7 +19047,7 @@ TR reads «will take» instead of «takes» <t xml:lang="es"> <citebib id="TR"/>
  of mine, and will declare it to you.
 <t xml:lang="es">
 <wi type="G" value="1537,12,">de</wi> lo
-<wi type="G" value="1700,14,">mio</wi>,
+<wi type="G" value="1700,14,"><wi type="G" value="3588,13,"/>mio</wi>,
 <wi type="G" value="2532,16,">y</wi> se
 <wi type="G" value="5213,18,">los</wi>
 <wi type="G" value="312,17,">declarará</wi>. 
@@ -20421,8 +20421,8 @@ Judas then, having taken a
 detachment of soldiers and officers from the chief priests and the Pharisees,
 came there with lanterns, torches, and weapons.
 <t xml:lang="es">
-<wi type="G" value="3767,2,"><wi type="G" value="3588,1,"/>Entonces</wi>
-<wi type="G" value="2455,3,">Judas</wi>,
+<wi type="G" value="3767,2,">Entonces</wi>
+<wi type="G" value="2455,3,"><wi type="G" value="3588,1,"/>Judas</wi>,
 <wi type="G" value="2983,4,">habiendo tomado</wi>
 <wi type="G" value="3588,5,">una</wi>
 <wi type="G" value="4686,6,">tropa</wi>
@@ -20787,8 +20787,8 @@ but Peter was standing at the
 door outside. So the other disciple, who was known to the high priest, went
 out and spoke to her who kept the door, and brought in Peter.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>pero</wi>
-<wi type="G" value="4074,3,">Pedro</wi>
+<wi type="G" value="1161,2,">pero</wi>
+<wi type="G" value="4074,3,"><wi type="G" value="3588,1,"/>Pedro</wi>
 <wi type="G" value="2476,4,">permaneció</wi>
 <wi type="G" value="1854,8,">afuera</wi>
 <wi type="G" value="4314,5,">junto a</wi>
@@ -21765,8 +21765,8 @@ But Jesus gave him no answer.
 «¿<wi type="G" value="4159,11,">De donde</wi>
 <wi type="G" value="1488,12,">eres</wi>
 <wi type="G" value="4771,13,">Tu</wi>?»
-<wi type="G" value="1161,15,"><wi type="G" value="3588,14,"/>Pero</wi>
-<wi type="G" value="2424,16,">Jesús</wi>
+<wi type="G" value="1161,15,">Pero</wi>
+<wi type="G" value="2424,16,"><wi type="G" value="3588,14,"/>Jesús</wi>
 <wi type="G" value="3756,18,">no</wi>
 <wi type="G" value="846,20,">le</wi>
 <wi type="G" value="1325,19,">dió</wi>
@@ -21884,8 +21884,8 @@ When Pilate therefore heard these words, he brought Jesus out, and sat
 down on the judgment seat at a place called «The Pavement,» but in Hebrew,
 «Gabbatha.»
 <t xml:lang="es">
-<wi type="G" value="3767,2,"><wi type="G" value="3588,1,"/>Entonces</wi> cuando
-<wi type="G" value="4091,3,">Pilato</wi>
+<wi type="G" value="3767,2,">Entonces</wi> cuando
+<wi type="G" value="4091,3,"><wi type="G" value="3588,1,"/>Pilato</wi>
 <wi type="G" value="191,4,">escuchó</wi>
 <wi type="G" value="5126,5,">estas</wi>
 <wi type="G" value="3056,7,"><wi type="G" value="3588,6,"/>palabras</wi>,
@@ -22322,7 +22322,7 @@ From that hour, the disciple took her to his own home.
 <wi type="G" value="846,15,">la</wi>
 <wi type="G" value="2983,14,">acogió</wi> 
 </t>
-<rb xml:lang="es"><wi type="G" value="1519,18,"><wi type="G" value="3588,19,"/><wi type="G" value="2398,20,">consigo</wi></wi><rf>
+<rb xml:lang="es"><wi type="G" value="1519,18,"><wi type="G" value="2398,20,"><wi type="G" value="3588,19,"/>consigo</wi></wi><rf>
 <citebib id="WEB"/> dice `la acogió en su propia casa´ aunque la palabra casa no está en <citebib id="TR-BLB"/>.
 Tomamos más de la traducción <citebib id="RVG2012"/> que dice `la recibió consigo.´
 </rf>
@@ -22386,8 +22386,8 @@ it at his mouth.
 </rf>
 </rb>
 <t xml:lang="es">
-, <wi type="G" value="1161,7,"><wi type="G" value="3588,6,"/>y</wi>
-<wi type="G" value="4130,8,">llenaron</wi>
+, <wi type="G" value="1161,7,">y</wi>
+<wi type="G" value="4130,8,"><wi type="G" value="3588,6,"/>llenaron</wi>
 <wi type="G" value="4699,9,">una esponja</wi>
 <wi type="G" value="3690,10,">de vinagre</wi>
 <wi type="G" value="2532,11,">y</wi> la

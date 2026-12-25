@@ -304,8 +304,8 @@ Que <wi type="G" value="3367,1,">nadie</wi>
 «<wi type="G" value="3985,8,">Estoy siendo tentado</wi>
 <wi type="G" value="575,5,">por</wi>
 <wi type="G" value="2316,7,"><wi type="G" value="3588,6,"/>Dios</wi>,»
-<wi type="G" value="1063,10,"><wi type="G" value="3588,9,"/>pues</wi>
-<wi type="G" value="2316,11,">Dios</wi>
+<wi type="G" value="1063,10,">pues</wi>
+<wi type="G" value="2316,11,"><wi type="G" value="3588,9,"/>Dios</wi>
 <wi type="G" value="551,12,">no</wi>
 <wi type="G" value="2076,13,">puede ser</wi>
 <wi type="GC" value="12">tentado</wi>
@@ -1798,8 +1798,8 @@ don´t ask.
 <wi type="G" value="2192,16,">tienen</wi>
 <wi type="G" value="1223,18,">porque</wi>
 <wi type="G" value="5209,22,">ustedes</wi>
-<wi type="G" value="3361,20,"><wi type="G" value="3588,19,"/>no</wi>
-<wi type="G" value="154,21,">piden</wi>.
+<wi type="G" value="3361,20,">no</wi>
+<wi type="G" value="154,21,"><wi type="G" value="3588,19,"/>piden</wi>.
 </t>
 </sv>
 

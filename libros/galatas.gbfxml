@@ -1401,8 +1401,8 @@ effect.
 <wi type="G" value="3326,12,">después</wi>,
 <wi type="G" value="3756,19,">no</wi>
 lo <wi type="G" value="208,20,">anuló</wi>,
-<wi type="G" value="1519,21,"><wi type="G" value="3588,22,"/>como para</wi>
-<wi type="G" value="2673,23,">dejar sin efecto a</wi>
+<wi type="G" value="1519,21,">como para</wi>
+<wi type="G" value="2673,23,"><wi type="G" value="3588,22,"/>dejar sin efecto a</wi>
 <wi type="G" value="3588,24,">la</wi>
 <wi type="G" value="1860,25,">promesa</wi>. </t>
 </sv>
@@ -1419,10 +1419,10 @@ es <wi type="G" value="1537,3,">por</wi>
 <wi type="G" value="3765,7,">no</wi> es
 <wi type="G" value="1537,8,">por</wi>
 <wi type="G" value="1860,9,">la promesa</wi>;
-<wi type="G" value="1161,11,"><wi type="G" value="3588,10,"/>sino</wi> que
+<wi type="G" value="1161,11,">sino</wi> que
 <wi type="G" value="2316,17,"><wi type="G" value="3588,16,"/>Dios</wi>
 se la <wi type="G" value="5483,15,">concedió a</wi>
-<wi type="G" value="11,12,">Abraham</wi>
+<wi type="G" value="11,12,"><wi type="G" value="3588,10,"/>Abraham</wi>
 <wi type="G" value="1223,13,">por</wi>
 <wi type="G" value="1860,14,">la promesa</wi>.</t>
 </sv></cm>
@@ -1465,8 +1465,8 @@ but God is one.
 <wi type="G" value="3756,5,">no</wi>
 <wi type="G" value="2076,6,">es</wi>
 <wi type="G" value="1520,4,">de uno</wi>,
-<wi type="G" value="1161,8,"><wi type="G" value="3588,7,"/>pero</wi>
-<wi type="G" value="2316,9,">Dios</wi>
+<wi type="G" value="1161,8,">pero</wi>
+<wi type="G" value="2316,9,"><wi type="G" value="3588,7,"/>Dios</wi>
 <wi type="G" value="2076,11,">es</wi>
 <wi type="G" value="1520,10,">uno</wi>
 .</t>
@@ -1528,11 +1528,11 @@ given to those who believe.
 But before faith came, we were kept in
 custody under the law, confined for the faith which should afterwards be
 revealed.
-<t xml:lang="es"><wi type="G" value="1161,3,"><wi type="G" value="3588,2,"/>Pero</wi>
+<t xml:lang="es"><wi type="G" value="1161,3,">Pero</wi>
 <wi type="G" value="4253,1,">antes</wi>
 que <wi type="G" value="3588,5,">la</wi>
 <wi type="G" value="4102,6,">fe</wi>
-<wi type="G" value="2064,4,">viniera</wi>,
+<wi type="G" value="2064,4,"><wi type="G" value="3588,2,"/>viniera</wi>,
 <wi type="G" value="5432,9,">estábamos mantenidos en custodia</wi>
 <wi type="G" value="5259,7,">bajo</wi>
 <wi type="G" value="3551,8,">la ley</wi>,
@@ -1833,8 +1833,8 @@ que
 ¿<wi type="G" value="4459,10,">por qué</wi>
 <wi type="G" value="1994,11,">vuelven</wi>
 <wi type="G" value="3825,12,"/><wi type="G" value="1909,13,">a</wi>
-los <wi type="G" value="772,15,">débiles</wi>
-<wi type="G" value="2532,16,"><wi type="G" value="3588,14,"/>y</wi>
+los <wi type="G" value="772,15,"><wi type="G" value="3588,14,"/>débiles</wi>
+<wi type="G" value="2532,16,">y</wi>
 <wi type="G" value="4434,17,">miserables</wi>
 <wi type="G" value="4747,18,">elementos</wi>,
 <wi type="G" value="3739,19,">de los que</wi>
@@ -2526,8 +2526,8 @@ For the whole
 law is fulfilled in one word, in this: «You shall love your neighbor as
 yourself.»
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Pues</wi>
-<wi type="G" value="3956,3,">toda</wi>
+<wi type="G" value="1063,2,">Pues</wi>
+<wi type="G" value="3956,3,"><wi type="G" value="3588,1,"/>toda</wi>
 <wi type="G" value="3551,4,">la ley</wi>
 <wi type="G" value="4137,8,">se cumple</wi>
 <wi type="G" value="1722,5,">en</wi>
@@ -2817,11 +2817,11 @@ to be something when he is nothing, he deceives himself.
 But let each
 man test his own work, and then he will take pride in himself and not in his
 neighbor.
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi> que
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi> que
 <wi type="G" value="1538,6,">cada quien</wi>
 <wi type="G" value="1381,5,">pruebe</wi>
 <wi type="G" value="1438,4,">su propia</wi>
-<wi type="G" value="2041,3,">obra</wi>,
+<wi type="G" value="2041,3,"><wi type="G" value="3588,1,"/>obra</wi>,
 <wi type="G" value="2532,7,">y</wi>
 <wi type="G" value="5119,8,">entonces</wi>
 <wi type="G" value="2192,14,">tendrá</wi>
