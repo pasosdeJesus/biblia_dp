@@ -189,8 +189,10 @@ function analizaLibro(libro, resumen) {
         // H. el artículo (o el relativo «que» de R2) se traduce dentro de la
         // palabra; debe llevar su propio <wi> con texto (doc/gbfxml.md §3.3.2).
         const esArticulo3588 = dentroDeWi && padre.nodeType === 1 && es3588(padre)
-        if (!esArticulo3588) {
-          if (dentroDeWi && iniciaRelativo(textoPlano(padre))) {
+        const spPadre = dentroDeWi && padre ? strongDe(padre) : null
+        const padreInterrogativo = spPadre && spPadre.strong === '5101'
+        if (!esArticulo3588 && !padreInterrogativo) {
+          if (dentroDeWi && !padreInterrogativo && iniciaRelativo(textoPlano(padre))) {
             hallazgos.H.push({ ref, detalle: `G3588,${s.pos} con relativo «${textoPlano(padre).slice(0, 40)}» dentro de un <wi>; el relativo va en el <wi> de G3588 (R2)` })
             return
           }

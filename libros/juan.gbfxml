@@ -4749,7 +4749,8 @@ The sick man answered him, «Sir, I have no one to put me into the pool
 when the water is stirred up, but while I´m coming, another steps down before
 me.»
 <t xml:lang="es">
-<wi type="G" value="770,4,">El hombre enfermo</wi>
+<wi type="G" value="3588,3,">El</wi>
+<wi type="G" value="770,4,">hombre enfermo</wi>
 <wi type="G" value="846,2,">le</wi>
 <wi type="G" value="611,1,">contestó</wi>,
 «<wi type="G" value="2962,5," sacred="yes">Señor</wi>,
@@ -4759,7 +4760,7 @@ me.»
 <wi type="G" value="5015,11,">se agita</wi>
 <wi type="G" value="3756,7,">no</wi>
 <wi type="G" value="2192,8,">tengo</wi>
-<wi type="G" value="444,6,"><wi type="G" value="3588,3,"/>quien</wi>
+<wi type="G" value="444,6,">quien</wi>
 <wi type="G" value="3165,15,">me</wi>
 <wi type="G" value="906,14,">ponga</wi>
 <wi type="G" value="1519,16,">en</wi>
@@ -4974,8 +4975,9 @@ well.
 <wi type="G" value="565,1,">se fue</wi>,
 <wi type="G" value="2532,4,">y</wi> le
 <wi type="G" value="312,5,">dijo</wi>
-<wi type="G" value="2453,7,">a los judíos</wi>
-<wi type="G" value="3754,8,"><wi type="G" value="3588,6,"/>que</wi>
+<wi type="G" value="3588,6,">a los</wi>
+<wi type="G" value="2453,7,">judíos</wi>
+<wi type="G" value="3754,8,">que</wi>
 <wi type="G" value="2076,10,">había sido</wi>
 <wi type="G" value="2424,9,">Jesús</wi>
 quien
@@ -5792,7 +5794,8 @@ reciben la gloria de otro,´ <citebib id="Peshitta"/> dice `quienes se alaban un
 <wi type="G" value="2212,18,">buscan</wi>
 <wi type="G" value="3588,10,">la</wi>
 <wi type="G" value="1391,11,">gloria</wi>
-<wi type="G" value="3844,13,"><wi type="G" value="3588,12,"/>que procede del</wi>
+<wi type="G" value="3588,12,">que</wi>
+<wi type="G" value="3844,13,">procede del</wi>
 <wi type="G" value="3441,15,"><wi type="G" value="3588,14,"/>único</wi>
 <wi type="G" value="2316,16,">Dios</wi>? 
 </t>
@@ -11847,7 +11850,8 @@ Jesus said to him,
 <wi type="G" value="3708,7,">has visto</wi>,
 <wi type="G" value="2532,9,">y</wi>
 <wi type="G" value="2076,15,">es</wi>
-<wi type="G" value="1565,14,"><wi type="G" value="3588,10,"/>quien</wi>
+<wi type="G" value="1565,14,"/>
+<wi type="G" value="3588,10,">quien</wi>
 <wi type="G" value="2980,11,">habla</wi>
 <wi type="G" value="3326,12,"><wi type="G" value="4675,13,">contigo</wi></wi>.» 
 </t>
@@ -15035,7 +15039,8 @@ Galilee, and asked him, saying, «Sir, we want to see Jesus.»
 <wi type="G" value="4334,3,">fueron</wi>
 donde
 <wi type="G" value="5376,4,">Felipe</wi>,
-<wi type="G" value="575,6,"><wi type="G" value="3588,5,"/>quien era de</wi>
+<wi type="G" value="3588,5,">quien</wi>
+<wi type="G" value="575,6,">era de</wi>
 <wi type="G" value="966,7,">Betsaida</wi>
 <wi type="G" value="3588,8,">de</wi>
 <wi type="G" value="1056,9,">Galilea</wi>,
@@ -20818,7 +20823,8 @@ disciples?»
 <wi type="G" value="3767,2,">Entonces</wi>
 <wi type="G" value="3588,3,">la</wi>
 <wi type="G" value="3814,4,">empleada</wi>
-<wi type="G" value="2377,6,"><wi type="G" value="3588,5,"/>que cuidaba la puerta</wi>
+<wi type="G" value="3588,5,">que</wi>
+<wi type="G" value="2377,6,">cuidaba la puerta</wi>
 le 
 <wi type="G" value="3004,1,">dijo</wi>
 <wi type="G" value="3588,7,">a</wi>
@@ -22707,7 +22713,8 @@ as the custom of the Jews is to bury.
 <wi type="G" value="759,13,">mezcla de hierbas</wi>
 <wi type="G" value="2531,14,">acorde</wi>
 <wi type="G" value="1485,15,">a la costumbre</wi>
-<wi type="G" value="2453,18,"><wi type="G" value="3588,17,"/>que los judíos</wi>
+<wi type="G" value="3588,17,">que los</wi>
+<wi type="G" value="2453,18,">judíos</wi>
 <wi type="G" value="2076,16,">tenían</wi>
 <wi type="G" value="1779,19,">para enterrar</wi>. 
 </t>

@@ -7615,10 +7615,12 @@ makes even the deaf hear, and the mute speak!»
 <wi type="G" value="3956,6,">todo</wi>
 <wi type="G" value="2573,5,">bien</wi>.
 <wi type="G" value="2532,8,"/><wi type="G" value="4160,11,">Ha hecho</wi>
-<wi type="G" value="2974,10,"><wi type="G" value="3588,9,"/>que los sordos</wi>
+<wi type="G" value="3588,9,">que los</wi>
+<wi type="G" value="2974,10,">sordos</wi>
 <wi type="G" value="191,12,">oigan</wi>,
 <wi type="G" value="2532,13,">y</wi>
-<wi type="G" value="216,15,"><wi type="G" value="3588,14,"/>que los mudos</wi>
+<wi type="G" value="3588,14,">que los</wi>
+<wi type="G" value="216,15,">mudos</wi>
 <wi type="G" value="2980,16,">hablen</wi>!» 
 </t>
 </sv>
@@ -10355,7 +10357,8 @@ little children to come to me! Don´t forbid them, for the Kingdom of God
 belongs to such as these.
 <t xml:lang="es">
 «¡<wi type="G" value="863,9,">Dejen</wi>
-<wi type="G" value="3813,11,"><wi type="G" value="3588,10,"/>que los niños</wi>
+<wi type="G" value="3588,10,">que los</wi>
+<wi type="G" value="3813,11,">niños</wi>
 <wi type="G" value="2064,12,">vengan</wi>
 <wi type="G" value="4314,13,">a</wi>
 <wi type="G" value="3165,14,">mi</wi>!
@@ -11922,8 +11925,8 @@ the tables of the money changers, and the seats of those who sold the doves.
 <wi type="G" value="2690,33,">volcó</wi>
 <wi type="G" value="3588,22,">las</wi>
 <wi type="G" value="5132,23,">mesas</wi>
-de los
-<wi type="G" value="2855,25,"><wi type="G" value="3588,24,"/>que cambiaban dinero</wi>,
+<wi type="G" value="3588,24,">de los que</wi>
+<wi type="G" value="2855,25,">cambiaban dinero</wi>,
 <wi type="G" value="2532,26,">y</wi>
 <wi type="G" value="3588,27,">las</wi>
 <wi type="G" value="2515,28,">sillas</wi>
@@ -17232,7 +17235,8 @@ scribes said, «He saved others. He can´t save himself.
 Let the Christ, the King of Israel, now come down from the cross,
 that we may see and believe
 <t xml:lang="es">
-<wi type="G" value="5547,2,"><wi type="G" value="3588,1,"/>Que el Cristo</wi>,
+Que <wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="5547,2,">Cristo</wi>,
 <wi type="G" value="3588,3,">el</wi>
 <wi type="G" value="935,4,">Rey</wi>
 <wi type="G" value="3588,5,">de</wi>

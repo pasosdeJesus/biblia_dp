@@ -540,13 +540,12 @@ blood.´
 <wi type="G" value="3588,5,">los</wi>
 <wi type="G" value="2730,6,">que vivían</wi>
 <wi type="G" value="2419,7,">en Jerusalén</wi>,
-<wi type="G" value="5620,8,">tanto</wi>
-<wi type="G" value="1565,12,"><wi type="G" value="3588,10,"/>que</wi>
+<wi type="G" value="5620,8,">tanto que</wi>
 en <wi type="G" value="846,16,">su</wi>
 <wi type="G" value="2398,14,">propia</wi>
-<wi type="G" value="1258,15,">lengua</wi>
-<wi type="GC" value="12">ese</wi>
-<wi type="G" value="5564,11,"><wi type="G" value="3588,13,"/>campo</wi>
+<wi type="G" value="1258,15,"><wi type="G" value="3588,13,"/>lengua</wi>
+<wi type="G" value="1565,12,">ese</wi>
+<wi type="G" value="5564,11,"><wi type="G" value="3588,10,"/>campo</wi>
 <wi type="G" value="2564,9,">se llamó</wi>
 `<wi type="G" value="184,17,">Acéldama</wi>,´
 <wi type="G" value="5124,18,">que</wi>
@@ -7109,8 +7108,8 @@ baptized?»
 <wi type="G" value="1161,13,">Y</wi>
 <wi type="G" value="611,12,">respondiendo</wi>, él
 <wi type="G" value="2036,14,">dijo</wi>:
-<wi type="G" value="4100,15,">Creo</wi>
-<wi type="G" value="2424,22,"><wi type="G" value="3588,21,"/>que Jesús</wi>,
+<wi type="G" value="4100,15,">Creo que</wi>
+<wi type="G" value="2424,22,"><wi type="G" value="3588,21,"/>Jesús</wi>,
 <wi type="G" value="5547,23,">el Cristo</wi>,
 <wi type="G" value="1511,20,">es</wi>
 <wi type="G" value="5207,17,"><wi type="G" value="3588,16,"/>Hijo</wi>
@@ -7197,8 +7196,8 @@ the Good News to all the cities, until he came to Caesarea.
 <wi type="G" value="3588,9,">las</wi>
 <wi type="G" value="4172,10,">ciudades</wi>,
 <wi type="G" value="2193,12,">hasta</wi>
-<wi type="G" value="3588,13,"/>
-que <wi type="G" value="846,15,"><wi type="G" value="2064,14,">llegó</wi></wi>
+<wi type="G" value="3588,13,">que</wi>
+<wi type="G" value="846,15,"><wi type="G" value="2064,14,">llegó</wi></wi>
 <wi type="G" value="1519,16,">a</wi>
 <wi type="G" value="2542,17,">Cesarea</wi>. </t>
 <cl/>
@@ -9920,8 +9919,8 @@ word to no one except to Jews only.
 traduce como -->
 </rf></rb>
 <t xml:lang="es">
-<wi type="G" value="3588,8,"/>
-que <wi type="G" value="1096,9,">se inició</wi>
+<wi type="G" value="3588,8,">que</wi>
+<wi type="G" value="1096,9,">se inició</wi>
 <wi type="G" value="1909,10,">con</wi>
 <wi type="G" value="4736,11,">Esteban</wi>
 <wi type="G" value="1330,12,">viajaron</wi>
@@ -11620,7 +11619,7 @@ buenas noticias</wi></wi> de
 <sv id="Hechos-13-33">
 that God has fulfilled the same to us, their children, in that he
 raised up Jesus. As it is also written in the second psalm,
-<t xml:lang="es"><wi type="G" value="3754,1,"/> <wi type="G" value="2316,4,"><wi type="G" value="3588,3,"/>que Dios</wi>
+<t xml:lang="es"><wi type="G" value="3754,1,">que</wi> <wi type="G" value="2316,4,"><wi type="G" value="3588,3,"/>Dios</wi>
 <wi type="G" value="1603,5,">ha cumplido</wi>
 <wi type="G" value="3778,2,">lo mismo</wi>
 <wi type="G" value="2254,9,">con nosotros</wi>,
@@ -11858,7 +11857,8 @@ these words might be preached to them the next Sabbath.
 <wi type="G" value="3588,9,">los</wi>
 <wi type="G" value="1484,10,">gentiles</wi>
 <wi type="G" value="3870,8,">pidieron</wi>
-<wi type="G" value="1519,11,"/> <wi type="G" value="5023,19,"><wi type="G" value="3588,12,"/>que estas</wi>
+<wi type="G" value="1519,11,"/> <wi type="G" value="3588,12,">que</wi>
+<wi type="G" value="5023,19,">estas</wi>
 <wi type="G" value="4487,18,"><wi type="G" value="3588,17,"/>palabras</wi>
 <wi type="G" value="846,16,">les</wi>
 <wi type="G" value="2980,15,">fueran dichas</wi>
@@ -11951,8 +11951,9 @@ behold, we turn to the Gentiles.
 <citebib id="SE"/> dice `usando de libertad,´ <citebib id="Gideons"/> dice `abierta y libremente.´
 </rf></rb>
 <t xml:lang="es">, «<wi type="G" value="2258,10,">Era</wi>
-<wi type="G" value="316,11,">necesario</wi>
-<wi type="G" value="3056,15,"><wi type="G" value="3588,14,"/>que la palabra</wi>
+<wi type="G" value="316,11,">necesario que</wi>
+<wi type="G" value="3588,14,">la</wi>
+<wi type="G" value="3056,15,">palabra</wi>
 <wi type="G" value="3588,16,">de</wi>
 <wi type="G" value="2316,17,">Dios</wi>
 <wi type="G" value="4412,12,">primero</wi>
@@ -12138,9 +12139,9 @@ of Greeks believed.
 <t xml:lang="es"><wi type="G" value="1161,2,"/><wi type="G" value="1096,1,">Ocurrió</wi>
 <wi type="G" value="1722,3,">en</wi>
 <wi type="G" value="2430,4,">Iconio</wi>
-<wi type="G" value="846,9,"><wi type="G" value="3588,6,"/>que</wi>
-<wi type="G" value="1525,8,"><wi type="G" value="846,7,">entraron</wi></wi>
-<wi type="G" value="2596,5,">juntos</wi>
+<wi type="G" value="846,9,">que</wi>
+<wi type="G" value="1525,8,">entraron</wi>
+<wi type="G" value="2596,5,"><wi type="G" value="846,7,"><wi type="G" value="3588,6,"/>juntos</wi></wi>
 <wi type="G" value="1519,10,">a</wi>
 <wi type="G" value="3588,11,">la</wi>
 <wi type="G" value="4864,12,">sinagoga</wi>
@@ -12978,7 +12979,8 @@ God, who knows the heart, testified about them, giving them the
 Holy Spirit, just like he did to us.
 <t xml:lang="es"><wi type="G" value="2532,1,">Y</wi>
 <wi type="G" value="2316,4,">Dios</wi>,
-<wi type="G" value="2589,3,"><wi type="G" value="3588,2,"/>quien conoce el corazón</wi>,
+<wi type="G" value="3588,2,">quien</wi>
+<wi type="G" value="2589,3,">conoce el corazón</wi>,
 <wi type="G" value="3140,5,">dio testimonio</wi>
 <wi type="G" value="846,6,">sobre ellos</wi>,
 <wi type="G" value="1325,7,"><wi type="G" value="846,8,">dándoles</wi></wi>
@@ -13256,7 +13258,8 @@ and from blood.
 <t xml:lang="es"><wi type="G" value="235,1,">sino</wi> que
 <wi type="G" value="846,3,">les</wi>
 <wi type="G" value="1989,2,">escribamos</wi>
-<wi type="G" value="567,5,"><wi type="G" value="3588,4,"/>que se abstengan</wi>
+<wi type="G" value="3588,4,">que</wi>
+<wi type="G" value="567,5,">se abstengan</wi>
 <wi type="G" value="575,6,">de</wi>
 <wi type="G" value="3588,7,">la</wi>
 <wi type="G" value="234,8,">polución</wi>
@@ -14996,11 +14999,12 @@ proclaimed by Paul at Beroea also, they came there likewise, agitating the
 multitudes.
 <t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="5613,1,">cuando</wi>
-<wi type="G" value="2453,8,">los judíos</wi>
+<wi type="G" value="3588,4,">los</wi>
+<wi type="G" value="2453,8,">judíos</wi>
 <wi type="G" value="575,5,">de</wi>
 <wi type="G" value="2332,7,"><wi type="G" value="3588,6,"/>Tesalónica</wi>
 <wi type="G" value="1097,3,">supieron</wi>
-<wi type="G" value="3754,9,"><wi type="G" value="3588,4,"/>que</wi>
+<wi type="G" value="3754,9,">que</wi>
 <wi type="G" value="2532,10,"/><wi type="G" value="3588,18,">la</wi>
 <wi type="G" value="3056,19,">palabra</wi>
 <wi type="G" value="3588,20,">de</wi>
@@ -15550,8 +15554,8 @@ others said, «We want to hear you again concerning this.»
 
 <sv id="Hechos-17-33">
 Thus Paul went out from among them.
-<t xml:lang="es"><wi type="G" value="2532,1,"/><wi type="G" value="3779,2,">Así</wi>
-<wi type="G" value="3972,4,"><wi type="G" value="3588,3,"/>que Pablo</wi>
+<t xml:lang="es"><wi type="G" value="2532,1,"/><wi type="G" value="3779,2,">Así que</wi>
+<wi type="G" value="3972,4,"><wi type="G" value="3588,3,"/>Pablo</wi>
 <wi type="G" value="1831,5,">salió</wi>
 <wi type="G" value="1537,6,">de</wi>
 <wi type="G" value="3319,7,">en medio</wi>
@@ -17694,8 +17698,8 @@ and with trials which happened to me by the plots of the Jews;
 <wi type="G" value="1144,9,">lágrimas</wi>,
 <wi type="G" value="2532,10,">y</wi> con
 <wi type="G" value="3986,11,">pruebas</wi>
-<wi type="G" value="3588,12,"/>
-que <wi type="G" value="3427,14,">me</wi>
+<wi type="G" value="3588,12,">que</wi>
+<wi type="G" value="3427,14,">me</wi>
 <wi type="G" value="4819,13,">ocurrieron</wi>
 <wi type="G" value="1722,15,">por</wi>
 <wi type="G" value="1917,17,"><wi type="G" value="3588,16,"/>planes</wi>
@@ -21459,8 +21463,8 @@ should be kept in custody at Caesarea, and that he himself was about to
 depart shortly.
 <t xml:lang="es"><wi type="G" value="3767,3,"><wi type="G" value="3588,1,"/>Sin embargo</wi>
 <wi type="G" value="3303,2,"/><wi type="G" value="5347,4,">Festo</wi>
-<wi type="G" value="611,5,">contestó</wi>
-<wi type="G" value="3972,8,"><wi type="G" value="3588,7,"/>que Pablo</wi>
+<wi type="G" value="611,5,">contestó que</wi>
+<wi type="G" value="3972,8,"><wi type="G" value="3588,7,"/>Pablo</wi>
 <wi type="G" value="3195,13,">debería</wi>
 <wi type="G" value="5083,6,">ser mantenido en custodia</wi>
 <wi type="G" value="1722,9,">en</wi>
@@ -21801,8 +21805,9 @@ be brought.
 <wi type="G" value="1909,11,">en</wi>
 <wi type="G" value="3588,12,">la</wi>
 <wi type="G" value="968,13,">silla de juicios</wi>,
-<wi type="G" value="2753,14,">y ordené</wi>
-<wi type="G" value="435,17,"><wi type="G" value="3588,16,"/>que el hombre</wi>
+<wi type="G" value="2753,14,">y ordené que</wi>
+<wi type="G" value="3588,16,">el</wi>
+<wi type="G" value="435,17,">hombre</wi>
 <wi type="G" value="71,15,">fuera traído</wi>. </t>
 </sv>
 
@@ -22345,8 +22350,9 @@ me.
 <wi type="G" value="3771,8,">del cielo</wi>,
 <wi type="G" value="5228,9,">más</wi>
 <wi type="G" value="2987,11,"><wi type="G" value="3588,10,"/>brillante</wi>
-
-<wi type="G" value="2246,13,"><wi type="G" value="3588,12,"/>que el sol</wi>,
+<wi type="GC" value="9">que</wi>
+<wi type="G" value="3588,12,">el</wi>
+<wi type="G" value="2246,13,">sol</wi>,
 <wi type="G" value="4034,14,">brillando</wi>
 <wi type="G" value="3165,15,">a mi</wi>
 <wi type="GC" value="14">alrededor</wi>
@@ -22464,8 +22470,7 @@ they may receive remission of sins and an inheritance among those who are
 sanctified by faith in me.´
 <t xml:lang="es"><wi type="G" value="455,1,">para abrir</wi>
 <wi type="G" value="846,3,">sus</wi>
-<wi type="G" value="3788,2,">ojos</wi>, y <wi type="G" value="3588,4,"/>
-que
+<wi type="G" value="3788,2,">ojos</wi>, y <wi type="G" value="3588,4,">que</wi>
 <wi type="G" value="1994,5,">den vuelta</wi>
 <wi type="G" value="575,6,">de</wi>
 <wi type="G" value="4655,7,">la oscuridad</wi>
@@ -24075,8 +24080,9 @@ nos
 It happened that the father of Publius
 lay sick of fever and dysentery. Paul entered in to him, prayed, and laying
 his hands on him, healed him.
-<t xml:lang="es"><wi type="G" value="1096,1,">Ocurrió</wi>
-<wi type="G" value="1161,2,"/> <wi type="G" value="3962,4,"><wi type="G" value="3588,3,"/>que el padre</wi>
+<t xml:lang="es"><wi type="G" value="1096,1,">Ocurrió que</wi>
+<wi type="G" value="1161,2,"/> <wi type="G" value="3588,3,">el</wi>
+<wi type="G" value="3962,4,">padre</wi>
 <wi type="G" value="3588,5,">de</wi>
 <wi type="G" value="4196,6,">Públio</wi> </t>
 <rb xml:lang="es"><wi type="G" value="2621,11,">yacía</wi><rf>

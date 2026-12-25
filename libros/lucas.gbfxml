@@ -3769,7 +3769,8 @@ in the Holy Spirit and fire,
 <wi type="G" value="5204,8,">con agua</wi>,
 <wi type="G" value="1161,12,">pero</wi>
 <wi type="G" value="2064,11,">vendrá</wi>,
-<wi type="G" value="2478,14,"><wi type="G" value="3588,13,"/>quien es más fuerte que</wi>
+<wi type="G" value="3588,13,">quien</wi>
+<wi type="G" value="2478,14,">es más fuerte que</wi>
 <wi type="G" value="3450,15,">yo</wi>,
 a 
 <wi type="G" value="3739,16,">quien</wi>
@@ -5813,8 +5814,8 @@ with him, at the catch of fish which they had caught;
 <wi type="G" value="1909,10,">por</wi>
 <wi type="G" value="3588,11,">la</wi>
 <wi type="G" value="61,12,">pesca</wi>
-<wi type="G" value="2486,14,"/> 
-<wi type="G" value="3739,15,"><wi type="G" value="3588,13,"/>que</wi>
+<wi type="G" value="2486,14,"><wi type="G" value="3588,13,"/></wi> 
+<wi type="G" value="3739,15,">que</wi>
 <wi type="G" value="4815,16,">habían hecho</wi>; 
 </t>
 </sv>
@@ -7347,7 +7348,8 @@ es
 «¡<wi type="G" value="4133,1,">Pero</wi>
 <wi type="G" value="3759,2,">pobres</wi>
 <wi type="G" value="5213,3,">de ustedes</wi>
-<wi type="G" value="4145,5,"><wi type="G" value="3588,4,"/>que son ricos</wi>! 
+<wi type="G" value="3588,4,">que</wi>
+<wi type="G" value="4145,5,">son ricos</wi>! 
 </t>
 <cl/>
 For you
@@ -9571,8 +9573,8 @@ him were the twelve,
 <t xml:lang="es">
 <wi type="G" value="2532,1,">Y</wi>
 <wi type="G" value="1096,2,">sucedió</wi>
-<wi type="G" value="1722,3,"/><wi type="G" value="2517,5,">después</wi>
-<wi type="G" value="2532,6,"><wi type="G" value="3588,4,"/>que</wi>
+<wi type="G" value="1722,3,"/><wi type="G" value="2517,5,"><wi type="G" value="3588,4,"/>después</wi>
+<wi type="G" value="2532,6,">que</wi>
 <wi type="G" value="846,7,"><wi type="G" value="1353,8,">anduvo</wi></wi>
 por
 <wi type="G" value="2596,9,">toda</wi>
@@ -10701,7 +10703,8 @@ declare what great things God has done for you.»
 <wi type="G" value="2532,6,">y</wi>
 <wi type="G" value="1334,7,">declara</wi>
 <wi type="G" value="3745,8,">las grandes cosas</wi>
-<wi type="G" value="2316,12,"><wi type="G" value="3588,11,"/>que Dios</wi>
+<wi type="G" value="3588,11,">que</wi>
+<wi type="G" value="2316,12,">Dios</wi>
 <wi type="G" value="4160,9,">ha hecho</wi>
 <wi type="G" value="4671,10,">por ti</wi>.» 
 </t>
@@ -14543,7 +14546,8 @@ will he?
 «<wi type="G" value="1161,2,">Si</wi>
 <wi type="G" value="5101,1,">a alguno</wi>
 <wi type="G" value="5216,3,">de ustedes</wi>,
-<wi type="G" value="3962,5,"><wi type="G" value="3588,4,"/>que es papá</wi>,
+<wi type="G" value="3588,4,">que</wi>
+<wi type="G" value="3962,5,">es papá</wi>,
 <wi type="G" value="3588,7,">un</wi>
 <wi type="G" value="5207,8,">hijo</wi>
 <wi type="G" value="154,6,">le pide</wi>
@@ -15486,7 +15490,8 @@ are like hidden graves, and the men who walk over them don´t know it.»
 <wi type="G" value="2075,8,">son</wi>
 <wi type="G" value="5613,9,">como</wi>
 <wi type="G" value="3419,11,"><wi type="G" value="3588,10,"/>tumbas</wi>
-<wi type="G" value="82,13,"><wi type="G" value="3588,12,"/>que no se ven</wi>,
+<wi type="G" value="3588,12,">que</wi>
+<wi type="G" value="82,13,">no se ven</wi>,
 <wi type="G" value="2532,14,">y</wi>
 <wi type="G" value="3588,15,">los</wi>
 <wi type="G" value="444,16,">hombres</wi>
@@ -21227,7 +21232,8 @@ of stumbling should come, but woe to him through whom they come!
 <t xml:lang="es">
 «<wi type="G" value="2076,7,">Es</wi>
 <wi type="G" value="418,6,">imposible</wi>
-<wi type="G" value="3361,9,"><wi type="G" value="3588,8,"/>que no</wi>
+<wi type="G" value="3588,8,">que</wi>
+<wi type="G" value="3361,9,">no</wi>
 <wi type="G" value="2064,10,">lleguen</wi> 
 </t>
 <rb xml:lang="es"><wi type="G" value="4625,12,"><wi type="G" value="3588,11,"/>ocasiones para tropezar</wi><rf>
@@ -30315,7 +30321,8 @@ But their eyes were kept from recognizing him.
 <wi type="G" value="846,4,">sus</wi>
 <wi type="G" value="3788,3,">ojos</wi>
 <wi type="G" value="2902,5,">fueron impedidos</wi> para
-<wi type="G" value="3361,7,"><wi type="G" value="3588,6,"/>que no</wi>
+<wi type="G" value="3588,6,">que</wi>
+<wi type="G" value="3361,7,">no</wi>
 <wi type="G" value="846,9,">lo</wi>
 <wi type="G" value="1921,8,">reconocieran</wi>. 
 </t>

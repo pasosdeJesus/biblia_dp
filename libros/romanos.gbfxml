@@ -11771,8 +11771,9 @@ house. Greet Epaenetus, my beloved, who is the first fruits of Achaia to
 Christ.
 <t xml:lang="es">
 <wi type="G" value="2532,1,">También</wi> a
-<wi type="G" value="1577,6,">la iglesia</wi>
-<wi type="G" value="2596,3,"><wi type="G" value="3588,2,"/>que está</wi> en
+<wi type="G" value="3588,2,">la</wi>
+<wi type="G" value="1577,6,">iglesia</wi>
+<wi type="G" value="2596,3,">que está en</wi>
 <wi type="G" value="3624,4,">casa</wi>
 <wi type="G" value="846,5,">de ellos</wi>.
 <wi type="G" value="782,7,">Saludos a</wi>
@@ -11964,7 +11965,8 @@ Greet Asyncritus, Phlegon, Hermes, Patrobas, Hermas, and the
 </t>
 <rb>brothers
 <t xml:lang="es">
-<wi type="G" value="80,11,">los hermanos</wi>
+<wi type="G" value="3588,8,">los</wi>
+<wi type="G" value="80,11,">hermanos</wi>
 </t><rf>
 The word for «brothers» here and where context allows may also be correctly
 translated «brothers and sisters» or «siblings.» <t xml:lang="es"> La palabra para «hermanos»
@@ -11975,8 +11977,8 @@ aquí y donde el contexto lo permita también puede traducirse correctamente com
  who
 are with them.
 <t xml:lang="es">
-<wi type="G" value="4862,9,"><wi type="G" value="3588,8,"/>que</wi> están
-<wi type="G" value="846,10,">con ellos</wi>. 
+<wi type="G" value="4862,9,">que están con</wi>
+<wi type="G" value="846,10,">ellos</wi>. 
 </t>
 </sv>
 
@@ -11997,9 +11999,10 @@ a
 <wi type="G" value="3652,11,">Olimpas</wi>
 <wi type="G" value="2532,12,">y</wi>
 <wi type="G" value="3956,16,">a todos</wi>
-<wi type="G" value="40,17,">los santos</wi>
-<wi type="G" value="4862,14,"><wi type="G" value="3588,13,"/>que</wi> están
-<wi type="G" value="846,15,">con ellos</wi>. 
+<wi type="G" value="3588,13,">los</wi>
+<wi type="G" value="40,17,">santos</wi>
+<wi type="G" value="4862,14,">que están con</wi>
+<wi type="G" value="846,15,">ellos</wi>. 
 </t>
 </sv>
 
