@@ -72,6 +72,17 @@
           "G4043-11"
         ],
         "reason": "SpaTDP (corregido) es correcto al diferenciar G991 y G3708. KJV2003 omite G3708 y tiene una posición incorrecta para G4043."
+      },
+      "38": {
+        "morphology": [
+          {
+            "strong": "G3588-36",
+            "kjv2003": "A-GPM",
+            "tr": "T-GPM",
+            "reason": "KJV2003 etiqueta el artículo τών (posición 36) como A-GPM; el TR de Robinson (ref/tr_parsed/marcos.UTR) da T-GPM, en concordancia con G40 (ἅγιος, A-GPM) «santos»."
+          }
+        ],
+        "reason": "Diferencia de morfología en G3588-36: KJV2003 A-GPM frente al TR T-GPM; no es discrepancia de Strong ni del texto."
       }
     },
     "12": {
@@ -344,6 +355,21 @@
       }
     }
   },
+  "juan": {
+    "4": {
+      "37": {
+        "morphology": [
+          {
+            "strong": "G3588-7",
+            "kjv2003": "A-NSM",
+            "tr": "T-NSM",
+            "reason": "KJV2003 etiqueta el artículo ὁ (posición 7) como A-NSM; el TR de Robinson (ref/tr_parsed/juan.UTR) da T-NSM, en concordancia con G228 (ἀληθινός, A-NSM) «cierta»."
+          }
+        ],
+        "reason": "Diferencia de morfología en G3588-7: KJV2003 A-NSM frente al TR T-NSM; no es discrepancia de Strong ni del texto."
+      }
+    }
+  },
   "romanos": {
     "3": {
       "26": {
@@ -375,6 +401,19 @@
           "G3361-4"
         ],
         "reason": "Fidelidad al TR. SpaTDP incluye la partícula interrogativa 'μὴ' (G3361) en «¿Hay injusticia», que la base KJV2003 omite en el v. 14."
+      }
+    },
+    "8": {
+      "11": {
+        "morphology": [
+          {
+            "strong": "G3588-21",
+            "kjv2003": "A-APN",
+            "tr": "T-APN",
+            "reason": "KJV2003 etiqueta el artículo τα (posición 21) como A-APN; el TR de Robinson (ref/tr_parsed/romanos.UTR) da T-APN, en concordancia con G2349 (θνητός, A-APN) «mortales»."
+          }
+        ],
+        "reason": "Diferencia de morfología en G3588-21: KJV2003 A-APN frente al TR T-APN; no es discrepancia de Strong ni del texto."
       }
     }
   },
