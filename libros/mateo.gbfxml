@@ -4591,9 +4591,9 @@ their reward.
 <wi type="G" value="5273,8,">hipócritas</wi>,
 <wi type="G" value="4659,9,">con caras tristes</wi>.
 <wi type="G" value="1063,11,">Pues</wi>
-<wi type="G" value="853,10,"><wi type="G" value="3588,12,"/>desfiguran</wi>
+<wi type="G" value="853,10,">desfiguran</wi>
 <wi type="G" value="846,14,">sus</wi>
-<wi type="G" value="4383,13,">caras</wi>,
+<wi type="G" value="4383,13,"><wi type="G" value="3588,12,"/>caras</wi>,
 <wi type="G" value="3704,15,">para</wi> que su
 <wi type="G" value="3522,19,">ayuno</wi>
 <wi type="G" value="5316,16,">pueda ser visto</wi>
@@ -4602,9 +4602,9 @@ their reward.
 <wi type="G" value="5213,22,">les</wi>
 <wi type="G" value="3004,21,">digo</wi>,
 <wi type="G" value="3754,23,"/><wi type="G" value="568,24,">ellos</wi> ya
-<wi type="G" value="3588,25,"/><wi type="GC" value="24">han recibido</wi>
+<wi type="GC" value="24">han recibido</wi>
 <wi type="G" value="846,27,">su</wi>
-<wi type="G" value="3408,26,">recompensa</wi>.
+<wi type="G" value="3408,26,"><wi type="G" value="3588,25,"/>recompensa</wi>.
 </t>
 </fr>
 </sv>
@@ -7483,9 +7483,9 @@ touch his garment, I will be made well.»
 «<wi type="G" value="1437,5,">Si</wi>
 <wi type="G" value="3440,6,">yo solo</wi>
 <wi type="G" value="680,7,">pudiera</wi>
-<wi type="G" value="3588,8,"/><wi type="GC" value="7">tocar</wi>
+<wi type="GC" value="7">tocar</wi>
 <wi type="G" value="846,10,">su</wi>
-<wi type="G" value="2440,9,">manto</wi>
+<wi type="G" value="2440,9,"><wi type="G" value="3588,8,"/>manto</wi>
 </t>
 <rb xml:lang="es"><wi type="G" value="4982,11,">sería sanada</wi><rf>
 <citebib id="WEB"/> dice `me haría bien,´ <citebib id="RV1960"/> dice `seré salva,´ <citebib id="TR-BLB"/> emplea la palabra griega
@@ -13956,10 +13956,10 @@ Well did Isaiah prophesy of you, saying,
 <t xml:lang="es">
 `</t>
 <rb xml:lang="es"><wi type="G" value="3778,5,">Esta</wi>
-<wi type="G" value="2992,4,">gente</wi>
+<wi type="G" value="2992,4,"><wi type="G" value="3588,3,"/>gente</wi>
 <wi type="G" value="1448,1,">se acerca</wi>
 <wi type="G" value="3427,2,">a mí</wi>
-<wi type="G" value="3588,3,"/> <wi type="G" value="3588,6,">con</wi>
+<wi type="G" value="3588,6,">con</wi>
 <wi type="G" value="846,8,">su</wi>
 <wi type="G" value="4750,7,">boca</wi><rf>
 <citebib id="Peshitta"/> no dice esta parte, <citebib id="RV1960"/> dice `Este pueblo de labios me honra.´
@@ -13980,9 +13980,9 @@ And honor me with their lips;
 <cl/>
 But their heart is far from me.
 <t xml:lang="es">
-<wi type="G" value="1161,15,"><wi type="G" value="3588,14,"/>Pero</wi>
+<wi type="G" value="1161,15,">Pero</wi>
 <wi type="G" value="846,17,">su</wi>
-<wi type="G" value="2588,16,">corazón</wi>
+<wi type="G" value="2588,16,"><wi type="G" value="3588,14,"/>corazón</wi>
 <wi type="G" value="568,19,">está</wi>
 <wi type="G" value="4206,18,">lejos</wi>
 <wi type="G" value="575,20,">de</wi>
@@ -18588,9 +18588,9 @@ way. It is my desire to give to this last just as much as to you.
 Es mi
 <wi type="G" value="2309,6,">deseo</wi>
 <wi type="G" value="1325,11,">dar</wi>
-<wi type="G" value="2078,10,">a</wi>
+<wi type="G" value="3588,9,">a</wi>
 <wi type="G" value="1161,7,"/><wi type="G" value="5129,8,">este</wi>
-<wi type="G" value="3588,9,"/><wi type="GC" value="10">último</wi>
+<wi type="G" value="2078,10,">último</wi>
 <wi type="G" value="2532,13,">tanto</wi>
 <wi type="G" value="5613,12,">como</wi>
 <wi type="G" value="4671,14,">a ti</wi>.
@@ -19661,9 +19661,10 @@ marveled, saying, «How did the fig tree immediately wither away?»
 <wi type="G" value="3004,6,">diciendo</wi>,
 «¿<wi type="G" value="4459,7,">Cómo</wi>
 <wi type="G" value="3583,9,">se</wi>
-<wi type="G" value="3588,10,"/><wi type="GC" value="9">secó</wi>
+<wi type="GC" value="9">secó</wi>
 <wi type="G" value="3916,8,">de inmediato</wi>
-<wi type="G" value="4808,11,">la higuera</wi>?»
+<wi type="G" value="3588,10,">la</wi>
+<wi type="G" value="4808,11,">higuera</wi>?»
 </t>
 </sv>
 </cm><cm>
@@ -25091,17 +25092,17 @@ for burial.
 si
 <wi type="G" value="846,3,">ella</wi>
 <wi type="G" value="906,1,">ha vertido</wi>
-<wi type="G" value="5124,6,"><wi type="G" value="3588,4,"/>este</wi>
-<wi type="G" value="3464,5,">ungüento</wi>
+<wi type="G" value="5124,6,">este</wi>
+<wi type="G" value="3464,5,"><wi type="G" value="3588,4,"/>ungüento</wi>
 <wi type="G" value="1909,7,">en</wi>
 <wi type="G" value="3450,10,">mi</wi>
 <wi type="G" value="4983,9,"><wi type="G" value="3588,8,"/>cuerpo</wi>,
 <wi type="G" value="4160,15,">lo hizo</wi>
 <wi type="G" value="4314,11,">como</wi>
-<wi type="G" value="1779,13,">preparación</wi>
+<wi type="G" value="1779,13,"><wi type="G" value="3588,12,"/>preparación</wi>
 para
 <wi type="G" value="3165,14,">mi</wi>
-<wi type="G" value="3588,12,"/><wi type="GC" value="13">sepultura</wi>.
+<wi type="GC" value="13">sepultura</wi>.
 </t>
 </fr>
 </sv>
@@ -28614,8 +28615,9 @@ governor´s ears, we will persuade him and make you free of worry.»
 <wi type="G" value="5124,4,">esto</wi>
 <wi type="G" value="191,3,">llega</wi>
 <wi type="G" value="1909,5,">a</wi>
-<wi type="G" value="3588,6,"/><wi type="GC" value="3">oídos</wi>
-<wi type="G" value="2232,7,">del gobernador</wi>,
+<wi type="GC" value="3">oídos</wi>
+<wi type="G" value="3588,6,">del</wi>
+<wi type="G" value="2232,7,">gobernador</wi>,
 <wi type="G" value="846,10,">lo</wi>
 <wi type="G" value="2249,8,"><wi type="G" value="3982,9,">convenceremos</wi></wi>
 <wi type="G" value="2532,11,">y</wi>
