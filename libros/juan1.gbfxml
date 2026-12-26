@@ -203,42 +203,42 @@ us from all sin.
 <sv id="1_Juan-1-8">
 If we say that we have no sin, we deceive ourselves,
 and the truth is not in us.
-<t xml:lang="es"><wi type="G" value="1437,1,">Si</wi> 
-<wi type="G" value="2036,2,">decimos</wi> 
-<wi type="G" value="3754,3,">que</wi> 
-<wi type="G" value="3756,5,">no</wi> 
-<wi type="G" value="2192,6,">tenemos</wi> 
-<wi type="G" value="266,4,">pecado</wi>, 
-<wi type="G" value="1438,7,">nos</wi> 
-<wi type="G" value="4105,8,">engañamos</wi> 
-<wi type="G" value="2532,9,">y</wi> 
-<wi type="G" value="3588,10,">la</wi> 
-<wi type="G" value="225,11,">verdad</wi> 
-<wi type="G" value="3756,12,">no</wi> 
-<wi type="G" value="2076,13,">está</wi> 
-<wi type="G" value="1722,14,">en</wi> 
+<t xml:lang="es"><wi type="G" value="1437,1,">Si</wi>
+<wi type="G" value="2036,2,">decimos</wi>
+<wi type="G" value="3754,3,">que</wi>
+<wi type="G" value="3756,5,">no</wi>
+<wi type="G" value="2192,6,">tenemos</wi>
+<wi type="G" value="266,4,">pecado</wi>,
+<wi type="G" value="1438,7,">nos</wi>
+<wi type="G" value="4105,8,">engañamos</wi>
+<wi type="G" value="2532,9,">y</wi>
+<wi type="G" value="3588,10,">la</wi>
+<wi type="G" value="225,11,">verdad</wi>
+<wi type="G" value="3756,12,">no</wi>
+<wi type="G" value="2076,13,">está</wi>
+<wi type="G" value="1722,14,">en</wi>
 <wi type="G" value="2254,15,">nosotros</wi>.</t>
 </sv>
 
 <sv id="1_Juan-1-9">
 If we confess our sins, he is faithful and
 righteous to forgive us the sins, and to cleanse us from all unrighteousness.
-<t xml:lang="es"><wi type="G" value="1437,1,">Si</wi> 
-<wi type="G" value="3670,2,">confesamos</wi> 
-<wi type="G" value="2257,5,">nuestros</wi> 
-<wi type="G" value="266,4,"><wi type="G" value="3588,3,"/>pecados</wi>, 
-<wi type="G" value="2076,7,">Él es</wi> 
-<wi type="G" value="4103,6,">fiel</wi> 
-<wi type="G" value="2532,8,">y</wi> 
-<wi type="G" value="1342,9,">justo</wi> 
-<wi type="G" value="2443,10,">para</wi> 
-<wi type="G" value="863,11,"><wi type="G" value="2254,12,">perdonarnos</wi></wi> 
-<wi type="G" value="3588,13,">los</wi> 
-<wi type="G" value="266,14,">pecados</wi> 
-<wi type="G" value="2532,15,">y</wi> 
-<wi type="G" value="2511,16,"><wi type="G" value="2248,17,">limpiarnos</wi></wi> 
-<wi type="G" value="575,18,">de</wi> 
-<wi type="G" value="3956,19,">toda</wi> 
+<t xml:lang="es"><wi type="G" value="1437,1,">Si</wi>
+<wi type="G" value="3670,2,">confesamos</wi>
+<wi type="G" value="2257,5,">nuestros</wi>
+<wi type="G" value="266,4,"><wi type="G" value="3588,3,"/>pecados</wi>,
+<wi type="G" value="2076,7,">Él es</wi>
+<wi type="G" value="4103,6,">fiel</wi>
+<wi type="G" value="2532,8,">y</wi>
+<wi type="G" value="1342,9,">justo</wi>
+<wi type="G" value="2443,10,">para</wi>
+<wi type="G" value="863,11,"><wi type="G" value="2254,12,">perdonarnos</wi></wi>
+<wi type="G" value="3588,13,">los</wi>
+<wi type="G" value="266,14,">pecados</wi>
+<wi type="G" value="2532,15,">y</wi>
+<wi type="G" value="2511,16,"><wi type="G" value="2248,17,">limpiarnos</wi></wi>
+<wi type="G" value="575,18,">de</wi>
+<wi type="G" value="3956,19,">toda</wi>
 <wi type="G" value="93,20,">injusticia</wi>.
 </t>
 </sv>
@@ -246,27 +246,65 @@ righteous to forgive us the sins, and to cleanse us from all unrighteousness.
 <sv id="1_Juan-1-10">
 If we say that we haven´t sinned, we make him a liar, and his word is
 not in us.
+<t xml:lang="es"><wi type="G" value="1437,1,">Si</wi>
+<wi type="G" value="2036,2,">decimos</wi>
+<wi type="G" value="3754,3,">que</wi>
+<wi type="G" value="3756,4,">no</wi>
+<wi type="G" value="264,5,">hemos pecado</wi>,
+<wi type="G" value="846,8,">lo</wi>
+<wi type="G" value="4160,7,">hacemos</wi>
+<wi type="GC" value="8">a Él</wi>
+<wi type="G" value="5583,6,">un mentiroso</wi>,
+<wi type="G" value="2532,9,">y</wi>
+<wi type="G" value="846,12,">Su</wi>
+<wi type="G" value="3056,11,"><wi type="G" value="3588,10,"/>palabra</wi>
+<wi type="G" value="3756,13,">no</wi>
+<wi type="G" value="2076,14,">está</wi>
+<wi type="G" value="1722,15,">en</wi>
+<wi type="G" value="2254,16,">nosotros</wi>.
+</t>
 <cl/>
 </sv>
 </cm>
 </sc>
+
+
 <sc id="1_Juan-2">
-
 <cm>
-
 <sv id="1_Juan-2-1">
 My little children, I write these things to you so that you
-
 may not sin. If anyone sins, we have a
+<t xml:lang="es"><wi type="G" value="3450,2,">Mis</wi>
+<wi type="G" value="5040,1,">hijitos</wi>,
+<wi type="G" value="5213,5,">les</wi>
+<wi type="G" value="1125,4,">escribo</wi>
+<wi type="G" value="5023,3,">estas cosas</wi>
+<wi type="G" value="2443,6,">para que</wi>
+<wi type="G" value="3361,7,">no</wi>
+<wi type="G" value="264,8,">pequen</wi>.
+<wi type="G" value="2532,9,">Y</wi>
+<wi type="G" value="1437,10,">si</wi>
+<wi type="G" value="5100,11,">alguno</wi>
+<wi type="G" value="264,12,">peca</wi>,
+<wi type="G" value="2192,14,">tenemos</wi> un</t>
 <rb>Counselor
-<t xml:lang="es">
-</t><rf>
-Greek Parakleton: Counselor, Helper, Intercessor, Advocate, and Comfortor. <t xml:lang="es">
+<t xml:lang="es"><wi type="G" value="3875,13,">Consejero</wi></t><rf>
+Greek Parakleton: Counselor, Helper, Intercessor, Advocate, and Comfortor. <t
+xml:lang="es"><citebib id="RVG2012"/> dice `abogado,´
+<citebib id="KJV2003"/> dice `defensor.´ La palabra griega `παρακλητον´
+(Parakleton) puede traducirse como consejero, ayudador, intercesor,
+defensor y confortador. 
 </t>
 </rf>
 </rb>
  with the Father,
 Jesus Christ, the righteous.
+<t xml:lang="es"><wi type="G" value="4314,15,">con</wi>
+<wi type="G" value="3588,16,">el</wi>
+<wi type="G" value="3962,17,">Padre</wi>,
+<wi type="G" value="2424,18,">Jesús</wi>
+<wi type="G" value="5547,19,">Cristo</wi>,
+<wi type="G" value="1342,20,">el justo</wi>.</t>
 </sv>
 
 <sv id="1_Juan-2-2">
