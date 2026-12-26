@@ -381,8 +381,9 @@ abominable, disobedient, and unfit for any good work.
 <wi type="G" value="3670,2,">Profesan</wi>
 <wi type="G" value="1492,3,">conocer a</wi>
 <wi type="G" value="2316,1,">Dios</wi>,
-<wi type="G" value="1161,5,"><wi type="G" value="3588,4,"/>pero</wi>
-<wi type="G" value="2041,6,">las obras</wi>
+<wi type="G" value="1161,5,">pero</wi>
+<wi type="G" value="3588,4,">las</wi>
+<wi type="G" value="2041,6,">obras</wi>
 <wi type="G" value="720,7,">lo niegan</wi>,
 <wi type="G" value="5607,9,">siendo</wi>
 <wi type="G" value="947,8,">abominables</wi>,
@@ -630,8 +631,9 @@ and godly in this present world;
 <wi type="G" value="2532,14,">y</wi>
 <wi type="G" value="2153,15,">piadosamente</wi>
 <wi type="G" value="1722,17,">en</wi>
-<wi type="G" value="165,20,">el mundo</wi>
-<wi type="G" value="3568,19,"><wi type="G" value="3588,18,"/>presente</wi>;
+<wi type="G" value="3588,18,">el</wi>
+<wi type="G" value="165,20,">mundo</wi>
+<wi type="G" value="3568,19,">presente</wi>;
 </t>
 </sv>
 

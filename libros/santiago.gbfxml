@@ -343,8 +343,9 @@ is full grown, brings forth death.
 <wi type="G" value="4815,4,">ha concebido</wi>,
 <wi type="G" value="5088,5,">produce</wi>
 <wi type="G" value="266,6,">al pecado</wi>;
-<wi type="G" value="1161,8,"><wi type="G" value="3588,7,"/>y</wi>
-<wi type="G" value="266,9,">el pecado</wi>, cuando
+<wi type="G" value="1161,8,">y</wi>
+<wi type="G" value="3588,7,">el</wi>
+<wi type="G" value="266,9,">pecado</wi>, cuando
 <wi type="G" value="658,10,">ha</wi> crecido,
 <wi type="G" value="616,11,">produce</wi>
 la <wi type="G" value="2288,12,">muerte</wi>.
@@ -1495,11 +1496,12 @@ por
 But nobody can tame the
 tongue. It is a restless evil, full of deadly poison.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
+<wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="3762,4,"><wi type="G" value="444,6,">nadie</wi></wi>
 <wi type="G" value="1410,5,">puede</wi>
 <wi type="G" value="1150,7,">domar</wi>
-<wi type="G" value="1100,3,">la lengua</wi>. Es
+<wi type="G" value="3588,1,">la</wi>
+<wi type="G" value="1100,3,">lengua</wi>. Es
 <wi type="G" value="2556,9,">un mal</wi>
 <wi type="G" value="183,8,">ingobernable</wi>,
 <wi type="G" value="3324,10,">lleno</wi>
@@ -1702,8 +1704,9 @@ But the wisdom that is from above is first pure, then peaceful, gentle,
 reasonable, full of mercy and good fruits, without partiality, and without
 hypocrisy.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="4678,4,">la sabiduría</wi>
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">la</wi>
+<wi type="G" value="4678,4,">sabiduría</wi>
 <wi type="G" value="2076,8,">que es</wi>
 <wi type="G" value="509,3,">de arriba</wi>
 es 

@@ -353,8 +353,9 @@ verbo griego `συνυπουργούντων´ se traduce como `ayuda conjunta.
 </rb>
 that, for the gift bestowed on us by means of many,
 <rb xml:lang="es"><wi type="G" value="2443,8,">porque</wi>
-<wi type="G" value="5486,15,">el regalo</wi>
-<wi type="G" value="1519,13,"><wi type="G" value="3588,12,"/>para</wi>
+<wi type="G" value="3588,12,">el</wi>
+<wi type="G" value="5486,15,">regalo</wi>
+<wi type="G" value="1519,13,">para</wi>
 <wi type="G" value="2248,14,">nosotros</wi> fue
 <wi type="G" value="1537,9,">por intermedio</wi>
 <wi type="G" value="4183,10,">de muchas</wi>
@@ -611,8 +612,9 @@ For the Son of God, Jesus Christ, who
 was preached among you by us, by me, Silvanus, and Timothy, was not «Yes and
 no,» but in him is «Yes.»
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Pues</wi>
-<wi type="G" value="5207,5,">el Hijo</wi>
+<wi type="G" value="1063,2,">Pues</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="5207,5,">Hijo</wi>
 <wi type="G" value="3588,3,">de</wi>
 <wi type="G" value="2316,4,">Dios</wi>,
 <wi type="G" value="2424,6,">Jesús</wi>
@@ -767,9 +769,10 @@ stand firm in faith.
 <wi type="G" value="4904,8,">ayudadores</wi>
 <wi type="G" value="5216,12,">de su</wi>
 <wi type="G" value="5479,11,"><wi type="G" value="3588,10,"/>gozo</wi>.
-<wi type="G" value="1063,14,"><wi type="G" value="3588,13,"/>Para que</wi>
+<wi type="G" value="1063,14,">Para que</wi>
 <wi type="G" value="2476,16,">estén firmes</wi> por
-<wi type="G" value="4102,15,">la fe</wi>.
+<wi type="G" value="3588,13,">la</wi>
+<wi type="G" value="4102,15,">fe</wi>.
 </t>
 <cl/>
 </sv>
@@ -1361,11 +1364,13 @@ Spirit. For the letter kills, but the Spirit gives life.
 <wi type="G" value="1121,9,">de letra</wi>,
 <wi type="G" value="235,10,">sino</wi>
 <wi type="G" value="4151,11,">del Espíritu</wi>.
-<wi type="G" value="1063,13,"><wi type="G" value="3588,12,"/>Pues</wi>
-<wi type="G" value="1121,14,">la letra</wi>
+<wi type="G" value="1063,13,">Pues</wi>
+<wi type="G" value="3588,12,">la</wi>
+<wi type="G" value="1121,14,">letra</wi>
 <wi type="G" value="615,15,">mata</wi>,
-<wi type="G" value="1161,17,"><wi type="G" value="3588,16,"/>pero</wi>
-<wi type="G" value="4151,18,">el Espíritu</wi>
+<wi type="G" value="1161,17,">pero</wi>
+<wi type="G" value="3588,16,">el</wi>
+<wi type="G" value="4151,18,">Espíritu</wi>
 <wi type="G" value="2227,19,">da vida</wi>.
 </t>
 </sv>
@@ -1606,8 +1611,9 @@ But whenever one turns to the Lord, the veil is taken away.
 Now
 the Lord is the Spirit and where the Spirit of the Lord is, there is liberty.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Ahora</wi>
-<wi type="G" value="2962,3,">el Señor</wi>
+<wi type="G" value="1161,2,">Ahora</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="2962,3,">Señor</wi>
 <wi type="G" value="2076,6,">es</wi>
 <wi type="G" value="4151,5,"><wi type="G" value="3588,4,"/>Espíritu</wi>
 <wi type="G" value="1161,8,">y</wi>
@@ -1984,8 +1990,9 @@ So then death works in us, but life in you.
 <wi type="G" value="1754,7,">obre</wi>
 <wi type="G" value="1722,5,">en</wi>
 <wi type="G" value="2254,6,">nosotros</wi>,
-<wi type="G" value="1161,9,"><wi type="G" value="3588,8,"/>y</wi>
-<wi type="G" value="2222,10,">la vida</wi>
+<wi type="G" value="1161,9,">y</wi>
+<wi type="G" value="3588,8,">la</wi>
+<wi type="G" value="2222,10,">vida</wi>
 <wi type="G" value="1722,11,">en</wi>
 <wi type="G" value="5213,12,">ustedes</wi>.
 </t>
@@ -2476,8 +2483,9 @@ traduce como estar asombrado, admirado, estar fuera de si, loco.
 For the love of Christ constrains us;
 because we judge thus, that one died for all, therefore all died.
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Pues</wi>
-<wi type="G" value="26,3,">el amor</wi>
+<wi type="G" value="1063,2,">Pues</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="26,3,">amor</wi>
 <wi type="G" value="3588,4,">de</wi>
 <wi type="G" value="5547,5,">Cristo</wi>
 <wi type="G" value="2248,7,">nos</wi> 
@@ -3453,8 +3461,9 @@ For godly
 sorrow works repentance to salvation, which brings no regret. But the sorrow
 of the world works death.
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Pues</wi>
-<wi type="G" value="3077,5,">la pena</wi>
+<wi type="G" value="1063,2,">Pues</wi>
+<wi type="G" value="3588,1,">la</wi>
+<wi type="G" value="3077,5,">pena</wi>
 <wi type="G" value="2596,3,">a la manera</wi>
 <wi type="G" value="2316,4,">de Dios</wi>
 <wi type="G" value="2716,10,">obra</wi>
@@ -3462,8 +3471,9 @@ of the world works death.
 <wi type="G" value="1519,7,">para</wi>
 <wi type="G" value="4991,8,">salvación</wi>,
 <wi type="G" value="278,9,">sin desilusión</wi>.
-<wi type="G" value="1161,12,"><wi type="G" value="3588,11,"/>Pero</wi>
-<wi type="G" value="3077,15,">la pena</wi>
+<wi type="G" value="1161,12,">Pero</wi>
+<wi type="G" value="3588,11,">la</wi>
+<wi type="G" value="3077,15,">pena</wi>
 <wi type="G" value="3588,13,">del</wi>
 <wi type="G" value="2889,14,">mundo</wi>
 <wi type="G" value="2716,17,">obra</wi>
@@ -4121,10 +4131,11 @@ glory of the Lord himself, and to show our readiness.
 <wi type="G" value="5259,18,">por</wi>
 <wi type="G" value="2257,19,">nosotros</wi>
 <wi type="G" value="4314,20,">para</wi>
-<wi type="G" value="1391,25,">la gloria</wi>
+<wi type="G" value="3588,21,">la</wi>
+<wi type="G" value="1391,25,">gloria</wi>
 <wi type="G" value="3588,23,">del</wi>
 <wi type="G" value="2962,24,">Señor</wi>
-<wi type="G" value="846,22,"><wi type="G" value="3588,21,"/>mismo</wi>,
+<wi type="G" value="846,22,">mismo</wi>,
 <wi type="G" value="2532,26,">y</wi> por
 <wi type="G" value="4288,27,">la diligencia</wi>
 <wi type="G" value="5216,28,">de ustedes</wi>.
@@ -4242,9 +4253,10 @@ Therefore show
 the proof of your love to them in front of the
 assemblies, and of our boasting on your behalf.
 <t xml:lang="es">
-<wi type="G" value="3767,2,"><wi type="G" value="3588,1,"/>Entonces</wi>
+<wi type="G" value="3767,2,">Entonces</wi>
 <wi type="G" value="1731,14,">muestren</wi>
-<wi type="G" value="1732,3,">la prueba</wi>
+<wi type="G" value="3588,1,">la</wi>
+<wi type="G" value="1732,3,">prueba</wi>
 <wi type="G" value="5216,6,">de su</wi>
 <wi type="G" value="26,5,"><wi type="G" value="3588,4,"/>amor</wi>
 <wi type="G" value="2532,7,">y</wi>
@@ -4777,8 +4789,9 @@ for the weapons
 of our warfare are not of the flesh, but mighty before God to the throwing
 down of strongholds,
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>porque</wi>
-<wi type="G" value="3696,3,">las armas</wi>
+<wi type="G" value="1063,2,">porque</wi>
+<wi type="G" value="3588,1,">las</wi>
+<wi type="G" value="3696,3,">armas</wi>
 <wi type="G" value="2257,6,">de nuestra</wi>
 <wi type="G" value="4752,5,"><wi type="G" value="3588,4,"/>guerra</wi>
 <wi type="G" value="3756,7,">no</wi> son
@@ -6271,8 +6284,9 @@ Truly the signs of an
 apostle were worked among you in all patience, in signs and wonders and
 mighty works.
 <t xml:lang="es">
-<wi type="G" value="3303,2,"><wi type="G" value="3588,1,"/>En verdad</wi>
-<wi type="G" value="4592,3,">las señales</wi>
+<wi type="G" value="3303,2,">En verdad</wi>
+<wi type="G" value="3588,1,">las</wi>
+<wi type="G" value="4592,3,">señales</wi>
 <wi type="G" value="3588,4,">de un</wi>
 <wi type="G" value="652,5,">apóstol</wi>
 <wi type="G" value="2716,6,">han operado</wi>

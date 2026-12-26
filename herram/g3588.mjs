@@ -9,6 +9,7 @@ import * as particulas from './lib/g3588/particulas.js'
 import * as sustantivoFuncion from './lib/g3588/sustantivo-funcion.js'
 import * as separar from './lib/g3588/separar.js'
 import * as conciliar from './lib/g3588/conciliar.js'
+import * as separarArticulo from './lib/g3588/separar-articulo.js'
 import * as anidados from './lib/validators/anidados.js'
 
 const SUB = {
@@ -18,6 +19,7 @@ const SUB = {
   'sustantivo-funcion': sustantivoFuncion,
   separar,
   conciliar,
+  'separar-articulo': separarArticulo,
   corregir: anidados,
 }
 
@@ -28,6 +30,7 @@ const AYUDA = {
   'sustantivo-funcion': 'corrige sustantivo etiquetado como palabra funcional (--dry-run)',
   separar: 'aplica decisiones de herram/data/separar.json',
   conciliar: 'reanida G3588 vacío en el <wi> de su dueño griego (--apply, --verbose)',
+  'separar-articulo': 'separa el artículo inicial en su <wi> R4 (--apply, --verbose)',
   corregir: 'aplica R2 y artículo-prep (--apply, --diff, --texto, --base=REF)',
 }
 

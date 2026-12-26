@@ -1160,7 +1160,8 @@ us; and he has taken it out of the way, nailing it to the cross;
 <t xml:lang="es">
 <wi type="G" value="1813,1,">anulando</wi>
 </t>
-<rb xml:lang="es"><wi type="G" value="5498,5,">el escrito</wi>
+<rb xml:lang="es"><wi type="G" value="3588,2,">el</wi>
+<wi type="G" value="5498,5,">escrito</wi>
 <wi type="G" value="3588,6,">de</wi>
 <wi type="G" value="1378,7,">decretos</wi><rf>
 <citebib id="WEB"/> y <citebib id="KJV2003"/> dicen `la escritura de ordenanzas´ <citebib id="RV1960"/> dice `el acta de los
@@ -1170,7 +1171,7 @@ decretos.´
 <t xml:lang="es">
 <wi type="G" value="3739,8,">que</wi>
 <wi type="G" value="2258,9,">había</wi>
-<wi type="G" value="2596,3,"><wi type="G" value="3588,2,"/>contra</wi>
+<wi type="G" value="2596,3,">contra</wi>
 <wi type="G" value="2257,4,">nosotros</wi>
 y 
 <wi type="G" value="5227,10,">contrario</wi>
@@ -1252,8 +1253,9 @@ shadow of the things to come; but the body is Christ´s.
 <wi type="G" value="4639,3,">una sombra</wi>
 <wi type="G" value="3588,4,">de las</wi>
 <wi type="G" value="3195,5,">cosas que vendrán</wi>;
-<wi type="G" value="1161,7,"><wi type="G" value="3588,6,"/>pero</wi>
-<wi type="G" value="4983,8,">el cuerpo</wi> es
+<wi type="G" value="1161,7,">pero</wi>
+<wi type="G" value="3588,6,">el</wi>
+<wi type="G" value="4983,8,">cuerpo</wi> es
 <wi type="G" value="3588,9,">de</wi>
 <wi type="G" value="5547,10,">Cristo</wi>.
 </t>

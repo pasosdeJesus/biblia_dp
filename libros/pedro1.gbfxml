@@ -237,8 +237,9 @@ grace that would come to you,
 <wi type="G" value="1830,6,">han buscado diligentemente</wi>,
 <wi type="G" value="4395,14,">para profetizar</wi>
 <wi type="G" value="4012,9,"><wi type="G" value="3588,8,"/>de</wi>
-<wi type="G" value="5485,13,">la gracia</wi>
-<wi type="G" value="1519,11,"><wi type="G" value="3588,10,"/>para</wi>
+<wi type="G" value="3588,10,">la</wi>
+<wi type="G" value="5485,13,">gracia</wi>
+<wi type="G" value="1519,11,">para</wi>
 <wi type="G" value="5209,12,">ustedes</wi>,</t>
 </sv>
 
@@ -345,8 +346,9 @@ lusts as in your ignorance,
 <wi type="G" value="5218,3,">obedientes</wi>,
 <wi type="G" value="3361,4,">no</wi>
 <wi type="G" value="4964,5,">conforme a</wi>
-<wi type="G" value="1939,12,">los deseos</wi>
-<wi type="G" value="4386,7,"><wi type="G" value="3588,6,"/>pasados</wi>
+<wi type="G" value="3588,6,">los</wi>
+<wi type="G" value="1939,12,">deseos</wi>
+<wi type="G" value="4386,7,">pasados</wi>
 <wi type="G" value="1722,8,">en</wi>
 <wi type="G" value="5216,11,">su</wi>
 <wi type="G" value="52,10,"><wi type="G" value="3588,9,"/>ignorancia</wi>,</t>
@@ -574,8 +576,9 @@ The grass withers, and its flower falls;
 
 <sv id="1_Pedro-1-25">
 But the Lord´s word endures forever.»
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="4487,3,">la palabra</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">la</wi>
+<wi type="G" value="4487,3,">palabra</wi>
 <wi type="G" value="2962,4,">del Señor</wi>
 <wi type="G" value="3306,5,">permanece</wi>
 <wi type="G" value="1519,6,">para</wi>

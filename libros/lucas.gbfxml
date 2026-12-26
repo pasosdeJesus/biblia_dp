@@ -1961,8 +1961,9 @@ To guide our feet into the way of peace.»
 The child was growing, and becoming strong in spirit, and was in the
 desert until the day of his public appearance to Israel.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="3813,3,">el niño</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="3813,3,">niño</wi>
 <wi type="G" value="837,4,">crecía</wi>,
 <wi type="G" value="2532,5,"/><wi type="G" value="2901,6,">se hacia fuerte</wi>
 <wi type="G" value="4151,7,">en espíritu</wi>,
@@ -2991,8 +2992,9 @@ The
 child was growing, and was becoming strong in spirit, being filled with
 wisdom, and the grace of God was upon him.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="3813,3,">el niño</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="3813,3,">niño</wi>
 <wi type="G" value="837,4,">crecía</wi>
 <wi type="G" value="2532,5,">y</wi>
 <wi type="G" value="2901,6,">se hacía fuerte</wi>
@@ -3815,9 +3817,10 @@ está
 <wi type="G" value="1519,17,">en</wi>
 <wi type="G" value="846,20,">su</wi>
 <wi type="G" value="596,19,"><wi type="G" value="3588,18,"/>granero</wi>;
-<wi type="G" value="1161,22,"><wi type="G" value="3588,21,"/>pero</wi>
+<wi type="G" value="1161,22,">pero</wi>
 <wi type="G" value="2618,24,">quemará</wi>
-<wi type="G" value="892,23,">el bagazo</wi>
+<wi type="G" value="3588,21,">el</wi>
+<wi type="G" value="892,23,">bagazo</wi>
 <wi type="G" value="4442,25,">con fuego</wi>
 <wi type="G" value="762,26,">inextinguible</wi>.» 
 </t>
@@ -5623,8 +5626,9 @@ washing their nets.
 <wi type="G" value="3844,6,">en</wi>
 <wi type="G" value="3588,7,">el</wi>
 <wi type="G" value="3041,8,">lago</wi>,
-<wi type="G" value="1161,10,"><wi type="G" value="3588,9,"/>pero</wi>
-<wi type="G" value="231,11,">los pescadores</wi>
+<wi type="G" value="1161,10,">pero</wi>
+<wi type="G" value="3588,9,">los</wi>
+<wi type="G" value="231,11,">pescadores</wi>
 <wi type="G" value="575,13,"/><wi type="G" value="576,12,">habían salido</wi>, y
 <wi type="G" value="846,14,"><wi type="G" value="637,15,">estaban lavando</wi></wi>
 sus
@@ -6572,8 +6576,9 @@ the piece from the new will not match the old.
 <wi type="G" value="2532,19,"/><wi type="G" value="3588,20,">el</wi>
 <wi type="G" value="2537,21,">nuevo</wi> ,
 <wi type="G" value="2532,23,">y</wi>
-<wi type="G" value="1915,28,">el pedazo</wi>
-<wi type="G" value="575,30,"><wi type="G" value="3588,29,"/>del</wi>
+<wi type="G" value="3588,29,">el</wi>
+<wi type="G" value="1915,28,">pedazo</wi>
+<wi type="G" value="575,30,">del</wi>
 <wi type="G" value="2537,32,"><wi type="G" value="3588,31,"/>nuevo</wi>
 <wi type="G" value="3756,26,">no</wi>
 <wi type="G" value="4856,27,">se ajustará</wi>
@@ -7876,7 +7881,7 @@ beam that is in your own eye?
 <wi type="G" value="3788,9,">ojo</wi> de
 <wi type="G" value="4675,12,">tu</wi>
 <wi type="G" value="80,11,"><wi type="G" value="3588,10,"/>hermano</wi>,
-<wi type="G" value="1161,14,"><wi type="G" value="3588,13,"/>pero</wi>
+<wi type="G" value="1161,14,">pero</wi>
 <wi type="G" value="3756,21,">no</wi> 
 </t>
 <rb xml:lang="es"><wi type="G" value="2657,22,">consideras</wi><rf>
@@ -7885,7 +7890,8 @@ beam that is in your own eye?
 </rf>
 </rb>
 <t xml:lang="es">
-<wi type="G" value="1385,15,">el tronco</wi> que está
+<wi type="G" value="3588,13,">el</wi>
+<wi type="G" value="1385,15,">tronco</wi> que está
 <wi type="G" value="1722,17,"><wi type="G" value="3588,16,"/>en</wi>
 <wi type="G" value="2398,19,"><wi type="G" value="3588,18,"/>tu propio</wi>
 <wi type="G" value="3788,20,">ojo</wi>? 
@@ -7921,8 +7927,9 @@ cuando
 <wi type="G" value="846,18,">tu mismo</wi>
 <wi type="G" value="3756,25,">no</wi>
 <wi type="G" value="991,26,">te vez</wi>
-<wi type="G" value="1385,24,">el tronco</wi>
-<wi type="G" value="1722,20,"><wi type="G" value="3588,19,"/>de</wi>
+<wi type="G" value="3588,19,">el</wi>
+<wi type="G" value="1385,24,">tronco</wi>
+<wi type="G" value="1722,20,">de</wi>
 <wi type="G" value="4675,23,">tu</wi>
 <wi type="G" value="3788,22,"><wi type="G" value="3588,21,"/>ojo</wi>?
 ¡<wi type="G" value="5273,27,">Hipócrita</wi>!
@@ -8971,8 +8978,9 @@ But the
 Pharisees and the lawyers rejected the counsel of God, not being baptized by
 him themselves.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="5330,3,">los fariseos</wi>
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">los</wi>
+<wi type="G" value="5330,3,">fariseos</wi>
 <wi type="G" value="2532,4,">y</wi>
 <wi type="G" value="3588,5,">los</wi>
 <wi type="G" value="3544,6,">maestros de la ley</wi>
@@ -9308,8 +9316,9 @@ con
 <wi type="G" value="3784,8,">le debía</wi>
 <wi type="G" value="4001,10,">quinientos</wi>
 <wi type="G" value="1220,9,">denarios</wi>,
-<wi type="G" value="1161,12,"><wi type="G" value="3588,11,"/>y</wi>
-<wi type="G" value="2087,13,">el otro</wi>
+<wi type="G" value="1161,12,">y</wi>
+<wi type="G" value="3588,11,">el</wi>
+<wi type="G" value="2087,13,">otro</wi>
 <wi type="G" value="4004,14,">cincuenta</wi>. 
 </t>
 </fr>
@@ -11459,9 +11468,10 @@ But the multitudes, perceiving it, followed him. He welcomed
 them, and spoke to them of the Kingdom of God, and he cured those who needed
 healing.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
+<wi type="G" value="1161,2,">Pero</wi>
 cuando 
-<wi type="G" value="3793,3,">las multitudes</wi>
+<wi type="G" value="3588,1,">las</wi>
+<wi type="G" value="3793,3,">multitudes</wi>
 <wi type="G" value="1097,4,">se dieron cuenta</wi>,
 <wi type="G" value="846,6,">lo</wi>
 <wi type="G" value="190,5,">siguieron</wi>.
@@ -11488,8 +11498,9 @@ The day began to wear away; and the twelve came, and said to
 him, «Send the multitude away, that they may go into the surrounding villages
 and farms, and lodge, and get food, for we are here in a deserted place.»
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="2250,3,">el día</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="2250,3,">día</wi>
 <wi type="G" value="756,4,">comenzó</wi>
 <wi type="G" value="2827,5,">a oscurecer</wi>;
 <wi type="G" value="1161,7,">y</wi>
@@ -11505,10 +11516,11 @@ de regreso,
 <wi type="G" value="2443,15,">para que</wi>
 <wi type="G" value="565,16,">puedan ir</wi>
 <wi type="G" value="1519,17,">a</wi>
-<wi type="G" value="2968,20,">los pueblos</wi>
+<wi type="G" value="3588,18,">los</wi>
+<wi type="G" value="2968,20,">pueblos</wi>
 <wi type="G" value="2532,21,">y</wi>
 <wi type="G" value="68,23,"><wi type="G" value="3588,22,"/>regiones</wi>
-<wi type="G" value="2945,19,"><wi type="G" value="3588,18,"/>aledañas</wi>
+<wi type="G" value="2945,19,">aledañas</wi>
 <wi type="G" value="2647,24,">a descansar</wi>
 <wi type="G" value="2532,25,">y</wi> a
 <wi type="G" value="2147,26,">proveerse</wi>
@@ -12435,8 +12447,9 @@ Man will be delivered up into the hands of men.»
 <wi type="G" value="5210,2,"/><wi type="G" value="1519,3,">en</wi>
 <wi type="G" value="5216,6,">sus</wi>
 <wi type="G" value="3775,5,"><wi type="G" value="3588,4,"/>oídos</wi>,
-<wi type="G" value="1063,11,"><wi type="G" value="3588,10,"/>porque</wi>
-<wi type="G" value="5207,12,">el Hijo</wi>
+<wi type="G" value="1063,11,">porque</wi>
+<wi type="G" value="3588,10,">el</wi>
+<wi type="G" value="5207,12,">Hijo</wi>
 <wi type="G" value="3588,13,">del</wi>
 <wi type="G" value="444,14,">Hombre</wi>
 <wi type="G" value="3195,15,">será</wi>
@@ -12740,8 +12753,9 @@ spirit you are.
 For the Son of Man didn´t come to destroy men´s lives,
 but to save them.»
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Porque</wi>
-<wi type="G" value="5207,3,">el Hijo</wi>
+<wi type="G" value="1063,2,">Porque</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="5207,3,">Hijo</wi>
 <wi type="G" value="3588,4,">del</wi>
 <wi type="G" value="444,5,">Hombre</wi>
 <wi type="G" value="3756,6,">no</wi>
@@ -12815,8 +12829,9 @@ have nests, but the Son of Man has no place to lay his head.»
 <wi type="G" value="3588,13,">del</wi>
 <wi type="G" value="3772,14,">cielo</wi>
 <wi type="G" value="2682,15,">nidos</wi>,
-<wi type="G" value="1161,17,"><wi type="G" value="3588,16,"/>pero</wi>
-<wi type="G" value="5207,18,">el Hijo</wi>
+<wi type="G" value="1161,17,">pero</wi>
+<wi type="G" value="3588,16,">el</wi>
+<wi type="G" value="5207,18,">Hijo</wi>
 <wi type="G" value="3588,19,">del</wi>
 <wi type="G" value="444,20,">Hombre</wi>
 <wi type="G" value="3756,21,">no</wi>
@@ -13015,11 +13030,13 @@ Then he said to them,
 Pray  therefore to the Lord of the harvest, that
 he may send out laborers into his harvest.
 <t xml:lang="es">
-«<wi type="G" value="2326,7,">La cosecha</wi> es
-<wi type="G" value="3303,6,"><wi type="G" value="3588,5,"/>ciertamente</wi>
+«<wi type="G" value="3588,5,">La</wi>
+<wi type="G" value="2326,7,">cosecha</wi> es
+<wi type="G" value="3303,6,">ciertamente</wi>
 <wi type="G" value="4183,8,">abundante</wi>
-<wi type="G" value="1161,10,"><wi type="G" value="3588,9,"/>pero</wi>
-<wi type="G" value="2040,11,">los trabajadores</wi>
+<wi type="G" value="1161,10,">pero</wi>
+<wi type="G" value="3588,9,">los</wi>
+<wi type="G" value="2040,11,">trabajadores</wi>
 son
 <wi type="G" value="3641,12,">pocos</wi>.
 <wi type="G" value="3767,14,">Por tanto</wi>
@@ -15033,8 +15050,9 @@ guardar u observar (por ejemplo los preceptos de la ley mosáica).
 <sv id="Lucas-11-29">
 When the multitudes were gathering together to him, he began to say,
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="3793,3,">las multitudes</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">las</wi>
+<wi type="G" value="3793,3,">multitudes</wi>
 <wi type="G" value="1865,4,">se reunieron</wi>
 , 
 <wi type="G" value="756,5,">Él comenzó</wi>
@@ -15320,9 +15338,10 @@ y
 When the Pharisee saw it, he marveled that he
 had not first washed himself before dinner.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
+<wi type="G" value="1161,2,">Y</wi>
 <wi type="G" value="1492,4,">cuando</wi>
-<wi type="G" value="5330,3,">el fariseo</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="5330,3,">fariseo</wi>
 lo 
 <wi type="GC" value="4">vio</wi>,
 <wi type="G" value="2296,5,">se maravilló</wi>
@@ -24804,8 +24823,9 @@ the vineyard. But the farmers beat him, and sent him away empty.
 <wi type="G" value="2590,12,"><wi type="G" value="3588,11,"/>fruto</wi>
 <wi type="G" value="3588,13,">de la</wi>
 <wi type="G" value="290,14,">viña</wi>.
-<wi type="G" value="1161,18,"><wi type="G" value="3588,17,"/>Pero</wi>
-<wi type="G" value="1092,19,">los labradores</wi>
+<wi type="G" value="1161,18,">Pero</wi>
+<wi type="G" value="3588,17,">los</wi>
+<wi type="G" value="1092,19,">labradores</wi>
 <wi type="G" value="846,21,">lo</wi>
 <wi type="G" value="1194,20,">golpearon</wi>,
 y
@@ -25390,15 +25410,17 @@ Therefore in
 the resurrection whose wife of them will she be? For the seven had her as a
 wife.»
 <t xml:lang="es">
-<wi type="G" value="3767,3,"><wi type="G" value="3588,2,"/>Entonces</wi>
+<wi type="G" value="3767,3,">Entonces</wi>
 <wi type="G" value="1722,1,">en</wi>
-<wi type="G" value="386,4,">la resurrección</wi>,
+<wi type="G" value="3588,2,">la</wi>
+<wi type="G" value="386,4,">resurrección</wi>,
 ¿<wi type="G" value="5101,5,">De cual</wi>
 <wi type="G" value="846,6,">de ellos</wi>
 <wi type="G" value="1096,7,">será</wi>
 <wi type="G" value="1135,8,">esposa</wi>?
-<wi type="G" value="1063,10,"><wi type="G" value="3588,9,"/>Pues</wi>
-<wi type="G" value="2033,11,">los siete</wi>
+<wi type="G" value="1063,10,">Pues</wi>
+<wi type="G" value="3588,9,">los</wi>
+<wi type="G" value="2033,11,">siete</wi>
 <wi type="G" value="846,13,">la</wi>
 <wi type="G" value="2192,12,">tuvieron como</wi>
 <wi type="G" value="1135,14,">esposa</wi>.» 
@@ -26447,8 +26469,9 @@ expirar o desmayarse o desvancerse.
 <wi type="G" value="1904,8,">vedrá</wi>
 <wi type="G" value="3588,9,">al</wi>
 <wi type="G" value="3625,10,">mundo</wi>:
-<wi type="G" value="1063,12,"><wi type="G" value="3588,11,"/>pues</wi>
-<wi type="G" value="1411,13,">los poderes</wi>
+<wi type="G" value="1063,12,">pues</wi>
+<wi type="G" value="3588,11,">los</wi>
+<wi type="G" value="1411,13,">poderes</wi>
 <wi type="G" value="3588,14,">de los</wi>
 <wi type="G" value="3772,15,">cielos</wi>
 <wi type="G" value="4531,16,">se agitarán</wi>. 
@@ -27255,8 +27278,9 @@ The Son of Man indeed goes, as it has been determined, but woe to that
 man through whom he is betrayed!»
 <t xml:lang="es">
 <wi type="G" value="2532,1,">Y</wi>
-<wi type="G" value="3303,3,"><wi type="G" value="3588,2,"/>en verdad</wi>
-<wi type="G" value="5207,4,">el Hijo</wi>
+<wi type="G" value="3303,3,">en verdad</wi>
+<wi type="G" value="3588,2,">el</wi>
+<wi type="G" value="5207,4,">Hijo</wi>
 <wi type="G" value="3588,5,">del</wi>
 <wi type="G" value="444,6,">Hombre</wi>
 <wi type="G" value="4198,7,">se va</wi>,
@@ -27571,7 +27595,7 @@ death!»
 He said,
 <t xml:lang="es">
 <wi type="G" value="1161,2,">Y</wi>
-<wi type="G" value="2036,3,"><wi type="G" value="3588,1,"/>dijo</wi>, 
+<wi type="G" value="2036,3,">dijo</wi>, 
 </t>
 <fr>«I tell you, Peter, the rooster will by no means crow
 today until you deny that you know me three times.»
@@ -27579,7 +27603,8 @@ today until you deny that you know me three times.»
 «<wi type="G" value="4671,5,">Te</wi>
 <wi type="G" value="3004,4,">digo</wi>
 <wi type="G" value="4074,6,">Pedro</wi>,
-<wi type="G" value="220,11,">el gallo</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="220,11,">gallo</wi>
 <wi type="G" value="3756,7,"><wi type="G" value="3361,8,">no</wi></wi>
 <wi type="G" value="5455,9,">cantará</wi>
 <wi type="G" value="4594,10,">hoy</wi>
@@ -29964,8 +29989,9 @@ Sabbath they rested according to the commandment.
 But on the first day of the week, at early dawn, they and some
 others came to the tomb, bringing the spices which they had prepared.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="1520,3,">el primer</wi> día
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="1520,3,">primer</wi> día
 <wi type="G" value="3588,4,">de la</wi>
 <wi type="G" value="4521,5,">semana</wi>,
 <wi type="G" value="901,7,">muy</wi>

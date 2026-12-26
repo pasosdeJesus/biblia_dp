@@ -1199,9 +1199,10 @@ thereof. Turn away from these, also.
 <wi type="G" value="2192,1,">teniendo</wi>
 <wi type="G" value="3446,2,">cierta forma</wi>
 <wi type="G" value="2150,3,">de piedad</wi>,
-<wi type="G" value="1161,5,"><wi type="G" value="3588,4,"/>pero</wi>
+<wi type="G" value="1161,5,">pero</wi>
 <wi type="G" value="720,8,">negando</wi>
-<wi type="G" value="1411,6,">el poder</wi>
+<wi type="G" value="3588,4,">el</wi>
+<wi type="G" value="1411,6,">poder</wi>
 <wi type="G" value="846,7,">de esta</wi>.
 <wi type="G" value="665,11,">Aléjate</wi>
 <wi type="G" value="2532,9,">también</wi>
@@ -1841,8 +1842,9 @@ But the Lord stood by me, and strengthened
 me, that through me the message might be fully proclaimed, and that all the
 Gentiles might hear; and I was delivered out of the mouth of the lion.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Más</wi>
-<wi type="G" value="2962,3,">el Señor</wi> 
+<wi type="G" value="1161,2,">Más</wi>
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="2962,3,">Señor</wi> 
 </t>
 <rb xml:lang="es"><wi type="G" value="3936,5,">estuvo</wi><rf>
 <citebib id="WEB"/> y <citebib id="KJV2003"/> dicen `estuvo,´ <citebib id="RVG2012"/> dice `ayudó.´ Según <citebib id="Thayer-BLB"/> la palabra griega
