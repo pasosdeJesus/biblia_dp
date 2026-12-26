@@ -227,6 +227,31 @@ sobre R4/R5: no se anida un artículo vacío dentro de un participio si el espa�
 dice «que escucha» o «Él contestó»; se escribe `<wi G3588>que</wi>
 <wi G191>escucha</wi>` o `<wi G3588>Él</wi> <wi G611>contestó</wi>`.
 
+**Nota sobre R2 y los pronombres `él`/`ella`/`ellos`/`ellas` (artículo
+sustantivador).** En griego koiné el artículo determinado tiene uso
+sustantivador y anafórico/pronominal: en `ὁ ἀποκριθεὶς` (Mateo 15:13,
+`T-NSM` + participio `V-AOP-NSM`, concordantes en caso, número y género) el
+artículo es el núcleo determinante del sintagma y el participio es
+atributivo, de modo que la construcción equivale a una relativa («el que
+respondió»). Una traducción muy literal en español sería «pero el cual
+respondió»; «pero Él respondió» es equivalente y más fluido, con el pronombre
+personal explícito como sujeto del verbo conjugado. Por eso, en casos
+acotados, asociamos al artículo determinado G3588 el pronombre `él` (o
+`ella`, `ellos`, `ellas` según el caso) y el participio o verbo va en su
+`<wi>` hermano (R2). Acotación de la convención: (a) para el pronombre
+personal se aplica con artículo en caso nominativo (`T-NSM`/`T-NSF`/`T-NSN`/
+`T-NPM`/`T-NPF`/`T-NPN`) y participio o adjetivo concordante (o construcción
+equivalente) en función de sujeto; para el relativo (`que`, `quien`,
+`aquel que`…) rige R2 en general; (b) la palabra española es un pronombre
+personal explícito o relativo, no un artículo definido (R4, «el/la/los/las»)
+ni un clítico objeto como «lo»; (c) no hay otro Strong que aporte el
+pronombre (G846 αὐτός, G3739 ὅς, G3778/G1565/G5127 demostrativos), que lo
+conserva; (d) si el artículo no se traduce (`ὁ Ἰησοῦς` = «Jesús») queda vacío
+y anidado en su palabra (R5). No es una traducción literal del artículo, sino
+la realización pronominal de su valor sustantivador; KJV2003, en cambio,
+agrupa el sujeto inglés («he answered») bajo el Strong del verbo (G611) y
+deja G3588 vacío.
+
 **Responsabilidad de cada herramienta** (sin reglas propias):
 
 | Herramienta | Papel |

@@ -1240,8 +1240,9 @@ But he went out, and began to proclaim it much, and to spread about the
 matter, so that Jesus could no more openly enter into a city, but was outside
 in desert places: and they came to him from everywhere.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="1831,3,">él salió</wi>
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">él</wi>
+<wi type="G" value="1831,3,">salió</wi>
 <wi type="G" value="756,4,">y comenzó</wi>
 <wi type="G" value="2784,5,">a anunciar</wi>
 <wi type="G" value="4183,6,">en gran manera</wi>
@@ -11426,8 +11427,9 @@ you!»
 <sv id="Marcos-10-50">
 He, casting away his cloak, sprang up, and came to Jesus.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="577,3,">él arrojando</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">él</wi>
+<wi type="G" value="577,3,">arrojando</wi>
 <wi type="G" value="846,6,">su</wi>
 <wi type="G" value="2440,5,"><wi type="G" value="3588,4,"/>capa</wi>,
 <wi type="G" value="450,7,">se levantó</wi>
@@ -15262,8 +15264,9 @@ And another said, «Surely not I?»
 <sv id="Marcos-14-20">
 He answered them,
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="611,3,">Él contestó</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">Él</wi>
+<wi type="G" value="611,3,">contestó</wi>
 <wi type="G" value="2036,4,"><wi type="G" value="846,5,">diciéndoles</wi></wi>, 
 </t>
 <fr>«It is one of the twelve, he who dips with me in
@@ -16080,8 +16083,9 @@ men grabbed him,
 <sv id="Marcos-14-52">
 but he left the linen cloth, and fled from them naked.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>pero</wi>
-<wi type="G" value="2641,3,">él dejó</wi>
+<wi type="G" value="1161,2,">pero</wi>
+<wi type="G" value="3588,1,">él</wi>
+<wi type="G" value="2641,3,">dejó</wi>
 <wi type="G" value="3588,4,">la</wi>
 <wi type="G" value="4616,5,">túnica</wi>, y
 <wi type="G" value="5343,7,">huyó</wi>
@@ -16656,9 +16660,9 @@ Pilate asked him, «Are you the King of the Jews?»
 <cl/>
 He answered, «So you say.»
 <t xml:lang="es">
-<wi type="G" value="1161,13,"/><wi type="G" value="611,14,">Él
-respondió</wi> y
-<wi type="G" value="846,16,"><wi type="G" value="3588,12,"/>le</wi>
+<wi type="G" value="1161,13,"/><wi type="G" value="3588,12,">Él</wi>
+<wi type="G" value="611,14,">respondió</wi> y
+<wi type="G" value="846,16,">le</wi>
 <wi type="G" value="2036,15,">dijo</wi>,
 «<wi type="G" value="4771,17,">Tu</wi> lo
 <wi type="G" value="3004,18,">dices</wi>.» 

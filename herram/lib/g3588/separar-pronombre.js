@@ -107,7 +107,7 @@ function escaparRegex(s) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 }
 
-function procesarLibro(libro, aplicar) {
+function procesarLibro(libro, aplicar, solo) {
   const info = BOOK_MAP[libro]
   const archivo = path.join(LIBROS, `${libro}.gbfxml`)
   if (!info || !fs.existsSync(archivo)) return null
@@ -191,6 +191,7 @@ function procesarLibro(libro, aplicar) {
       else if (posTipo === 'N' || posTipo === 'P') tipo = 'r5'
       else if (posTipo === 'V' || posTipo === 'A') tipo = 'split'
       else { omitidos.push({ ref, artPos: s.pos, motivo: 'pos dueño ' + posTipo }); continue }
+      if (solo && tipo !== solo) continue
       ops.push({
         svId: id,
         ref,
@@ -319,13 +320,15 @@ function procesarLibro(libro, aplicar) {
 function main(args) {
   const aplicar = args.includes('--apply')
   const verbose = args.includes('--verbose')
+  const soloArg = args.find(a => a.startsWith('--solo='))
+  const solo = soloArg ? soloArg.slice('--solo='.length) : null
   const libros = args.filter(a => !a.startsWith('-'))
   const objetivo = libros.length ? libros : NT_BOOKS
   let total = 0
   let totalExcl = 0
   let totalOmit = 0
   for (const libro of objetivo) {
-    const r = procesarLibro(libro, aplicar)
+    const r = procesarLibro(libro, aplicar, solo)
     if (!r) { console.error(`Libro desconocido o sin archivo: ${libro}`); continue }
     if (r.error) { console.error(`✗ ${r.libro}: ${r.error}`); continue }
     total += r.aplicados
