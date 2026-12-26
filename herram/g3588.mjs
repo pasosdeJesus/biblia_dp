@@ -10,6 +10,7 @@ import * as sustantivoFuncion from './lib/g3588/sustantivo-funcion.js'
 import * as separar from './lib/g3588/separar.js'
 import * as conciliar from './lib/g3588/conciliar.js'
 import * as separarArticulo from './lib/g3588/separar-articulo.js'
+import * as separarPronombre from './lib/g3588/separar-pronombre.js'
 import * as anidados from './lib/validators/anidados.js'
 
 const SUB = {
@@ -20,6 +21,7 @@ const SUB = {
   separar,
   conciliar,
   'separar-articulo': separarArticulo,
+  'separar-pronombre': separarPronombre,
   corregir: anidados,
 }
 
@@ -31,6 +33,7 @@ const AYUDA = {
   separar: 'aplica decisiones de herram/data/separar.json',
   conciliar: 'reanida G3588 vacío en el <wi> de su dueño griego (--apply, --verbose)',
   'separar-articulo': 'separa el artículo inicial en su <wi> R4 (--apply, --verbose)',
+  'separar-pronombre': 'separa el pronombre/relativo inicial en su <wi> R2 (--apply, --verbose)',
   corregir: 'aplica R2 y artículo-prep (--apply, --diff, --texto, --base=REF)',
 }
 
