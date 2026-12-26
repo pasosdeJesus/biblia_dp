@@ -475,6 +475,7 @@ function revisarLibro(libro, filtroVers) {
   const hallazgos = []
   const pendientesMorf = [] // {ref, outerVal, innerVal, texto}
   const pendientesRel = []  // R2: artículo vacío + relativo (anidado o hermano)
+  const pendientesPron = [] // R2: artículo vacío + pronombre personal (él/ella/ellos/ellas)
   const pendientesPrep = [] // {ref, cap, ver, artPos, sigStrong, sigPos, artTexto, sigTexto}
 
   for (let i = 0; i < svs.length; i++) {
@@ -532,7 +533,13 @@ function revisarLibro(libro, filtroVers) {
         // morfología: artículo anidado dentro de una palabra (R5), salvo R2
         if (dentroDePalabra && !iniciaRelativo(texto(padre))) {
           const o = valorPos(padre.getAttribute('value'))
-          if (s && o) pendientesMorf.push({ ref: capver, cap, ver, artPos: s.pos, outerStrong: o.strong, outerPos: o.pos, texto: texto(padre) })
+          if (s && o) {
+            const tp = texto(padre)
+            pendientesMorf.push({ ref: capver, cap, ver, artPos: s.pos, outerStrong: o.strong, outerPos: o.pos, texto: tp })
+            if (/^(él|ella|ellos|ellas)\b/i.test(tp)) {
+              pendientesPron.push({ ref: capver, cap, ver, artPos: s.pos, outerStrong: o.strong, outerPos: o.pos, texto: tp })
+            }
+          }
         }
       } else if (es3588(w) && !vacio(w)) {
         // 4. artículo con texto propio seguido de palabra con preposición inicial
@@ -611,6 +618,25 @@ function revisarLibro(libro, filtroVers) {
       ref: p.ref,
       tipo: 'articulo-relativo',
       detalle: `G3588,${p.artPos} (${ma.morph}) ${donde} (${mo.morph}) ${frase}: el relativo va en el <wi> de G3588 (R2)`,
+    })
+  }
+  for (const p of pendientesPron) {
+    const capMorph = morphDeCap(p.cap)
+    const mv = capMorph.get(p.ver)
+    if (!mv) continue
+    const maRaw = mv.get(`G3588-${p.artPos}`)
+    const moRaw = mv.get(`G${p.outerStrong}-${p.outerPos}`)
+    if (!maRaw || !moRaw) continue
+    const ma = { ...maRaw, morph: morphConExcepcion(p.cap, p.ver, `G3588-${p.artPos}`, maRaw.morph) }
+    const mo = { ...moRaw, morph: morphConExcepcion(p.cap, p.ver, `G${p.outerStrong}-${p.outerPos}`, moRaw.morph) }
+    if (!/^T-N[SP][MFN]$/.test(ma.morph)) continue
+    const co = analizaMorf(mo.morph)
+    if (!(co && ((co.pos === 'V' && co.mood === 'P') || co.pos === 'A'))) continue
+    if (!permiteArticulo(analizaMorf(ma.morph), co)) continue
+    hallazgos.push({
+      ref: p.ref,
+      tipo: 'articulo-pronombre',
+      detalle: `G3588,${p.artPos} (${ma.morph}) dentro de G${p.outerStrong},${p.outerPos} (${mo.morph}) «${p.texto.slice(0, 40)}»: el pronombre personal va en el <wi> de G3588 (R2)`,
     })
   }
   for (const p of pendientesPrep) {
