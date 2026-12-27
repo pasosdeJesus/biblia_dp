@@ -2448,10 +2448,10 @@ He said to them,
 <sv id="Mateo-4-20">
 They immediately left their nets and followed him.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="863,4,">ellos</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">ellos</wi>
 <wi type="G" value="2112,3,">de inmediato</wi>
-<wi type="GC" value="4">dejaron</wi> sus
+<wi type="G" value="863,4,">dejaron</wi> sus
 <wi type="G" value="1350,6,"><wi type="G" value="3588,5,"/>redes</wi> y
 <wi type="G" value="846,8,">lo</wi>
 <wi type="G" value="190,7,">siguieron</wi>.
@@ -11577,10 +11577,10 @@ parables?»
 <sv id="Mateo-13-11">
 He answered them,
 <t xml:lang="es">
-<wi type="G" value="611,3,">Él</wi>
+<wi type="G" value="3588,1,">Él</wi>
 <wi type="G" value="1161,2,"/>
-<wi type="G" value="846,5,"><wi type="G" value="3588,1,"/>les</wi>
-<wi type="GC" value="3">contestó</wi>,
+<wi type="G" value="846,5,">les</wi>
+<wi type="G" value="611,3,">contestó</wi>,
 <wi type="G" value="2036,4,">diciendo</wi>
 </t>
 <fr>«To you it is given to know the mysteries of the
@@ -12441,10 +12441,10 @@ the field.»
 <sv id="Mateo-13-37">
 He answered them,
 <t xml:lang="es">
-<wi type="G" value="611,3,">Él</wi>
+<wi type="G" value="3588,1,">Él</wi>
 <wi type="G" value="1161,2,"/>
-<wi type="G" value="846,5,"><wi type="G" value="3588,1,"/>les</wi>
-<wi type="GC" value="3">contestó</wi>,
+<wi type="G" value="846,5,">les</wi>
+<wi type="G" value="611,3,">contestó</wi>,
 <wi type="G" value="2036,4,"/>
 </t>
 <fr>«He who sows the good seed is the Son of Man,
