@@ -1405,10 +1405,11 @@ may inherit a blessing.
 
 <sv id="1_Pedro-3-10">
 For,
-<t xml:lang="es"><wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Pues</wi></t>
+<t xml:lang="es"><wi type="G" value="1063,2,">Pues</wi></t>
 <cl/>
 «He who would love life,
-<t xml:lang="es">«<wi type="G" value="2309,3,">Aquel que</wi>
+<t xml:lang="es">«<wi type="G" value="3588,1,">Aquel que</wi>
+<wi type="G" value="2309,3,"/>
 <wi type="G" value="25,5,">ame</wi>
 <wi type="G" value="2222,4,">la vida</wi>,</t>
 <cl/>

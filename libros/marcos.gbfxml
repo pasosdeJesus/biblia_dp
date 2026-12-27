@@ -5767,8 +5767,9 @@ y
 <cl/>
 She said, «The head of John the Baptizer.»
 <t xml:lang="es">
-<wi type="G" value="1161,11,"><wi type="G" value="3588,10,"/>Y</wi>
-<wi type="G" value="2036,12,">ella dijo</wi>,
+<wi type="G" value="1161,11,">Y</wi>
+<wi type="G" value="3588,10,">ella</wi>
+<wi type="G" value="2036,12,">dijo</wi>,
 «<wi type="G" value="3588,13,">La</wi>
 <wi type="G" value="2776,14,">cabeza</wi>
 <wi type="G" value="2491,15,">de Juan</wi>

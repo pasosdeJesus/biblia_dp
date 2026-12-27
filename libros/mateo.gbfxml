@@ -14427,8 +14427,9 @@ y
 <sv id="Mateo-15-26">
 But he answered,
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Más</wi>
-<wi type="G" value="611,3,"><wi type="G" value="2036,4,">Él le contestó</wi></wi>,
+<wi type="G" value="1161,2,">Más</wi>
+<wi type="G" value="3588,1,">Él</wi>
+<wi type="G" value="611,3,"><wi type="G" value="2036,4,">le contestó</wi></wi>,
 </t>
 <fr>«It is not appropriate to take the children´s bread and throw it
 to the dogs.»
@@ -24045,8 +24046,9 @@ Afterward the other virgins also came, saying, `Lord, Lord, open to us.´
 <fr>
 But he answered, `Most assuredly I tell you, I don´t know you.´
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="611,3,"><wi type="G" value="2036,4,">él contestó</wi></wi>,
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">él</wi>
+<wi type="G" value="611,3,"><wi type="G" value="2036,4,">contestó</wi></wi>,
 `<wi type="G" value="281,5,">En verdad</wi>
 <wi type="G" value="5213,7,">les</wi>
 <wi type="G" value="3004,6,">digo</wi>, que
