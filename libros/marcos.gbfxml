@@ -9979,7 +9979,7 @@ seasoned with salt.
 <t xml:lang="es">
 <wi type="G" value="1063,2,">Porque</wi> 
 </t>
-<rb xml:lang="es">a<wi type="G" value="3956,1,">todos</wi>
+<rb xml:lang="es">a <wi type="G" value="3956,1,">todos</wi>
 <wi type="G" value="233,4,">serán salados</wi>
 <wi type="G" value="4442,3,">con fuego</wi><rf>
 <citebib id="Peshitta"/> dice `todo será evaporado con fuego.´

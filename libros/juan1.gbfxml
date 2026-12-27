@@ -253,7 +253,6 @@ not in us.
 <wi type="G" value="264,5,">hemos pecado</wi>,
 <wi type="G" value="846,8,">lo</wi>
 <wi type="G" value="4160,7,">hacemos</wi>
-<wi type="GC" value="8">a Él</wi>
 <wi type="G" value="5583,6,">un mentiroso</wi>,
 <wi type="G" value="2532,9,">y</wi>
 <wi type="G" value="846,12,">Su</wi>
@@ -286,12 +285,13 @@ may not sin. If anyone sins, we have a
 <wi type="G" value="1437,10,">si</wi>
 <wi type="G" value="5100,11,">alguno</wi>
 <wi type="G" value="264,12,">peca</wi>,
-<wi type="G" value="2192,14,">tenemos</wi> un</t>
+<wi type="G" value="2192,14,">tenemos</wi> un
+</t>
 <rb>Counselor
 <t xml:lang="es"><wi type="G" value="3875,13,">Consejero</wi></t><rf>
 Greek Parakleton: Counselor, Helper, Intercessor, Advocate, and Comfortor. <t
 xml:lang="es"><citebib id="RVG2012"/> dice `abogado,´
-<citebib id="KJV2003"/> dice `defensor.´ La palabra griega `παρακλητον´
+<citebib id="KJV2003"/> dice `advocate´ - defensor. La palabra griega `παρακλητον´
 (Parakleton) puede traducirse como consejero, ayudador, intercesor,
 defensor y confortador. 
 </t>
@@ -299,7 +299,8 @@ defensor y confortador.
 </rb>
  with the Father,
 Jesus Christ, the righteous.
-<t xml:lang="es"><wi type="G" value="4314,15,">con</wi>
+<t xml:lang="es">
+<wi type="G" value="4314,15,">con</wi>
 <wi type="G" value="3588,16,">el</wi>
 <wi type="G" value="3962,17,">Padre</wi>,
 <wi type="G" value="2424,18,">Jesús</wi>
