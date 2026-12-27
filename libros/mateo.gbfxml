@@ -7323,9 +7323,9 @@ nupcias.´
 </rb>
 <t xml:lang="es">
 <wi type="G" value="1909,13,"><wi type="G" value="3745,14,">mientras</wi></wi>
-<wi type="G" value="3566,19,">él</wi>
+<wi type="G" value="3566,19,"><wi type="G" value="3588,18,"/>él</wi>
 <wi type="G" value="2076,17,">está</wi>
-<wi type="G" value="3326,15,"><wi type="G" value="3588,18,"/>con</wi>
+<wi type="G" value="3326,15,">con</wi>
 <wi type="G" value="846,16,">ellos</wi>?
 <wi type="G" value="1161,21,">Más</wi>
 <wi type="G" value="2064,20,">vendrán</wi>
