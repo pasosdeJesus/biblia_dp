@@ -5753,7 +5753,8 @@ ask of me, I will give you, up to half of my kingdom.»
 <sv id="Marcos-6-24">
 She went out, and said to her mother, «What shall I ask?»
 <t xml:lang="es">
-<wi type="G" value="1831,3,"><wi type="G" value="3588,1,"/>Ella salió</wi>,
+<wi type="G" value="3588,1,">Ella</wi>
+<wi type="G" value="1831,3,">salió</wi>,
 <wi type="G" value="1161,2,"/>
 y
 <wi type="G" value="846,7,">le</wi>
@@ -5849,7 +5850,8 @@ went and beheaded him in the prison,
 <wi type="G" value="2776,10,">cabeza</wi>
 <wi type="G" value="846,11,"/> de Juan, 
 <wi type="G" value="1161,13,">y</wi>
-<wi type="G" value="565,14,"><wi type="G" value="3588,12,"/>él fue</wi>, y
+<wi type="G" value="3588,12,">él</wi>
+<wi type="G" value="565,14,">fue</wi>, y
 <wi type="G" value="846,16,">lo</wi>
 <wi type="G" value="607,15,">decapitó</wi>
 <wi type="G" value="1722,17,">en</wi>

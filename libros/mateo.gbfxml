@@ -7633,7 +7633,8 @@ in, took her by the hand, and the girl arose.
 <wi type="G" value="3753,1,">cuando</wi>
 <wi type="G" value="3793,5,">la multitud</wi>
 <wi type="G" value="1544,3,">fue sacada</wi>,
-<wi type="G" value="1525,6,"><wi type="G" value="3588,4,"/>Él entró</wi>,
+<wi type="G" value="3588,4,">Él</wi>
+<wi type="G" value="1525,6,">entró</wi>,
 <wi type="G" value="2902,7,">tomó</wi>
 <wi type="G" value="846,10,"><wi type="G" value="3588,8,"/>su</wi>
 <wi type="G" value="5495,9,">mano</wi>
@@ -7762,7 +7763,8 @@ But they went out
 and spread abroad his fame in all that land.
 <t xml:lang="es">
 <wi type="G" value="1161,2,">Pero</wi>
-<wi type="G" value="1831,3,"><wi type="G" value="3588,1,"/>ellos salieron</wi> y
+<wi type="G" value="3588,1,">ellos</wi>
+<wi type="G" value="1831,3,">salieron</wi> y
 <wi type="G" value="1310,4,">difundieron</wi>
 <wi type="G" value="846,5,">su</wi>
 <wi type="GC" value="4">fama</wi>
@@ -19974,7 +19976,8 @@ came to the first, and said, `Son, go work today in my vineyard.´
 <fr>
 He answered, `I will not,´ but afterward he changed his mind, and went.
 <t xml:lang="es">
-<wi type="G" value="611,3,"><wi type="G" value="3588,1,"/>Él le contestó</wi>
+<wi type="G" value="3588,1,">Él</wi>
+<wi type="G" value="611,3,">le contestó</wi>
 <wi type="G" value="1161,2,"/><wi type="G" value="2036,4,">diciendo</wi>,
 `<wi type="G" value="3756,5,">no</wi>
 <wi type="G" value="2309,6,">lo haré</wi>,´
@@ -28590,7 +28593,8 @@ They came and took hold of his feet, and worshiped him.
 <t xml:lang="es">
 <wi type="G" value="1161,17,"/>
 </t>
-<rb xml:lang="es"><wi type="G" value="4334,18,"><wi type="G" value="3588,16,"/>Ellas se acercaron</wi>,
+<rb xml:lang="es"><wi type="G" value="3588,16,">Ellas</wi>
+<wi type="G" value="4334,18,">se acercaron</wi>,
 <wi type="G" value="2902,19,">tomaron</wi>
 <wi type="G" value="846,20,">sus</wi>
 <wi type="G" value="4228,22,"><wi type="G" value="3588,21,"/>pies</wi>

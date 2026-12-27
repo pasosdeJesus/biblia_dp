@@ -170,10 +170,27 @@ function procesarLibro(libro, aplicar, solo) {
       const ma = mv.get(`G3588-${s.pos}`)
       const mo = mv.get(`G${o.strong}-${o.pos}`)
       if (!ma || !mo) continue
-      if (permiteArticulo(analizaMorf(ma.morph), analizaMorf(mo.morph))) continue
       const ref = `${cap}:${ver}`
       const clave = `${libro}|${ref}|${s.pos}`
       if (EXCLUSIONES.has(clave)) { excluidos.push(clave); continue }
+      const co = analizaMorf(mo.morph)
+      if (permiteArticulo(analizaMorf(ma.morph), co)) {
+        const textoPadreNorm = textoPadre.replace(/\s+/g, ' ').trim()
+        const esInline = /^T-N[SP][MFN]$/.test(ma.morph) &&
+          co && ((co.pos === 'V' && co.mood === 'P') || co.pos === 'A') &&
+          /^(él|ella|ellos|ellas)\s+\S/i.test(textoPadreNorm)
+        if (!esInline) continue
+        if (solo && solo !== 'inline') continue
+        ops.push({
+          svId: id,
+          ref,
+          tipo: 'inline',
+          artVal: `3588,${s.pos},`,
+          ownerVal: `${o.strong},${o.pos},`,
+          ownerPos: o.pos,
+        })
+        continue
+      }
       const dueno = elegirDueno(ma.morph, mv, s.pos)
       if (!dueno) continue
       const target = wiPorValor.get(`${dueno.strong},${dueno.pos},`)
@@ -227,6 +244,24 @@ function procesarLibro(libro, aplicar, solo) {
         continue
       }
       const ownerOpen = cands[0]
+      if (op.tipo === 'inline') {
+        const elemReInline = new RegExp(`${escaparRegex(ownerOpen)}([\\s\\S]*?)</wi>`)
+        const mElemInline = bloque.match(elemReInline)
+        if (!mElemInline) { omitidos.push({ ...op, motivo: 'elemento dueño no encontrado' }); continue }
+        if (!mElemInline[1].startsWith(artTag)) { omitidos.push({ ...op, motivo: 'artículo no es hijo inicial' }); continue }
+        const innerSinArt = mElemInline[1].slice(artTag.length)
+        const mArt = innerSinArt.match(/^(\s*)(él|ella|ellos|ellas)(\s+)([\s\S]*?)(\s*)$/i)
+        if (!mArt) { omitidos.push({ ...op, motivo: 'texto destino no separable' }); continue }
+        const prefijo = mArt[2]
+        const resto = mArt[4]
+        const cola = mArt[5]
+        if (!resto.trim()) { omitidos.push({ ...op, motivo: 'resto vacío' }); continue }
+        if (bloque.split(mElemInline[0]).length - 1 !== 1) { omitidos.push({ ...op, motivo: 'elemento destino no único' }); continue }
+        const elemNuevo = `<wi type="G" value="${op.artVal}">${prefijo}</wi>\n${ownerOpen}${resto}${cola}</wi>`
+        bloque = bloque.replace(mElemInline[0], elemNuevo)
+        aplicados.push(op)
+        continue
+      }
       if (op.tipo === 'r5') {
         const ownerNuevo = /\/>$/.test(ownerOpen)
           ? ownerOpen.replace(/\/>$/, `><wi type="G" value="${op.artVal}"/></wi>`)
