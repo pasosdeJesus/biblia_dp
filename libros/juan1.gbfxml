@@ -293,7 +293,7 @@ Greek Parakleton: Counselor, Helper, Intercessor, Advocate, and Comfortor. <t
 xml:lang="es"><citebib id="RVG2012"/> dice `abogado,´
 <citebib id="KJV2003"/> dice `advocate´ - defensor. La palabra griega `παρακλητον´
 (Parakleton) puede traducirse como consejero, ayudador, intercesor,
-defensor y confortador. 
+defensor y confortador.
 </t>
 </rf>
 </rb>
@@ -310,22 +310,56 @@ Jesus Christ, the righteous.
 
 <sv id="1_Juan-2-2">
 And he is the
+<t xml:lang="es"><wi type="G" value="2532,1,">Y</wi>
+<wi type="G" value="846,2,">Él</wi>
+<wi type="G" value="2076,4,">es</wi> el</t>
 <rb>atoning
 sacrifice
-<t xml:lang="es">
+<t xml:lang="es"><wi type="G" value="2434,3,">sacrificio redentor</wi>
 </t><rf>
 «atoning sacrifice» is from the Greek «hilasmos,» an appeasing, propitiating, or
 the means of appeasement or propitiationthe sacrifice that turns away God´s
-wrath because of our sin. <t xml:lang="es"> </t>
+wrath because of our sin. <t xml:lang="es">
+«sacrificio redentor» es del griego `ιλασμος´ (hilasmos) una propiciación o
+apaciguamiento, el sacrificio que aleja la ira de Dios a causa de
+nuestro pecado.
+ </t>
 </rf>
 </rb>
  for our sins, and not for
 ours only, but also for the whole world.
+<t xml:lang="es"><wi type="G" value="4012,5,">por</wi>
+<wi type="G" value="2257,8,">nuestros</wi>
+<wi type="G" value="266,7,"><wi type="G" value="3588,6,"/>pecados</wi>,
+<wi type="G" value="1161,13,">y</wi>
+<wi type="G" value="3756,9,">no</wi>
+<wi type="G" value="3440,14,">solo</wi>
+<wi type="G" value="4012,10,">por</wi>
+<wi type="G" value="3588,11,">los</wi>
+<wi type="G" value="2251,12,">nuestros</wi>,
+<wi type="G" value="235,15,">sino</wi>
+<wi type="G" value="2532,16,">también</wi>
+<wi type="G" value="4012,17,">por</wi>
+<wi type="G" value="3588,19,">los del</wi>
+<wi type="G" value="2889,20,">mundo</wi>
+<wi type="G" value="3650,18,">entero</wi>.
+</t>
 </sv>
 
 <sv id="1_Juan-2-3">
 This is how we know that we
 know him: if we keep his commandments.
+<t xml:lang="es"><wi type="G" value="2532,1,">Y</wi>
+<wi type="G" value="1722,2,">en</wi>
+<wi type="G" value="5129,3,">esto</wi>
+<wi type="G" value="1097,4,">sabemos</wi>
+<wi type="G" value="3754,5,">que</wi>
+<wi type="G" value="846,7,">lo</wi>
+<wi type="G" value="1097,6,">conocemos</wi>:
+<wi type="G" value="1437,8,">si</wi>
+<wi type="G" value="5083,12,">guardamos</wi>
+<wi type="G" value="846,11,">sus</wi>
+<wi type="G" value="1785,10,"><wi type="G" value="3588,9,"/>mandamientos</wi>.</t>
 </sv>
 
 <sv id="1_Juan-2-4">
