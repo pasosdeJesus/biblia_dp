@@ -4452,9 +4452,10 @@ his right mind, even him who had the legion; and they were afraid.
 Those who saw it declared to them how it happened to him who was
 possessed by demons, and about the pigs.
 <t xml:lang="es">
-<wi type="G" value="2532,1,"/><wi type="G" value="1492,5,">Quienes vieron</wi>,
+<wi type="G" value="2532,1,"/><wi type="G" value="3588,4,">Quienes</wi>
+<wi type="G" value="1492,5,">vieron</wi>,
 <wi type="G" value="846,3,">les</wi>
-<wi type="G" value="1334,2,"><wi type="G" value="3588,4,"/>declararon</wi>
+<wi type="G" value="1334,2,">declararon</wi>
 <wi type="G" value="4459,6,">lo que</wi>
 <wi type="G" value="1096,7,">había ocurrido</wi>
 <wi type="G" value="3588,8,">al</wi>
@@ -4491,9 +4492,10 @@ begged him that he might be with him.
 <wi type="GC" value="2">entró</wi>
 <wi type="G" value="1519,4,">al</wi>
 <wi type="G" value="4143,6,"><wi type="G" value="3588,5,"/>bote</wi>,
-<wi type="G" value="1139,10,">el que había estado poseído por demonios</wi>
+<wi type="G" value="3588,9,">el que</wi>
+<wi type="G" value="1139,10,">había estado poseído por demonios</wi>
 <wi type="G" value="846,8,">le</wi>
-<wi type="G" value="3870,7,"><wi type="G" value="3588,9,"/>pidió</wi>
+<wi type="G" value="3870,7,">pidió</wi>
 <wi type="G" value="2443,11,">que</wi> le
 <wi type="G" value="5600,12,">permitiera ir</wi>
 <wi type="G" value="3326,13,">con</wi>
@@ -7846,9 +7848,10 @@ were filled. They took up seven baskets of broken pieces that were left over.
 <sv id="Marcos-8-9">
 Those who had eaten were about four thousand. Then he sent them away.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"/><wi type="G" value="5315,4,">Los que comieron</wi>
+<wi type="G" value="1161,2,"/><wi type="G" value="3588,3,">Los que</wi>
+<wi type="G" value="5315,4,">comieron</wi>
 <wi type="G" value="2258,1,">eran</wi>
-<wi type="G" value="5613,5,"><wi type="G" value="3588,3,"/>cerca de</wi>
+<wi type="G" value="5613,5,">cerca de</wi>
 <wi type="G" value="5070,6,">cuatro mil</wi>.  
 </t>
 <rb xml:lang="es"><wi type="G" value="2532,7,">Y</wi>

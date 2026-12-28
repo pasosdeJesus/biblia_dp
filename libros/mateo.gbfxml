@@ -8517,8 +8517,9 @@ For it is not you
 <wi type="G" value="4151,9,">Espíritu</wi>
 <wi type="G" value="3588,10,">de</wi>
 <wi type="G" value="5216,12,">su</wi>
-<wi type="G" value="3962,11,"><wi type="G" value="3588,13,"/>Padre</wi>
-<wi type="G" value="2980,14,">quien hablará</wi>
+<wi type="G" value="3962,11,">Padre</wi>
+<wi type="G" value="3588,13,">quien</wi>
+<wi type="G" value="2980,14,">hablará</wi>
 <wi type="G" value="1722,15,">en</wi>
 <wi type="G" value="5213,16,">ustedes</wi>.
 </t>
@@ -8573,10 +8574,11 @@ los hombre
 <wi type="G" value="1223,6,">por causa de</wi>
 <wi type="G" value="3450,9,">mi</wi>
 <wi type="G" value="3686,8,"><wi type="G" value="3588,7,"/>nombre</wi>,
-<wi type="G" value="1161,11,"><wi type="G" value="3588,10,"/>pero</wi>
+<wi type="G" value="1161,11,">pero</wi>
 <wi type="G" value="3778,15,">aquel</wi>
 </t>
-<rb xml:lang="es"><wi type="G" value="5278,12,">que persevere</wi><rf>
+<rb xml:lang="es"><wi type="G" value="3588,10,">que</wi>
+<wi type="G" value="5278,12,">persevere</wi><rf>
 <citebib id="LAT"/> dice `persevere.´
 </rf>
 </rb>
@@ -11898,9 +11900,10 @@ the roadside.
 What was sown on the rocky places, this is he who hears
 the word, and immediately with joy receives it;
 <t xml:lang="es">
-<wi type="G" value="4687,6,">La que fue sembrada</wi>
+<wi type="G" value="3588,1,">La que</wi>
+<wi type="G" value="4687,6,">fue sembrada</wi>
 <wi type="G" value="1161,2,"/>
-<wi type="G" value="1909,3,"><wi type="G" value="3588,1,"/>en</wi>
+<wi type="G" value="1909,3,">en</wi>
 <wi type="G" value="4075,5,"><wi type="G" value="3588,4,"/>lugares pedregosos</wi>,
 <wi type="G" value="2076,8,">es</wi>
 <wi type="G" value="3778,7,">aquel</wi>
@@ -11991,9 +11994,10 @@ What was sown on the good ground, this is he who hears the word, and
 understands it, who most assuredly bears fruit, and brings forth,
 some one hundred times as much, some sixty, and some thirty.»
 <t xml:lang="es">
-<wi type="G" value="4687,8,">La que fue sembrada</wi>
+<wi type="G" value="3588,1,">La que</wi>
+<wi type="G" value="4687,8,">fue sembrada</wi>
 <wi type="G" value="1161,2,"/>
-<wi type="G" value="1909,3,"><wi type="G" value="3588,1,"/>en</wi>
+<wi type="G" value="1909,3,">en</wi>
 <wi type="G" value="1093,5,"><wi type="G" value="3588,4,"/>tierra</wi>
 <wi type="G" value="2570,7,"><wi type="G" value="3588,6,"/>buena</wi>,
 <wi type="G" value="2076,10,">es</wi>
@@ -13458,9 +13462,10 @@ which remained left over from the broken pieces.
 <sv id="Mateo-14-21">
 Those who ate were about five thousand men, besides women and children.
 <t xml:lang="es">
-<wi type="G" value="2068,3,">Quienes comieron</wi>
+<wi type="G" value="3588,1,">Quienes</wi>
+<wi type="G" value="2068,3,">comieron</wi>
 <wi type="G" value="1161,2,"/>
-<wi type="G" value="2258,4,"><wi type="G" value="3588,1,"/>eran</wi>
+<wi type="G" value="2258,4,">eran</wi>
 <wi type="G" value="5616,6,">alrededor</wi> de
 <wi type="G" value="4000,7,">cinco mil</wi>
 <wi type="G" value="435,5,">hombres</wi>,
@@ -16384,10 +16389,11 @@ you will find a
 <wi type="G" value="906,10,">lanza</wi>
 <wi type="G" value="44,11,">un anzuelo</wi>,
 <wi type="G" value="2532,12,">y</wi>
-<wi type="G" value="142,17,"><wi type="G" value="3588,13,"/>toma</wi> el
+<wi type="G" value="142,17,">toma</wi> el
 <wi type="G" value="4412,15,">primer</wi>
 <wi type="G" value="2486,16,">pescado</wi>
-<wi type="G" value="305,14,">que salga</wi>.
+<wi type="G" value="3588,13,">que</wi>
+<wi type="G" value="305,14,">salga</wi>.
 <wi type="G" value="2532,18,"/><wi type="G" value="455,19,">Cuando hayas abierto</wi>
 <wi type="G" value="846,22,">su</wi>
 <wi type="G" value="4750,21,"><wi type="G" value="3588,20,"/>boca</wi>,
@@ -17274,11 +17280,12 @@ what you owe!´
 He would not, but went and cast him into prison, until he should
 pay back that which was due.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi> él
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">él</wi>
 <wi type="G" value="3756,3,">no</wi>
 <wi type="G" value="2309,4,">lo hizo</wi>,
-<wi type="G" value="235,5,">sino</wi>
-<wi type="G" value="565,6,">que fue</wi> y
+<wi type="G" value="235,5,">sino</wi> que
+<wi type="G" value="565,6,">fue</wi> y
 <wi type="G" value="846,8,">lo</wi>
 <wi type="G" value="906,7,">arrojó</wi>
 <wi type="G" value="1519,9,">a</wi>
@@ -18596,9 +18603,10 @@ who have borne the burden of the day and the scorching heat!´
 <wi type="G" value="2532,9,">y</wi>
 <wi type="G" value="846,12,">los</wi>
 <wi type="G" value="4160,13,">has hecho</wi>
-<wi type="G" value="2470,10,"><wi type="G" value="3588,14,"/>iguales</wi>
+<wi type="G" value="2470,10,">iguales</wi>
 <wi type="G" value="2254,11,">a nosotros</wi>,
-<wi type="G" value="941,15,">que hemos soportado</wi>
+<wi type="G" value="3588,14,">que</wi>
+<wi type="G" value="941,15,">hemos soportado</wi>
 <wi type="G" value="3588,16,">la</wi>
 <wi type="G" value="922,17,">carga</wi>
 <wi type="G" value="2532,20,"><wi type="G" value="3588,18,"/>y</wi>
@@ -20650,9 +20658,10 @@ invited weren´t worthy.
 <wi type="G" value="3303,7,"/>
 `<wi type="G" value="1062,8,">boda</wi>
 <wi type="G" value="2076,10,">está</wi>
-<wi type="G" value="2092,9,"><wi type="G" value="3588,11,"/>lista</wi>,
+<wi type="G" value="2092,9,">lista</wi>,
 <wi type="G" value="1161,12,">pero</wi>
-<wi type="G" value="2564,13,">quienes fueron invitados</wi>
+<wi type="G" value="3588,11,">quienes</wi>
+<wi type="G" value="2564,13,">fueron invitados</wi>
 <wi type="G" value="3756,14,">no</wi>
 <wi type="G" value="2258,15,">eran</wi>
 <wi type="G" value="514,16,">dignos</wi>.
@@ -21821,9 +21830,10 @@ you allow those who are entering in to enter.
 <wi type="G" value="3756,19,">no</wi>
 <wi type="G" value="1525,20,">entran</wi>,
 <wi type="G" value="3761,21,">ni</wi>
-<wi type="G" value="863,24,"><wi type="G" value="3588,22,"/>dejan</wi>
+<wi type="G" value="863,24,">dejan</wi>
 <wi type="G" value="1525,25,">entrar</wi> a
-<wi type="G" value="1525,23,">quienes están entrando</wi>
+<wi type="G" value="3588,22,">quienes</wi>
+<wi type="G" value="1525,23,">están entrando</wi>
 </t>
 <rb><rf>
 Some Greek manuscripts reverse the order of verses 13 and 14, and some omit
@@ -22016,8 +22026,9 @@ or the altar that sanctifies the gift?
 He therefore who swears by the altar, swears by
 it, and by everything on it.
 <t xml:lang="es">
-<wi type="G" value="3767,2,"><wi type="G" value="3588,1,"/>Entonces</wi>
-<wi type="G" value="3660,3,">quien jura</wi>
+<wi type="G" value="3767,2,">Entonces</wi>
+<wi type="G" value="3588,1,">quien</wi>
+<wi type="G" value="3660,3,">jura</wi>
 <wi type="G" value="1722,4,">por</wi>
 <wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="2379,6,">altar</wi>
@@ -22064,9 +22075,10 @@ and by him who was living in it.
 He who swears by heaven, swears by the
 throne of God, and by him who sits on it.
 <t xml:lang="es">
-<wi type="G" value="3660,3,">El que jura</wi>
+<wi type="G" value="3588,2,">El que</wi>
+<wi type="G" value="3660,3,">jura</wi>
 <wi type="G" value="2532,1,"/>
-<wi type="G" value="1722,4,"><wi type="G" value="3588,2,"/>por</wi>
+<wi type="G" value="1722,4,">por</wi>
 <wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="3772,6,">cielo</wi>
 <wi type="G" value="3660,7,">jura</wi>
@@ -22868,8 +22880,9 @@ multiplied, the love of many will grow cold.
 But he who endures to the
 end, the same will be saved.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="5278,3,">quien persevere</wi>
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">quien</wi>
+<wi type="G" value="5278,3,">persevere</wi>
 <wi type="G" value="1519,4,">hasta</wi>
 <wi type="G" value="5056,5,">el final</wi>
 <wi type="G" value="3778,6,"/><wi type="G" value="4982,7,">será salvado</wi>.
@@ -23524,10 +23537,11 @@ all away, so will be the coming of the Son of Man.
 <wi type="G" value="2532,1,">y</wi>
 <wi type="G" value="3756,2,">no</wi>
 <wi type="G" value="1097,3,">supieron</wi>
-<wi type="G" value="2193,4,">hasta</wi>
-<wi type="G" value="2627,7,">que la inundación</wi>
+<wi type="G" value="2193,4,">hasta</wi> que
+<wi type="G" value="3588,6,">la</wi>
+<wi type="G" value="2627,7,">inundación</wi>
 <wi type="G" value="2064,5,">llegó</wi>,
-<wi type="G" value="2532,8,"><wi type="G" value="3588,6,"/>y</wi>
+<wi type="G" value="2532,8,">y</wi>
 <wi type="G" value="142,9,">se los llevó</wi>
 <wi type="G" value="537,10,">a todos</wi>,
 <wi type="G" value="3779,11,">así</wi>
@@ -24179,10 +24193,10 @@ había recibido
 But he who received the one
 went away and dug in the earth, and hid his lord´s money.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="3588,3,">el</wi>
-<wi type="G" value="2983,5,">que había recibido</wi>
-<wi type="G" value="1520,4,">uno</wi>
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">el que</wi>
+<wi type="G" value="2983,5,">había recibido</wi>
+<wi type="G" value="1520,4,"><wi type="G" value="3588,3,"/>uno</wi>
 <wi type="G" value="565,6,">se fue</wi>
 <wi type="G" value="3736,7,">y lo enterró</wi>
 <wi type="G" value="1722,8,">en</wi>

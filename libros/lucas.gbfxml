@@ -6906,10 +6906,11 @@ their thoughts; and he said to the man who had the withered hand,
 <wi type="G" value="2036,8,">le dijo</wi>
 <wi type="G" value="3588,9,">al</wi>
 <wi type="G" value="444,10,">hombre</wi>
-<wi type="G" value="2192,13,">que tenía</wi>
+<wi type="G" value="3588,11,">que</wi>
+<wi type="G" value="2192,13,">tenía</wi>
 <wi type="G" value="3588,14,">la</wi>
 <wi type="G" value="5495,15,">mano</wi>
-<wi type="G" value="3584,12,"><wi type="G" value="3588,11,"/>tullida</wi>, 
+<wi type="G" value="3584,12,">tullida</wi>, 
 </t>
 <fr>«Rise up, and stand in the middle.»
 <t xml:lang="es">
@@ -8547,8 +8548,9 @@ y
 <wi type="G" value="680,3,">tocó</wi>
 <wi type="G" value="3588,4,">el</wi>
 <wi type="G" value="4673,5,">cofre</wi>,
-<wi type="G" value="1161,7,"><wi type="G" value="3588,6,"/>entonces</wi>
-<wi type="G" value="941,8,">los que cargaban</wi>
+<wi type="G" value="1161,7,">entonces</wi>
+<wi type="G" value="3588,6,">los que</wi>
+<wi type="G" value="941,8,">cargaban</wi>
 <wi type="G" value="2476,9,">se detuvieron</wi>.
 <wi type="G" value="2532,10,">Y</wi>
 <wi type="G" value="2036,11,">dijo</wi>, 
@@ -13375,8 +13377,9 @@ Capernaum, who are exalted to heaven, will be brought down to
 <wi type="G" value="2532,1,">Y</wi>
 <wi type="G" value="4771,2,">ustedes</wi>,
 <wi type="G" value="2584,3,">Capernaum</wi>,
-<wi type="G" value="5312,8,">que son exaltados</wi>
-<wi type="G" value="2193,5,"><wi type="G" value="3588,4,"/>hasta</wi>
+<wi type="G" value="3588,4,">que</wi>
+<wi type="G" value="5312,8,">son exaltados</wi>
+<wi type="G" value="2193,5,">hasta</wi>
 <wi type="G" value="3588,6,">el</wi>
 <wi type="G" value="3772,7,">cielo</wi>,
 <wi type="G" value="2601,11,">serán arrojados</wi>
@@ -16139,8 +16142,9 @@ those who blaspheme against the Holy Spirit will not be forgiven.
 <wi type="G" value="444,10,">Hombre</wi>
 <wi type="G" value="846,12,">le</wi>
 <wi type="G" value="863,11,">será perdonado</wi>,
-<wi type="G" value="1161,14,"><wi type="G" value="3588,13,"/>pero</wi>
-<wi type="G" value="987,19,">los que blasfemen</wi>
+<wi type="G" value="1161,14,">pero</wi>
+<wi type="G" value="3588,13,">los que</wi>
+<wi type="G" value="987,19,">blasfemen</wi>
 <wi type="G" value="1519,15,">en contra</wi>
 <wi type="G" value="4151,18,">del Espíritu</wi>
 <wi type="G" value="40,17,"><wi type="G" value="3588,16,"/>Santo</wi>

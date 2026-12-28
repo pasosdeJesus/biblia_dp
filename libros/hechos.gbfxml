@@ -1689,10 +1689,10 @@ los <wi type="G" value="3870,7,">exhortó</wi>,
 <sv id="Hechos-2-41">
 Then those who gladly received his word were baptized. There were added
 that day about three thousand souls.
-<t xml:lang="es"><wi type="G" value="3767,3,"><wi type="G" value="3588,1,"/>Entonces</wi>
+<t xml:lang="es"><wi type="G" value="3767,3,">Entonces</wi>
 <wi type="G" value="3303,2,"/>
-aquellos
-<wi type="G" value="588,5,">que recibieron</wi>
+<wi type="G" value="3588,1,">aquellos que</wi>
+<wi type="G" value="588,5,">recibieron</wi>
 <wi type="G" value="780,4,">gustosos</wi>
 <wi type="G" value="846,8,">su</wi>
 <wi type="G" value="3056,7,"><wi type="G" value="3588,6,"/>palabra</wi>
@@ -4787,14 +4787,15 @@ the council, fastening their eyes on him, saw his face like it was the face
 of an angel.
 <t xml:lang="es"><wi type="G" value="2532,1,">Y</wi>
 <wi type="G" value="537,5,">todos</wi>
-<wi type="G" value="2516,7,">los que se sentaban</wi>
+<wi type="G" value="3588,6,">los que</wi>
+<wi type="G" value="2516,7,">se sentaban</wi>
 <wi type="G" value="1722,8,">en</wi>
 <wi type="G" value="3588,9,">el</wi>
 <wi type="G" value="4892,10,">consejo</wi>,
 <wi type="G" value="816,2,">fijando sus ojos</wi>
 <wi type="G" value="1519,3,">en</wi>
 <wi type="G" value="846,4,">él</wi>,
-<wi type="G" value="1492,11,"><wi type="G" value="3588,6,"/>vieron</wi>
+<wi type="G" value="1492,11,">vieron</wi>
 <wi type="G" value="846,14,">su</wi>
 <wi type="G" value="4383,13,"><wi type="G" value="3588,12,"/>rostro</wi>
 <wi type="G" value="5616,15,">como si fuera</wi>
@@ -5430,8 +5431,9 @@ Ver nota al pie de página de Mateo 9:4.
 <sv id="Hechos-7-27">
 But he who did his neighbor wrong pushed him away,
 saying, `Who made you a ruler and a judge over us?
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="91,3,">el que había maltratado</wi> a su
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">el que</wi>
+<wi type="G" value="91,3,">había maltratado</wi> a su
 <wi type="G" value="4139,5,"><wi type="G" value="3588,4,"/>prójimo</wi>,
 <wi type="G" value="846,7,">lo</wi>
 <wi type="G" value="683,6,">rechazó</wi>
@@ -10852,13 +10854,14 @@ Now in the assembly that was at Antioch there were some prophets
 and teachers: Barnabas, Simeon who was called Niger, Lucius of Cyrene, Manaen
 the foster brother of Herod the tetrarch, and Saul.
 <t xml:lang="es"><wi type="G" value="1161,2,"/><wi type="G" value="2596,6,">En</wi>
-<wi type="G" value="1577,9,">la iglesia</wi>
+<wi type="G" value="3588,7,">la</wi>
+<wi type="G" value="1577,9,">iglesia</wi>
 <wi type="G" value="5607,8,">que estaba</wi>
 <wi type="G" value="1722,4,">en</wi>
 <wi type="G" value="490,5,">Antioquía</wi>
 <wi type="G" value="2258,1,">había</wi>
 <wi type="G" value="5100,3,">algunos</wi>
-<wi type="G" value="4396,10,"><wi type="G" value="3588,7,"/>profetas</wi>
+<wi type="G" value="4396,10,">profetas</wi>
 <wi type="G" value="2532,11,">y</wi>
 <wi type="G" value="1320,12,">maestros</wi>
 <wi type="G" value="5037,14,">como</wi>:
@@ -11796,7 +11799,8 @@ justified by the law of Moses.
 <wi type="G" value="1722,12,">por</wi>
 <wi type="G" value="5129,13,">Él</wi>
 <wi type="G" value="3956,14,">todo aquel</wi>
-<wi type="G" value="4100,16,">que cree</wi>
+<wi type="G" value="3588,15,">que</wi>
+<wi type="G" value="4100,16,">cree</wi>
 <wi type="G" value="1344,17,">se justifica</wi>
 <wi type="G" value="575,2,">de</wi>
 <wi type="G" value="3956,3,">todas las cosas</wi>,
@@ -11804,7 +11808,7 @@ justified by the law of Moses.
 <wi type="G" value="3756,5,">no</wi>
 <wi type="G" value="1410,6,">podían</wi>
 <wi type="G" value="1344,11,">justificarse</wi>
-<wi type="G" value="1722,7,"><wi type="G" value="3588,15,"/>con</wi>
+<wi type="G" value="1722,7,">con</wi>
 <wi type="G" value="3588,8,">la</wi>
 <wi type="G" value="3551,9,">ley</wi>
 <wi type="G" value="3475,10,">de Moisés</wi></t>

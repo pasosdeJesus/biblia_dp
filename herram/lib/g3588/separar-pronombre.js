@@ -6,7 +6,7 @@ import { extractMorphFromOsisChapter } from '../morphology.js'
 import { BOOK_MAP, KJV2003_PATH_TEMPLATE } from '../config.js'
 import { getMorphException } from '../exceptions.js'
 import { hijos, texto, esWi, es3588, vacio, valorPos } from '../gbfxml.js'
-import { analizaMorf, permiteArticulo, iniciaRelativo, ARTICULO_INICIAL } from '../reglas-articulo.js'
+import { analizaMorf, permiteArticulo, iniciaRelativo, recortaRelativo, ARTICULO_INICIAL } from '../reglas-articulo.js'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const LIBROS = process.env.VERIFICA_LIBROS || path.join(__dirname, '..', '..', '..', 'libros')
@@ -26,6 +26,13 @@ const EXCLUSIONES = new Set([
   'hechos|18:6|22',
   'romanos|8:5|1',
   'pedro1|3:10|1',
+])
+
+const EXCLUSIONES_RELATIVO = new Set([
+  'mateo|18:30|1',
+  'mateo|25:18|1',
+  'hechos|2:41|1',
+  'hechos|13:1|7',
 ])
 
 const PRONOMBRE_INICIAL = /^(él|ella|ellos|ellas|esto|eso|estos|esos|aquel|aquella|aquellos|aquellas|este|esta|estos|estas)\b/i
@@ -196,7 +203,37 @@ function procesarLibro(libro, aplicar, solo) {
       const target = wiPorValor.get(`${dueno.strong},${dueno.pos},`)
       if (!target) continue
       const targetTexto = texto(target).replace(/\s+/g, ' ').trim()
-      if (iniciaRelativo(targetTexto)) continue
+      if (iniciaRelativo(targetTexto)) {
+        if (solo && solo !== 'relativo') continue
+        const ca = analizaMorf(ma.morph)
+        const cd = analizaMorf(dueno.morph)
+        const coincide = !!(cd && ca &&
+          (!ca.caso || !cd.caso || ca.caso === cd.caso) &&
+          (!ca.num || !cd.num || ca.num === cd.num) &&
+          (!ca.gen || !cd.gen || ca.gen === cd.gen))
+        const esRelativo = cd && ((cd.pos === 'V' && cd.mood === 'P') || cd.pos === 'A') && coincide
+        if (!esRelativo) { omitidos.push({ ref, artPos: s.pos, motivo: 'relativo: dueño no concordante' }); continue }
+        if (EXCLUSIONES_RELATIVO.has(clave)) { excluidos.push(clave); continue }
+        if (target === padre) { omitidos.push({ ref, artPos: s.pos, motivo: 'relativo: artículo dentro del dueño' }); continue }
+        const hijosElemRel = hijos(target).filter(c => c.nodeType === 1)
+        if (hijosElemRel.length) { omitidos.push({ ref, artPos: s.pos, motivo: 'relativo: destino con hijos' }); continue }
+        if (gcPosiciones.has(dueno.pos)) { omitidos.push({ ref, artPos: s.pos, motivo: 'relativo: destino con GC' }); continue }
+        const rel = recortaRelativo(texto(target))
+        if (!rel || !rel.resto.trim()) { omitidos.push({ ref, artPos: s.pos, motivo: 'relativo sin resto' }); continue }
+        if (target.parentNode && target.parentNode.nodeType === 1 && target.parentNode.tagName === 'wi') {
+          omitidos.push({ ref, artPos: s.pos, motivo: 'relativo: dueño anidado en <wi>' })
+          continue
+        }
+        ops.push({
+          svId: id,
+          ref,
+          tipo: 'relativo',
+          artVal: `3588,${s.pos},`,
+          ownerVal: `${dueno.strong},${dueno.pos},`,
+          ownerPos: dueno.pos,
+        })
+        continue
+      }
       if (!PRONOMBRE_INICIAL.test(targetTexto)) continue
       const hijosElem = hijos(target).filter(c => c.nodeType === 1)
       if (hijosElem.length) { omitidos.push({ ref, artPos: s.pos, motivo: 'destino con hijos' }); continue }
@@ -244,6 +281,19 @@ function procesarLibro(libro, aplicar, solo) {
         continue
       }
       const ownerOpen = cands[0]
+      if (op.tipo === 'relativo') {
+        const elemReRel = new RegExp(`${escaparRegex(ownerOpen)}([\\s\\S]*?)</wi>`)
+        const mElemRel = bloque.match(elemReRel)
+        if (!mElemRel) { omitidos.push({ ...op, motivo: 'relativo: elemento dueño no encontrado' }); continue }
+        const mRel = recortaRelativo(mElemRel[1])
+        if (!mRel || !mRel.resto.trim()) { omitidos.push({ ...op, motivo: 'relativo sin resto' }); continue }
+        if (bloque.split(mElemRel[0]).length - 1 !== 1) { omitidos.push({ ...op, motivo: 'relativo: elemento destino no único' }); continue }
+        const elemNuevo = `<wi type="G" value="${op.artVal}">${mRel.relativo}</wi>\n${ownerOpen}${mRel.resto}</wi>`
+        bloque = bloque.replace(artTag, '')
+        bloque = bloque.replace(mElemRel[0], elemNuevo)
+        aplicados.push(op)
+        continue
+      }
       if (op.tipo === 'inline') {
         const elemReInline = new RegExp(`${escaparRegex(ownerOpen)}([\\s\\S]*?)</wi>`)
         const mElemInline = bloque.match(elemReInline)

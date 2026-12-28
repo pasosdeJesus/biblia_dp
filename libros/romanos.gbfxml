@@ -5372,8 +5372,9 @@ after the flesh, but after the Spirit.
 <wi type="G" value="4137,6,">pudiera cumplirse</wi>
 <wi type="G" value="1722,7,">en</wi>
 <wi type="G" value="2254,8,">nosotros</wi>,
-<wi type="G" value="4043,13,">que caminamos</wi>
-<wi type="G" value="3361,10,"><wi type="G" value="3588,9,"/>no</wi>
+<wi type="G" value="3588,9,">que</wi>
+<wi type="G" value="4043,13,">caminamos</wi>
+<wi type="G" value="3361,10,">no</wi>
 <wi type="G" value="2596,11,">tras</wi>
 <wi type="G" value="4561,12,">la carne</wi>,
 <wi type="G" value="235,14,">sino</wi>
@@ -12298,8 +12299,9 @@ The grace of our Lord Jesus Christ be with you all! Amen.
 
 <sv id="Romanos-16-25">
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Ahora</wi>
-<wi type="G" value="1410,3,">el que puede</wi>
+<wi type="G" value="1161,2,">Ahora</wi>
+<wi type="G" value="3588,1,">el que</wi>
+<wi type="G" value="1410,3,">puede</wi>
 <wi type="G" value="4741,5,"><wi type="G" value="5209,4,">establecerte</wi></wi>
 <wi type="G" value="2596,6,">de acuerdo a</wi>
 <wi type="G" value="3450,9,">mi</wi>

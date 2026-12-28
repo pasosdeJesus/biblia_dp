@@ -3093,11 +3093,12 @@ One who believes in the Son has eternal life, but one who
 <wi type="G" value="2192,6,">tiene</wi>
 <wi type="G" value="2222,7,">vida</wi>
 <wi type="G" value="166,8,">eterna</wi>,
-<wi type="G" value="1161,10,"><wi type="G" value="3588,9,"/>pero</wi> 
+<wi type="G" value="1161,10,">pero</wi> 
 </t>
 <rb>disobeys
 <t xml:lang="es">
-<wi type="G" value="544,11,">quien desobedece</wi>
+<wi type="G" value="3588,9,">quien</wi>
+<wi type="G" value="544,11,">desobedece</wi>
 </t><rf>
 The same word can be translated «disobeys» or «disbelieves» in this context.
 <t xml:lang="es"> En este contexto, la misma palabra puede traducirse como «desobedece» o «no
@@ -4910,8 +4911,9 @@ que
 But he who was healed didn´t know who it was, for Jesus had withdrawn,
 a crowd being in the place.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="2390,3,">el que fue sanado</wi>
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">el que</wi>
+<wi type="G" value="2390,3,">fue sanado</wi>
 <wi type="G" value="3756,4,">no</wi>
 <wi type="G" value="1492,5,">sabía</wi>
 <wi type="G" value="5101,6,">quien</wi>
@@ -13700,8 +13702,9 @@ Christ, God´s Son, he who comes into the world.»
 <wi type="G" value="5207,13,">Hijo</wi>
 <wi type="G" value="3588,14,">de</wi>
 <wi type="G" value="2316,15,">Dios</wi>,
-<wi type="G" value="2064,20,">que vendría</wi>
-<wi type="G" value="1519,17,"><wi type="G" value="3588,16,"/>al</wi>
+<wi type="G" value="3588,16,">que</wi>
+<wi type="G" value="2064,20,">vendría</wi>
+<wi type="G" value="1519,17,">al</wi>
 <wi type="G" value="2889,19,"><wi type="G" value="3588,18,"/>mundo</wi>.» 
 </t>
 </sv>
