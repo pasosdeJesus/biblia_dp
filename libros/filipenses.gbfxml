@@ -769,8 +769,8 @@ believe in him, but also to suffer on his behalf,
 <wi type="G" value="5547,6,">de Cristo</wi>,
 <wi type="G" value="3756,7,">no</wi>
 <wi type="G" value="3440,8,">sólo</wi>
-<wi type="G" value="4100,12,">creer</wi>
-<wi type="G" value="1519,10,"><wi type="G" value="3588,9,"/>en</wi>
+<wi type="G" value="4100,12,"><wi type="G" value="3588,9,"/>creer</wi>
+<wi type="G" value="1519,10,">en</wi>
 <wi type="G" value="846,11,">Él</wi>,
 <wi type="G" value="235,13,">sino</wi>
 <wi type="G" value="2532,14,">también</wi>
@@ -1537,10 +1537,11 @@ in Christ Jesus, and have no confidence in the flesh;
 <wi type="G" value="2249,1,">nosotros</wi>
 <wi type="G" value="2070,3,">somos</wi>
 <wi type="G" value="3588,4,">la</wi>
-<wi type="G" value="4061,5,">circuncisión</wi>, que
+<wi type="G" value="4061,5,">circuncisión</wi>,
+<wi type="G" value="3588,6,">que</wi>
 <wi type="G" value="3000,9,">adoramos a</wi>
 <wi type="G" value="2316,8,">Dios</wi>
-<wi type="G" value="4151,7,"><wi type="G" value="3588,6,"/>en el Espíritu</wi>,
+<wi type="G" value="4151,7,">en el Espíritu</wi>,
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="2744,11,">nos gozamos</wi>
 <wi type="G" value="1722,12,">en</wi>
@@ -2256,8 +2257,8 @@ did indeed take thought, but you lacked opportunity.
 <wi type="G" value="4218,8,">finalmente</wi>
 <wi type="G" value="2235,7,">ahora</wi>
 <wi type="G" value="330,9,">ha revivido</wi>
-<wi type="G" value="5426,13,">su cuidado</wi>
-<wi type="G" value="5228,11,"><wi type="G" value="3588,10,"/>por</wi>
+<wi type="G" value="5426,13,"><wi type="G" value="3588,10,"/>su cuidado</wi>
+<wi type="G" value="5228,11,">por</wi>
 <wi type="G" value="1700,12,">mi</wi>;
 <wi type="G" value="1909,14,">en</wi>
 <wi type="G" value="3739,15,">lo cual</wi>

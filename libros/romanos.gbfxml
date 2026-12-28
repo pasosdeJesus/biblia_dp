@@ -782,9 +782,9 @@ changed the natural function into that which is against nature.
 <wi type="G" value="3806,8,">pasiones</wi>
 <wi type="G" value="819,9,">viles</wi>.
 <wi type="G" value="1063,12,">Pues</wi>
-<wi type="G" value="5037,11,"><wi type="G" value="3588,10,"/>incluso</wi>
+<wi type="G" value="5037,11,">incluso</wi>
 <wi type="G" value="846,14,">sus</wi>
-<wi type="G" value="2338,13,">mujeres</wi>
+<wi type="G" value="2338,13,"><wi type="G" value="3588,10,"/>mujeres</wi>
 <wi type="G" value="3337,15,">cambiaron</wi>
 <wi type="G" value="5540,18,">el uso</wi>
 <wi type="G" value="5446,17,"><wi type="G" value="3588,16,"/>natural</wi>
@@ -1336,8 +1336,9 @@ are a law to themselves,
 <t xml:lang="es">
 (<wi type="G" value="1063,2,">pues</wi>
 <wi type="G" value="3752,1,">cuando</wi>
-<wi type="G" value="1484,3,">los gentiles</wi> que
-<wi type="G" value="3361,5,"><wi type="G" value="3588,4,"/>no</wi>
+<wi type="G" value="1484,3,">los gentiles</wi>
+<wi type="G" value="3588,4,">que</wi>
+<wi type="G" value="3361,5,">no</wi>
 <wi type="G" value="2192,7,">tienen</wi>
 <wi type="G" value="3551,6,">la ley</wi>,
 <wi type="G" value="4160,12,">obran</wi>
@@ -2872,8 +2873,8 @@ a
 <wi type="G" value="846,12,">su</wi>
 <wi type="G" value="4690,11,"><wi type="G" value="3588,10,"/>semilla</wi>,
 <wi type="G" value="846,15,">que él</wi>
-<wi type="G" value="1511,16,">sería</wi>
-<wi type="G" value="2818,14,"><wi type="G" value="3588,13,"/>heredero</wi>
+<wi type="G" value="1511,16,"><wi type="G" value="3588,13,"/>sería</wi>
+<wi type="G" value="2818,14,">heredero</wi>
 <wi type="G" value="3588,17,">del</wi>
 <wi type="G" value="2889,18,">mundo</wi>,
 <wi type="G" value="235,19,">sino</wi>
@@ -8684,9 +8685,9 @@ This is my covenant to them,
 <t xml:lang="es">
 <wi type="G" value="2532,1,">Y</wi>
 <wi type="G" value="3778,2,">este</wi> es
-<wi type="G" value="1700,6,"><wi type="G" value="3588,4,"/>mi</wi> 
+<wi type="G" value="1700,6,">mi</wi> 
 </t>
-<rb xml:lang="es"><wi type="G" value="1242,7,">pacto</wi><rf>
+<rb xml:lang="es"><wi type="G" value="1242,7,"><wi type="G" value="3588,4,"/>pacto</wi><rf>
 <citebib id="SE"/> dice `testamento.´
 </rf>
 </rb>
@@ -9103,10 +9104,10 @@ one of another.
 <wi type="G" value="4983,5,">cuerpo</wi>
 <wi type="G" value="1722,7,">en</wi>
 <wi type="G" value="5547,8,">Cristo</wi>,
-<wi type="G" value="1161,10,"><wi type="G" value="3588,9,"/>y</wi> 
+<wi type="G" value="1161,10,">y</wi> 
 </t>
 <rb xml:lang="es"><wi type="G" value="2596,11,">cada</wi>
-<wi type="G" value="1520,12,">uno</wi>
+<wi type="G" value="1520,12,"><wi type="G" value="3588,9,"/>uno</wi>
 <wi type="G" value="3196,14,">miembro</wi>
 <wi type="G" value="240,13,">unos de otros</wi><rf>
 <citebib id="WEB"/> dice `miembros individuales unos de otros,´ <citebib id="RVG2012"/> dice `todos miembros los
@@ -10541,8 +10542,9 @@ eating.
 que 
 </t>
 <rb xml:lang="es"><wi type="G" value="4348,18,">se ofende</wi>
-<wi type="G" value="1223,17,"><wi type="G" value="3588,16,"/>con</wi>
-lo que <wi type="G" value="2068,19,">come</wi><rf>
+<wi type="G" value="1223,17,">con</wi>
+<wi type="G" value="3588,16,">lo que</wi>
+<wi type="G" value="2068,19,">come</wi><rf>
 <citebib id="Gideons"/> dice `que come con mala conciencia.´
 </rf>
 </rb>

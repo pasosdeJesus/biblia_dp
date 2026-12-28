@@ -791,8 +791,8 @@ again in sorrow.
 <wi type="G" value="2919,1,">propuse</wi>
 <wi type="G" value="5124,4,">esto</wi>,
 que 
-<wi type="G" value="3361,6,"><wi type="G" value="3588,5,"/>no</wi>
-<wi type="G" value="2064,8,">iría</wi>
+<wi type="G" value="3361,6,">no</wi>
+<wi type="G" value="2064,8,"><wi type="G" value="3588,5,"/>iría</wi>
 <wi type="G" value="4314,11,">donde</wi>
 <wi type="G" value="5209,12,">ustedes</wi>
 <wi type="G" value="3825,7,">de nuevo</wi>
@@ -2097,8 +2097,8 @@ outward man is decaying, yet our inward man is renewed day by day.
 <wi type="G" value="235,4,">pues</wi>
 <wi type="G" value="1487,5,">aunque</wi>
 <wi type="G" value="2257,9,">nuestro</wi>
-<wi type="G" value="2532,6,"/><wi type="G" value="444,10,">hombre</wi>
-<wi type="G" value="1854,8,"><wi type="G" value="3588,7,"/>exterior</wi>
+<wi type="G" value="2532,6,"/><wi type="G" value="444,10,"><wi type="G" value="3588,7,"/>hombre</wi>
+<wi type="G" value="1854,8,">exterior</wi>
 <wi type="G" value="1311,11,">esté decayendo</wi>,
 <wi type="G" value="235,12,"/><wi type="G" value="3588,13,">el</wi>
 <wi type="G" value="2081,14,">interior</wi>
@@ -2114,9 +2114,9 @@ For
 our light affliction, which is for the moment, works for us more and more
 exceedingly an eternal weight of glory;
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>Pues</wi>
+<wi type="G" value="1063,2,">Pues</wi>
 <wi type="G" value="2257,7,">nuestra</wi>
-<wi type="G" value="1645,4,">leve</wi>
+<wi type="G" value="1645,4,"><wi type="G" value="3588,1,"/>leve</wi>
 <wi type="G" value="2347,6,"><wi type="G" value="3588,5,"/>aflicción</wi>,
 es 
 <wi type="G" value="3910,3,">momentanea</wi>.
@@ -3630,9 +3630,9 @@ received him.
 <wi type="G" value="1519,6,">hacía</wi>
 <wi type="G" value="5209,7,">ustedes</wi>,
 <wi type="G" value="363,9,">al recordar</wi>
-<wi type="G" value="3956,11,"><wi type="G" value="3588,10,"/>toda</wi>
+<wi type="G" value="3956,11,">toda</wi>
 <wi type="G" value="5216,12,">su</wi>
-<wi type="G" value="5218,13,">obediencia</wi>,
+<wi type="G" value="5218,13,"><wi type="G" value="3588,10,"/>obediencia</wi>,
 <wi type="G" value="5613,14,">de como</wi>
 <wi type="G" value="3326,15,">con</wi>
 <wi type="G" value="5401,16,">temor</wi>
@@ -5310,9 +5310,9 @@ not at all behind the very best apostles.
 <wi type="G" value="3049,1,">pienso</wi> que
 <wi type="G" value="3367,3,">no</wi>
 <wi type="G" value="5302,4,">me he quedado atrás</wi>
-<wi type="G" value="5228,6,"><wi type="G" value="3588,5,"/>de</wi>
+<wi type="G" value="5228,6,">de</wi>
 <wi type="G" value="3029,7,">los grandes</wi>
-<wi type="G" value="652,8,">apóstoles</wi>.
+<wi type="G" value="652,8,"><wi type="G" value="3588,5,"/>apóstoles</wi>.
 </t>
 </sv>
 

@@ -4168,9 +4168,9 @@ may attend to the Lord without distraction.
 <wi type="G" value="5124,1,">esto</wi>
 <wi type="G" value="3004,8,">lo digo</wi>
 <wi type="G" value="4314,3,">para</wi>
-<wi type="G" value="5216,5,"><wi type="G" value="3588,4,"/>su</wi>
+<wi type="G" value="5216,5,">su</wi>
 <wi type="G" value="846,6,">propio</wi>
-<wi type="G" value="4851,7,">beneficio</wi>,
+<wi type="G" value="4851,7,"><wi type="G" value="3588,4,"/>beneficio</wi>,
 <wi type="G" value="3756,9,">no</wi>
 <wi type="G" value="2443,10,">para</wi>
 <wi type="G" value="5213,12,13,"><wi type="G" value="1911,13,">tenderles</wi></wi>

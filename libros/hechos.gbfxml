@@ -173,8 +173,8 @@ en <wi type="G" value="4183,14,">muchos</wi>
 <sv id="Hechos-1-6">
 Therefore, when they had come together, they asked him, «Lord, are you
 now restoring the kingdom to Israel?»
-<t xml:lang="es"><wi type="G" value="3767,3,"><wi type="G" value="3588,1,"/>Así que</wi>,
-<wi type="G" value="3303,2,"/><wi type="G" value="4905,4,">cuando ellos se habían reunido</wi>,
+<t xml:lang="es"><wi type="G" value="3767,3,">Así que</wi>,
+<wi type="G" value="3303,2,"/><wi type="G" value="4905,4,"><wi type="G" value="3588,1,"/>cuando ellos se habían reunido</wi>,
 <wi type="G" value="846,6,">le</wi>
 <wi type="G" value="1905,5,">preguntaron</wi>
 <wi type="G" value="3004,7,"/>,
@@ -2917,8 +2917,8 @@ to speak at all nor teach in the name of Jesus.
 <wi type="G" value="2532,1,">y</wi>
 <wi type="G" value="846,5,">les</wi>
 <wi type="G" value="3853,4,">ordenaron</wi>
-<wi type="G" value="3361,8,"><wi type="G" value="3588,6,"/>no</wi>
-<wi type="G" value="5350,9,">hablar</wi>
+<wi type="G" value="3361,8,">no</wi>
+<wi type="G" value="5350,9,"><wi type="G" value="3588,6,"/>hablar</wi>
 <wi type="G" value="2527,7,">más</wi>
 <wi type="G" value="3366,10,">ni</wi>
 <wi type="G" value="1321,11,">enseñar</wi>
@@ -5398,7 +5398,8 @@ didn´t understand.
 <rb xml:lang="es"><wi type="G" value="1325,13,">libraría</wi><rf>
 <citebib id="SE"/> dice `les daría salud.´
 </rf></rb>
-<t xml:lang="es">; <wi type="G" value="1161,17,"><wi type="G" value="3588,16,"/>pero</wi> ellos
+<t xml:lang="es">; <wi type="G" value="1161,17,">pero</wi>
+<wi type="G" value="3588,16,">ellos</wi>
 <wi type="G" value="3756,18,">no</wi>
 <wi type="G" value="4920,19,">entendían</wi>. </t>
 
@@ -10316,8 +10317,8 @@ ante
 <sv id="Hechos-12-5">
 Peter therefore was kept in the prison, but constant
 prayer was made by the assembly to God for him.
-<t xml:lang="es"><wi type="G" value="3767,3,"><wi type="G" value="3588,1,"/>Así que</wi>
-<wi type="G" value="3303,2,"/><wi type="G" value="4074,4,">Pedro</wi>
+<t xml:lang="es"><wi type="G" value="3767,3,">Así que</wi>
+<wi type="G" value="3303,2,"/><wi type="G" value="4074,4,"><wi type="G" value="3588,1,"/>Pedro</wi>
 <wi type="G" value="5083,5,">fue mantenido</wi>
 <wi type="G" value="1722,6,">en</wi>
 <wi type="G" value="5438,8,"><wi type="G" value="3588,7,"/>prisión</wi>,
@@ -12869,9 +12870,9 @@ They,
 being sent on their way by the assembly, passed through both Phoenicia and
 Samaria, declaring the conversion of the Gentiles. They caused great joy to
 all the
-<t xml:lang="es"><wi type="G" value="3767,3,"><wi type="G" value="3588,1,"/>Y</wi>
+<t xml:lang="es"><wi type="G" value="3767,3,">Y</wi>
 <wi type="G" value="3303,2,"/></t>
-<rb xml:lang="es"><wi type="G" value="4311,4,">enviados</wi>
+<rb xml:lang="es"><wi type="G" value="4311,4,"><wi type="G" value="3588,1,"/>enviados</wi>
 <wi type="G" value="5259,5,">por</wi>
 <wi type="G" value="3588,6,">la</wi>
 <wi type="G" value="1577,7,">iglesia</wi>
@@ -13573,9 +13574,9 @@ para terminar una carta.
 <sv id="Hechos-15-30">
 So, when they were sent off, they came to Antioch. Having gathered the
 multitude together, they delivered the letter.
-<t xml:lang="es"><wi type="G" value="3767,3,"><wi type="G" value="3588,1,"/>Así que</wi>
+<t xml:lang="es"><wi type="G" value="3767,3,">Así que</wi>
 <wi type="G" value="3303,2,">cuando</wi>
-<wi type="G" value="630,4,">fueron enviados</wi>,
+<wi type="G" value="630,4,"><wi type="G" value="3588,1,"/>fueron enviados</wi>,
 <wi type="G" value="2064,5,">llegaron</wi>
 <wi type="G" value="1519,6,">a</wi>
 <wi type="G" value="490,7,">Antioquía</wi>.
@@ -20351,9 +20352,9 @@ que <wi type="G" value="518,19,"><wi type="G" value="846,20,">decirle</wi></wi>.
 So he took him, and brought him to the commanding officer, and said,
 «Paul, the prisoner, summoned me and asked me to bring this young man to you,
 who has something to tell you.»
-<t xml:lang="es"><wi type="G" value="3767,3,"><wi type="G" value="3588,1,"/>Así que</wi>
+<t xml:lang="es"><wi type="G" value="3767,3,">Así que</wi>
 <wi type="G" value="3303,2,"/><wi type="G" value="846,5,">lo</wi>
-<wi type="G" value="3880,4,">tomó</wi>
+<wi type="G" value="3880,4,"><wi type="G" value="3588,1,"/>tomó</wi>
 y lo <wi type="G" value="71,6,">llevó</wi>
 <wi type="G" value="4314,7,">donde</wi>
 <wi type="G" value="3588,8,">el</wi>
@@ -21522,8 +21523,8 @@ para
 However Festus answered that Paul
 should be kept in custody at Caesarea, and that he himself was about to
 depart shortly.
-<t xml:lang="es"><wi type="G" value="3767,3,"><wi type="G" value="3588,1,"/>Sin embargo</wi>
-<wi type="G" value="3303,2,"/><wi type="G" value="5347,4,">Festo</wi>
+<t xml:lang="es"><wi type="G" value="3767,3,">Sin embargo</wi>
+<wi type="G" value="3303,2,"/><wi type="G" value="5347,4,"><wi type="G" value="3588,1,"/>Festo</wi>
 <wi type="G" value="611,5,">contestó que</wi>
 <wi type="G" value="3972,8,"><wi type="G" value="3588,7,"/>Pablo</wi>
 <wi type="G" value="3195,13,">debería</wi>
@@ -22004,8 +22005,9 @@ and principal men of the city, at the command of Festus, Paul was brought in.
 <wi type="G" value="5037,19,"/><wi type="G" value="3588,20,">los</wi>
 <wi type="G" value="5506,21,">oficiales al mando</wi>
 <wi type="G" value="2532,22,">y</wi>
-<wi type="G" value="435,23,">los hombres</wi>
-<wi type="G" value="1851,26,"><wi type="G" value="3588,24,"/>principales</wi>
+<wi type="G" value="3588,24,">los</wi>
+<wi type="G" value="435,23,">hombres</wi>
+<wi type="G" value="1851,26,">principales</wi>
 <wi type="G" value="5607,27,"/><wi type="G" value="3588,28,">de la</wi>
 <wi type="G" value="4172,29,">ciudad</wi>,
 <wi type="G" value="2596,25,">por</wi>
@@ -22124,9 +22126,10 @@ sending a prisoner, not to also specify the charges against him.»
 <wi type="G" value="3992,5,">enviar</wi>
 <wi type="G" value="1198,6,">un prisionero</wi>
 <wi type="G" value="2532,8,">y</wi>
-<wi type="G" value="3361,7,"><wi type="G" value="3588,9,"/>no</wi>
+<wi type="G" value="3361,7,">no</wi>
 <wi type="G" value="4591,13,">especificar</wi>
-<wi type="G" value="156,12,">los cargos</wi> en
+<wi type="G" value="3588,9,">los</wi>
+<wi type="G" value="156,12,">cargos</wi> en
 <wi type="G" value="846,11,">su</wi>
 <wi type="G" value="2596,10,">contra</wi>. </t>
 <cl/>
@@ -22721,8 +22724,9 @@ are crazy! Your great learning is driving you insane!»
 <sv id="Hechos-26-25">
 But he said, «I am not crazy, most excellent Festus, but boldly declare
 words of truth and reasonableness.
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="5346,5,">él dijo</wi>,
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">él</wi>
+<wi type="G" value="5346,5,">dijo</wi>,
 «<wi type="G" value="3756,3,">No</wi>
 <wi type="G" value="3105,4,">estoy loco</wi>,
 <wi type="G" value="2903,6,">excelente</wi>
@@ -24421,8 +24425,8 @@ there was no cause of death in me.
 <wi type="G" value="1014,4,">quisieron</wi>
 <wi type="G" value="630,5,">liberarme</wi>,
 <wi type="G" value="1223,6,">porque</wi>
-<wi type="G" value="3367,8,"><wi type="G" value="3588,7,"/>no</wi>
-<wi type="G" value="5225,11,">había</wi>
+<wi type="G" value="3367,8,">no</wi>
+<wi type="G" value="5225,11,"><wi type="G" value="3588,7,"/>había</wi>
 <wi type="G" value="156,9,">causa</wi>
 <wi type="G" value="2288,10,">de muerte</wi>
 <wi type="G" value="1722,12,">en</wi>
@@ -24477,8 +24481,8 @@ para <wi type="G" value="1492,8,">verlos</wi>
 They said to him, «We neither received letters from Judea concerning
 you, nor did any of the brothers come here and report or speak any evil of
 you.
-<t xml:lang="es"><wi type="G" value="846,4,"><wi type="G" value="3588,1,"/>Le</wi>
-<wi type="G" value="4314,3,"/> <wi type="G" value="1161,2,"/><wi type="G" value="2036,5,">dijeron</wi>,
+<t xml:lang="es"><wi type="G" value="846,4,">Le</wi>
+<wi type="G" value="4314,3,"/> <wi type="G" value="1161,2,"/><wi type="G" value="2036,5,"><wi type="G" value="3588,1,"/>dijeron</wi>,
 «No hemos
 <wi type="G" value="3777,7,">ni</wi>
 <wi type="G" value="1209,11,"><wi type="G" value="2249,6,">recibido</wi></wi>

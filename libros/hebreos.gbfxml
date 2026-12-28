@@ -453,9 +453,10 @@ recompense;
 <t xml:lang="es">
 <wi type="G" value="1063,2,">Pues</wi>
 <wi type="G" value="1487,1,">si</wi>
-<wi type="G" value="3056,7,">la palabra</wi>
+<wi type="G" value="3588,3,">la</wi>
+<wi type="G" value="3056,7,">palabra</wi>
 <wi type="G" value="2980,6,">dicha</wi>
-<wi type="G" value="1223,4,"><wi type="G" value="3588,3,"/>mediante</wi>
+<wi type="G" value="1223,4,">mediante</wi>
 <wi type="G" value="32,5,">ángeles</wi>
 <wi type="G" value="1096,8,">fue</wi>
 <wi type="G" value="949,9,">firme</wi>,
@@ -1024,10 +1025,10 @@ someone; but he who built all things is God.
 <wi type="G" value="2680,4,">es construida</wi>
 <wi type="G" value="5259,5,">por</wi>
 <wi type="G" value="5100,6,">alguien</wi>;
-<wi type="G" value="1161,8,"><wi type="G" value="3588,7,"/>pero</wi>
-<wi type="G" value="3588,9,">el que</wi>
+<wi type="G" value="1161,8,">pero</wi>
+<wi type="G" value="3588,7,">el que</wi>
 <wi type="G" value="2680,11,">construyó</wi>
-<wi type="G" value="3956,10,">todas las cosas</wi> es
+<wi type="G" value="3956,10,"><wi type="G" value="3588,9,"/>todas las cosas</wi> es
 <wi type="G" value="2316,12,">Dios</wi>.
 </t>
 </sv>
@@ -2341,10 +2342,11 @@ also tilled, receives blessing from God;
 <wi type="G" value="1093,1,">la tierra</wi>
 <wi type="G" value="3588,3,">que</wi>
 <wi type="G" value="4095,4,">bebió</wi>
-<wi type="G" value="5205,10,">la lluvia</wi> que
+<wi type="G" value="5205,10,">la lluvia</wi>
+<wi type="G" value="3588,5,">que</wi>
 <wi type="G" value="4178,8,">con frecuencia</wi>
 <wi type="G" value="2064,9,">viene</wi>
-<wi type="G" value="1909,6,"><wi type="G" value="3588,5,"/>a</wi>
+<wi type="G" value="1909,6,">a</wi>
 <wi type="G" value="846,7,">ella</wi>,
 <wi type="G" value="2532,11,">y</wi>
 <wi type="G" value="5088,12,">da</wi> 

@@ -708,8 +708,8 @@ before me, whose sandal strap I´m not worthy to loosen.»
 <wi type="G" value="846,1,">Él</wi>
 <wi type="G" value="2076,2,">es</wi>
 <wi type="G" value="3739,7,">quien</wi>
-<wi type="G" value="2064,6,">viene</wi>
-<wi type="G" value="3694,4,"><wi type="G" value="3588,3,"/>después</wi>
+<wi type="G" value="2064,6,"><wi type="G" value="3588,3,"/>viene</wi>
+<wi type="G" value="3694,4,">después</wi>
 <wi type="G" value="3450,5,">de mí</wi>, pero que 
 </t>
 <rb xml:lang="es"><wi type="G" value="1096,10,">está</wi>
@@ -7949,8 +7949,8 @@ time is always ready.
 <wi type="G" value="3768,10,">no</wi>
 <wi type="G" value="3918,11,">ha llegado</wi>,
 <wi type="G" value="1161,13,">pero</wi>
-<wi type="G" value="5212,16,"><wi type="G" value="3588,15,"/>su</wi>
-<wi type="G" value="2540,14,"><wi type="G" value="3588,12,"/>tiempo</wi>
+<wi type="G" value="5212,16,">su</wi>
+<wi type="G" value="2540,14,"><wi type="G" value="3588,15,"/><wi type="G" value="3588,12,"/>tiempo</wi>
 <wi type="G" value="3842,17,">siempre</wi>
 <wi type="G" value="2076,18,">está</wi>
 <wi type="G" value="2092,19,">listo</wi>. 
@@ -21888,10 +21888,11 @@ makes himself a king speaks against Caesar!»
 <wi type="G" value="5384,18,">amigo</wi>
 <wi type="G" value="3588,19,">del</wi>
 <wi type="G" value="2541,20,">Cesar</wi>!
-¡<wi type="G" value="3956,21,">Cualquiera</wi> que
+¡<wi type="G" value="3956,21,">Cualquiera</wi>
+<wi type="G" value="3588,22,">que</wi>
 <wi type="G" value="846,24,">se</wi>
 <wi type="G" value="4160,25,">haga</wi>
-<wi type="G" value="935,23,"><wi type="G" value="3588,22,"/>rey</wi>
+<wi type="G" value="935,23,">rey</wi>
 <wi type="G" value="483,26,">habla contra</wi>
 <wi type="G" value="3588,27,">el</wi>
 <wi type="G" value="2541,28,"/> Cesar!» 

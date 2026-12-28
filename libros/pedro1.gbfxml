@@ -1231,9 +1231,9 @@ a <wi type="G" value="2398,6,"><wi type="G" value="3588,5,"/>sus</wi>
 seeing your pure behavior in fear.
 <t xml:lang="es"><wi type="G" value="2029,1,">viendo</wi>
 <wi type="G" value="5216,7,">su</wi>
-<wi type="G" value="391,6,">comportamiento</wi>
+<wi type="G" value="391,6,"><wi type="G" value="3588,2,"/>comportamiento</wi>
 <wi type="G" value="53,5,">puro</wi>
-<wi type="G" value="1722,3,"><wi type="G" value="3588,2,"/>en</wi>
+<wi type="G" value="1722,3,">en</wi>
 <wi type="G" value="5401,4,">temor</wi>.
 </t>
 </sv>
@@ -2184,8 +2184,8 @@ revealed.
 <wi type="G" value="3804,13,">sufrimientos</wi>
 <wi type="G" value="3588,11,">de</wi>
 <wi type="G" value="5547,12,">Cristo</wi>,
-<wi type="G" value="2532,15,"><wi type="G" value="3588,14,"/>y también</wi>
-<wi type="G" value="2844,20,">participe</wi>
+<wi type="G" value="2532,15,">y también</wi>
+<wi type="G" value="2844,20,"><wi type="G" value="3588,14,"/>participe</wi>
 <wi type="G" value="1391,19,">de la gloria</wi>
 <wi type="G" value="3588,16,">que</wi> <wi type="G" value="3195,17,">será</wi>
 <wi type="G" value="601,18,">revelada</wi>.

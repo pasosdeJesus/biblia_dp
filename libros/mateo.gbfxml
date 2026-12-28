@@ -5183,8 +5183,9 @@ for itself. Each day´s own evil is sufficient.
 <wi type="G" value="1519,4,">por</wi>
 <wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="839,6,">mañana</wi>,
-<wi type="G" value="1063,8,"><wi type="G" value="3588,7,"/>pues</wi>
-<wi type="G" value="839,9,">el mañana</wi>
+<wi type="G" value="1063,8,">pues</wi>
+<wi type="G" value="3588,7,">el</wi>
+<wi type="G" value="839,9,">mañana</wi>
 <wi type="G" value="3309,10,">se afanará</wi>
 <wi type="G" value="3588,11,">por las cosas</wi>
 <wi type="G" value="1438,12,">de sí mismo</wi>.
@@ -14299,8 +14300,8 @@ but to eat with unwashed hands doesn´t defile the man.»
 <wi type="G" value="3588,3,">que</wi> <wi type="G" value="2840,4,">hacen impuro</wi>
 <wi type="G" value="3588,5,">al</wi>
 <wi type="G" value="444,6,">hombre</wi>;
-<wi type="G" value="1161,8,"><wi type="G" value="3588,7,"/>pero</wi>
-<wi type="G" value="5315,11,">comer</wi>
+<wi type="G" value="1161,8,">pero</wi>
+<wi type="G" value="5315,11,"><wi type="G" value="3588,7,"/>comer</wi>
 sin
 <wi type="G" value="449,9,">lavarse</wi>
 <wi type="G" value="5495,10,">las manos</wi>
@@ -14365,7 +14366,8 @@ severely demonized!»
 <sv id="Mateo-15-23">
 But he answered her not a word.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi> Él
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">Él</wi>
 <wi type="G" value="3756,3,">no</wi>
 <wi type="G" value="846,5,">le</wi>
 <wi type="G" value="611,4,">contestó</wi> ni
@@ -14938,8 +14940,8 @@ forgotten to take bread.
 <wi type="G" value="2532,1,"/><wi type="G" value="846,5,">Sus</wi>
 <wi type="G" value="3101,4,"><wi type="G" value="3588,3,"/>discípulos</wi>
 <wi type="G" value="2064,2,">llegaron</wi>
-<wi type="G" value="1519,6,">al</wi>
-<wi type="G" value="4008,8,"><wi type="G" value="3588,7,"/>otro lado</wi> pero
+<wi type="G" value="1519,6,"><wi type="G" value="3588,7,">al</wi></wi>
+<wi type="G" value="4008,8,">otro lado</wi> pero
 <wi type="G" value="1950,9,">habían olvidado</wi>
 <wi type="G" value="2983,11,">llevar</wi>
 <wi type="G" value="740,10,">pan</wi>.
@@ -19167,8 +19169,9 @@ they cried out even more, «Lord, have mercy on us, you son of David!»
 <wi type="G" value="2008,4,">reprendió</wi>,
 <wi type="G" value="2443,6,">para que</wi>
 <wi type="G" value="4623,7,">permanecieran callados</wi>,
-<wi type="G" value="1161,9,"><wi type="G" value="3588,8,"/>pero</wi>
-<wi type="G" value="2896,11,">ellos gritaban</wi>
+<wi type="G" value="1161,9,">pero</wi>
+<wi type="G" value="3588,8,">ellos</wi>
+<wi type="G" value="2896,11,">gritaban</wi>
 <wi type="G" value="3185,10,">aún más</wi>
 <wi type="G" value="3004,12,">diciendo</wi>
 «¡<wi type="G" value="1653,13,">Ten piedad</wi>
@@ -22181,9 +22184,10 @@ swallow a camel!
 <wi type="G" value="3588,3,">que</wi> <wi type="G" value="1368,4,">cuelan</wi>
 <wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="2971,6,">mosquito</wi>
-<wi type="G" value="1161,8,"><wi type="G" value="3588,7,"/>pero</wi>
+<wi type="G" value="1161,8,">pero</wi>
 <wi type="G" value="2666,10,">se tragan</wi>
-<wi type="G" value="2574,9,">el camello</wi>!
+<wi type="G" value="3588,7,">el</wi>
+<wi type="G" value="2574,9,">camello</wi>!
 </t>
 <cl/>
 </fr>
@@ -25625,9 +25629,10 @@ for the remission of sins.
 <wi type="G" value="129,5,"><wi type="G" value="3588,4,"/><wi type="G" value="3588,7,"/>sangre</wi>
 <wi type="G" value="1242,10,">de la</wi>
 <wi type="G" value="2537,9,"><wi type="G" value="3588,8,"/>nueva</wi>
-<wi type="GC" value="10">alianza</wi>, la cual
+<wi type="GC" value="10">alianza</wi>,
+<wi type="G" value="3588,11,">la cual</wi>
 <wi type="G" value="1632,14,">es derramada</wi>
-<wi type="G" value="4012,12,"><wi type="G" value="3588,11,"/>para</wi>
+<wi type="G" value="4012,12,">para</wi>
 <wi type="G" value="4183,13,">muchos</wi>
 <wi type="G" value="1519,15,">para</wi>
 <wi type="G" value="859,16,">el perdón</wi>

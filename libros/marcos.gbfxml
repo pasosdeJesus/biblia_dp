@@ -6328,8 +6328,8 @@ the other side, to Bethsaida, while he himself sent the multitude away.
 <wi type="G" value="4143,10,"><wi type="G" value="3588,9,"/>bote</wi>
 <wi type="G" value="2532,11,">y</wi>
 <wi type="G" value="4254,12,">fueran</wi>
-<wi type="G" value="1519,13,">al</wi>
-<wi type="G" value="4008,15,"><wi type="G" value="3588,14,"/>otro lado</wi>
+<wi type="G" value="1519,13,"><wi type="G" value="3588,14,">al</wi></wi>
+<wi type="G" value="4008,15,">otro lado</wi>
 <wi type="G" value="4314,16,">a</wi>
 <wi type="G" value="966,17,">Betsaida</wi>,
 <wi type="G" value="2193,18,">mientras</wi>
@@ -7178,8 +7178,9 @@ He said,
 <fr>«That which proceeds out of the man, that
 defiles the man.
 <t xml:lang="es">
-«<wi type="G" value="3754,3,"/><wi type="G" value="1607,8,">Lo que sale</wi>
-<wi type="G" value="1537,5,"><wi type="G" value="3588,4,"/>del</wi>
+«<wi type="G" value="3754,3,"/><wi type="G" value="3588,4,">Lo que</wi>
+<wi type="G" value="1607,8,">sale</wi>
+<wi type="G" value="1537,5,">del</wi>
 <wi type="G" value="444,7,"><wi type="G" value="3588,6,"/>hombre</wi>,
 es 
 <wi type="G" value="1565,9,">lo que</wi>
@@ -8920,8 +8921,8 @@ what the «rising from the dead» meant.
 <wi type="G" value="1438,6,">si mismos</wi>,
 <wi type="G" value="4802,7,">cuestionándose</wi>
 <wi type="G" value="5101,8,">lo que</wi>
-<wi type="G" value="2076,9,">significaba</wi> «<wi type="G" value="450,13,">levantado</wi>
-<wi type="G" value="1537,11,"><wi type="G" value="3588,10,"/>de</wi>
+<wi type="G" value="2076,9,">significaba</wi> «<wi type="G" value="450,13,"><wi type="G" value="3588,10,"/>levantado</wi>
+<wi type="G" value="1537,11,">de</wi>
 <wi type="G" value="3498,12,">la muerte</wi>» 
 </t>
 </sv>
@@ -10744,8 +10745,9 @@ needle´s eye than for a rich man to enter into the Kingdom of God.»
 They were exceedingly astonished, saying to him, «Then who can be
 saved?»
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="1605,4,">ellos asombrados</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">ellos</wi>
+<wi type="G" value="1605,4,">asombrados</wi>
 <wi type="G" value="4057,3,">en extremo</wi>,
 </t>
 <rb xml:lang="es"><wi type="G" value="3004,5,">decían</wi>
@@ -11391,8 +11393,9 @@ Many rebuked him, that he should be quiet, but he cried out much more,
 <wi type="G" value="2008,2,">reprendían</wi>
 <wi type="G" value="2443,5,">para que</wi>
 <wi type="G" value="4623,6,">hiciera silencio</wi>,
-<wi type="G" value="1161,8,"><wi type="G" value="3588,7,"/>pero</wi>
-<wi type="G" value="2896,11,">él gritaba</wi>
+<wi type="G" value="1161,8,">pero</wi>
+<wi type="G" value="3588,7,">él</wi>
+<wi type="G" value="2896,11,">gritaba</wi>
 <wi type="G" value="4183,9,">mucho</wi>
 <wi type="G" value="3123,10,">más</wi>,
 «¡<wi type="G" value="5207,12," sacred="yes">Hijo</wi>
@@ -16527,9 +16530,9 @@ But he again denied it. After a little while again those
 who stood by said to Peter, «You truly are one of them, for you are a
 Galilean, and your speech shows it.»
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="3825,3,">nuevamente</wi>
-<wi type="G" value="720,4,">lo negó</wi>.
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3825,3,">nuevamente</wi> lo
+<wi type="G" value="720,4,"><wi type="G" value="3588,1,"/>negó</wi>.
 <wi type="G" value="2532,5,"/><wi type="G" value="3397,7,">Un poco</wi>
 <wi type="G" value="3326,6,">después</wi>
 <wi type="G" value="3588,9,">los que</wi>
@@ -16878,8 +16881,9 @@ you call the King of the Jews?»
 <sv id="Marcos-15-13">
 They cried out again, «Crucify him!»
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="2896,4,">ellos gritaron</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">ellos</wi>
+<wi type="G" value="2896,4,">gritaron</wi>
 <wi type="G" value="3825,3,">de nuevo</wi>,
 «¡<wi type="G" value="4717,5,"><wi type="G" value="846,6,">Crucifícalo</wi></wi>!» 
 </t>
@@ -16903,8 +16907,9 @@ Pilate said to them, «Why, what evil has he done?»
 <cl/>
 But they cried out exceedingly, «Crucify him!»
 <t xml:lang="es">
-<wi type="G" value="1161,11,"><wi type="G" value="3588,10,"/>Pero</wi>
-<wi type="G" value="2896,13,">ellos gritaron</wi>
+<wi type="G" value="1161,11,">Pero</wi>
+<wi type="G" value="3588,10,">ellos</wi>
+<wi type="G" value="2896,13,">gritaron</wi>
 <wi type="G" value="4056,12,">aún más</wi>,
 «¡<wi type="G" value="4717,14,"><wi type="G" value="846,15,">Crucifícalo</wi></wi>!» 
 </t>
@@ -17089,7 +17094,8 @@ it.
 <wi type="G" value="4095,4,">para beber</wi>
 <wi type="G" value="3631,6,">vino</wi>
 <wi type="G" value="4669,5,">mezclado con mirra</wi>,
-<wi type="G" value="1161,8,"><wi type="G" value="3588,7,"/>pero</wi> él 
+<wi type="G" value="1161,8,">pero</wi>
+<wi type="G" value="3588,7,">él</wi>
 <wi type="G" value="3756,9,">no</wi>
 <wi type="G" value="2983,10,">tomó</wi>. 
 </t>
@@ -17944,8 +17950,9 @@ y
 </rf>
 </rb>
 <t xml:lang="es">
-a los que <wi type="G" value="1096,7,">habían estado</wi>
-<wi type="G" value="3326,5,"><wi type="G" value="3588,4,"/>con</wi>
+<wi type="G" value="3588,4,">a los que</wi>
+<wi type="G" value="1096,7,">habían estado</wi>
+<wi type="G" value="3326,5,">con</wi>
 <wi type="G" value="846,6,">Él</wi>, cuando
 <wi type="G" value="3996,8,">ellos se lamentaban</wi>
 <wi type="G" value="2532,9,">y</wi>
