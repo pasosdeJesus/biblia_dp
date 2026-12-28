@@ -2805,8 +2805,9 @@ For they shall see God.
 <t xml:lang="es">
 <wi type="G" value="3754,6,">porque</wi>
 <wi type="G" value="846,7,"/>
-<wi type="G" value="3700,10,"><wi type="G" value="3588,8,"/>verán</wi>
-<wi type="G" value="2316,9,">a Dios</wi>.
+<wi type="G" value="3700,10,">verán</wi>
+<wi type="G" value="3588,8,">a</wi>
+<wi type="G" value="2316,9,">Dios</wi>.
 </t>
 </fr>
 </sv>
@@ -4869,8 +4870,9 @@ You can´t serve both God and Mammon.
 <wi type="G" value="472,17,">será devoto</wi>
 <wi type="G" value="1520,16,">a uno</wi>
 <wi type="G" value="2532,18,">y</wi>
-<wi type="G" value="2706,21,"><wi type="G" value="3588,19,"/>despreciará</wi>
-<wi type="G" value="2087,20,">al otro</wi>.
+<wi type="G" value="2706,21,">despreciará</wi>
+<wi type="G" value="3588,19,">al</wi>
+<wi type="G" value="2087,20,">otro</wi>.
 <wi type="G" value="3756,22,"/><wi type="G" value="1410,23,">Ustedes no pueden</wi>
 <wi type="G" value="1398,25,">servir</wi>
 <wi type="G" value="2316,24,">a Dios</wi>
@@ -5063,11 +5065,12 @@ exists, and tomorrow is thrown into the oven, won´t he much more clothe you,
 you of little faith?
 <t xml:lang="es">
 <wi type="G" value="1161,2,">Entonces</wi>
-<wi type="G" value="1487,1,"><wi type="G" value="3588,3,"/>si</wi>
+<wi type="G" value="1487,1,">si</wi>
 <wi type="G" value="2316,15,"><wi type="G" value="3588,14,"/>Dios</wi>
 <wi type="G" value="3779,16,">así</wi>
 <wi type="G" value="294,17,">viste</wi>
-<wi type="G" value="5528,4,">al pasto</wi>
+<wi type="G" value="3588,3,">al</wi>
+<wi type="G" value="5528,4,">pasto</wi>
 <wi type="G" value="3588,5,">del</wi>
 <wi type="G" value="68,6,">campo</wi>,
 que
@@ -7113,8 +7116,9 @@ esto,
 <wi type="G" value="2316,9,">Dios</wi>,
 <wi type="G" value="3588,10,">quien</wi> <wi type="G" value="1325,11,">le había dado</wi>
 <wi type="G" value="5108,13,">tal</wi>
-<wi type="G" value="1849,12,"><wi type="G" value="3588,14,"/>autoridad</wi>
-<wi type="G" value="444,15,">a los hombres</wi>.
+<wi type="G" value="1849,12,">autoridad</wi>
+<wi type="G" value="3588,14,">a los</wi>
+<wi type="G" value="444,15,">hombres</wi>.
 </t>
 </sv>
 </cm><cm>
@@ -8676,8 +8680,9 @@ how much more those of his household!
 <wi type="G" value="846,16,">su</wi>
 <wi type="G" value="2962,15,"><wi type="G" value="3588,14,"/>señor</wi>.
 <wi type="G" value="1487,17,">Si</wi>
-<wi type="G" value="2564,21,"><wi type="G" value="3588,18,"/>ellos han llamado</wi>
-<wi type="G" value="3617,19,">al maestro de la casa</wi>
+<wi type="G" value="2564,21,">ellos han llamado</wi>
+<wi type="G" value="3588,18,">al</wi>
+<wi type="G" value="3617,19,">maestro de la casa</wi>
 <wi type="G" value="954,20,">Beelzebú</wi>,
 ¡<wi type="G" value="4214,22,">cuanto</wi>
 <wi type="G" value="3123,23,">más</wi>
@@ -10207,8 +10212,9 @@ For the Son of Man is Lord of the Sabbath.»
 <wi type="G" value="444,10,">Hombre</wi>
 <wi type="G" value="2076,3,">es</wi>
 <wi type="G" value="2962,1,">Señor</wi>
-<wi type="G" value="2532,4,"><wi type="G" value="3588,5,"/>incluso</wi>
-<wi type="G" value="4521,6,">del día sabático</wi>.»
+<wi type="G" value="2532,4,">incluso</wi>
+<wi type="G" value="3588,5,">del</wi>
+<wi type="G" value="4521,6,">día sabático</wi>.»
 </t>
 </fr>
 </sv>
@@ -14882,12 +14888,13 @@ the signs of the times!
 <wi type="G" value="3588,14,">del</wi>
 <wi type="G" value="3772,15,">cielo</wi>
 <wi type="G" value="1161,19,">pero</wi>
-<wi type="G" value="3756,23,"><wi type="G" value="3588,21,"/>no</wi>
+<wi type="G" value="3756,23,">no</wi>
 <wi type="G" value="1410,24,">pueden</wi>
 discernir
 <wi type="G" value="3588,18,">las</wi>
 <wi type="G" value="4592,20,">señales</wi>
-<wi type="G" value="2540,22,">de los tiempos</wi>!
+<wi type="G" value="3588,21,">de los</wi>
+<wi type="G" value="2540,22,">tiempos</wi>!
 </t>
 </fr>
 </sv>
@@ -16923,8 +16930,9 @@ assembly also, let him be to you as a Gentile or a tax collector.
 <t xml:lang="es">
 . <wi type="G" value="1161,9,"/><wi type="G" value="1437,8,">Si</wi>
 <wi type="G" value="2532,10,"/>
-<wi type="G" value="3878,13,"><wi type="G" value="3588,11,"/>se rehusa a escuchar</wi>
-<wi type="G" value="1577,12,">a la congregación</wi>,
+<wi type="G" value="3878,13,">se rehusa a escuchar</wi>
+<wi type="G" value="3588,11,">a la</wi>
+<wi type="G" value="1577,12,">congregación</wi>,
 <wi type="G" value="2077,14,">que sea</wi>
 <wi type="G" value="4671,15,">para ti</wi>
 <wi type="G" value="5618,16,">como</wi>
@@ -18294,8 +18302,9 @@ vineyard.
 «<wi type="G" value="1063,2,">Pues</wi>
 <wi type="G" value="3588,4,">el</wi>
 <wi type="G" value="932,5,">Reino</wi>
-<wi type="G" value="3772,7,">de los Cielos</wi>
-<wi type="G" value="2076,3,"><wi type="G" value="3588,6,"/>es</wi>
+<wi type="G" value="3588,6,">de los</wi>
+<wi type="G" value="3772,7,">Cielos</wi>
+<wi type="G" value="2076,3,">es</wi>
 <wi type="G" value="3664,1,">como</wi>
 <wi type="G" value="444,8,">un hombre</wi> que era
 <wi type="G" value="3617,9,">amo de su hogar</wi>,
@@ -18610,10 +18619,11 @@ who have borne the burden of the day and the scorching heat!´
 <wi type="G" value="941,15,">hemos soportado</wi>
 <wi type="G" value="3588,16,">la</wi>
 <wi type="G" value="922,17,">carga</wi>
-<wi type="G" value="2532,20,"><wi type="G" value="3588,18,"/>y</wi>
+<wi type="G" value="2532,20,">y</wi>
 <wi type="G" value="3588,21,">el</wi>
 <wi type="G" value="2742,22,">calor</wi>
-<wi type="G" value="2250,19,">del día</wi>!´
+<wi type="G" value="3588,18,">del</wi>
+<wi type="G" value="2250,19,">día</wi>!´
 </t>
 <cl/>
 </fr>
@@ -18791,8 +18801,9 @@ be raised up.»
 <t xml:lang="es">
 <wi type="G" value="2532,1,">y</wi>
 <wi type="G" value="846,3,">lo</wi>
-<wi type="G" value="3860,2,"><wi type="G" value="3588,4,"/>entregarán</wi>
-<wi type="G" value="1484,5,">a los gentiles</wi>
+<wi type="G" value="3860,2,">entregarán</wi>
+<wi type="G" value="3588,4,">a los</wi>
+<wi type="G" value="1484,5,">gentiles</wi>
 <wi type="G" value="1519,6,">para</wi> que lo
 <wi type="G" value="1702,8,"><wi type="G" value="3588,7,"/>ridiculicen</wi>,
 <wi type="G" value="2532,9,"/><wi type="G" value="3146,10,">lo castiguen</wi>
@@ -19707,7 +19718,7 @@ but leaves. He said to it,
 <fr>«Let there be no fruit from you forever!»
 <t xml:lang="es">
 «¡<wi type="G" value="1096,27,">Que</wi>
-<wi type="G" value="1519,28,"><wi type="G" value="3588,29,"/><wi type="G" value="165,30,">desde ahora</wi></wi>
+<wi type="G" value="1519,28,"><wi type="G" value="165,30,"><wi type="G" value="3588,29,"/>desde ahora</wi></wi>
 <wi type="G" value="3371,23,">no</wi>
 <wi type="GC" value="27">crezca</wi>
 <wi type="G" value="2590,26,">fruto</wi>
@@ -19768,9 +19779,10 @@ mountain, `Be taken up and cast into the sea,´ it would be done.
 <wi type="G" value="1252,15,">dudan</wi>,
 <wi type="G" value="3756,16,">no</wi>
 <wi type="G" value="3440,17,">sólo</wi>
-<wi type="G" value="4160,21,"><wi type="G" value="3588,19,"/>harán</wi>
+<wi type="G" value="4160,21,">harán</wi>
 <wi type="G" value="3588,18,">esto</wi> que se hizo
-<wi type="G" value="4808,20,">con la higuera</wi>,
+<wi type="G" value="3588,19,">con la</wi>
+<wi type="G" value="4808,20,">higuera</wi>,
 <wi type="G" value="235,22,">sino</wi> que
 <wi type="G" value="2579,23,">si</wi> le
 <wi type="G" value="2036,27,">dijeran</wi>
@@ -20771,8 +20783,9 @@ grinding of teeth will be.´
 <wi type="G" value="5119,1,">Entonces</wi>
 <wi type="G" value="3588,3,">el</wi>
 <wi type="G" value="935,4,">rey</wi>
-<wi type="G" value="2036,2,"><wi type="G" value="3588,5,"/>dijo</wi>
-<wi type="G" value="1249,6,">a los que servían</wi>,
+<wi type="G" value="2036,2,">dijo</wi>
+<wi type="G" value="3588,5,">a los que</wi>
+<wi type="G" value="1249,6,">servían</wi>,
 `<wi type="G" value="1210,7,"><wi type="G" value="846,8,">Átenlo</wi></wi>
 <wi type="G" value="4228,9,">de pies</wi>
 <wi type="G" value="2532,10,">y</wi>
@@ -23058,9 +23071,10 @@ no, nor ever will be.
 <wi type="G" value="1096,8,">la ha habido</wi>
 <wi type="G" value="575,9,">desde</wi>
 <wi type="G" value="746,10,">el comienzo</wi>
-<wi type="G" value="2889,11,">del mundo</wi>
+<wi type="G" value="3588,13,">del</wi>
+<wi type="G" value="2889,11,">mundo</wi>
 <wi type="G" value="2193,12,">hasta</wi>
-<wi type="G" value="3568,14,"><wi type="G" value="3588,13,"/>ahora</wi>,
+<wi type="G" value="3568,14,">ahora</wi>,
 <wi type="G" value="3761,15,"><wi type="G" value="3756,16,"><wi type="G" value="3361,17,">y como nunca</wi></wi></wi>
 <wi type="G" value="1096,18,">habrá</wi>.
 </t>
@@ -23081,8 +23095,9 @@ be shortened.
 <wi type="G" value="302,9,"/><wi type="G" value="4561,12,">carne</wi>
 <wi type="G" value="4982,10,">sería salvada</wi>.
 <wi type="G" value="3956,11,"/><wi type="G" value="1161,14,">Pero</wi>
-<wi type="G" value="1223,13,"><wi type="G" value="3588,15,"/>por causa</wi>
-<wi type="G" value="1588,16,">de los elegidos</wi>,
+<wi type="G" value="1223,13,">por causa</wi>
+<wi type="G" value="3588,15,">de los</wi>
+<wi type="G" value="1588,16,">elegidos</wi>,
 <wi type="G" value="1565,20,">esos</wi>
 <wi type="G" value="2250,19,"><wi type="G" value="3588,18,"/>días</wi>
 <wi type="G" value="2856,17,">se acortarán</wi>.
@@ -23292,9 +23307,10 @@ coming on the clouds of the sky with power and great glory.
 <wi type="G" value="3956,16,">todas</wi>
 <wi type="G" value="3588,17,">las</wi>
 <wi type="G" value="5443,18,">tribus</wi>
-<wi type="G" value="1093,20,">de la tierra</wi>
+<wi type="G" value="3588,19,">de la</wi>
+<wi type="G" value="1093,20,">tierra</wi>
 <wi type="G" value="2875,15,">se lamentarán</wi>,
-<wi type="G" value="2532,21,"><wi type="G" value="3588,19,"/>y</wi>
+<wi type="G" value="2532,21,">y</wi>
 <wi type="G" value="3700,22,">verán</wi>
 <wi type="G" value="3588,23,">al</wi>
 <wi type="G" value="5207,24,">Hijo</wi>
@@ -23682,8 +23698,8 @@ his household, to give them their food in due season?
 <wi type="G" value="2525,10,">ha puesto a cargo</wi>
 <wi type="G" value="1909,14,">de</wi>
 <wi type="G" value="846,17,">su</wi>
-<wi type="G" value="2322,16,"><wi type="G" value="3588,15,"/><wi type="G" value="3588,18,"/>casa</wi>,
-<wi type="G" value="1325,19,"><wi type="G" value="846,20,">para darles</wi></wi>
+<wi type="G" value="2322,16,"><wi type="G" value="3588,15,"/>casa</wi>,
+<wi type="G" value="1325,19,"><wi type="G" value="3588,18,"/><wi type="G" value="846,20,">para darles</wi></wi>
 <wi type="G" value="3588,21,">la</wi>
 <wi type="G" value="5160,22,">comida</wi>
 <wi type="G" value="1722,23,">en</wi>
@@ -23971,8 +23987,9 @@ some of your oil, for our lamps are going out.´
 <wi type="G" value="3474,3,">Las necias</wi>
 <wi type="G" value="3588,1,"/>
 <wi type="G" value="1161,2,"/>
-<wi type="G" value="2036,6,"><wi type="G" value="3588,4,"/>dijeron</wi>
-<wi type="G" value="5429,5,">a las sabias</wi>,
+<wi type="G" value="2036,6,">dijeron</wi>
+<wi type="G" value="3588,4,">a las</wi>
+<wi type="G" value="5429,5,">sabias</wi>,
 `<wi type="G" value="1325,7,"><wi type="G" value="2254,8,">Dennos</wi></wi>
 <wi type="G" value="1537,9,">de</wi>
 <wi type="G" value="5216,12,">su</wi>
@@ -24452,8 +24469,9 @@ and at my coming i should have received back my own with interest.
 <wi type="G" value="4571,3,"><wi type="G" value="1163,1,">debiste</wi></wi>
 <wi type="G" value="906,4,">haber depositado</wi>
 <wi type="G" value="3450,7,">mi</wi>
-<wi type="G" value="694,6,"><wi type="G" value="3588,5,"/><wi type="G" value="3588,8,"/>dinero</wi>
-<wi type="G" value="5133,9,">con los banqueros</wi>,
+<wi type="G" value="694,6,"><wi type="G" value="3588,5,"/>dinero</wi>
+<wi type="G" value="3588,8,">con los</wi>
+<wi type="G" value="5133,9,">banqueros</wi>,
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="2064,11,">a mi vuelta</wi>
 <wi type="G" value="1473,12,"><wi type="G" value="2865,13,">hubiera recibido</wi></wi>
@@ -25176,10 +25194,11 @@ For you always
 have the poor with you; but you don´t always have me.
 <t xml:lang="es">
 <wi type="G" value="1063,2,">Porque</wi>
-<wi type="G" value="2192,5,"><wi type="G" value="3588,3,"/>ustedes</wi>
+<wi type="G" value="2192,5,">ustedes</wi>
 <wi type="G" value="3842,1,">siempre</wi>
 <wi type="GC" value="5">tendrán</wi>
-<wi type="G" value="4434,4,">al pobre</wi>
+<wi type="G" value="3588,3,">al</wi>
+<wi type="G" value="4434,4,">pobre</wi>
 <wi type="G" value="3326,6,">con</wi>
 <wi type="G" value="1438,7,">ustedes</wi>,
 <wi type="G" value="1161,9,">pero</wi>

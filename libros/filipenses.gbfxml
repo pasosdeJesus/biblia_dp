@@ -1195,8 +1195,9 @@ por
 In the same way, you
 also rejoice, and rejoice with me.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="846,3,">por esto</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">por</wi>
+<wi type="G" value="846,3,">esto</wi>
 <wi type="G" value="2532,4,">también</wi>
 <wi type="G" value="5210,5,">ustedes</wi>
 <wi type="G" value="5463,6,">alégrense</wi>
@@ -1464,10 +1465,11 @@ service toward me.
 <wi type="G" value="2443,13,">para</wi>
 <wi type="G" value="378,14,">suplir</wi>
 <wi type="G" value="5303,17,">lo que faltaba</wi>
-<wi type="G" value="3009,21,">del servicio</wi>
+<wi type="G" value="3588,18,">del</wi>
+<wi type="G" value="3009,21,">servicio</wi>
 <wi type="G" value="3588,15,">de</wi>
 <wi type="G" value="5216,16,">ustedes</wi>
-<wi type="G" value="4314,19,"><wi type="G" value="3588,18,"/>hacia</wi>
+<wi type="G" value="4314,19,">hacia</wi>
 <wi type="G" value="3165,20,">mi</wi>.
 </t>
 <cl/>
@@ -2472,8 +2474,9 @@ his riches in glory in Christ Jesus.
 Now to our God and Father be the
 glory forever and ever! Amen.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>¡Ahora</wi>
-<wi type="G" value="2316,3,">al Dios</wi>
+<wi type="G" value="1161,2,">¡Ahora</wi>
+<wi type="G" value="3588,1,">al</wi>
+<wi type="G" value="2316,3,">Dios</wi>
 <wi type="G" value="2532,4,">y</wi>
 <wi type="G" value="3962,5,">Padre</wi>
 <wi type="G" value="2257,6,">nuestro</wi>

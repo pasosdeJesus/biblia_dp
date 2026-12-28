@@ -235,8 +235,9 @@ grace that would come to you,
 <wi type="G" value="1567,4,">han preguntado</wi>
 <wi type="G" value="2532,5,">y</wi>
 <wi type="G" value="1830,6,">han buscado diligentemente</wi>,
-<wi type="G" value="4395,14,">para profetizar</wi>
-<wi type="G" value="4012,9,"><wi type="G" value="3588,8,"/>de</wi>
+<wi type="G" value="3588,8,">para</wi>
+<wi type="G" value="4395,14,">profetizar</wi>
+<wi type="G" value="4012,9,">de</wi>
 <wi type="G" value="3588,10,">la</wi>
 <wi type="G" value="5485,13,">gracia</wi>
 <wi type="G" value="1519,11,">para</wi>
@@ -260,13 +261,15 @@ sufferings of Christ, and the glories that would follow them.
 <wi type="G" value="1722,9,">estaba en</wi>
 <wi type="G" value="846,10,">ellos</wi>,
 <wi type="G" value="4303,13,">que testificó</wi>
-<wi type="G" value="3804,17,">de los sufrimientos</wi>
-<wi type="G" value="1519,15,"><wi type="G" value="3588,14,"/>de</wi>
+<wi type="G" value="3588,14,">de los</wi>
+<wi type="G" value="3804,17,">sufrimientos</wi>
+<wi type="G" value="1519,15,">de</wi>
 <wi type="G" value="5547,16,">Cristo</wi>,
 <wi type="G" value="2532,18,">y</wi>
-<wi type="G" value="1391,22,">de las glorias</wi>
+<wi type="G" value="3588,19,">de las</wi>
+<wi type="G" value="1391,22,">glorias</wi>
 <wi type="G" value="5023,21,">que</wi>
-<wi type="G" value="3326,20,"><wi type="G" value="3588,19,"/>seguirían</wi>.</t>
+<wi type="G" value="3326,20,">seguirían</wi>.</t>
 </sv>
 
 <sv id="1_Pedro-1-12">
@@ -1632,8 +1635,9 @@ spirits in prison,
 <wi type="G" value="2532,3,">también</wi>
 <wi type="G" value="4198,8,">fue</wi> y
 <wi type="G" value="2784,9,">ha predicado</wi>
-<wi type="G" value="4151,7,">a los espíritus</wi>
-<wi type="G" value="1722,5,"><wi type="G" value="3588,4,"/><wi type="G" value="5438,6,">encarcelados</wi></wi>,
+<wi type="G" value="3588,4,">a los</wi>
+<wi type="G" value="4151,7,">espíritus</wi>
+<wi type="G" value="1722,5,"><wi type="G" value="5438,6,">encarcelados</wi></wi>,
 </t>
 </sv>
 
@@ -1821,8 +1825,9 @@ account to him who is ready to judge the living and the dead.
 <t xml:lang="es"><wi type="G" value="3739,1,">quienes</wi>
 <wi type="G" value="591,2,">darán</wi>
 <wi type="G" value="3056,3,">cuenta</wi>
-<wi type="G" value="2192,6,">al que está</wi>
-<wi type="G" value="2093,5,"><wi type="G" value="3588,4,"/>listo</wi>
+<wi type="G" value="3588,4,">al que</wi>
+<wi type="G" value="2192,6,">está</wi>
+<wi type="G" value="2093,5,">listo</wi>
 <wi type="G" value="2919,7,">para juzgar</wi>
 a <wi type="G" value="2198,8,">los vivos</wi>
 <wi type="G" value="2532,9,">y</wi> a

@@ -33,7 +33,7 @@ const AYUDA = {
   separar: 'aplica decisiones de herram/data/separar.json',
   conciliar: 'reanida G3588 vacío en el <wi> de su dueño griego (--apply, --verbose)',
   'separar-articulo': 'separa el artículo inicial en su <wi> R4 (--apply, --verbose)',
-  'separar-pronombre': 'separa el pronombre/relativo inicial en su <wi> R2 (--apply, --verbose)',
+  'separar-pronombre': 'separa prefijos (pronombre/relativo/prep.) iniciales en su <wi> (--apply, --verbose, --solo=)',
   corregir: 'aplica R2 y artículo-prep (--apply, --diff, --texto, --base=REF)',
 }
 

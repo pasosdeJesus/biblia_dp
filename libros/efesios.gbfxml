@@ -775,8 +775,9 @@ Christ Jesus;
 for by grace you have been saved through faith, and
 that not of yourselves; it is the gift of God,
 <t xml:lang="es">
-<wi type="G" value="1063,2,"><wi type="G" value="3588,1,"/>pues</wi>
-<wi type="G" value="5485,3,">por gracia</wi>
+<wi type="G" value="1063,2,">pues</wi>
+<wi type="G" value="3588,1,">por</wi>
+<wi type="G" value="5485,3,">gracia</wi>
 <wi type="G" value="2075,4,">han sido</wi>
 <wi type="G" value="4982,5,">salvados</wi>
 <wi type="G" value="1223,6,">mediante</wi>
@@ -962,9 +963,10 @@ create in himself one new man of the two, making peace;
 <wi type="G" value="1378,12,">ordenanzas</wi>,
 <wi type="G" value="1519,20,">para</wi>
 <wi type="G" value="2443,14,"><wi type="G" value="2936,17,">crear</wi></wi>
-<wi type="G" value="1722,18,"><wi type="G" value="3588,15,"/>en</wi>
+<wi type="G" value="1722,18,">en</wi>
 <wi type="G" value="1438,19,">si mismo</wi>
-<wi type="G" value="1417,16,">de dos</wi>,
+<wi type="G" value="3588,15,">de</wi>
+<wi type="G" value="1417,16,">dos</wi>,
 <wi type="G" value="1520,21,">un</wi>
 <wi type="G" value="2537,22,">nuevo</wi>
 <wi type="G" value="444,23,">hombre</wi>,
@@ -3089,8 +3091,8 @@ husband.
 <t xml:lang="es">
 <wi type="G" value="2532,2,">Y</wi>
 <wi type="G" value="4133,1,">sin embargo</wi>
-<wi type="G" value="2596,5,"><wi type="G" value="3588,4,"/><wi type="G" value="1520,6,">cada uno</wi></wi>
-<wi type="G" value="5210,3,">de ustedes</wi>
+<wi type="G" value="2596,5,"><wi type="G" value="1520,6,">cada uno</wi></wi>
+<wi type="G" value="5210,3,"><wi type="G" value="3588,4,"/>de ustedes</wi>
 <wi type="G" value="1538,7,">en particular</wi>
 <wi type="G" value="25,12,">ame a</wi>
 <wi type="G" value="1438,9,">su</wi>

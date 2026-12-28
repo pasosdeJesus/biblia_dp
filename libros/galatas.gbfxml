@@ -1352,8 +1352,9 @@ confirmed, no one makes it void, or adds to it.
 Now the promises were
 spoken to Abraham and to his seed. He doesn´t say, «To seeds,» as of many,
 but as of one, «To your seed,» which is Christ.
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="11,3,">a Abraham</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">a</wi>
+<wi type="G" value="11,3,">Abraham</wi>
 <wi type="G" value="4483,4,">le fueron dadas</wi>
 <wi type="G" value="3588,5,">las</wi>
 <wi type="G" value="1860,6,">promesas</wi>
@@ -2921,11 +2922,12 @@ para
 <sv id="Gálatas-6-9">
 Let us not be weary in doing good, for we will reap in due season, if we
 don´t give up.
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Y</wi>
 <wi type="G" value="3361,5,">no</wi>
 <wi type="G" value="1573,6,">nos cansemos</wi>
 <wi type="G" value="4160,4,">de hacer</wi>
-<wi type="G" value="2570,3,">el bien</wi>,
+<wi type="G" value="3588,1,">el</wi>
+<wi type="G" value="2570,3,">bien</wi>,
 <wi type="G" value="1063,8,">porque</wi>
 <wi type="G" value="2325,10,">cosecharemos</wi>
 en <wi type="G" value="2540,7,">el tiempo</wi>

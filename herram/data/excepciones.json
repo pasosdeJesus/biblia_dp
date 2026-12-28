@@ -379,6 +379,19 @@
         ],
         "reason": "Diferencia de morfología en G3588-7: KJV2003 A-NSM frente al TR T-NSM; no es discrepancia de Strong ni del texto."
       }
+    },
+    "8": {
+      "17": {
+        "morphology": [
+          {
+            "strong": "G5212-7",
+            "kjv2003": "S-2DPM",
+            "tr": "S-2PDSM",
+            "reason": "KJV2003 etiqueta ὑμετέρῳ (G5212, posición 7) como S-2DPM; el TR de Robinson (ref/tr_parsed/juan.UTR) da S-2PDSM, en concordancia con el artículo τῷ (G3588,6 T-DSM) en «su ley»."
+          }
+        ],
+        "reason": "Diferencia de morfología en G5212-7: KJV2003 S-2DPM frente al TR S-2PDSM."
+      }
     }
   },
   "romanos": {

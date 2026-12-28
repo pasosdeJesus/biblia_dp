@@ -1427,11 +1427,12 @@ house.
 Now the time that Elizabeth should give birth was fulfilled, and
 she brought forth a son.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
+<wi type="G" value="1161,2,">Y</wi>
 <wi type="G" value="4130,4,">se completó</wi>
 <wi type="G" value="3588,5,">el</wi>
 <wi type="G" value="5550,6,">tiempo</wi>
-<wi type="G" value="1665,3,">de Isabel</wi> para 
+<wi type="G" value="3588,1,">de</wi>
+<wi type="G" value="1665,3,">Isabel</wi> para 
 <wi type="G" value="846,9,"><wi type="G" value="5088,8,"><wi type="G" value="3588,7,"/>dar a luz</wi></wi>,
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="1080,11,">tuvo</wi>
@@ -7803,8 +7804,9 @@ traduce como pecho o bolsa. </t>
  measure it will be measured
 back to you.»
 <t xml:lang="es">
-<wi type="G" value="1063,18,"><wi type="G" value="3588,17,"/>Porque</wi>
-<wi type="G" value="846,19,">con la</wi>
+<wi type="G" value="1063,18,">Porque</wi>
+<wi type="G" value="3588,17,">con la</wi>
+<wi type="G" value="846,19,"/>
 <wi type="G" value="3358,20,">medida</wi>
 <wi type="G" value="3739,21,">que</wi>
 <wi type="G" value="3354,22,">midan</wi>,
@@ -9842,8 +9844,9 @@ hearing they may not understand.´
 <wi type="G" value="932,10,">Reino</wi>
 <wi type="G" value="3588,11,">de</wi>
 <wi type="G" value="2316,12,">Dios</wi>,
-<wi type="G" value="1161,14,"><wi type="G" value="3588,13,"/>pero</wi>
-<wi type="G" value="3062,15,">al resto</wi>
+<wi type="G" value="1161,14,">pero</wi>
+<wi type="G" value="3588,13,">al</wi>
+<wi type="G" value="3062,15,">resto</wi>
 <wi type="G" value="1722,16,">en</wi>
 <wi type="G" value="3850,17,">parábolas</wi>;
 <wi type="G" value="2443,18,">porque</wi>
@@ -11494,8 +11497,9 @@ y
 <wi type="G" value="2316,16,">Dios</wi>,
 <wi type="G" value="2532,17,">y</wi>
 <wi type="G" value="2390,22,">curó</wi>
-<wi type="G" value="2192,20,">a quienes</wi>
-<wi type="G" value="5532,19,"><wi type="G" value="3588,18,"/>necesitaban</wi>
+<wi type="G" value="3588,18,">a quienes</wi>
+<wi type="G" value="2192,20,"/>
+<wi type="G" value="5532,19,">necesitaban</wi>
 <wi type="G" value="2322,21,">sanidad</wi>. 
 </t>
 </sv>
@@ -11984,8 +11988,9 @@ Kingdom of God.»
 <wi type="G" value="230,4,">la verdad</wi>:
 <wi type="G" value="1526,5,">Hay</wi>
 <wi type="G" value="5100,6,">algunos</wi>
-<wi type="G" value="2476,9,">de los que están</wi>
-<wi type="G" value="5602,8,"><wi type="G" value="3588,7,"/>aquí</wi>,
+<wi type="G" value="3588,7,">de los que</wi>
+<wi type="G" value="2476,9,">están</wi>
+<wi type="G" value="5602,8,">aquí</wi>,
 <wi type="G" value="3739,10,">que</wi>
 <wi type="G" value="3756,11,">no</wi>
 <wi type="G" value="3361,12,"/><wi type="G" value="1089,13,">probarán</wi>
@@ -13217,8 +13222,9 @@ are therein, and tell them, `The Kingdom of God has come near to you.´
 <t xml:lang="es">
 <wi type="G" value="2532,1,">Y</wi>
 <wi type="G" value="2323,2,">sanen</wi>
-<wi type="G" value="772,6,">a los enfermos</wi>
-<wi type="G" value="1722,4,"><wi type="G" value="3588,3,"/>entre</wi>
+<wi type="G" value="3588,3,">a los</wi>
+<wi type="G" value="772,6,">enfermos</wi>
+<wi type="G" value="1722,4,">entre</wi>
 <wi type="G" value="846,5,">ellos</wi>,
 <wi type="G" value="2532,7,">y</wi>
 <wi type="G" value="3004,8,"><wi type="G" value="846,9,">díganles</wi></wi>
@@ -15422,9 +15428,10 @@ But give for gifts to the needy those things which are within,
 and behold, all things will be clean to you.
 <t xml:lang="es">
 <wi type="G" value="4133,1,">Pero</wi>
-<wi type="G" value="1325,4,"><wi type="G" value="3588,2,"/>den</wi>
+<wi type="G" value="1325,4,">den</wi>
 <wi type="G" value="1654,5,">ofrendas</wi>
-<wi type="G" value="1751,3,">de lo que tienen</wi>
+<wi type="G" value="3588,2,">de lo que</wi>
+<wi type="G" value="1751,3,">tienen</wi>
 <wi type="G" value="2532,6,">y</wi>
 <wi type="G" value="2400,7,">verán</wi>
 que
@@ -21408,10 +21415,11 @@ sea,´ and it would obey you.
 <wi type="G" value="2848,9,">una semilla</wi>
 <wi type="G" value="4615,10,">de mostaza</wi>,
 <wi type="G" value="3004,11,">le podrían decir</wi>
-<wi type="G" value="3778,15,">a este</wi>
+<wi type="G" value="3588,13,">a</wi>
+<wi type="G" value="3778,15,">este</wi>
 <wi type="G" value="302,12,"/>
 </t>
-<rb xml:lang="es"><wi type="G" value="4807,14,"><wi type="G" value="3588,13,"/>sicómoro</wi><rf>
+<rb xml:lang="es"><wi type="G" value="4807,14,">sicómoro</wi><rf>
 <citebib id="Peshitta"/> dice `árbol,´ <citebib id="DiosHablaHoy"/> dice `morera´
 </rf>
 </rb>
@@ -22072,7 +22080,7 @@ estén
 <wi type="G" value="3614,16,">casa</wi>,
 <wi type="G" value="3361,17,">que no</wi>
 <wi type="G" value="2597,18,">baje</wi>
-<wi type="G" value="142,19,"><wi type="G" value="846,20,">a tomarlos</wi></wi>.
+<wi type="G" value="142,19,"><wi type="G" value="846,20,"><wi type="G" value="3588,30,"/>a tomarlos</wi></wi>.
 <wi type="G" value="2532,21,">Y</wi>
 <wi type="G" value="3668,26,">de la misma forma</wi>
 <wi type="G" value="3588,22,">quien</wi>
@@ -22083,7 +22091,7 @@ esté
 <wi type="G" value="3361,27,">que no</wi>
 <wi type="G" value="1994,28,">de vuelta</wi>
 <wi type="G" value="1519,29,"/> 
-<wi type="G" value="3694,31,"><wi type="G" value="3588,30,"/>atras</wi>. 
+<wi type="G" value="3694,31,">atras</wi>. 
 </t>
 </fr>
 </sv>
@@ -22673,13 +22681,14 @@ for the Kingdom of God belongs to such as these.
 <wi type="G" value="3361,14,">no</wi>
 <wi type="G" value="846,16,">se los</wi>
 <wi type="G" value="2967,15,">impidan</wi>
-<wi type="G" value="1063,18,"><wi type="G" value="3588,17,"/>pues</wi>
+<wi type="G" value="1063,18,">pues</wi>
 <wi type="G" value="3588,21,">el</wi>
 <wi type="G" value="932,22,">Reino</wi>
 <wi type="G" value="3588,23,">de</wi>
 <wi type="G" value="2316,24,">Dios</wi>
 <wi type="G" value="2076,20,">es</wi>
-<wi type="G" value="5108,19,">de los tales</wi>. 
+<wi type="G" value="3588,17,">de los</wi>
+<wi type="G" value="5108,19,">tales</wi>. 
 </t>
 </fr>
 </sv>
@@ -26747,8 +26756,9 @@ out and spend the night on the mountain that is called Olivet.
 <wi type="G" value="1722,5,">en</wi>
 <wi type="G" value="3588,6,">el</wi>
 <wi type="G" value="2411,7,">templo</wi>,
-<wi type="G" value="1161,10,"><wi type="G" value="3588,9,"/>y</wi>
-<wi type="G" value="3571,11,">de noche</wi>
+<wi type="G" value="1161,10,">y</wi>
+<wi type="G" value="3588,9,">de</wi>
+<wi type="G" value="3571,11,">noche</wi>
 <wi type="G" value="1831,12,">salía</wi> y 
 </t>
 <rb xml:lang="es"><wi type="G" value="835,13,">se quedaba</wi><rf>
@@ -29178,10 +29188,11 @@ for whom they asked, but he delivered Jesus up to their will.
 <wi type="G" value="5438,12,"><wi type="G" value="3588,11,"/>prisión</wi>,
 <wi type="G" value="3739,13,">al que</wi>
 <wi type="G" value="154,14,">que habían pedido</wi>,
-<wi type="G" value="1161,16,"><wi type="G" value="3588,15,"/>y</wi>
+<wi type="G" value="1161,16,">y</wi>
 les 
 <wi type="G" value="3860,18,">entregó</wi>
-<wi type="G" value="2424,17,">a Jesús</wi> a
+<wi type="G" value="3588,15,">a</wi>
+<wi type="G" value="2424,17,">Jesús</wi> a
 <wi type="G" value="846,21,">su</wi>
 <wi type="G" value="2307,20,"><wi type="G" value="3588,19,"/>voluntad</wi>. 
 </t>

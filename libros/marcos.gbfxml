@@ -2043,9 +2043,10 @@ who were with him?»
 <wi type="G" value="749,11,"><wi type="G" value="3588,10,"/>sumo sacerdote</wi>,
 <wi type="G" value="2532,12,">y</wi>
 <wi type="G" value="5315,17,"><wi type="G" value="3588,13,"/>comió</wi>
-<wi type="G" value="740,14,"><wi type="G" value="3588,15,"/>pan</wi>
+<wi type="G" value="740,14,">pan</wi>
 </t>
-<rb xml:lang="es"><wi type="G" value="4286,16,">de la proposición</wi><rf>
+<rb xml:lang="es"><wi type="G" value="3588,15,">de la</wi>
+<wi type="G" value="4286,16,">proposición</wi><rf>
 Doce panes consagrados que cada sábado se ponían delante de Yahvé en el
 Tabernáculo y luego en el Templo (Levítico 24:5-9).</rf></rb>
 <t xml:lang="es">,
@@ -2742,8 +2743,9 @@ Pero <wi type="G" value="3756,1,"><wi type="G" value="3762,3,">nadie</wi></wi>
 <wi type="G" value="4632,5,"><wi type="G" value="3588,4,"/>bienes</wi>
 <wi type="G" value="1437,14,"><wi type="G" value="3361,15,">a no ser</wi></wi>
 <wi type="G" value="4412,16,">que primero</wi>
-<wi type="G" value="1210,19,"><wi type="G" value="3588,17,"/>ate</wi>
-<wi type="G" value="2478,18,">al hombre fuerte</wi>;
+<wi type="G" value="1210,19,">ate</wi>
+<wi type="G" value="3588,17,">al</wi>
+<wi type="G" value="2478,18,">hombre fuerte</wi>;
 <wi type="G" value="2532,20,">y</wi>
 <wi type="G" value="5119,21,">entonces</wi>
 <wi type="G" value="1283,25,">robe</wi>
@@ -4831,8 +4833,9 @@ He looked around to see her who had done this thing.
 <t xml:lang="es">
 <wi type="G" value="2532,1,"/><wi type="G" value="4017,2,">Él miró a su alrededor</wi>
 <wi type="G" value="1492,3,">para ver</wi>
-<wi type="G" value="4160,6,">a la que había hecho</wi>
-<wi type="G" value="5124,5,"><wi type="G" value="3588,4,"/>esto</wi>. 
+<wi type="G" value="3588,4,">a la que</wi>
+<wi type="G" value="4160,6,">había hecho</wi>
+<wi type="G" value="5124,5,">esto</wi>. 
 </t>
 </sv>
 
@@ -10380,9 +10383,10 @@ belongs to such as these.
 <wi type="G" value="2532,15,">Y</wi>
 <wi type="G" value="3361,16,">no</wi> se los
 <wi type="G" value="846,18,"><wi type="G" value="2967,17,">prohíban</wi></wi>,
-<wi type="G" value="1063,20,"><wi type="G" value="3588,19,"/>porque</wi> 
+<wi type="G" value="1063,20,">porque</wi> 
 </t>
-<rb xml:lang="es"><wi type="G" value="5108,21,">de tales</wi>
+<rb xml:lang="es"><wi type="G" value="3588,19,">de</wi>
+<wi type="G" value="5108,21,">tales</wi>
 <wi type="G" value="2076,22,">es</wi><rf>
 <citebib id="WEB"/> dice `pertenece a quienes son como ellos,´ <citebib id="Peshitta"/> dice `existe para quienes
 son como estos,´ según <citebib id="Thayer-BLB"/> el adjetivo griego `τοιοῦτος´ significa `tales com
@@ -14366,8 +14370,9 @@ chosen ones.
 <wi type="G" value="635,13,"><wi type="G" value="3588,12,"/>seducir</wi>,
 <wi type="G" value="1487,14,">si</wi> es
 <wi type="G" value="1415,15,">posible</wi>,
-<wi type="G" value="2532,16,"><wi type="G" value="3588,17,"/>incluso</wi>
-<wi type="G" value="1588,18,">a los elegidos</wi>. 
+<wi type="G" value="2532,16,">incluso</wi>
+<wi type="G" value="3588,17,">a los</wi>
+<wi type="G" value="1588,18,">elegidos</wi>. 
 </t>
 </fr>
 </sv>
@@ -15888,8 +15893,9 @@ the scribes, and the elders.
 <wi type="G" value="3854,6,">llegó</wi>
 <wi type="G" value="2455,7,">Judas</wi>,
 <wi type="G" value="1520,8,">uno</wi>
-<wi type="G" value="5607,9,"/><wi type="G" value="1427,11,">de los doce</wi>,
-<wi type="G" value="2532,12,"><wi type="G" value="3588,10,"/>y</wi>
+<wi type="G" value="5607,9,"/><wi type="G" value="3588,10,">de los</wi>
+<wi type="G" value="1427,11,">doce</wi>,
+<wi type="G" value="2532,12,">y</wi>
 <wi type="G" value="3326,13,">con</wi>
 <wi type="G" value="846,14,">él</wi>
 <wi type="G" value="4183,16,">una gran</wi>

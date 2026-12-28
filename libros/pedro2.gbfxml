@@ -1352,9 +1352,10 @@ will melt with fervent heat?
 <wi type="G" value="4692,3,">anhelando</wi>
 <wi type="G" value="3588,4,">la</wi>
 <wi type="G" value="3952,5,">llegada</wi>
-<wi type="G" value="2250,9,">del día</wi>
+<wi type="G" value="3588,6,">del</wi>
+<wi type="G" value="2250,9,">día</wi>
 <wi type="G" value="3588,7,">de</wi>
-<wi type="G" value="2316,8,"><wi type="G" value="3588,6,"/>Dios</wi>,
+<wi type="G" value="2316,8,">Dios</wi>,
 <wi type="G" value="3739,11,">por</wi>
 <wi type="G" value="1223,10,">lo cual</wi>
 <wi type="G" value="3772,12,">los cielos</wi>

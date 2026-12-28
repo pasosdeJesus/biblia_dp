@@ -35,6 +35,23 @@ const EXCLUSIONES_RELATIVO = new Set([
   'hechos|13:1|7',
 ])
 
+const EXCLUSIONES_PREP = new Set([
+  'juan|8:17|6',
+  'hechos|19:7|3',
+  'corintios1|15:10|11',
+  'efesios|5:33|4',
+])
+
+const PREP_PREFIX = /^(\s*)(?:(?:(?:de|a|en|con|por|para|sin|desde|hasta|ante|bajo|sobre|entre|hacia|contra|según|segun|tras)\s+(?:el|la|los|las|lo)\b\s*(?:(?:que|quien|quienes|cual|cuales)\b\s*)?)|(?:(?:del|al)\b\s*(?:(?:que|quien|quienes|cual|cuales)\b\s*)?)|(?:(?:de|a|en|con|por|para|sin|desde|hasta|ante|bajo|sobre|entre|hacia|contra|según|segun|tras)\s+(?:(?:que|quien|quienes|cual|cuales)\b\s*)?)|(?:(?:de|a|en|con|por|para|sin|desde|hasta|ante|bajo|sobre|entre|hacia|contra|según|segun|tras)\s+))/i
+
+function recortaPreposicion(raw) {
+  const m = (raw || '').match(PREP_PREFIX)
+  if (!m) return null
+  const prefijo = m[0].trim()
+  if (!prefijo) return null
+  return { prefijo, resto: raw.slice(m[0].length) }
+}
+
 const PRONOMBRE_INICIAL = /^(él|ella|ellos|ellas|esto|eso|estos|esos|aquel|aquella|aquellos|aquellas|este|esta|estos|estas)\b/i
 
 function textoEspanol(sv) {
@@ -234,6 +251,37 @@ function procesarLibro(libro, aplicar, solo) {
         })
         continue
       }
+      const prep = recortaPreposicion(texto(target))
+      if (prep) {
+        if (solo && solo !== 'prep') continue
+        if (EXCLUSIONES_PREP.has(clave)) { excluidos.push(clave); continue }
+        const ca = analizaMorf(ma.morph)
+        const cd = analizaMorf(dueno.morph)
+        const coincide = !!(cd && ca &&
+          (!ca.caso || !cd.caso || ca.caso === cd.caso) &&
+          (!ca.num || !cd.num || ca.num === cd.num) &&
+          (!ca.gen || !cd.gen || ca.gen === cd.gen))
+        const duenoValido = cd && (cd.pos === 'V' ? (cd.mood === 'P' && coincide) : true)
+        if (!duenoValido) { omitidos.push({ ref, artPos: s.pos, motivo: 'prep: dueño no válido' }); continue }
+        if (!prep.resto.trim()) { omitidos.push({ ref, artPos: s.pos, motivo: 'prep sin resto' }); continue }
+        if (target === padre) { omitidos.push({ ref, artPos: s.pos, motivo: 'prep: artículo dentro del dueño' }); continue }
+        const hijosElemPrep = hijos(target).filter(c => c.nodeType === 1)
+        if (hijosElemPrep.length) { omitidos.push({ ref, artPos: s.pos, motivo: 'prep: destino con hijos' }); continue }
+        if (gcPosiciones.has(dueno.pos)) { omitidos.push({ ref, artPos: s.pos, motivo: 'prep: destino con GC' }); continue }
+        if (target.parentNode && target.parentNode.nodeType === 1 && target.parentNode.tagName === 'wi') {
+          omitidos.push({ ref, artPos: s.pos, motivo: 'prep: dueño anidado en <wi>' })
+          continue
+        }
+        ops.push({
+          svId: id,
+          ref,
+          tipo: 'prep',
+          artVal: `3588,${s.pos},`,
+          ownerVal: `${dueno.strong},${dueno.pos},`,
+          ownerPos: dueno.pos,
+        })
+        continue
+      }
       if (!PRONOMBRE_INICIAL.test(targetTexto)) continue
       const hijosElem = hijos(target).filter(c => c.nodeType === 1)
       if (hijosElem.length) { omitidos.push({ ref, artPos: s.pos, motivo: 'destino con hijos' }); continue }
@@ -291,6 +339,19 @@ function procesarLibro(libro, aplicar, solo) {
         const elemNuevo = `<wi type="G" value="${op.artVal}">${mRel.relativo}</wi>\n${ownerOpen}${mRel.resto}</wi>`
         bloque = bloque.replace(artTag, '')
         bloque = bloque.replace(mElemRel[0], elemNuevo)
+        aplicados.push(op)
+        continue
+      }
+      if (op.tipo === 'prep') {
+        const elemRePrep = new RegExp(`${escaparRegex(ownerOpen)}([\\s\\S]*?)</wi>`)
+        const mElemPrep = bloque.match(elemRePrep)
+        if (!mElemPrep) { omitidos.push({ ...op, motivo: 'prep: elemento dueño no encontrado' }); continue }
+        const mPrep = recortaPreposicion(mElemPrep[1])
+        if (!mPrep || !mPrep.resto.trim()) { omitidos.push({ ...op, motivo: 'prep sin resto' }); continue }
+        if (bloque.split(mElemPrep[0]).length - 1 !== 1) { omitidos.push({ ...op, motivo: 'prep: elemento destino no único' }); continue }
+        const elemNuevo = `<wi type="G" value="${op.artVal}">${mPrep.prefijo}</wi>\n${ownerOpen}${mPrep.resto}</wi>`
+        bloque = bloque.replace(artTag, '')
+        bloque = bloque.replace(mElemPrep[0], elemNuevo)
         aplicados.push(op)
         continue
       }

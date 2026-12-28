@@ -41,8 +41,9 @@ Archippus, our fellow soldier, and to the assembly in your house:
 <wi type="G" value="2257,9,">nuestro</wi>
 <wi type="G" value="4961,8,"><wi type="G" value="3588,7,"/>compañero de batalla</wi>,
 <wi type="G" value="2532,10,">y</wi>
-<wi type="G" value="1577,15,">a la iglesia</wi>
-<wi type="G" value="2596,12,"><wi type="G" value="3588,11,"/>en</wi>
+<wi type="G" value="3588,11,">a la</wi>
+<wi type="G" value="1577,15,">iglesia</wi>
+<wi type="G" value="2596,12,">en</wi>
 <wi type="G" value="4675,14,">tu</wi>
 <wi type="G" value="3624,13,">casa</wi>:
 </t>
