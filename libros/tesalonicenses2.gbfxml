@@ -544,8 +544,8 @@ revealed in his own season.
 <wi type="G" value="846,9,">él</wi>
 <wi type="G" value="601,8,"><wi type="G" value="3588,7,"/>sea revelado</wi>
 <wi type="G" value="1722,10,">en</wi>
-<wi type="G" value="1438,12,"><wi type="G" value="3588,11,"/>su</wi>
-<wi type="G" value="2540,13,">tiempo</wi>.
+<wi type="G" value="1438,12,">su</wi>
+<wi type="G" value="2540,13,"><wi type="G" value="3588,11,"/>tiempo</wi>.
 </t>
 </sv>
 
@@ -1139,8 +1139,8 @@ bread.
 <wi type="G" value="2271,15,">silencio</wi>
 <wi type="G" value="2038,16,">trabajen</wi> y
 <wi type="G" value="2068,20,">coman</wi>
-<wi type="G" value="1438,18,"><wi type="G" value="3588,17,"/>su propio</wi>
-<wi type="G" value="740,19,">pan</wi>.
+<wi type="G" value="1438,18,">su propio</wi>
+<wi type="G" value="740,19,"><wi type="G" value="3588,17,"/>pan</wi>.
 </t>
 </sv>
 </cm>

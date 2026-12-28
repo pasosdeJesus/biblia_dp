@@ -2902,9 +2902,10 @@ through Abraham even Levi, who receives tithes, has paid tithes,
 <wi type="G" value="1223,5,">mediante</wi>
 <wi type="G" value="11,6,">Abraham</wi>
 <wi type="G" value="2532,7,">incluso</wi>
-<wi type="G" value="3017,8,">Levi</wi>, que
+<wi type="G" value="3017,8,">Levi</wi>,
+<wi type="G" value="3588,9,">que</wi>
 <wi type="G" value="2983,11,">recibe</wi>
-<wi type="G" value="1181,10,"><wi type="G" value="3588,9,"/>diezmos</wi>,
+<wi type="G" value="1181,10,">diezmos</wi>,
 <wi type="G" value="1183,12,">ha pagado diezmos</wi>, 
 </t>
 </sv>
@@ -3108,8 +3109,8 @@ weakness and uselessness
 <wi type="G" value="1785,6,">del mandamiento</wi>
 <wi type="G" value="4254,5,">existente</wi>
 <wi type="G" value="1223,7,">por</wi>
-<wi type="G" value="846,9,"><wi type="G" value="3588,8,"/>su</wi>
-<wi type="G" value="772,10,">débilidad</wi>
+<wi type="G" value="846,9,">su</wi>
+<wi type="G" value="772,10,"><wi type="G" value="3588,8,"/>débilidad</wi>
 <wi type="G" value="2532,11,">e</wi>
 <wi type="G" value="512,12,">inutilidad</wi>
 </t>
@@ -4175,8 +4176,8 @@ Place, having obtained eternal redemption.
 <wi type="G" value="3448,6,">becerros</wi>,
 <wi type="G" value="1161,8,">sino</wi>
 <wi type="G" value="1223,7,">por</wi>
-<wi type="G" value="2398,10,"><wi type="G" value="3588,9,"/>su propia</wi>
-<wi type="G" value="129,11,">sangre</wi>,
+<wi type="G" value="2398,10,">su propia</wi>
+<wi type="G" value="129,11,"><wi type="G" value="3588,9,"/>sangre</wi>,
 <wi type="G" value="1525,12,">entrando</wi>
 <wi type="G" value="2178,13,">una sola vez</wi>
 <wi type="G" value="1519,14,">en</wi>
@@ -4662,8 +4663,8 @@ once cleansed, would have had no more consciousness of sins?
 <wi type="G" value="530,15,">una vez</wi>
 <wi type="G" value="2508,16,">limpios</wi>,
 <wi type="G" value="2089,10,">ya</wi>
-<wi type="G" value="3367,8,"><wi type="G" value="3588,7,"/>no</wi>
-<wi type="G" value="2192,9,">tendrían</wi>
+<wi type="G" value="3367,8,">no</wi>
+<wi type="G" value="2192,9,"><wi type="G" value="3588,7,"/>tendrían</wi>
 <wi type="G" value="4893,11,">conciencia</wi>
 <wi type="G" value="3588,13,">del</wi>
 <wi type="G" value="266,12,">pecado</wi>?
@@ -7560,8 +7561,8 @@ people through his own blood, suffered outside of the gate.
 <wi type="G" value="3588,10,">la</wi>
 <wi type="G" value="2992,11,">gente</wi>
 <wi type="G" value="1223,6,">mediante</wi>
-<wi type="G" value="2398,8,"><wi type="G" value="3588,7,"/>su</wi>
-<wi type="G" value="129,9,">sangre</wi>,
+<wi type="G" value="2398,8,">su</wi>
+<wi type="G" value="129,9,"><wi type="G" value="3588,7,"/>sangre</wi>,
 <wi type="G" value="3958,15,">sufrió</wi>
 <wi type="G" value="1854,12,">fuera de</wi>
 <wi type="G" value="3588,13,">la</wi>

@@ -3333,8 +3333,8 @@ husband.
 <wi type="G" value="4202,4,">inmoralidades sexuales</wi>,
 <wi type="G" value="1538,5,">que cada hombre</wi>
 <wi type="G" value="2192,9,">tenga</wi>
-<wi type="G" value="1438,7,"><wi type="G" value="3588,6,"/>su propia</wi>
-<wi type="G" value="1135,8,">esposa</wi>,
+<wi type="G" value="1438,7,">su propia</wi>
+<wi type="G" value="1135,8,"><wi type="G" value="3588,6,"/>esposa</wi>,
 <wi type="G" value="2532,10,">y</wi>
 <wi type="G" value="1538,11,">que cada mujer</wi>
 <wi type="G" value="2192,15,">tenga</wi>
@@ -6136,8 +6136,8 @@ that they may be saved.
 <wi type="G" value="3956,4,">en todo</wi>,
 <wi type="G" value="3361,6,">no</wi>
 <wi type="G" value="2212,7,">buscando</wi>
-<wi type="G" value="1683,9,"><wi type="G" value="3588,8,"/>mi propia</wi>
-<wi type="G" value="4851,10,">ganancia</wi>,
+<wi type="G" value="1683,9,">mi propia</wi>
+<wi type="G" value="4851,10,"><wi type="G" value="3588,8,"/>ganancia</wi>,
 <wi type="G" value="235,11,">sino</wi>
 <wi type="G" value="3588,12,">la de</wi>
 <wi type="G" value="4183,14,"><wi type="G" value="3588,13,"/>muchos</wi>,
@@ -6623,8 +6623,8 @@ first. One is hungry, and another is drunken.
 <wi type="G" value="5315,9,"><wi type="G" value="3588,8,"/>comer</wi>
 <wi type="G" value="1538,1,">cada uno</wi>
 <wi type="G" value="4301,6,">toma</wi>
-<wi type="G" value="2398,4,"><wi type="G" value="3588,3,"/>su propia</wi>
-<wi type="G" value="1173,5,">cena</wi>.
+<wi type="G" value="2398,4,">su propia</wi>
+<wi type="G" value="1173,5,"><wi type="G" value="3588,3,"/>cena</wi>.
 <wi type="G" value="2532,10,">Y</wi>
 <wi type="G" value="3739,11,">uno</wi>
 <wi type="G" value="3303,12,"/><wi type="G" value="3983,13,">tiene hambre</wi>
@@ -10487,8 +10487,8 @@ appropriate for me to go also, they will go with me.
 <wi type="G" value="1437,1,">si</wi>
 <wi type="G" value="5600,3,">es</wi>
 <wi type="G" value="514,4,">apropiado</wi> que
-<wi type="G" value="4198,7,">yo vaya</wi>
-<wi type="G" value="2504,6,"><wi type="G" value="3588,5,"/>también</wi>,
+<wi type="G" value="4198,7,"><wi type="G" value="3588,5,"/>yo vaya</wi>
+<wi type="G" value="2504,6,">también</wi>,
 <wi type="G" value="4198,10,">ellos irán</wi>
 <wi type="G" value="4862,8,"><wi type="G" value="1698,9,">conmigo</wi></wi>.
 </t>

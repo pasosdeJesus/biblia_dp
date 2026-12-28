@@ -2064,8 +2064,8 @@ didn´t trust himself to them, because he knew everyone,
 <wi type="G" value="4100,6,">confiaba</wi>
 <wi type="G" value="846,8,">de ellos</wi>,
 <wi type="G" value="1223,9,">porque</wi>
-<wi type="G" value="846,11,"><wi type="G" value="3588,10,"/>Él</wi> los
-<wi type="G" value="1097,12,">conocía</wi>
+<wi type="G" value="846,11,">Él</wi> los
+<wi type="G" value="1097,12,"><wi type="G" value="3588,10,"/>conocía</wi>
 <wi type="G" value="3956,13,">a todos</wi> 
 </t>
 </sv>
@@ -3947,9 +3947,9 @@ In the meanwhile, the disciples urged him, saying, «Rabbi, eat.»
 <sv id="Juan-4-32">
 But he said to them,
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
+<wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="846,4,">les</wi>
-<wi type="G" value="2036,3,">dijo</wi>, 
+<wi type="G" value="2036,3,"><wi type="G" value="3588,1,"/>dijo</wi>, 
 </t>
 <fr>«I have food to eat that you don´t know
 about.»
@@ -5872,8 +5872,8 @@ you believe my words?»
 <wi type="G" value="1487,1,">si</wi>
 <wi type="G" value="3756,6,">no</wi>
 <wi type="G" value="4100,7,">creen</wi>
-<wi type="G" value="1565,4,"><wi type="G" value="3588,3,"/>sus</wi>
-<wi type="G" value="1121,5,">escritos</wi>,
+<wi type="G" value="1565,4,">sus</wi>
+<wi type="G" value="1121,5,"><wi type="G" value="3588,3,"/>escritos</wi>,
 ¿<wi type="G" value="4459,8,">Cómo</wi>
 <wi type="G" value="4100,12,">creerán</wi>
 <wi type="G" value="1699,10,"><wi type="G" value="3588,9,"/>mis</wi>
@@ -6368,9 +6368,9 @@ and they were afraid.
 <sv id="Juan-6-20">
 But he said to them,
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
+<wi type="G" value="1161,2,">Pero</wi>
 <wi type="G" value="846,4,">les</wi>
-<wi type="G" value="3004,3,">dijo</wi>, 
+<wi type="G" value="3004,3,"><wi type="G" value="3588,1,"/>dijo</wi>, 
 </t>
 <fr>«I AM. Don´t be afraid.»
 <t xml:lang="es">
@@ -11278,9 +11278,9 @@ He said to them, «He put mud on my eyes, I washed, and I see.»
 <wi type="G" value="5330,7,">fariseos</wi>
 <wi type="G" value="4459,8,">como</wi>
 <wi type="G" value="308,9,">había recibido la vista</wi>.
-<wi type="G" value="1161,11,"><wi type="G" value="3588,10,"/>Y</wi>
+<wi type="G" value="1161,11,">Y</wi>
 <wi type="G" value="846,13,">les</wi>
-<wi type="G" value="2036,12,">dijo</wi>,
+<wi type="G" value="2036,12,"><wi type="G" value="3588,10,"/>dijo</wi>,
 «<wi type="G" value="2007,15,">Él puso</wi>
 <wi type="G" value="4081,14,">barro</wi>
 <wi type="G" value="1909,16,">en</wi>
@@ -21970,8 +21970,8 @@ He said to the Jews, «Behold, your King!»
 <sv id="Juan-19-15">
 They cried out, «Away with him! Away with him! Crucify him!»
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="2905,3,">gritaron</wi>,
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="2905,3,"><wi type="G" value="3588,1,"/>gritaron</wi>,
 «¡<wi type="G" value="142,4,">Lejos</wi>!,
 ¡<wi type="G" value="142,5,">Lejos</wi>!
 ¡<wi type="G" value="4717,6,"><wi type="G" value="846,7,">Crucifícalo</wi></wi>¡» 

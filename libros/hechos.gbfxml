@@ -3593,8 +3593,8 @@ Peter answered her, «Tell me whether you
 <wi type="G" value="5118,9,">por tanto</wi>.» </t>
 <cl/>
 She said, «Yes, for so much.»
-<t xml:lang="es"><wi type="G" value="1161,14,"><wi type="G" value="3588,13,"/>Y</wi>
-ella <wi type="G" value="2036,15,">dijo</wi>,
+<t xml:lang="es"><wi type="G" value="1161,14,">Y</wi>
+<wi type="G" value="3588,13,">ella</wi> <wi type="G" value="2036,15,">dijo</wi>,
 «<wi type="G" value="3483,16,">Si</wi>
 <wi type="G" value="5118,17,">por tanto</wi>.» </t>
 </sv></cm>
@@ -16659,9 +16659,9 @@ los <wi type="G" value="5207,4,">hijos</wi>
 <wi type="G" value="2453,6,">de un judío</wi>
 <wi type="G" value="4630,5,">Esceva</wi>,
 <wi type="G" value="749,7,">sumo sacerdote</wi>,
-que
+<wi type="G" value="3588,9,">que</wi>
 <wi type="G" value="4160,11,">hicieron</wi>
-<wi type="G" value="5124,10,"><wi type="G" value="3588,9,"/>esto</wi>. </t>
+<wi type="G" value="5124,10,">esto</wi>. </t>
 
 </sv></cm><cm>
 
@@ -17986,8 +17986,8 @@ en <citebib id="NU"/> ni <citebib id="SE"/>.</t>
 <wi type="G" value="3739,22,">la cual</wi>
 <wi type="G" value="4046,23,">Él compró</wi>
 <wi type="G" value="1223,24,">con</wi>
-<wi type="G" value="2398,26,"><wi type="G" value="3588,25,"/>su propia</wi>
-<wi type="G" value="129,27,">sangre</wi>. </t>
+<wi type="G" value="2398,26,">su propia</wi>
+<wi type="G" value="129,27,"><wi type="G" value="3588,25,"/>sangre</wi>. </t>
 </sv>
 
 <sv id="Hechos-20-29">
@@ -23720,8 +23720,8 @@ heads.»
 <wi type="G" value="5124,6,">esto</wi>
 <wi type="G" value="5225,12,">es</wi>
 <wi type="G" value="4314,8,">por</wi>
-<wi type="G" value="5212,10,"><wi type="G" value="3588,9,"/>su propia</wi> </t>
-<rb xml:lang="es"><wi type="G" value="4991,11,">salud</wi><rf>
+<wi type="G" value="5212,10,">su propia</wi> </t>
+<rb xml:lang="es"><wi type="G" value="4991,11,"><wi type="G" value="3588,9,"/>salud</wi><rf>
 <citebib id="WEB"/> dice `seguridad,´ el termino `salud´ es tomado de <citebib id="SE"/>, <citebib id="Gideons"/> dice
 `recuperación.´
 </rf></rb>

@@ -31,5 +31,11 @@
   "filipenses|2:19|14": "Artículo vacío en sintagma sobre ustedes (R3): el español no traduce el artículo.",
   "hechos|14:15|37": "Artículo sustantivador del sintagma preposicional τὰ ἐν αὐτοῖς (R3): el español no traduce el artículo.",
   "corintios2|13:2|22": "Artículo de la locución adverbial εἰς τὸ πάλιν «otra vez» (R3): el español no traduce el artículo.",
-  "hechos|18:6|22": "Artículo vacío en locución desde ahora (R3): el español no traduce el artículo."
+  "hechos|18:6|22": "Artículo vacío en locución desde ahora (R3): el español no traduce el artículo.",
+  "mateo|21:11|10": "Artículo sustantivador del sintagma preposicional ὁ ἀπὸ Ναζαρέτ «el de Nazaret» (R3): el español omite el artículo.",
+  "marcos|9:23|6": "Artículo sustantivador de la cláusula condicional τὸ εἰ δύνῃ (R3): el español no traduce el artículo.",
+  "lucas|22:15|8": "Artículo τό con πάσχα (ARAM indeclinable) en «esta cena de pascua» (R5): la morfología Robinson lo etiqueta ARAM.",
+  "juan|21:2|12": "Artículo sustantivador del sintagma preposicional ὁ ἀπὸ Κανὰ «el de Caná» (R3): el español omite el artículo.",
+  "hechos|24:22|21": "Artículo sustantivador del sintagma preposicional τὸ καθ’ ὑμᾶς «tu caso» (R3): el español no separa el artículo.",
+  "romanos|15:31|14": "Artículo sustantivador del sintagma preposicional ἡ εἰς Ἰερουσαλήμ «mi servicio para Jerusalén» (R3): el español omite el artículo."
 }
