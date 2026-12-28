@@ -6610,10 +6610,10 @@ Lo <wi type="G" value="4280,1,">dije antes</wi>
 <wi type="G" value="3754,18,">que</wi>
 <wi type="G" value="1437,19,">si</wi>
 <wi type="G" value="2064,20,">voy</wi>
-<wi type="G" value="3825,23,">otra vez</wi>,
+<wi type="G" value="3825,23,"><wi type="G" value="3588,22,"/>otra vez</wi>,
 <wi type="G" value="1519,21,"/><wi type="G" value="3756,24,">no</wi> 
 </t>
-<rb xml:lang="es"><wi type="G" value="5339,25,"><wi type="G" value="3588,22,"/>seré indulgente</wi><rf>
+<rb xml:lang="es"><wi type="G" value="5339,25,">seré indulgente</wi><rf>
 <citebib id="WEB"/> dice `no me guardaré´ <citebib id="RVG2012"/> dice `no perdonaré.´ Según <citebib id="Thayer-BLB"/> la palabra
 griega `φεισομαι´ se traduce como abstenerse o tratar con indulgencia.
 </rf>

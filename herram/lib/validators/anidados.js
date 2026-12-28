@@ -49,6 +49,9 @@ import {
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const LIBROS = process.env.VERIFICA_LIBROS || path.join(__dirname, '..', '..', '..', 'libros')
+const ACEPTADOS_PATH = path.join(__dirname, '..', '..', 'data', 'anidados-aceptados.json')
+let ACEPTADOS = {}
+try { ACEPTADOS = JSON.parse(fs.readFileSync(ACEPTADOS_PATH, 'utf8')) } catch {}
 
 const NT_BOOKS = [
   'mateo', 'marcos', 'lucas', 'juan', 'hechos', 'romanos',
@@ -594,6 +597,7 @@ function revisarLibro(libro, filtroVers) {
       const ma = { ...maRaw, morph: morphConExcepcion(cap, p.ver, `G3588-${p.artPos}`, maRaw.morph) }
       const mo = { ...moRaw, morph: morphConExcepcion(cap, p.ver, `G${p.outerStrong}-${p.outerPos}`, moRaw.morph) }
       if (!permiteArticulo(analizaMorf(ma.morph), analizaMorf(mo.morph))) {
+        if (ACEPTADOS[`${libro}|${p.ref}|${p.artPos}`]) continue
         hallazgos.push({ ref: p.ref, tipo: 'articulo-morfologia', detalle: `G3588,${p.artPos} (${ma.morph}) anidado en G${p.outerStrong},${p.outerPos} (${mo.morph}) «${p.texto.replace(/\s+/g, ' ').slice(0, 30)}»` })
       }
     }

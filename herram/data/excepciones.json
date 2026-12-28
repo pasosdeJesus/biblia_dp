@@ -288,6 +288,19 @@
         "reason": "Fidelidad al TR. SpaTDP incluye un \"καὶ\" (G2532) en la posición 10 que la base KJV2003 omite, causando un desfase posicional."
       }
     },
+    "13": {
+      "50": {
+        "morphology": [
+          {
+            "strong": "G2158-10",
+            "kjv2003": "A-APM",
+            "tr": "A-APF",
+            "reason": "KJV2003 etiqueta εὐσχήμονας (G2158, posición 10) como A-APM; el TR de Robinson (ref/tr_parsed/hechos.UTR) da A-APF, en concordancia con el artículo τάς (G3588,9 T-APF) y con γυναῖκας «mujeres» (N-APF)."
+          }
+        ],
+        "reason": "Diferencia de morfología en G2158-10: KJV2003 A-APM frente al TR A-APF."
+      }
+    },
     "15": {
       "32": {
         "missingInSpatdp": [
@@ -392,6 +405,19 @@
         ],
         "reason": "Diferencia de morfología en G5212-7: KJV2003 S-2DPM frente al TR S-2PDSM."
       }
+    },
+    "18": {
+      "36": {
+        "morphology": [
+          {
+            "strong": "G1698-28",
+            "kjv2003": "P-1DS",
+            "tr": "S-1SNPM",
+            "reason": "KJV2003 etiqueta ἐμοί (G1698, posición 28) como P-1DS; el TR de Robinson (ref/tr_parsed/juan.UTR, G1699) da S-1SNPM, en concordancia con el artículo οἱ (G3588,27 T-NPM) en «mis siervos»."
+          }
+        ],
+        "reason": "Diferencia de morfología en G1698-28: KJV2003 P-1DS frente al TR S-1SNPM."
+      }
     }
   },
   "romanos": {
@@ -451,6 +477,17 @@
       }
     },
     "15": {
+      "23": {
+        "morphology": [
+          {
+            "strong": "G2398-5",
+            "kjv2003": "A-DSM",
+            "tr": "A-DSN",
+            "reason": "KJV2003 etiqueta ἰδίῳ (G2398, posición 5) como A-DSM; el TR de Robinson (ref/tr_parsed/corintios1.UTR) da A-DSN, en concordancia con el artículo τῷ (G3588,4 T-DSN) y con τάγματι «orden» (N-DSN)."
+          }
+        ],
+        "reason": "Diferencia de morfología en G2398-5: KJV2003 A-DSM frente al TR A-DSN."
+      },
       "35": {
         "missingKjv2003": [
           "G3498-7"

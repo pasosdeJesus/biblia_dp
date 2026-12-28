@@ -62,7 +62,7 @@ export function esParticipio(morph) {
 }
 
 // P4: ¿puede el artículo G3588 anidarse en el destino según la morfología?
-// N/A/R/S/D por concordancia de caso/número/género; verbo participio o infinitivo,
+// N/A/R/S/D/I por concordancia de caso/número/género; verbo participio o infinitivo,
 // o nominativo en verbo finito concordante en número (R3 sujeto implícito);
 // pronombre personal compatible. Sin morfología no se afirma que se pueda.
 export function permiteArticulo(ca, co) {
@@ -78,7 +78,7 @@ export function permiteArticulo(ca, co) {
     return !!(ca.caso && co.caso && ca.caso === co.caso && ca.num === co.num &&
       (!co.gen || !ca.gen || co.gen === ca.gen))
   }
-  if (['N', 'A', 'R', 'S', 'D'].includes(co.pos)) {
+  if (['N', 'A', 'R', 'S', 'D', 'I'].includes(co.pos)) {
     if (co.numeral || co.indecl) return true
     if (co.caso && ca.caso && co.caso !== ca.caso) return false
     if (co.num && ca.num && co.num !== ca.num) return false

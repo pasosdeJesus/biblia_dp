@@ -8531,8 +8531,7 @@ explicado</wi> </wi>
 <sv id="Hechos-10-9">
 Now on the next day as they were on their journey, and got close to the
 city, Peter went up on the housetop to pray at about noon.
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Al</wi>
-<wi type="G" value="1887,3,">día siguiente</wi>
+<t xml:lang="es"><wi type="G" value="3588,1,">Al</wi> <wi type="G" value="1161,2,"/> <wi type="G" value="1887,3,">día siguiente</wi>
 <wi type="G" value="1565,5,">mientras</wi>
 <wi type="G" value="3596,4,">iban de camino</wi>,
 <wi type="G" value="2532,6,">y</wi>
@@ -8922,8 +8921,8 @@ y los <wi type="G" value="3579,4,">hospedó</wi>.
 On the next
 day they entered into Caesarea. Cornelius was waiting for them, having called
 together his relatives and his near friends.
-<t xml:lang="es"><wi type="G" value="2532,1,"/><wi type="G" value="1887,3,">Al día siguiente</wi>
-<wi type="G" value="1525,4,"><wi type="G" value="3588,2,"/>entraron</wi>
+<t xml:lang="es"><wi type="G" value="2532,1,"/><wi type="G" value="3588,2,">Al</wi> <wi type="G" value="1887,3,">día siguiente</wi>
+<wi type="G" value="1525,4,">entraron</wi>
 <wi type="G" value="1519,5,">a</wi>
 <wi type="G" value="2542,7,"><wi type="G" value="3588,6,"/>Cesarea</wi>.
 <wi type="G" value="3588,8,"/> <wi type="G" value="1161,9,"/><wi type="G" value="2883,10,">Cornelio</wi>
@@ -19897,8 +19896,7 @@ But on the next day, desiring to know the
 truth about why he was accused by the Jews, he freed him from the bonds, and
 commanded the chief priests and all the council to come together, and brought
 Paul down and set him before them.
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="1887,3,">al día siguiente</wi>,
+<t xml:lang="es"><wi type="G" value="1161,2,">Pero</wi> <wi type="G" value="3588,1,">al</wi> <wi type="G" value="1887,3,">día siguiente</wi>,
 <wi type="G" value="1014,4,">deseando</wi>
 <wi type="G" value="1097,5,">saber</wi>
 <wi type="G" value="3588,6,">la</wi>
@@ -20691,8 +20689,7 @@ y lo <wi type="G" value="71,12,">llevaron</wi>
 <sv id="Hechos-23-32">
 But on the next day they left the horsemen to
 go with him, and returned to the barracks.
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="1887,3,">al día siguiente</wi>
+<t xml:lang="es"><wi type="G" value="1161,2,">Y</wi> <wi type="G" value="3588,1,">al</wi> <wi type="G" value="1887,3,">día siguiente</wi>
 <wi type="G" value="1439,4,">dejaron</wi> que
 <wi type="G" value="3588,5,">los</wi>
 <wi type="G" value="2460,6,">hombres a caballo</wi>
