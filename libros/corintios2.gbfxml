@@ -3752,8 +3752,8 @@ saints.
 <wi type="G" value="3588,9,">la</wi>
 <wi type="G" value="2842,10,">fraternidad</wi> con
 <wi type="G" value="3588,11,">el</wi>
-<wi type="G" value="1248,12,">servicio</wi>
-<wi type="G" value="1519,14,"><wi type="G" value="3588,13,"/>de</wi>
+<wi type="G" value="1248,12,"><wi type="G" value="3588,13,"/>servicio</wi>
+<wi type="G" value="1519,14,">de</wi>
 <wi type="G" value="3588,15,">los</wi>
 <wi type="G" value="40,16,">santos</wi>.
 </t>

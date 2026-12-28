@@ -16108,10 +16108,10 @@ Man also confess before the angels of God;
 but he who denies me in the
 presence of men will be denied in the presence of the angels of God.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>pero</wi>
-<wi type="G" value="720,3,">quien</wi>
+<wi type="G" value="1161,2,">pero</wi>
+<wi type="G" value="3588,1,">quien</wi>
 <wi type="G" value="3165,4,">me</wi>
-<wi type="GC" value="3">niegue</wi>
+<wi type="G" value="720,3,">niegue</wi>
 <wi type="G" value="1799,5,">ante</wi>
 <wi type="G" value="3588,6,">los</wi>
 <wi type="G" value="444,7,">hombres</wi>
@@ -27321,9 +27321,10 @@ do this thing.
 <wi type="G" value="1537,11,">de</wi>
 <wi type="G" value="846,12,">ellos</wi>
 <wi type="G" value="687,9,"/><wi type="G" value="1498,10,">era</wi>
-<wi type="G" value="3195,15,">quien</wi>
+<wi type="G" value="3588,13,">quien</wi>
+<wi type="G" value="3195,15,"/>
 <wi type="G" value="4238,16,">haría</wi>
-<wi type="G" value="5124,14,"><wi type="G" value="3588,13,"/>esto</wi>. 
+<wi type="G" value="5124,14,">esto</wi>. 
 </t>
 
 </sv>

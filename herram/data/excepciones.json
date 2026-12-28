@@ -127,6 +127,17 @@
           "G2316-24"
         ],
         "reason": "SpaTDP es fiel al TR. KJV2003 agrega \"ἐκ σοῦ\" (de ti)."
+      },
+      "50": {
+        "morphology": [
+          {
+            "strong": "G1656-3",
+            "kjv2003": "N-NSM",
+            "tr": "N-NSN",
+            "reason": "KJV2003 etiqueta ἔλεος (G1656, posición 3) como N-NSM; el TR de Robinson (ref/tr_parsed/lucas.UTR) da N-NSN, en concordancia con el artículo τό (G3588,2 T-NSN) en «su misericordia»."
+          }
+        ],
+        "reason": "Diferencia de morfología en G1656-3: KJV2003 N-NSM frente al TR N-NSN."
       }
     },
     "2": {
