@@ -2981,7 +2981,7 @@ which was done.
 <wi type="G" value="630,4,">dejaron ir</wi>,
 <wi type="G" value="3367,6,">sin</wi>
 <wi type="G" value="2147,7,">encontrar</wi>
-<wi type="G" value="4459,9,"><wi type="G" value="3588,8,"/>como</wi>
+<wi type="G" value="4459,9,"><wi type="G" value="3588,8,"/>cómo</wi>
 <wi type="G" value="2849,10,">
 <wi type="G" value="846,11,">castigarlos</wi></wi>
 <wi type="G" value="3588,13,">a</wi>
@@ -4828,8 +4828,9 @@ The high priest said, «Are these things so?»
 <sv id="Hechos-7-2">
 He said, «Brothers and fathers, listen. The God of glory appeared to our
 father Abraham, when he was in Mesopotamia, before he lived in Haran,
-<t xml:lang="es"><wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="5346,3,">él dijo</wi>,
+<t xml:lang="es"><wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">él</wi>
+<wi type="G" value="5346,3,">dijo</wi>,
 «<wi type="G" value="435,4,">Hombres</wi>
 <wi type="G" value="80,5,">hermanos</wi>
 <wi type="G" value="2532,6,">y</wi>
@@ -6521,12 +6522,12 @@ because for a long time he had amazed them with his sorceries.
 <t xml:lang="es"><wi type="G" value="1161,2,">Y</wi> ellos
 <wi type="G" value="846,3,">lo</wi>
 <wi type="G" value="4337,1,">escuchaban</wi>
-<wi type="G" value="1223,4,">porque</wi>
-<wi type="G" value="2425,6,"><wi type="G" value="3588,5,"/>por largo</wi>
+<wi type="G" value="1223,4,">porque</wi> hacía
+<wi type="G" value="2425,6,">mucho</wi>
 <wi type="G" value="5550,7,">tiempo</wi>
 <wi type="G" value="846,11,">los</wi>
-<wi type="G" value="1839,10,">había sorprendido</wi>
-<wi type="G" value="3095,9,"><wi type="G" value="3588,8,"/>con brujería</wi>. </t>
+<wi type="G" value="1839,10,"><wi type="G" value="3588,5,"/>había asombrado</wi>
+<wi type="G" value="3095,9,"><wi type="G" value="3588,8,"/>con sus brujerías</wi>. </t>
 </sv>
 
 <sv id="Hechos-8-12">
@@ -7975,8 +7976,9 @@ Helenistas eran Hebreos que empleaban la lengua y cultura Griegas.</t>
 </rf>
 </rb>
  but they were seeking to kill him.
-<t xml:lang="es"> <wi type="G" value="1161,17,"><wi type="G" value="3588,16,"/>pero</wi>
-<wi type="G" value="2021,18,">ellos buscaron</wi>
+<t xml:lang="es"> <wi type="G" value="1161,17,">pero</wi>
+<wi type="G" value="3588,16,">ellos</wi>
+<wi type="G" value="2021,18,">buscaron</wi>
 <wi type="G" value="337,20,"><wi type="G" value="846,19,">matarlo</wi></wi>. </t>
 </sv>
 
@@ -23951,7 +23953,7 @@ So it happened that they all escaped safely to the land.
 <wi type="G" value="3779,17,">así</wi>
 <wi type="G" value="1096,18,">ocurrió</wi> que
 <wi type="G" value="3956,19,">todos</wi>
-<wi type="G" value="1295,20,">escaparon con salud</wi>
+<wi type="G" value="1295,20,">llegaron a salvo</wi>
 <wi type="G" value="1909,21,">a</wi>
 <wi type="G" value="1093,23,"><wi type="G" value="3588,22,"/>tierra</wi>. </t>
 <cl/>

@@ -991,10 +991,10 @@ Jesus turned, and saw them following, and said to them,
 They said to him, «Rabbi» (which is to say, being interpreted, Teacher),
 «where are you staying?»
 <t xml:lang="es">
-<wi type="G" value="1161,14,"><wi type="G" value="3588,13,"/>Y</wi>
-<wi type="G" value="2036,15,">ellos</wi>
+<wi type="G" value="1161,14,">Y</wi>
+<wi type="G" value="3588,13,">ellos</wi>
 <wi type="G" value="846,16,">le</wi>
-<wi type="GC" value="15">dijeron</wi>,
+<wi type="G" value="2036,15,">dijeron</wi>,
 «<wi type="G" value="4461,17,">Rabí</wi>» (
 </t>
 <rb xml:lang="es"><wi type="G" value="3739,18,">que</wi>
@@ -20566,8 +20566,9 @@ Again therefore he asked them,
 <cl/>
 They said, «Jesus of Nazareth.»
 <t xml:lang="es">
-<wi type="G" value="1161,8,"><wi type="G" value="3588,7,"/>Y</wi>
-<wi type="G" value="2036,9,">ellos dijeron</wi>,
+<wi type="G" value="1161,8,">Y</wi>
+<wi type="G" value="3588,7,">ellos</wi>
+<wi type="G" value="2036,9,">dijeron</wi>,
 «<wi type="G" value="2424,10,">Jesús</wi>
 <wi type="G" value="3588,11,">de</wi>
 <wi type="G" value="3480,12,">Nazaret</wi>.» 
@@ -23879,10 +23880,10 @@ They answered him, «No.»
 <sv id="Juan-21-6">
 He said to them,
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="2036,3,">Él</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">Él</wi>
 <wi type="G" value="846,4,">les</wi>
-<wi type="GC" value="3">dijo</wi>, 
+<wi type="G" value="2036,3,">dijo</wi>, 
 </t>
 <fr>«Cast the net on the right side of the boat, and
 you will find some.»

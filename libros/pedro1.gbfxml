@@ -1243,10 +1243,10 @@ Let
 your beauty be not just the outward adorning of braiding the hair, and of
 wearing jewels of gold, or of putting on fine clothing;
 <t xml:lang="es"><wi type="G" value="3739,1,">Que su</wi>
-<wi type="G" value="2889,14,">adorno</wi>
+<wi type="G" value="2889,14,"><wi type="G" value="3588,4,"/>adorno</wi>
 <wi type="G" value="3756,3,">no</wi>
 <wi type="G" value="2077,2,">sea</wi>
-<wi type="G" value="1855,5,"><wi type="G" value="3588,4,"/>exterior</wi>
+<wi type="G" value="1855,5,">exterior</wi>
 <wi type="G" value="1708,6,">de trenzas</wi>
 en
 <wi type="G" value="2359,7,">el cabello</wi>,
@@ -1756,8 +1756,8 @@ that you
 no longer should live the rest of your
 time in the flesh for the lusts of men, but for the will of God.
 <t xml:lang="es"><wi type="G" value="1519,1,">para que</wi>
-<wi type="G" value="3371,3,"><wi type="G" value="3588,2,"/>ya no</wi>
-<wi type="G" value="980,13,">viva</wi>
+<wi type="G" value="3371,3,">ya no</wi>
+<wi type="G" value="980,13,"><wi type="G" value="3588,2,"/>viva</wi>
 <wi type="G" value="3588,9,">el</wi>
 <wi type="G" value="1954,10,">resto</wi> de su
 <wi type="G" value="5550,14,">tiempo</wi>

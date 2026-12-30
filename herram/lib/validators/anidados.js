@@ -481,6 +481,37 @@ function revisarLibro(libro, filtroVers) {
   const pendientesPron = [] // R2: artículo vacío + pronombre personal (él/ella/ellos/ellas)
   const pendientesPrep = [] // {ref, cap, ver, artPos, sigStrong, sigPos, artTexto, sigTexto}
 
+  const capMorphCache = new Map()
+  const morphDeCap = (cap) => {
+    if (!capMorphCache.has(cap)) {
+      const osis = KJV2003_PATH_TEMPLATE
+        .replace('{book_kjv2003}', info.kjv2003)
+        .replace('{chapter_padded}', String(cap).padStart(2, '0'))
+      capMorphCache.set(cap, extractMorphFromOsisChapter(path.join(__dirname, '..', '..', '..', osis)))
+    }
+    return capMorphCache.get(cap)
+  }
+  const morphConExcepcion = (cap, ver, clave, morph) => {
+    const ex = getMorphException(libro, cap, ver, clave)
+    return ex && ex.kjv2003 === morph ? ex.tr : morph
+  }
+  // R3 sujeto implícito: artículo nominativo anidado en verbo finito concordante.
+  // Evita falsos positivos de articulo-absorbido cuando el texto empieza por un
+  // clítico («lo hizo», «lo negó»).
+  const esSujetoImplicito = (cap, ver, s, padre) => {
+    const o = valorPos(padre.getAttribute('value'))
+    if (!s || !o) return false
+    const mv = morphDeCap(cap).get(ver)
+    if (!mv) return false
+    const maRaw = mv.get(`G3588-${s.pos}`)
+    const moRaw = mv.get(`G${o.strong}-${o.pos}`)
+    if (!maRaw || !moRaw) return false
+    const maMorph = morphConExcepcion(cap, ver, `G3588-${s.pos}`, maRaw.morph)
+    const moMorph = morphConExcepcion(cap, ver, `G${o.strong}-${o.pos}`, moRaw.morph)
+    const co = analizaMorf(moMorph)
+    return /^T-N/.test(maMorph) && !!co && co.pos === 'V' && permiteArticulo(analizaMorf(maMorph), co)
+  }
+
   for (let i = 0; i < svs.length; i++) {
     const sv = svs[i]
     const id = sv.getAttribute('id') || ''
@@ -528,9 +559,13 @@ function revisarLibro(libro, filtroVers) {
               pendientesRel.push({ ref: capver, cap, ver, tipo: 'hermano', artPos: s.pos, outerStrong: o.strong, outerPos: o.pos, texto: texto(sig) })
             }
           } else if (sig && sig.nodeType === 3 && ART.test(sig.nodeValue.trim())) {
-            hallazgos.push({ ref: capver, tipo: 'articulo-absorbido', detalle: `G3588,${s ? s.pos : '?'} y «${sig.nodeValue.trim().slice(0, 30)}» (el artículo va en su propio <wi>)` })
+            if (!esSujetoImplicito(cap, ver, s, padre)) {
+              hallazgos.push({ ref: capver, tipo: 'articulo-absorbido', detalle: `G3588,${s ? s.pos : '?'} y «${sig.nodeValue.trim().slice(0, 30)}» (el artículo va en su propio <wi>)` })
+            }
           } else if (sig && esWi(sig) && ART.test(texto(sig))) {
-            hallazgos.push({ ref: capver, tipo: 'articulo-absorbido', detalle: `G3588,${s ? s.pos : '?'} antes de «${texto(sig).slice(0, 30)}» (el artículo va en su propio <wi>)` })
+            if (!esSujetoImplicito(cap, ver, s, padre)) {
+              hallazgos.push({ ref: capver, tipo: 'articulo-absorbido', detalle: `G3588,${s ? s.pos : '?'} antes de «${texto(sig).slice(0, 30)}» (el artículo va en su propio <wi>)` })
+            }
           }
         }
         // morfología: artículo anidado dentro de una palabra (R5), salvo R2
@@ -567,20 +602,6 @@ function revisarLibro(libro, filtroVers) {
   }
 
   // 3. Morfología de los artículos anidados y de la preposición separada
-  const capMorphCache = new Map()
-  const morphDeCap = (cap) => {
-    if (!capMorphCache.has(cap)) {
-      const osis = KJV2003_PATH_TEMPLATE
-        .replace('{book_kjv2003}', info.kjv2003)
-        .replace('{chapter_padded}', String(cap).padStart(2, '0'))
-      capMorphCache.set(cap, extractMorphFromOsisChapter(path.join(__dirname, '..', '..', '..', osis)))
-    }
-    return capMorphCache.get(cap)
-  }
-  const morphConExcepcion = (cap, ver, clave, morph) => {
-    const ex = getMorphException(libro, cap, ver, clave)
-    return ex && ex.kjv2003 === morph ? ex.tr : morph
-  }
   const porCap = new Map()
   for (const p of pendientesMorf) {
     if (!porCap.has(p.cap)) porCap.set(p.cap, [])

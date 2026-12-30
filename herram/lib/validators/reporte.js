@@ -191,6 +191,11 @@ function analizaLibro(libro, resumen) {
         const esArticulo3588 = dentroDeWi && padre.nodeType === 1 && es3588(padre)
         const spPadre = dentroDeWi && padre ? strongDe(padre) : null
         const padreInterrogativo = spPadre && spPadre.strong === '5101'
+        // R3 sujeto implícito: artículo nominativo en verbo finito concordante;
+        // el texto de la palabra puede empezar por clítico («lo hizo»).
+        const artMorph = morfo('3588', s.pos)
+        const padreMorph = spPadre ? morfo(spPadre.strong, spPadre.pos) : ''
+        const esSujetoImplicito = /^T-N/.test(artMorph) && /^V-/.test(padreMorph) && artMorph.slice(-2, -1) === padreMorph.slice(-1)
         if (!esArticulo3588 && !padreInterrogativo) {
           if (dentroDeWi && !padreInterrogativo && iniciaRelativo(textoPlano(padre))) {
             hallazgos.H.push({ ref, detalle: `G3588,${s.pos} con relativo «${textoPlano(padre).slice(0, 40)}» dentro de un <wi>; el relativo va en el <wi> de G3588 (R2)` })
@@ -200,7 +205,7 @@ function analizaLibro(libro, resumen) {
             hallazgos.H.push({ ref, detalle: `G3588,${s.pos} con «${prox.nodeValue.trim().slice(0, 40)}» traducido en el texto (el relativo va en el <wi> de G3588, R2)` })
             return
           }
-          if (prox && prox.nodeType === 3 && tieneLetras(prox.nodeValue) && ART.test(prox.nodeValue.trim())) {
+          if (prox && prox.nodeType === 3 && tieneLetras(prox.nodeValue) && ART.test(prox.nodeValue.trim()) && !esSujetoImplicito) {
             hallazgos.H.push({ ref, detalle: `G3588,${s.pos} con «${prox.nodeValue.trim().slice(0, 40)}» traducido en el texto${dentroDeWi ? ' dentro de un <wi>' : ''}` })
             return
           }
@@ -208,7 +213,7 @@ function analizaLibro(libro, resumen) {
             hallazgos.H.push({ ref, detalle: `G3588,${s.pos} antes de «${textoPlano(prox).slice(0, 40)}» (el relativo va en el <wi> de G3588, R2)` })
             return
           }
-          if (prox && esWi(prox) && tieneTexto(prox) && ART.test(textoPlano(prox))) {
+          if (prox && esWi(prox) && tieneTexto(prox) && ART.test(textoPlano(prox)) && !esSujetoImplicito) {
             hallazgos.H.push({ ref, detalle: `G3588,${s.pos} antes de «${textoPlano(prox).slice(0, 40)}» (el artículo traducido va en el <wi> de la palabra)` })
             return
           }

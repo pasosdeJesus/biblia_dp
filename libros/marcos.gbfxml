@@ -3313,10 +3313,11 @@ These are the ones by the road, where the word is sown; and when they
 have heard, immediately Satan comes, and takes away the word which has been
 sown in them.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"/><wi type="G" value="3778,1,">Estas que</wi>
-<wi type="G" value="1526,3,">están</wi>
-<wi type="G" value="3844,5,"><wi type="G" value="3588,4,"/>sobre</wi>
-<wi type="G" value="3588,6,">el</wi>
+<wi type="G" value="1161,2,"/><wi type="G" value="3778,1,">Estas</wi>
+<wi type="G" value="1526,3,">son</wi>
+<wi type="G" value="3588,4,">las</wi>
+<wi type="G" value="3844,5,">de junto</wi>
+<wi type="G" value="3588,6,">al</wi>
 <wi type="G" value="3598,7,">camino</wi>:
 <wi type="G" value="3699,8,">donde</wi>
 <wi type="G" value="3588,10,">la</wi>
@@ -8322,8 +8323,8 @@ Philippi. On the way he asked his disciples,
 <wi type="G" value="1519,9,">a</wi>
 <wi type="G" value="3588,10,">las</wi>
 <wi type="G" value="2968,11,">aldeas</wi>
-<wi type="G" value="2542,12,">de Cesarea</wi>
-<wi type="G" value="5376,14,"><wi type="G" value="3588,13,"/>Filipo</wi>.
+<wi type="G" value="2542,12,"><wi type="G" value="3588,13,"/>de Cesarea</wi>
+<wi type="G" value="5376,14,">de Filipo</wi>.
 <wi type="G" value="2532,15,"/><wi type="G" value="1722,16,">En</wi>
 <wi type="G" value="3588,17,">el</wi>
 <wi type="G" value="3598,18,">camino</wi>
@@ -10146,8 +10147,9 @@ He answered,
 They said, «Moses allowed a certificate of divorce to be written, and to
 divorce her.»
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="2036,3,">ellos dijeron</wi>,
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">ellos</wi>
+<wi type="G" value="2036,3,">dijeron</wi>,
 «<wi type="G" value="3475,4,">Moisés</wi>
 <wi type="G" value="2010,5,">permitió</wi>
 <wi type="G" value="1125,8,">escribir</wi>
@@ -11047,10 +11049,10 @@ James and John, the sons of Zebedee, came near to him, saying,
 <sv id="Marcos-10-36">
 He said to them,
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="2036,3,">Él</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">Él</wi>
 <wi type="G" value="846,4,">les</wi>
-<wi type="GC" value="3">dijo</wi>, 
+<wi type="G" value="2036,3,">dijo</wi>, 
 </t>
 <fr>«What do you  want me to do for you?»
 <t xml:lang="es">
@@ -11069,10 +11071,10 @@ He said to them,
 They said to him, «Grant to us that we may sit, one at your right hand,
 and one at your left hand, in your glory.»
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="2036,3,">ellos</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">ellos</wi>
 <wi type="G" value="846,4,">le</wi>
-<wi type="GC" value="3">contestaron</wi>,
+<wi type="G" value="2036,3,">contestaron</wi>,
 «<wi type="G" value="1325,5,"><wi type="G" value="2254,6,">Concédenos</wi></wi>
 <wi type="G" value="2443,7,">que</wi>
 <wi type="G" value="2523,17,">podamos sentarnos</wi>,
@@ -11134,10 +11136,10 @@ and to be baptized with the baptism that I am baptized with?»
 <sv id="Marcos-10-39">
 They said to him, «We are able.»
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="2036,3,">ellos</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">ellos</wi>
 <wi type="G" value="846,4,">le</wi>
-<wi type="GC" value="3">dijeron</wi>,
+<wi type="G" value="2036,3,">dijeron</wi>,
 «<wi type="G" value="1410,5,">Si podemos</wi>.» 
 </t>
 <cl/>
@@ -13163,12 +13165,13 @@ saying, `I am the God of Abraham, the God of Isaac, and the God of Jacob?´
 <wi type="G" value="3588,10,">el</wi>
 <wi type="G" value="976,11,">libro</wi>
 <wi type="G" value="3475,12,">de Moisés</wi>
-<wi type="G" value="5613,16,"><wi type="G" value="3588,14,"/>como</wi>
+<wi type="G" value="5613,16,">cómo</wi>
 <wi type="G" value="2316,20,"><wi type="G" value="3588,19,"/>Dios</wi>
 <wi type="G" value="846,18,">le</wi>
 <wi type="G" value="2036,17,">habló</wi>
 <wi type="G" value="1909,13,">en</wi>
-<wi type="G" value="942,15,">la zarza</wi>,
+<wi type="G" value="3588,14,">la</wi>
+<wi type="G" value="942,15,">zarza</wi>,
 <wi type="G" value="3004,21,">diciendo</wi>,
 `<wi type="G" value="1473,22,">Yo</wi> soy
 <wi type="G" value="3588,23,">el</wi>
@@ -15250,8 +15253,9 @@ who eats with me.»
 They began to be sorrowful, and to ask him one by one, «Surely not I?»
 And another said, «Surely not I?»
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="756,3,">ellos comenzaron</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">ellos</wi>
+<wi type="G" value="756,3,">comenzaron</wi>
 <wi type="G" value="3076,4,">a apenarse</wi>,
 <wi type="G" value="2532,5,">y</wi> 
 </t>
@@ -16304,8 +16308,9 @@ a
 But he stayed quiet, and answered nothing. Again the high priest asked him,
 «Are you the Christ, the Son of the Blessed?»
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="4623,3,">Él se mantuvo en silencio</wi>,
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">Él</wi>
+<wi type="G" value="4623,3,">se mantuvo en silencio</wi>,
 <wi type="G" value="2532,4,">y</wi>
 <wi type="G" value="3762,5,">nada</wi>
 <wi type="G" value="611,6,">contestaba</wi>.
@@ -16482,8 +16487,9 @@ said, «You were also with the Nazarene, Jesus!»
 But he denied it, saying, «I neither know, nor understand what you are
 saying.» He went out on the porch, and the rooster crowed.
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="720,3,">él lo negó</wi>,
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">él</wi>
+<wi type="G" value="720,3,">lo negó</wi>,
 <wi type="G" value="3004,4,">diciendo</wi>,
 «<wi type="G" value="3756,5,">No</wi>
 <wi type="G" value="1492,6,">conozco</wi>,
@@ -16565,8 +16571,9 @@ Galilean, and your speech shows it.»
 But he began to curse, and to swear, «I don´t know this man of whom
 you speak!»
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Pero</wi>
-<wi type="G" value="756,3,">él comenzó</wi>
+<wi type="G" value="1161,2,">Pero</wi>
+<wi type="G" value="3588,1,">él</wi>
+<wi type="G" value="756,3,">comenzó</wi>
 <wi type="G" value="332,4,">a maldecir</wi>,
 <wi type="G" value="2532,5,">y</wi>
 <wi type="G" value="3660,6,">a jurar</wi>,
@@ -17820,10 +17827,10 @@ He said to them, «Don´t be amazed. You seek
 Jesus, the Nazarene, who has been crucified. He has
 risen. He is not here. Behold, the place where they laid him!
 <t xml:lang="es">
-<wi type="G" value="1161,2,"><wi type="G" value="3588,1,"/>Y</wi>
-<wi type="G" value="3004,3,">Él</wi>
+<wi type="G" value="1161,2,">Y</wi>
+<wi type="G" value="3588,1,">Él</wi>
 <wi type="G" value="846,4,">les</wi>
-<wi type="GC" value="3">dijo</wi>,
+<wi type="G" value="3004,3,">dijo</wi>,
 «<wi type="G" value="3361,5,">No</wi>
 <wi type="G" value="1568,6,">teman</wi>.
 <wi type="G" value="2212,8,">Buscan</wi>
