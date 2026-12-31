@@ -414,6 +414,17 @@ in him. This is how we know that we are in him:
 <sv id="1_Juan-2-6">
 he who says he remains
 in him ought himself also to walk just like he walked.
+<t xml:lang="es"><wi type="G" value="3588,1,">el que</wi>
+<wi type="G" value="3004,2,">dice</wi> que
+<wi type="G" value="3306,5,">permanece</wi>
+<wi type="G" value="1722,3,">en</wi>
+<wi type="G" value="846,4,">Él</wi>,
+<wi type="G" value="1565,8,"/><wi type="G" value="3784,6,">debe</wi>
+<wi type="G" value="2531,7,">también</wi>
+<wi type="G" value="4043,9,">andar</wi>
+<wi type="G" value="2532,10,"/><wi type="G" value="3779,12,">como</wi>
+<wi type="G" value="846,11,">Él</wi>
+<wi type="G" value="4043,13,">anduvo</wi>.</t>
 </sv>
 </cm><cm>
 
@@ -423,6 +434,31 @@ which you
 had from the beginning. The old commandment is the word which
 you
 heard from the beginning.
+<t xml:lang="es"><wi type="G" value="80,1,">Hermanos</wi>,
+<wi type="G" value="3756,2,">no</wi>
+<wi type="G" value="25213,6,">les</wi>
+<wi type="G" value="1125,5,">escribo</wi>
+<wi type="G" value="1785,3,">un</wi>
+<wi type="G" value="2537,4,">nuevo</wi>
+<wi type="GC" value="3">mandamiento</wi>,
+<wi type="G" value="235,7,">sino</wi>
+<wi type="G" value="1784,8,">un mandamiento</wi>
+<wi type="G" value="3820,9,">antiguo</wi>
+<wi type="G" value="3739,10,">que</wi>
+<wi type="G" value="2192,11,">tenían</wi>
+<wi type="G" value="575,12,">desde</wi>
+<wi type="G" value="746,13,">el principio</wi>.
+<wi type="G" value="3588,14,">El</wi>
+<wi type="G" value="178,15,">mandamiento</wi>
+<wi type="G" value="3820,17,">antiguo</wi>
+<wi type="G" value="2076,18,">es</wi>
+<wi type="G" value="3588,19,">la</wi>
+<wi type="G" value="3056,20,">palabra</wi>
+<wi type="G" value="3739,21,">que</wi>
+<wi type="G" value="191,22,">han oído</wi>
+<wi type="G" value="575,23,">desde</wi>
+<wi type="G" value="746,24,">el principio</wi>.
+</t>
 </sv>
 
 <sv id="1_Juan-2-8">
